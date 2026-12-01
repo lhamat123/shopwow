@@ -1,0 +1,84 @@
+{
+  "slug": "apple-airpods-max-usbc",
+  "nombre": "Apple AirPods Max (USB-C)",
+  "marca": "Apple",
+  "categoria": "Auriculares over-ear",
+  "gancho": "Over-ear con ANC, chip H1, audio espacial con seguimiento de cabeza, USB-C y unas 20 h de autonomía.",
+  "resumen": "Para usuarios del ecosistema Apple que quieren buena construcción, comodidad y audio espacial. Su punto débil es el peso de 385 g, una autonomía justa y un uso muy ligado a dispositivos Apple.",
+  "descripcion": "Los AirPods Max con USB-C son la revisión de 2024 de los over-ear de Apple: mantienen el diseño y el chip H1 (uno por auricular) del modelo original y cambian Lightning por USB-C, con cinco colores. Llevan drivers de 40 mm, ocho micrófonos para el ANC y uno para la voz, Bluetooth 5.0 y códecs AAC y SBC. Con USB-C admiten audio sin pérdidas de 24 bit/48 kHz desde un dispositivo compatible, y el cable a 3,5 mm se vende aparte.\n\nApple indica unas 20 h de autonomía y 5 minutos de carga dan alrededor de 1,5 h con ANC. What Hi-Fi destaca su sonido detallado y espacioso, la cancelación de ruido y la integración con iOS y macOS, pero señala el peso, el estuche que apenas protege y que los rivales más recientes los superan en claridad, autonomía o portabilidad.",
+  "beneficios": [
+    {"titulo": "Integración con el ecosistema Apple", "texto": "Cambio fluido entre dispositivos y audio espacial con seguimiento de cabeza, muy convincente con películas según What Hi-Fi."},
+    {"titulo": "Sonido y construcción", "texto": "What Hi-Fi valora un sonido detallado, dinámico y espacioso, con construcción de alta calidad y gran comodidad en sesiones largas."},
+    {"titulo": "USB-C", "texto": "Carga y audio con cable por USB-C, con audio sin pérdidas de 24 bit/48 kHz desde un dispositivo compatible."}
+  ],
+  "pros": [
+    "Sonido detallado, dinámico y espacioso",
+    "Cancelación de ruido muy efectiva",
+    "Construcción de alta calidad y gran comodidad",
+    "Llamadas con voz muy clara"
+  ],
+  "contras": [
+    "Pesan 385 g, bastante más que muchos rivales",
+    "Autonomía de unas 20 h, justa frente a los 30 h de varios competidores",
+    "El estuche apenas protege y los auriculares no se pliegan",
+    "Funcionan prácticamente solo con el ecosistema Apple"
+  ],
+  "ideal_para": [
+    "Usuarios de iPhone, iPad y Mac",
+    "Quien disfruta de películas con audio espacial",
+    "Quien prioriza construcción y comodidad"
+  ],
+  "evitar_si": [
+    "Usas Android o necesitas códecs como LDAC o aptX",
+    "Buscas ligereza, un formato plegable o más de 20 h de autonomía"
+  ],
+  "caracteristicas": [
+    ["Conectividad", "Bluetooth 5.0; USB-C"],
+    ["Códecs", "AAC, SBC"],
+    ["Cancelación de ruido", "Sí, con modo Transparencia; ocho micrófonos para ANC"],
+    ["Chip", "Apple H1 en cada auricular"],
+    ["Drivers", "40 mm"],
+    ["Autonomía", "Unas 20 h según Apple"],
+    ["Carga rápida", "5 min dan unas 1,5 h con ANC"],
+    ["Peso", "385 g"]
+  ],
+  "destacados": [
+    ["20 h", "Autonomía"],
+    ["385 g", "Peso"],
+    ["H1", "Chip Apple"]
+  ],
+  "comparativa": {
+    "conectividad": "Bluetooth 5.0, USB-C",
+    "autonomia_h": 20,
+    "anc": "Sí",
+    "potencia_w": null,
+    "canales": null,
+    "formatos": ["AAC", "SBC"],
+    "resistencia": null,
+    "peso_g": 385
+  },
+  "faq": [
+    {"q": "¿Qué cambia respecto al AirPods Max original?", "a": "Sustituye Lightning por USB-C y añade cinco colores; según What Hi-Fi el chip H1, el diseño, el peso y el sonido no cambian."},
+    {"q": "¿Admiten LDAC o aptX?", "a": "No. Solo admiten los códecs AAC y SBC."},
+    {"q": "¿Existe un AirPods Max 2?", "a": "Geeknetic ya lista en su comparador un AirPods Max 2 de Apple, que es un modelo distinto del USB-C de 2024 de esta ficha."}
+  ],
+  "etiquetas": ["audio", "auriculares", "over-ear", "Apple", "cancelación de ruido", "audio espacial", "Bluetooth"],
+  "ofertas": [
+    {"tienda": "PcComponentes", "precio": 579.00, "envio": "Envío gratis; color medianoche, ref. MWW43ZM/A", "enlace": "https://www.pccomponentes.com/apple-airpods-max-medianoche", "afiliado": false},
+    {"tienda": "El Corte Inglés", "precio": 579.00, "envio": "Envío gratis; color medianoche, ref. MWW43ZM/A", "enlace": "https://www.geeknetic.es/comparador-precios/apple-airpods-max-medianoche/comprar/", "afiliado": false},
+    {"tienda": "Powerplanet", "precio": 399.00, "envio": "Reacondicionado (estado premium), color azul, envío gratis", "enlace": "https://www.powerplanetonline.com/es/apple-airpods-max-azul-renovado-estado-premium", "afiliado": false}
+  ],
+  "fecha_precio": "2026-10-28",
+  "imagenes": [
+    "https://img.pccomponentes.com/articles/1085/10854905/1559-apple-airpods-max-medianoche.jpg",
+    "https://acf.geeknetic.es/cpi/imgp/products/18924/18924-apple-airpods-max-medianoche-1733783580.png",
+    "https://www.wellbots.com/cdn/shop/files/bento_1_airpod_max_blue__blqgkfdancya_xlarge.jpg?v=1759252540"
+  ],
+  "credito_imagen": "PcComponentes, Geeknetic y Wellbots",
+  "fuentes": [
+    {"titulo": "What Hi-Fi: Apple AirPods Max review", "url": "https://whathifi.com/advice/airpods-max-2"},
+    {"titulo": "What Hi-Fi: AirPods Max vs AirPods Max 2024", "url": "https://www.whathifi.com/advice/apple-airpods-max-vs-airpods-max-2024"},
+    {"titulo": "PcComponentes: Apple AirPods Max medianoche", "url": "https://www.pccomponentes.com/apple-airpods-max-medianoche"},
+    {"titulo": "Geeknetic: comparador AirPods Max", "url": "https://www.geeknetic.es/comparador-precios/apple-airpods-max-medianoche/comprar/"}
+  ]
+}

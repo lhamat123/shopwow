@@ -1,0 +1,92 @@
+{
+  "slug": "poco-f7",
+  "nombre": "POCO F7",
+  "marca": "POCO",
+  "categoria": "Calidad-precio",
+  "gancho": "AMOLED de 6,83\" a 120 Hz, Snapdragon 8s Gen 4, 12 GB de RAM, batería de 6.500 mAh y carga de 90 W.",
+  "resumen": "Para quien quiere rendimiento y autonomía de gama alta a un precio contenido, sobre todo para juegos. Sus puntos débiles son la capa HyperOS con aplicaciones preinstaladas, la cámara discreta y el peso.",
+  "descripcion": "El POCO F7 es un móvil de rendimiento con precio contenido. Monta una pantalla AMOLED de 6,83 pulgadas con resolución 2772 x 1280, 120 Hz, HDR10+, Dolby Vision y un pico de 3.200 nits declarado, protegida con Gorilla Glass 7i. Lleva el chip Snapdragon 8s Gen 4, 12 GB de RAM, 256 o 512 GB de almacenamiento y Android 15 con HyperOS 2. La cámara principal es de 50 MP con OIS, acompañada por un ultra gran angular de 8 MP y sin teleobjetivo.\n\nLa batería es de 6.500 mAh, con carga por cable de 90 W y carga inversa de 22,5 W, sin carga inalámbrica. Tiene certificación IP68, pesa unos 216 g y admite 5G y Wi-Fi 7. Según TechRadar, destaca en rendimiento y autonomía, mientras que el software y la cámara resultan menos convincentes. Xiaomi promete cuatro actualizaciones de Android y seis años de parches de seguridad.",
+  "beneficios": [
+    {"titulo": "Autonomía", "texto": "Batería de 6.500 mAh; TechRadar le da 5/5 en batería y destaca que aguanta un segundo día completo de uso."},
+    {"titulo": "Rendimiento", "texto": "Con el Snapdragon 8s Gen 4 y 12 GB de RAM, TechRadar lo califica de inusualmente rápido por debajo de 400 libras y mueve bien juegos exigentes."},
+    {"titulo": "Pantalla y resistencia", "texto": "AMOLED de 6,83\" a 120 Hz con 3.200 nits de pico declarado y certificación IP68."}
+  ],
+  "pros": [
+    "Rendimiento muy alto para su precio",
+    "Autonomía sobresaliente con batería de 6.500 mAh",
+    "Carga de 90 W e IP68",
+    "Pantalla AMOLED de 1,5K con 120 Hz y buena calibración"
+  ],
+  "contras": [
+    "HyperOS con aplicaciones preinstaladas",
+    "Cámara poco destacada, con grano de noche y sin teleobjetivo",
+    "Grande y pesado (unos 216 g)",
+    "Sin carga inalámbrica y sin cargador en la caja en la UE"
+  ],
+  "ideal_para": [
+    "Jugadores que quieren potencia sin pagar un gama alta",
+    "Usuarios que priorizan la autonomía y la carga rápida",
+    "Quien busca buena pantalla y resistencia IP68"
+  ],
+  "evitar_si": [
+    "Priorizas la fotografía o el zoom",
+    "Prefieres un móvil compacto y un software más limpio"
+  ],
+  "caracteristicas": [
+    ["Pantalla", "AMOLED 6,83\", 2772 x 1280, 120 Hz"],
+    ["Procesador", "Qualcomm Snapdragon 8s Gen 4 (4 nm)"],
+    ["Memoria", "12 GB de RAM LPDDR5X; 256 GB UFS (también 512 GB)"],
+    ["Cámara principal", "50 MP, con OIS; ultra gran angular de 8 MP"],
+    ["Batería", "6.500 mAh"],
+    ["Carga", "90 W por cable; 22,5 W inversa; sin carga inalámbrica"],
+    ["Sistema", "Android 15 con HyperOS 2"],
+    ["Resistencia y peso", "IP68; 216 g"]
+  ],
+  "destacados": [
+    ["6.500 mAh", "Batería"],
+    ["90 W", "Carga por cable"],
+    ["12 GB", "RAM"]
+  ],
+  "comparativa": {
+    "pantalla_pulgadas": 6.83,
+    "panel": "AMOLED",
+    "hz": 120,
+    "procesador": "Snapdragon 8s Gen 4",
+    "ram_gb": 12,
+    "almacenamiento_gb": 256,
+    "bateria_mah": 6500,
+    "carga_w": 90,
+    "camara_mp": 50,
+    "sistema": "Android 15",
+    "actualizaciones_anos": 4,
+    "peso_g": 216,
+    "resistencia": "IP68",
+    "cinco_g": "Sí"
+  },
+  "faq": [
+    {"q": "¿Cuánta RAM y almacenamiento tiene el POCO F7?", "a": "12 GB de RAM y versiones de 256 GB y 512 GB, según Compra Smartphone."},
+    {"q": "¿Cuántas actualizaciones recibe?", "a": "TechRadar indica que Xiaomi promete cuatro actualizaciones de Android y seis años de parches de seguridad."},
+    {"q": "¿Trae cargador en la caja?", "a": "En la UE no incluye cargador, según GSMArena; la carga de 90 W requiere el cargador compatible."}
+  ],
+  "etiquetas": ["móvil", "POCO", "Xiaomi", "Android", "calidad-precio", "Snapdragon 8s Gen 4"],
+  "ofertas": [
+    {"tienda": "Beep", "precio": 388.00, "envio": "Versión 12/256 GB, negro; sin stock al consultar", "enlace": "https://www2.beep.es/es/product/mzb0kgaeu-smartphone--xiaomi--f7-5g-6-83--5g-12gb-256gb-negro", "afiliado": false},
+    {"tienda": "Amazon.es", "precio": 489.00, "envio": "Vendedor D2 Trade; versión no indicada en el comparador", "enlace": "https://comprasmartphone.com/donde-comprar/poco-f7", "afiliado": false},
+    {"tienda": "PcComponentes", "precio": 559.00, "envio": "Versión 12/256 GB, blanco; sin fecha exacta de entrada al consultar", "enlace": "https://www.pccomponentes.com/poco-f7-5g-12gb-256gb-6-83-blanco", "afiliado": false}
+  ],
+  "fecha_precio": "2026-10-25",
+  "imagenes": [
+    "https://img.pccomponentes.com/articles/1093/10937599/1613-poco-f7-5g-12gb-256gb-683-blanco-review.jpg",
+    "https://thumb.pccomponentes.com/w-530-530/articles/1093/10937599/2810-poco-f7-5g-12gb-256gb-683-blanco-foto.jpg",
+    "https://thumb.pccomponentes.com/w-530-530/articles/1093/10937599/3560-poco-f7-5g-12gb-256gb-683-blanco-fc5c24be-db2a-4382-840d-16ce20c32459.jpg",
+    "https://thumb.pccomponentes.com/w-530-530/articles/1093/10937599/4627-poco-f7-5g-12gb-256gb-683-blanco-141d12ee-002b-4651-8257-dd78239f0250.jpg",
+    "https://thumb.pccomponentes.com/w-530-530/articles/1093/10937599/5177-poco-f7-5g-12gb-256gb-683-blanco-c5bbde13-ff09-4ce2-81dc-fc9875eec89c.jpg"
+  ],
+  "credito_imagen": "PcComponentes",
+  "fuentes": [
+    {"titulo": "TechRadar: Xiaomi Poco F7 review", "url": "https://www.techradar.com/phones/poco-phones/xiaomi-poco-f7-review"},
+    {"titulo": "GSMArena: POCO F7 review", "url": "https://www.gsmarena.com/poco_f7-review-2846.php"},
+    {"titulo": "Compra Smartphone: POCO F7", "url": "https://comprasmartphone.com/telefonos/poco-f7"},
+    {"titulo": "PcComponentes: POCO F7 12/256 GB", "url": "https://www.pccomponentes.com/poco-f7-5g-12gb-256gb-6-83-blanco"}
+  ]
+}

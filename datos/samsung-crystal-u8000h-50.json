@@ -1,0 +1,162 @@
+{
+ "slug": "samsung-crystal-u8000h-50",
+ "nombre": "Samsung Crystal UHD U8000H 50″ (UE50U8092HUXXH)",
+ "marca": "Samsung",
+ "seccion": "Televisores",
+ "categoria": "LED",
+ "gancho": "Crystal UHD 4K de 50″ con Tizen, HDR10+ y 7 años de actualizaciones, por unos 320 €.",
+ "resumen": "Para quien prioriza un smart TV completo y fácil de usar en un 4K básico para dormitorio o salón con luz controlada. Su punto débil es la imagen: poco brillo, HDR flojo y sin atenuación local.",
+ "descripcion": "El Samsung UE50U8092HUXXH es el Crystal UHD U8000H de 2026 en 50 pulgadas: panel LED 4K, procesador Crystal 4K, Tizen con One UI y tres HDMI compatibles con 4K a 60 Hz y eARC. Samsung promete siete años de actualizaciones de Tizen y la ficha indica HDR10+ y sonido de 20 W con Q-Symphony.\n\nLos análisis del U8000F, el modelo de 2025 del que deriva, lo describen como un televisor 4K de entrada: buena precisión de color en SDR y baja latencia en juegos, pero poco brillo, HDR sin impacto, negros flojos por no tener atenuación local, reflejos y ángulo de visión estrecho. La ficha de Samsung indica 50 Hz en este tamaño.",
+ "beneficios": [
+  {
+   "titulo": "Tizen con soporte largo",
+   "texto": "Samsung indica siete años de actualizaciones de Tizen OS, con SmartThings, Matter y Samsung TV Plus."
+  },
+  {
+   "titulo": "Baja latencia en juegos",
+   "texto": "Las pruebas del U8000F miden unos 10 ms de input lag en modo Juego, con ALLM y VRR dentro de 60 Hz."
+  },
+  {
+   "titulo": "Colores correctos en SDR",
+   "texto": "RTINGS e iTechGuides destacan la precisión de color de fábrica y el buen manejo de degradados en SDR."
+  }
+ ],
+ "pros": [
+  "Sistema Tizen muy completo para su gama",
+  "Buena precisión de color en SDR",
+  "Input lag bajo en modo Juego",
+  "Siete años de actualizaciones de Tizen según Samsung"
+ ],
+ "contras": [
+  "Poco brillo y HDR sin impacto",
+  "Sin atenuación local: negros débiles",
+  "Reflejos y ángulo de visión estrecho; sin Dolby Vision"
+ ],
+ "ideal_para": [
+  "Dormitorio o sala con luz controlada",
+  "Streaming y TDT con un smart TV sencillo"
+ ],
+ "evitar_si": [
+  "Buscas cine HDR o una sala muy luminosa",
+  "Quieres 4K a 120 Hz con consola"
+ ],
+ "caracteristicas": [
+  [
+   "Tamaño",
+   "50″ (127 cm)"
+  ],
+  [
+   "Resolución",
+   "4K UHD (3840 x 2160)"
+  ],
+  [
+   "Panel",
+   "LED, 50 Hz según la ficha"
+  ],
+  [
+   "HDR",
+   "HDR10+"
+  ],
+  [
+   "Sistema",
+   "Tizen (One UI Tizen)"
+  ],
+  [
+   "Procesador",
+   "Crystal 4K"
+  ],
+  [
+   "Conectividad",
+   "3 HDMI (4K a 60 Hz, eARC)"
+  ],
+  [
+   "Peso",
+   "8,4 kg sin peana (8,7 kg con peana)"
+  ]
+ ],
+ "destacados": [
+  [
+   "50″",
+   "tamaño"
+  ],
+  [
+   "Tizen",
+   "7 años de actualizaciones"
+  ],
+  [
+   "20 W",
+   "sonido con Q-Symphony"
+  ]
+ ],
+ "comparativa": {
+  "pulgadas": 50,
+  "panel": "LED",
+  "resolucion": "4K",
+  "hz": 50,
+  "hdr": "HDR10+",
+  "smart_tv": "Tizen",
+  "hdmi_21": null,
+  "peso_kg": 8.4
+ },
+ "faq": [
+  {
+   "q": "¿Es lo mismo que el U8000F?",
+   "a": "No: el U8000H es la versión de 2026 del U8000F de 2025. Las críticas citadas son del U8000F, así que son orientativas para el U8000H."
+  },
+  {
+   "q": "¿Tiene Dolby Vision?",
+   "a": "No consta en la ficha; Samsung indica HDR10+. RTINGS e iTechGuides señalan la falta de Dolby Vision en el U8000F."
+  },
+  {
+   "q": "¿Sirve para PS5 o Xbox?",
+   "a": "Para jugar a 4K y 60 fps sí; no ofrece 4K a 120 Hz."
+  }
+ ],
+ "etiquetas": [
+  "televisor",
+  "LED",
+  "4K",
+  "Tizen",
+  "Samsung Crystal UHD",
+  "50 pulgadas"
+ ],
+ "ofertas": [
+  {
+   "tienda": "PcComponentes",
+   "precio": 319.0,
+   "envio": "Envío gratis; entrega 'mañana' en el listado de Samsung 50″ (vendido por PcComponentes)",
+   "enlace": "https://www.pccomponentes.com/tv-samsung-crystal-uhd-led-ue50u8092huxxh-50-4k-ultrahd-60hz-smart-tv-tizen-hdr10",
+   "afiliado": false
+  },
+  {
+   "tienda": "PowerPlanet",
+   "precio": 329.95,
+   "envio": "Envío desde 13,95 €; recepción a partir del 3 de diciembre (50″)",
+   "enlace": "https://www.powerplanetonline.com/es/samsung-50pulgadas-negro-ue50u8092hu",
+   "afiliado": false
+  }
+ ],
+ "fecha_precio": "2026-11-29",
+ "imagenes": [
+  "https://www.powerplanetonline.com/cdnassets/products/109698/samsung-televisor-ue50u8092hu-50-pulgadas-4k-ultra-hd-smart-principal_l.webp",
+  "https://www.powerplanetonline.com/cdnassets/products/109698/samsung-televisor-ue50u8092hu-50-pulgadas-4k-ultra-hd-smart-vista-1_ad_l.webp",
+  "https://www.powerplanetonline.com/cdnassets/products/109698/samsung-televisor-ue50u8092hu-50-pulgadas-4k-ultra-hd-smart-vista-2_ad_l.webp",
+  "https://www.powerplanetonline.com/cdnassets/products/109698/samsung-televisor-ue50u8092hu-50-pulgadas-4k-ultra-hd-smart-vista-3_ad_l.webp",
+  "https://www.powerplanetonline.com/cdnassets/products/109698/samsung-televisor-ue50u8092hu-50-pulgadas-4k-ultra-hd-smart-vista-4_ad_l.webp"
+ ],
+ "credito_imagen": "PowerPlanet",
+ "fuentes": [
+  {
+   "titulo": "iTechGuides: Samsung U8000F review",
+   "url": "https://www.itechguides.com/samsung-u8000f-review-a-basic-4k-tv-with-strong-smart-features-but-weak-hdr/"
+  },
+  {
+   "titulo": "Expert Reviews: Samsung U8000F review",
+   "url": "https://www.expertreviews.co.uk/technology/tvs-home-cinema/samsung-u8000f-review"
+  },
+  {
+   "titulo": "Samsung: ficha del U8000H 50″ (UE50U8092HUXXH)",
+   "url": "https://www.samsung.com/hr/tvs/uhd-4k-tv/u8000h-50-inch-crystal-uhd-4k-smart-tv-ue50u8092huxxh/"
+  }
+ ]
+}

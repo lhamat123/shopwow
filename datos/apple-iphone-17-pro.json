@@ -1,0 +1,87 @@
+{
+  "slug": "apple-iphone-17-pro",
+  "nombre": "Apple iPhone 17 Pro",
+  "marca": "Apple",
+  "categoria": "Gama alta",
+  "gancho": "Pantalla LTPO OLED de 6,3\" a 120 Hz, chip A19 Pro, tres cámaras de 48 MP y 12 GB de RAM.",
+  "resumen": "Para quien quiere un iPhone Pro de tamaño contenido con triple cámara de 48 MP y mucho rendimiento. Su punto débil es que el marco pasa de titanio a aluminio y la pantalla apenas cambia respecto al modelo anterior.",
+  "descripcion": "El iPhone 17 Pro es el modelo Pro de tamaño estándar de Apple. Monta una pantalla LTPO Super Retina XDR OLED de 6,3 pulgadas con 120 Hz y hasta 3.000 nits de pico, el chip A19 Pro de 3 nm con cámara de vapor y 12 GB de RAM en todas las versiones, que parten de 256 GB. Estrena un diseño de aluminio y llega con iOS 26.\n\nLa parte trasera combina tres cámaras de 48 MP: principal, ultra gran angular y teleobjetivo con zoom óptico 4x. La cámara frontal es de 18 MP. Tiene certificación IP68, 5G y carga rápida con cable (50 % en unos 20 minutos según GSMArena), y según TechRadar su autonomía ronda las 25-30 horas en uso mixto. El cargador no viene en la caja.",
+  "beneficios": [
+    {"titulo": "Triple cámara de 48 MP", "texto": "Principal, ultra gran angular y teleobjetivo con zoom óptico 4x, todas de 48 MP; TechRadar puntúa el conjunto con 5 sobre 5."},
+    {"titulo": "Rendimiento y refrigeración", "texto": "Chip A19 Pro de 3 nm con cámara de vapor y 12 GB de RAM en todas las versiones."},
+    {"titulo": "Pantalla brillante a 120 Hz", "texto": "OLED LTPO de 6,3\" con hasta 3.000 nits de pico y nuevo tratamiento antirreflejos, que según TechRadar mejora la visibilidad al sol."}
+  ],
+  "pros": [
+    "Cámaras muy bien valoradas, con tres sensores de 48 MP",
+    "Rendimiento excelente con el chip A19 Pro",
+    "Buena autonomía para un Pro de tamaño estándar",
+    "Pantalla LTPO a 120 Hz con mucho brillo e IP68"
+  ],
+  "contras": [
+    "Sin grandes novedades en la tecnología de pantalla",
+    "El marco pasa de titanio a aluminio",
+    "No incluye cargador y Apple Intelligence va por detrás de rivales en IA"
+  ],
+  "ideal_para": [
+    "Usuarios que quieren un iPhone Pro compacto con buen zoom y vídeo",
+    "Quien prioriza rendimiento y cámaras sobre el precio"
+  ],
+  "evitar_si": [
+    "Quieres el marco de titanio de la generación anterior",
+    "Buscas un móvil de gama alta de precio contenido"
+  ],
+  "caracteristicas": [
+    ["Pantalla", "6,3\" LTPO Super Retina XDR OLED, 120 Hz, 1206 x 2622"],
+    ["Procesador", "Apple A19 Pro (3 nm)"],
+    ["Memoria", "12 GB de RAM; 256 GB, 512 GB o 1 TB"],
+    ["Cámaras traseras", "Triple 48 MP: principal, ultra gran angular y teleobjetivo 4x"],
+    ["Cámara frontal", "18 MP"],
+    ["Batería", "3.998 mAh (modelo con nano-SIM)"],
+    ["Sistema", "iOS 26"],
+    ["Resistencia y peso", "IP68; 206 g"]
+  ],
+  "destacados": [
+    ["3 x 48 MP", "Cámaras traseras"],
+    ["120 Hz", "Pantalla LTPO"],
+    ["A19 Pro", "Procesador"]
+  ],
+  "comparativa": {
+    "pantalla_pulgadas": 6.3,
+    "panel": "LTPO OLED",
+    "hz": 120,
+    "procesador": "Apple A19 Pro",
+    "ram_gb": 12,
+    "almacenamiento_gb": 256,
+    "bateria_mah": 3998,
+    "carga_w": null,
+    "camara_mp": 48,
+    "sistema": "iOS 26",
+    "actualizaciones_anos": null,
+    "peso_g": 206,
+    "resistencia": "IP68",
+    "cinco_g": "Sí"
+  },
+  "faq": [
+    {"q": "¿Cuánta batería tiene el iPhone 17 Pro?", "a": "GSMArena indica 3.998 mAh en el modelo con nano-SIM y 4.252 mAh en el solo eSIM. TechRadar midió unas 25-30 horas de uso en su prueba."},
+    {"q": "¿Qué almacenamiento tiene?", "a": "Hay versiones de 256 GB, 512 GB y 1 TB, todas con 12 GB de RAM y sin ranura para tarjeta."},
+    {"q": "¿Incluye cargador?", "a": "No. TechRadar señala que se vende sin adaptador de corriente; admite carga inalámbrica Qi2."}
+  ],
+  "etiquetas": ["móvil", "iPhone", "Apple", "iOS 26", "gama alta", "A19 Pro"],
+  "ofertas": [
+    {"tienda": "MediaMarkt", "precio": 1199.00, "envio": "Envío gratuito; 256 GB, plata o azul oscuro", "enlace": "https://www.mediamarkt.es/es/product/_apple-iphone-17-pro-plata-256-gb-5g-63-oled-super-retina-xdr-chip-a19-pro-ios-1606135.html", "afiliado": false},
+    {"tienda": "PcComponentes", "precio": 1319.00, "envio": "256 GB, plata", "enlace": "https://www.pccomponentes.com/apple-iphone-17-pro-256gb-plata", "afiliado": false}
+  ],
+  "fecha_precio": "2026-10-25",
+  "imagenes": [
+    "https://assets.mmsrg.com/ada/166325/c1/-/-/ASSET_MMS_161494661/?direct",
+    "https://assets.mmsrg.com/ada/166325/c1/-/-/ASSET_MMS_161494663/?direct",
+    "https://img.pccomponentes.com/articles/1095/10952674/1589-apple-iphone-17-pro-256gb-plata.jpg"
+  ],
+  "credito_imagen": "MediaMarkt y PcComponentes",
+  "fuentes": [
+    {"titulo": "GSMArena: Apple iPhone 17 Pro (ficha)", "url": "https://m.gsmarena.com/apple_iphone_17_pro-14049.php"},
+    {"titulo": "TechRadar: Apple iPhone 17 Pro review", "url": "https://techradar.com/phones/iphone/apple-iphone-17-pro-review"},
+    {"titulo": "GSMArena: Apple iPhone 17 Pro review", "url": "https://m.gsmarena.com/apple_iphone_17_pro-review-2887.php"},
+    {"titulo": "MediaMarkt: iPhone 17 Pro", "url": "https://www.mediamarkt.es/es/brand/apple/iphone/iphone-17-pro"}
+  ]
+}

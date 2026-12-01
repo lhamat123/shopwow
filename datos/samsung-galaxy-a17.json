@@ -1,0 +1,88 @@
+{
+  "slug": "samsung-galaxy-a17",
+  "nombre": "Samsung Galaxy A17",
+  "marca": "Samsung",
+  "categoria": "Económicos",
+  "gancho": "Super AMOLED de 6,7\", batería de 5.000 mAh, 5G, microSD y hasta 6 actualizaciones de sistema.",
+  "resumen": "Para quien busca un móvil barato con buena pantalla, 5G y soporte de software muy largo. Su punto débil es el rendimiento, que según los análisis resulta lento.",
+  "descripcion": "El Samsung Galaxy A17 5G es un móvil económico con pantalla Super AMOLED de 6,7 pulgadas, 90 Hz y 800 nits de pico, el procesador Exynos 1330 de 5 nm y una batería de 5.000 mAh con carga de 25 W. Se vende con 4, 6 u 8 GB de RAM y 128 o 256 GB de almacenamiento, con ranura microSD que comparte con la SIM. Es de plástico, pesa 192 g y tiene certificación IP54.\n\nLa cámara principal es de 50 MP y la acompañan un ultra gran angular de 5 MP y un macro de 2 MP. Sale con Android 15 y One UI 8.5, y Samsung promete hasta seis actualizaciones de sistema. Engadget lo describe como una opción sólida entre los móviles baratos, pero critica la lentitud del sistema, el altavoz mono y una autonomía mejorable: 23 h 8 min en su prueba de vídeo.",
+  "beneficios": [
+    {"titulo": "Pantalla Super AMOLED", "texto": "Panel de 6,7\" con 90 Hz y 800 nits de pico, que Engadget considera una de las mejores cualidades del móvil por su precio."},
+    {"titulo": "Seis años de actualizaciones", "texto": "Hasta seis actualizaciones de sistema según GSMArena, bastante más que casi todos los rivales de precio similar según Engadget."},
+    {"titulo": "Batería y microSD", "texto": "Batería de 5.000 mAh y ranura microSD para ampliar el almacenamiento."}
+  ],
+  "pros": [
+    "Pantalla Super AMOLED grande y bastante brillante",
+    "Hasta 6 actualizaciones de sistema",
+    "Ranura microSD y batería de 5.000 mAh",
+    "Construcción sólida pese al plástico y precio bajo"
+  ],
+  "contras": [
+    "Rendimiento lento en el uso diario",
+    "Altavoz mono y carga limitada a 25 W",
+    "Peor en poca luz que rivales como el Pixel 9a, y el macro de 2 MP apenas sirve"
+  ],
+  "ideal_para": [
+    "Quien quiere un móvil barato con pantalla AMOLED y soporte largo",
+    "Usuarios de uso básico: mensajería, redes y vídeo"
+  ],
+  "evitar_si": [
+    "Juegas o necesitas un móvil fluido con muchas aplicaciones",
+    "Quieres buenas fotos en poca luz"
+  ],
+  "caracteristicas": [
+    ["Pantalla", "6,7\" Super AMOLED, 90 Hz, 1080 x 2340, 800 nits de pico"],
+    ["Procesador", "Exynos 1330 (5 nm)"],
+    ["Memoria", "4, 6 u 8 GB de RAM; 128 o 256 GB con microSD"],
+    ["Cámaras traseras", "50 MP principal, 5 MP ultra gran angular, 2 MP macro"],
+    ["Batería y carga", "5.000 mAh; 25 W por cable"],
+    ["Sistema", "Android 15 con One UI 8.5, hasta 6 actualizaciones de sistema"],
+    ["Resistencia", "IP54"],
+    ["Peso", "192 g"]
+  ],
+  "destacados": [
+    ["5.000 mAh", "Batería"],
+    ["6 años", "Actualizaciones de sistema"],
+    ["6,7\"", "Pantalla Super AMOLED"]
+  ],
+  "comparativa": {
+    "pantalla_pulgadas": 6.7,
+    "panel": "AMOLED",
+    "hz": 90,
+    "procesador": "Exynos 1330",
+    "ram_gb": 4,
+    "almacenamiento_gb": 128,
+    "bateria_mah": 5000,
+    "carga_w": 25,
+    "camara_mp": 50,
+    "sistema": "Android 15",
+    "actualizaciones_anos": 6,
+    "peso_g": 192,
+    "resistencia": "IP54",
+    "cinco_g": "Sí"
+  },
+  "faq": [
+    {"q": "¿Cuántas actualizaciones recibe el Galaxy A17?", "a": "GSMArena indica hasta 6 actualizaciones de sistema operativo; Engadget habla de seis años de actualizaciones de sistema y seguridad."},
+    {"q": "¿Tiene ranura microSD?", "a": "Sí, admite microSDXC, aunque comparte bandeja con la SIM, según GSMArena."},
+    {"q": "¿Cuánto dura la batería?", "a": "Tiene 5.000 mAh. En la prueba de reproducción de vídeo de Engadget duró 23 h 8 min, unas cinco horas menos que el Pixel 9a."}
+  ],
+  "etiquetas": ["móvil", "Samsung", "Galaxy A17", "Android 15", "económico", "5G"],
+  "ofertas": [
+    {"tienda": "Informaticabarata.com", "precio": 190.14, "envio": "Envío gratuito; versión 4/128 GB negra", "enlace": "https://www.geeknetic.es/comparador-precios/samsung-galaxy-a17-4gb-128gb-5g-smartphone-6punto7-pulgadas/comprar/", "afiliado": false},
+    {"tienda": "Powerplanet", "precio": 207.99, "envio": "Envío gratuito (península); versión 4/128 GB gris", "enlace": "https://www.powerplanetonline.com/es/samsung-galaxy-a17-5g-4gb-128gb-gris", "afiliado": false},
+    {"tienda": "PcComponentes", "precio": 219.99, "envio": "Envío gratuito; versión 4/128 GB negra", "enlace": "https://www.geeknetic.es/comparador-precios/samsung-galaxy-a17-4gb-128gb-5g-smartphone-6punto7-pulgadas/comprar/", "afiliado": false}
+  ],
+  "fecha_precio": "2026-10-25",
+  "imagenes": [
+    "https://acf.geeknetic.es/cpi/imgp/products/49370/49370-samsung-galaxy-a17-4gb-128gb-5g-smartphone-6punto7-pulgadas-1787578305.png",
+    "https://www.powerplanetonline.com/cdnassets/products/97760/samsung-galaxy-a17-5g-8gb-256gb-gris-1_l_sf.webp?w=1280&q=75&format=webp",
+    "https://www.powerplanetonline.com/cdnassets/products/97732/samsung-galaxy-a17-5g-8gb-256gb-azul-7_ad_l.jpg?w=1280&q=75&format=webp",
+    "https://www.powerplanetonline.com/cdnassets/products/97732/samsung-galaxy-a17-5g-8gb-256gb-azul-6_ad_l.jpg?w=1280&q=75&format=webp"
+  ],
+  "credito_imagen": "Geeknetic y Powerplanet",
+  "fuentes": [
+    {"titulo": "Engadget: Samsung Galaxy A17 5G review", "url": "https://www.engadget.com/mobile/smartphones/samsung-galaxy-a17-5g-review-a-respectable-and-affordable-android-option-190000154.html?src=rss"},
+    {"titulo": "GSMArena: Samsung Galaxy A17 5G (ficha)", "url": "https://m.gsmarena.com/samsung_galaxy_a17_5g-14041.php"},
+    {"titulo": "Geeknetic: comparador de precios Galaxy A17", "url": "https://www.geeknetic.es/comparador-precios/samsung-galaxy-a17-4gb-128gb-5g-smartphone-6punto7-pulgadas/comprar/"}
+  ]
+}

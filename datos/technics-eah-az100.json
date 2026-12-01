@@ -1,0 +1,70 @@
+{
+ "slug": "technics-eah-az100",
+ "nombre": "Technics EAH-AZ100",
+ "marca": "Technics",
+ "categoria": "Gama alta",
+ "gancho": "Intraurales con LDAC, ANC adaptativo, multipunto con tres dispositivos y carga inalámbrica.",
+ "resumen": "Pensados para quien prioriza la calidad de sonido, una app completa y buenas llamadas en un modelo con ANC. Su punto débil principal es el precio, de unos 300 € en tarifa oficial.",
+ "descripcion": "Los Technics EAH-AZ100 son los auriculares true wireless de gama alta de la marca, con drivers de 10 mm de fluido magnético y diafragma de aluminio. Incluyen cancelación de ruido adaptativa, modo ambiente, Dolby Atmos con seguimiento de cabeza y un ecualizador de 8 bandas en la app.\n\nSoportan LDAC y LC3, conexión multipunto con hasta tres dispositivos (con tres a la vez se pierde LDAC) y carga inalámbrica Qi en el estuche. Pesan 5,9 g por auricular y tienen certificación IPX4. Según los análisis consultados, destacan en sonido, llamadas y autonomía; las críticas apuntan al precio, al tamaño inicial y a detalles del estuche.",
+ "beneficios": [
+  {"titulo": "Sonido con LDAC y ecualizador", "texto": "Admite LDAC y Hi-Res Audio Wireless, con ecualizador de 8 bandas y latencia ajustable desde la app."},
+  {"titulo": "Multipunto con tres dispositivos", "texto": "Permite conectarse a tres dispositivos a la vez, algo poco habitual; con tres activos se pierde el códec LDAC."},
+  {"titulo": "Llamadas filtradas con IA", "texto": "Voice Focus AI aísla la voz y los análisis destacan su buen comportamiento en llamadas, incluso con ruido."}
+ ],
+ "pros": [
+  "Sonido detallado y claro, con ecualizador completo",
+  "ANC eficaz, cercano a los mejores del mercado",
+  "Hasta 10 h por carga y 28 h con estuche (AAC, ANC activado)",
+  "Multipunto con tres dispositivos y carga inalámbrica"
+ ],
+ "contras": [
+  "Precio elevado: unos 300 € de tarifa oficial",
+  "Con LDAC la autonomía baja a 7 h y 18 h con estuche",
+  "Los avisos de voz suenan mal y el estuche podría estar mejor construido"
+ ],
+ "ideal_para": [
+  "Quien busca un sonido cuidado y LDAC en unos intraurales con ANC",
+  "Usuarios que alternan música y llamadas con varios dispositivos"
+ ],
+ "evitar_si": [
+  "Buscas el mejor ANC posible: Bose QC Ultra cancela algo mejor según El Español",
+  "Quieres gastar menos de 200 €"
+ ],
+ "caracteristicas": [
+  ["Tipo", "Intraurales true wireless"],
+  ["Drivers", "10 mm, fluido magnético y diafragma de aluminio"],
+  ["Códecs", "AAC, LDAC, LC3"],
+  ["Autonomía auricular", "10 h (AAC) / 7 h (LDAC)"],
+  ["Autonomía con estuche", "28 h (AAC) / 18 h (LDAC), con ANC"],
+  ["Bluetooth", "5.3, multipunto con 3 dispositivos"],
+  ["Resistencia", "IPX4"],
+  ["Peso", "5,9 g por auricular; estuche 42 g"]
+ ],
+ "destacados": [["10 h", "Por carga (AAC)"], ["LDAC", "Hi-Res inalámbrico"], ["3", "Dispositivos en multipunto"]],
+ "comparativa": {"tipo": "Intraurales", "anc": "Sí", "autonomia_auricular_h": 10, "autonomia_total_h": 28, "bluetooth": "5.3", "resistencia": "IPX4", "codecs": ["AAC", "LDAC", "LC3"]},
+ "faq": [
+  {"q": "¿Tiene cancelación de ruido?", "a": "Sí, ANC adaptativo con seis micrófonos y modo ambiente. Los análisis la sitúan cerca de los mejores, aunque Bose QC Ultra cancela algo mejor."},
+  {"q": "¿Cuánto dura la batería?", "a": "Según Profesional Review, 10 h en los auriculares y 28 h con estuche usando AAC y ANC; con LDAC, 7 h y 18 h."},
+  {"q": "¿Admite carga inalámbrica?", "a": "Sí, el estuche es compatible con carga inalámbrica Qi y también carga por cable."}
+ ],
+ "etiquetas": ["auriculares", "gama alta", "ANC", "LDAC", "multipunto", "Technics"],
+ "ofertas": [
+  {"tienda": "Amazon.es", "precio": 256.52, "envio": "Versión Midnight Blue", "enlace": "https://www.globerada.com/precios/technics-eah-az100.html", "afiliado": false},
+  {"tienda": "Pixmania", "precio": 284.93, "envio": "Versión negra", "enlace": "https://www.globerada.com/precios/technics-eah-az100.html", "afiliado": false}
+ ],
+ "fecha_precio": "2026-10-21",
+ "imagenes": [
+  "https://panasonic.com/content/dam/technics/uk/en/pim/dam/EA/EAH-AZ/EAH-AZ100E/ast-3312303.jpg",
+  "https://panasonic.scene7.com/is/image/Panasonic/ast-2601217-31?fmt=png-alpha&wid=644&hei=644",
+  "https://panasonic.scene7.com/is/image/Panasonic/ast-2601218-32?fmt=png-alpha&wid=644&hei=644",
+  "https://www.technics.com/content/dam/common/Global/Technics/EAH-AZ100/AZ100_lifestyle_black_011.jpg"
+ ],
+ "credito_imagen": "Technics (technics.com)",
+ "fuentes": [
+  {"titulo": "Profesional Review: análisis del Technics EAH-AZ100", "url": "https://www.profesionalreview.com/2025/02/26/technics-eah-az100-review/amp/"},
+  {"titulo": "El Español Omicrono: análisis del Technics AZ100", "url": "https://elespanol.com/omicrono/analisis-prueba-productos/20250330/sonido-espectacular-magia-llamadas-bateria-increible-probado-auriculares-inalambricos-technics-az100/926907543_0.html"},
+  {"titulo": "Technics UK: EAH-AZ100", "url": "https://www.technics.com/uk/products/headphones/eah-az100.html"},
+  {"titulo": "Notebookcheck: Technics EAH-AZ100", "url": "https://www.notebookcheck.net/Technics-EAH-AZ100-earbuds-drop-to-lowest-price-ever.1172209.0.html"},
+  {"titulo": "Globerada: precios Technics EAH-AZ100", "url": "https://www.globerada.com/precios/technics-eah-az100.html"}
+ ]
+}

@@ -1,0 +1,29 @@
+name: Actualización diaria
+on:
+  schedule:
+    - cron: "30 5 * * *"   # sobre las 06:30-07:30 en España según la época del año
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: diario
+  cancel-in-progress: false
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verificar precios y stock (por web, sin API)
+        run: python3 verificar_precios.py
+      - name: Regenerar el sitio
+        run: python3 generar.py
+      - name: Guardar cambios
+        run: |
+          git config user.name "bot-precios"
+          git config user.email "bot-precios@users.noreply.github.com"
+          git add productos.json sitio promo revisar.txt
+          git diff --staged --quiet || git commit -m "Actualización diaria de precios"
+          git push

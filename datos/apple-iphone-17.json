@@ -1,0 +1,87 @@
+{
+  "slug": "apple-iphone-17",
+  "nombre": "Apple iPhone 17",
+  "marca": "Apple",
+  "categoria": "Gama alta",
+  "gancho": "OLED LTPO de 6,3\" a 120 Hz, chip A19, 256 GB de base, IP68 y carga MagSafe de 25 W.",
+  "resumen": "Para quien quiere un iPhone equilibrado de tamaño contenido, con buena pantalla, buen rendimiento y soporte largo. Su punto débil es el zoom, que depende de recorte de sensor al no tener teleobjetivo.",
+  "descripcion": "El Apple iPhone 17 estrena en la gama base la pantalla de 120 Hz: un panel LTPO Super Retina XDR OLED de 6,3 pulgadas con resolución 1206 x 2622 y un pico declarado de 3.000 nits. Monta el chip Apple A19 (3 nm) con 8 GB de RAM, doble cámara trasera de 48 MP (principal y ultra gran angular) y iOS 26. Se vende con 256 o 512 GB, sin ranura para tarjeta.\n\nLa batería es de 3.692 mAh, con carga por cable de hasta 25 W según GSMArena y carga inalámbrica MagSafe/Qi2 de 25 W. Tiene certificación IP68, pesa 177 g y admite 5G. Apple no ha indicado un periodo de soporte; Tom's Guide espera entre 5 y 7 años de actualizaciones por el historial de modelos anteriores.",
+  "beneficios": [
+    {"titulo": "Pantalla de 120 Hz", "texto": "Es el primer iPhone base con tasa de refresco de 120 Hz; Tom's Guide lo señala como una de sus mejoras principales."},
+    {"titulo": "256 GB de serie", "texto": "El almacenamiento base se duplica a 256 GB sin subir el precio de lanzamiento respecto al modelo anterior."},
+    {"titulo": "Rendimiento del A19", "texto": "En las pruebas de Tom's Guide supera al iPhone 16 en Geekbench 6 y en la prueba gráfica 3DMark Wild Life Unlimited."}
+  ],
+  "pros": [
+    "Pantalla OLED de 120 Hz",
+    "256 GB de almacenamiento de base",
+    "Buen rendimiento del chip A19",
+    "Buen comportamiento de la cámara en poca luz"
+  ],
+  "contras": [
+    "Sin teleobjetivo: el zoom 2x usa recorte del sensor y queda por detrás de rivales con zoom óptico",
+    "Pocas novedades en Apple Intelligence",
+    "Brillo máximo medido por debajo del de otros rivales de gama alta"
+  ],
+  "ideal_para": [
+    "Quien busca el iPhone más recomendable para la mayoría, según Tom's Guide",
+    "Usuarios que quieren un móvil de tamaño contenido y 177 g de peso",
+    "Quien ya usa accesorios MagSafe"
+  ],
+  "evitar_si": [
+    "Necesitas un zoom óptico potente (5x o más)"
+  ],
+  "caracteristicas": [
+    ["Pantalla", "LTPO OLED 6,3\", 1206 x 2622, 120 Hz"],
+    ["Procesador", "Apple A19 (3 nm)"],
+    ["Memoria", "8 GB de RAM; 256 o 512 GB, sin microSD"],
+    ["Cámaras traseras", "48 MP principal + 48 MP ultra gran angular"],
+    ["Batería", "3.692 mAh"],
+    ["Carga", "Hasta 25 W por cable; 25 W inalámbrica MagSafe/Qi2"],
+    ["Sistema", "iOS 26"],
+    ["Resistencia y peso", "IP68; 177 g"]
+  ],
+  "destacados": [
+    ["120 Hz", "Pantalla LTPO OLED"],
+    ["256 GB", "Almacenamiento base"],
+    ["48 MP", "Cámara principal"]
+  ],
+  "comparativa": {
+    "pantalla_pulgadas": 6.3,
+    "panel": "LTPO OLED",
+    "hz": 120,
+    "procesador": "Apple A19",
+    "ram_gb": 8,
+    "almacenamiento_gb": 256,
+    "bateria_mah": 3692,
+    "carga_w": 25,
+    "camara_mp": 48,
+    "sistema": "iOS 26",
+    "actualizaciones_anos": null,
+    "peso_g": 177,
+    "resistencia": "IP68",
+    "cinco_g": "Sí"
+  },
+  "faq": [
+    {"q": "¿Cuánta RAM y almacenamiento tiene el iPhone 17?", "a": "8 GB de RAM y versiones de 256 GB y 512 GB, sin ranura microSD, según GSMArena."},
+    {"q": "¿Cuántos años de actualizaciones recibe?", "a": "Apple no ha publicado un periodo concreto. Tom's Guide espera entre 5 y 7 años según el historial de modelos anteriores."},
+    {"q": "¿Tiene pantalla de 120 Hz?", "a": "Sí, es el primer iPhone base con panel LTPO OLED de 120 Hz."}
+  ],
+  "etiquetas": ["móvil", "Apple", "iPhone", "iOS", "gama alta", "A19"],
+  "ofertas": [
+    {"tienda": "El Corte Inglés", "precio": 959.00, "envio": "Versión 256 GB; envío gratuito", "enlace": "https://www.geeknetic.es/comparador-precios/apple-iphone-17-256gb-blanco/comprar/", "afiliado": false},
+    {"tienda": "MediaMarkt", "precio": 1029.00, "envio": "Versión 256 GB; envío gratuito", "enlace": "https://www.geeknetic.es/comparador-precios/apple-iphone-17-256gb-blanco/comprar/", "afiliado": false},
+    {"tienda": "PcComponentes", "precio": 1029.00, "envio": "Versión 256 GB; envío gratuito", "enlace": "https://www.geeknetic.es/comparador-precios/apple-iphone-17-256gb-lavanda/comprar/", "afiliado": false}
+  ],
+  "fecha_precio": "2026-10-25",
+  "imagenes": [
+    "https://acf.geeknetic.es/cpi/imgp/products/44230/44230-apple-iphone-17-256gb-blanco-1782351427.png",
+    "https://acf.geeknetic.es/cpi/imgp/products/44229/44229-apple-iphone-17-256gb-lavanda-1782351241.png",
+    "https://acf.geeknetic.es/cpi/imgp/products/44231/44231-apple-iphone-17-256gb-azul-neblina-1782351684.png"
+  ],
+  "credito_imagen": "Geeknetic (comparador de precios)",
+  "fuentes": [
+    {"titulo": "Tom's Guide: Apple iPhone 17 review", "url": "https://www.tomsguide.com/phones/iphones/apple-iphone-17-review"},
+    {"titulo": "GSMArena: Apple iPhone 17", "url": "https://m.gsmarena.com/apple_iphone_17-14050.php"},
+    {"titulo": "Geeknetic: comparador de precios del iPhone 17", "url": "https://www.geeknetic.es/comparador-precios/apple-iphone-17-256gb-blanco/comprar/"}
+  ]
+}

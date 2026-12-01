@@ -1,0 +1,157 @@
+{
+ "slug": "tcl-c7l-55",
+ "nombre": "TCL C7L 55″ (55C7L)",
+ "marca": "TCL",
+ "seccion": "Televisores",
+ "categoria": "QLED y Mini-LED",
+ "gancho": "QD-Mini LED de 55″ con 144 Hz, Dolby Vision IQ y Google TV por menos de 710 euros.",
+ "resumen": "Es una opción de Mini-LED muy luminosa para salones con mucha luz y para jugar, con buena relación calidad-precio según TechRadar. Su punto débil es el blooming al ver desde un lateral y el sonido integrado, que se queda corto de graves.",
+ "descripcion": "El TCL 55C7L es un televisor QD-Mini LED de 55 pulgadas, 4K a 144 Hz nativos, con Google TV, Dolby Vision IQ, HDR10+ y HLG. Según la ficha de PowerPlanet declara 2.700 cd/m² de brillo pico, y el sistema de sonido es de 60 W, 2.2 canales, firmado por Bang & Olufsen, con Dolby Atmos y DTS:X.\n\nTechRadar probó la versión de 55″ y midió 2.083 nits en una ventana del 10 % en HDR (692 nits a pantalla completa), con 97,3 % de cobertura UHDA-P3. En juegos registró 9,8 ms de latencia a 4K/60 Hz y 4,9 ms a 1080p/120 Hz. Como contrapartidas señala el blooming fuera de eje, graves escasos y solo dos HDMI 2.1.",
+ "beneficios": [
+  {
+   "titulo": "Brillo alto en HDR",
+   "texto": "TechRadar midió 2.083 nits en ventana del 10 % y 692 nits a pantalla completa en la unidad de 55″."
+  },
+  {
+   "titulo": "Pensado para jugar",
+   "texto": "4K a 144 Hz, FreeSync Premium Pro, ALLM y Dolby Vision gaming; latencia de 4,9 ms a 1080p/120 Hz según TechRadar."
+  },
+  {
+   "titulo": "Sonido B&O de 60 W",
+   "texto": "Sistema 2.2 con Dolby Atmos y DTS:X; amplio y con voces claras, aunque con pocos graves."
+  }
+ ],
+ "pros": [
+  "Muy buena relación calidad-precio según TechRadar",
+  "Brillo HDR muy alto y colores vivos",
+  "Buen rendimiento en juegos a 144 Hz",
+  "Google TV con Dolby Vision IQ y HDR10+"
+ ],
+ "contras": [
+  "Blooming visible al ver desde un lateral",
+  "Sonido integrado con graves escasos; mejor con barra de sonido",
+  "Solo dos puertos HDMI 2.1 según TechRadar"
+ ],
+ "ideal_para": [
+  "Salones luminosos donde se busca brillo y contraste",
+  "Jugadores de consola o PC que quieren 144 Hz sin gastar de más"
+ ],
+ "evitar_si": [
+  "Ves la tele en pareja o grupo muy abierto, con asientos muy laterales"
+ ],
+ "caracteristicas": [
+  [
+   "Tamaño",
+   "55 pulgadas"
+  ],
+  [
+   "Panel",
+   "QD-Mini LED, 4K (3840 x 2160)"
+  ],
+  [
+   "Frecuencia",
+   "144 Hz nativos"
+  ],
+  [
+   "HDR",
+   "Dolby Vision IQ, HDR10, HDR10+, HLG"
+  ],
+  [
+   "Brillo pico",
+   "2.700 cd/m² según ficha (2.083 nits medidos en ventana del 10 %)"
+  ],
+  [
+   "Sistema",
+   "Google TV"
+  ],
+  [
+   "HDMI",
+   "4 puertos (2 con HDMI 2.1 según TechRadar)"
+  ],
+  [
+   "Sonido",
+   "2.2 canales, 60 W, Bang & Olufsen, Dolby Atmos y DTS:X"
+  ]
+ ],
+ "destacados": [
+  [
+   "2.083 nits",
+   "Brillo HDR medido (10 %)"
+  ],
+  [
+   "144 Hz",
+   "Frecuencia nativa"
+  ],
+  [
+   "4,9 ms",
+   "Latencia a 1080p/120 Hz"
+  ]
+ ],
+ "comparativa": {
+  "pulgadas": 55,
+  "panel": "Mini-LED",
+  "resolucion": "4K",
+  "hz": 144,
+  "hdr": "Dolby Vision IQ, HDR10+, HDR10, HLG",
+  "smart_tv": "Google TV",
+  "hdmi_21": 2,
+  "peso_kg": null
+ },
+ "faq": [
+  {
+   "q": "¿Sirve para consolas?",
+   "a": "Sí. Admite 4K a 144 Hz, VRR, ALLM y FreeSync Premium Pro, pero según TechRadar solo dos de sus HDMI son 2.1."
+  },
+  {
+   "q": "¿Hace falta barra de sonido?",
+   "a": "TechRadar valora el sonido con 3,5/5 y recomienda una barra para cine por la falta de graves."
+  }
+ ],
+ "etiquetas": [
+  "televisor",
+  "mini-led",
+  "qled",
+  "144 hz",
+  "google tv",
+  "gaming"
+ ],
+ "ofertas": [
+  {
+   "tienda": "PowerPlanet",
+   "precio": 709.0,
+   "envio": "Envío desde 13,95 €; modelo de 55″; en stock con entrega prevista el 30 de noviembre",
+   "enlace": "https://www.powerplanetonline.com/es/tcl-55c7l-smart-tv-qd-mini-led-55-4k-google-tv-negro",
+   "afiliado": false
+  },
+  {
+   "tienda": "El Corte Inglés",
+   "precio": 699.0,
+   "envio": "Modelo de 55″; la ficha no indica gastos de envío",
+   "enlace": "https://www.elcorteingles.es/electronica/A200946909-tv-sqd-miniled-139cm-55",
+   "afiliado": false
+  }
+ ],
+ "fecha_precio": "2026-11-25",
+ "imagenes": [
+  "https://www.powerplanetonline.com/cdnassets/products/104267/vista-frontal-del-panel-tcl-55c7l_l.webp?w=1280&q=75&format=webp",
+  "https://www.powerplanetonline.com/cdnassets/products/104267/vista-trasera-tcl-55c7l-_ad_l.webp?w=1280&q=75&format=webp",
+  "https://www.powerplanetonline.com/cdnassets/products/104267/perfil-tcl-55c7l-smart-tv-qd-mini-led-_ad_l.webp?w=1280&q=75&format=webp",
+  "https://www.powerplanetonline.com/cdnassets/products/104267/tcl-55c7l-en-modo-juego_ad_l.webp?w=1280&q=75&format=webp",
+  "https://www.powerplanetonline.com/cdnassets/products/104267/medidas-tcl-55c7l-smart-tv-_ad_l.webp?w=1280&q=75&format=webp"
+ ],
+ "credito_imagen": "PowerPlanet",
+ "fuentes": [
+  {
+   "titulo": "TechRadar: TCL C7L review",
+   "url": "https://www.techradar.com/televisions/tcl-c7l-review"
+  },
+  {
+   "titulo": "PowerPlanet: ficha TCL 55C7L",
+   "url": "https://www.powerplanetonline.com/es/tcl-55c7l-smart-tv-qd-mini-led-55-4k-google-tv-negro"
+  },
+  {
+   "titulo": "El Corte Inglés: ficha TCL 55C7L",
+   "url": "https://www.elcorteingles.es/electronica/A200946909-tv-sqd-miniled-139cm-55"
+  }
+ ]
+}

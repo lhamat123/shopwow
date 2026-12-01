@@ -1,0 +1,147 @@
+{
+ "slug": "lenovo-legion-tower-5",
+ "nombre": "Lenovo Legion Tower 5 30IAX10 (Core Ultra 7 255HX, RTX 5060 Ti, 32 GB / 2 TB)",
+ "marca": "Lenovo",
+ "categoria": "Sobremesa",
+ "gancho": "Torre gaming con Core Ultra 7 255HX, RTX 5060 Ti de 8 GB, 32 GB DDR5, 2 TB y Wi-Fi 7.",
+ "resumen": "Torre cerrada de marca para jugar a 1080p y 1440p sin montar un PC, con construcción sólida y refrigeración silenciosa en los análisis de la gama. Su punto débil es el precio elevado en esta configuración y su tamaño y peso (15 kg).",
+ "descripcion": "La Legion Tower 5 30IAX10 de esta configuración lleva un Intel Core Ultra 7 255HX de 20 núcleos, una GeForce RTX 5060 Ti de 8 GB, 32 GB de DDR5-5600 y un SSD de 2 TB, con fuente de 850 W según PcComponentes, Wi-Fi 7 (802.11be), LAN de 2,5 Gbps y Windows 11 Home. Pesa 15 kg y mide 41,4 x 21,1 x 49 cm. Quedan libres tres ranuras M.2 y una SATA.\n\nLos análisis publicados de la Legion Tower 5 de esta generación (Techradar probó la variante AMD con RTX 5070) destacan la construcción, el rendimiento y lo silenciosa y fresca que se mantiene, y critican la ampliabilidad limitada, el tamaño y los pocos puertos frontales. Ninguno es un análisis de esta configuración exacta.",
+ "beneficios": [
+  {
+   "titulo": "Silencio y temperaturas",
+   "texto": "Techradar la describe como muy silenciosa y fresca incluso en modo Performance (análisis de la variante AMD con RTX 5070)."
+  },
+  {
+   "titulo": "Conectividad moderna",
+   "texto": "Wi-Fi 7, LAN 2,5 Gbps y hasta cuatro monitores (HDMI y DisplayPort)."
+  },
+  {
+   "titulo": "Almacenamiento libre",
+   "texto": "Con 2 TB de serie, quedan tres ranuras M.2 libres y una SATA según PcComponentes."
+  }
+ ],
+ "pros": [
+  "Construcción sólida y sin bloatware (Techradar)",
+  "Muy silenciosa y fresca",
+  "Buen rendimiento en juegos",
+  "2 TB de SSD y 32 GB de RAM de serie"
+ ],
+ "contras": [
+  "Precio alto en esta configuración",
+  "Grande y pesada (15 kg)",
+  "Pocos puertos frontales: uno USB-C y uno USB-A",
+  "Ampliación de RAM limitada (Techradar)"
+ ],
+ "ideal_para": [
+  "Jugar a 1080p y 1440p con una torre ya montada",
+  "Quien prefiere garantía y soporte de una marca frente a montar un PC"
+ ],
+ "evitar_si": [
+  "Quieres el mejor precio por rendimiento (montar un PC suele salir más barato)",
+  "Necesitas un equipo compacto"
+ ],
+ "caracteristicas": [
+  [
+   "Procesador",
+   "Intel Core Ultra 7 255HX, 20 núcleos, hasta 5,2 GHz"
+  ],
+  [
+   "Gráfica",
+   "NVIDIA GeForce RTX 5060 Ti, 8 GB GDDR6"
+  ],
+  [
+   "Memoria",
+   "32 GB DDR5-5600 (2 ranuras ocupadas)"
+  ],
+  [
+   "Almacenamiento",
+   "2 TB SSD M.2 PCIe"
+  ],
+  [
+   "Fuente",
+   "850 W (según PcComponentes)"
+  ],
+  [
+   "Red",
+   "Wi-Fi 7, Bluetooth, LAN 2,5 Gbps"
+  ],
+  [
+   "Dimensiones y peso",
+   "41,4 x 21,1 x 49 cm, 15 kg"
+  ],
+  [
+   "Sistema",
+   "Windows 11 Home"
+  ]
+ ],
+ "destacados": [
+  [
+   "RTX 5060 Ti",
+   "8 GB"
+  ],
+  [
+   "32 GB",
+   "DDR5"
+  ],
+  [
+   "2 TB",
+   "SSD"
+  ]
+ ],
+ "comparativa": {
+  "procesador": "Core Ultra 7 255HX",
+  "grafica": "RTX 5060 Ti 8 GB",
+  "gpu_dedicada": "Sí",
+  "ram_gb": 32,
+  "almacenamiento_gb": 2000,
+  "pantalla_pulgadas": null,
+  "panel": null,
+  "peso_g": 15000,
+  "bateria_wh": null,
+  "sistema": "Windows 11"
+ },
+ "faq": [
+  {
+   "q": "¿Se puede ampliar?",
+   "a": "Sí en almacenamiento: PcComponentes indica tres ranuras M.2 y una SATA libres. La RAM ocupa las dos ranuras y habría que sustituir los módulos."
+  },
+  {
+   "q": "¿Cuántos monitores admite?",
+   "a": "Hasta cuatro, con un HDMI y tres DisplayPort en la gráfica más un DisplayPort de la placa, según PcComponentes."
+  }
+ ],
+ "etiquetas": [
+  "ordenador",
+  "sobremesa",
+  "gaming",
+  "rtx 5060 ti",
+  "torre"
+ ],
+ "ofertas": [
+  {
+   "tienda": "PcComponentes",
+   "precio": 2857.14,
+   "envio": "Envío gratis; vendido por MORELE",
+   "enlace": "https://www.pccomponentes.com/pc-sobremesa-lenovo-legion-t5-30iax10-intel-core-ultra-7-255hx-32gb-2tb-ssd-rtx-5060-ti-windows-11",
+   "afiliado": false
+  }
+ ],
+ "fecha_precio": "2026-11-02",
+ "imagenes": [
+  "https://img.pccomponentes.com/articles/1109/11095071/1605-pc-sobremesa-lenovo-legion-t5-30iax10-intel-core-ultra-7-255hx-32gb-2tb-ssd-rtx-5060-ti-windows-11-33ae755e-4fbb-4b7c-a685-ff3bcf1227e7.jpg",
+  "https://thumb.pccomponentes.com/w-530-530/articles/1109/11095071/2221-pc-sobremesa-lenovo-legion-t5-30iax10-intel-core-ultra-7-255hx-32gb-2tb-ssd-rtx-5060-ti-windows-11-518ff84e-7342-4734-883d-1e7294153541.jpg",
+  "https://thumb.pccomponentes.com/w-530-530/articles/1109/11095071/331-pc-sobremesa-lenovo-legion-t5-30iax10-intel-core-ultra-7-255hx-32gb-2tb-ssd-rtx-5060-ti-windows-11-8b52ff79-83f4-48a4-8119-759888007ab8.jpg",
+  "https://thumb.pccomponentes.com/w-530-530/articles/1109/11095071/4154-pc-sobremesa-lenovo-legion-t5-30iax10-intel-core-ultra-7-255hx-32gb-2tb-ssd-rtx-5060-ti-windows-11-321b03f7-c56d-47ea-a0d2-07a1dc43151f.jpg"
+ ],
+ "credito_imagen": "PcComponentes",
+ "fuentes": [
+  {
+   "titulo": "PcComponentes: ficha Legion T5 30IAX10 Ultra 7 255HX / RTX 5060 Ti",
+   "url": "https://www.pccomponentes.com/pc-sobremesa-lenovo-legion-t5-30iax10-intel-core-ultra-7-255hx-32gb-2tb-ssd-rtx-5060-ti-windows-11"
+  },
+  {
+   "titulo": "Techradar: Lenovo Legion Tower 5 (2025)",
+   "url": "https://www.techradar.com/computing/gaming-pcs/lenovo-legion-tower-5-2025"
+  }
+ ]
+}

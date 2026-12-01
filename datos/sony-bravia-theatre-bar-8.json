@@ -1,0 +1,83 @@
+{
+  "slug": "sony-bravia-theatre-bar-8",
+  "nombre": "Sony BRAVIA Theatre Bar 8",
+  "marca": "Sony",
+  "categoria": "Barras de sonido",
+  "gancho": "Barra 5.0.2 de 11 altavoces con Dolby Atmos, DTS:X, HDMI 2.1 de paso, Wi-Fi y AirPlay 2.",
+  "resumen": "Para quien quiere una barra Atmos de una pieza con paso HDMI 2.1 para consolas y una buena app, con posibilidad de añadir traseros. Su punto débil es la falta de dinámica y unos diálogos algo hundidos, según What Hi-Fi?.",
+  "descripcion": "La Sony BRAVIA Theatre Bar 8 (HT-A8000) es una barra de una sola pieza con 11 altavoces: cuatro woofers y tres tweeters frontales, un altavoz de medios lateral en cada extremo y dos unidades orientadas hacia arriba. Según la ficha de iElectro es una configuración 5.0.2 de 110 cm de ancho y 4,7 kg, con formatos Dolby Atmos, DTS:X, IMAX Enhanced y 360 Reality Audio, y admite altavoces traseros inalámbricos opcionales.\n\nIncluye salida HDMI eARC y una entrada HDMI 2.1 con 4K/120 Hz, VRR y ALLM, además de Wi-Fi, Bluetooth 5.2, AirPlay 2 y Spotify Connect. What Hi-Fi? destaca el detalle, el paso HDMI y la app, pero la considera sonoramente limitada para su precio de lanzamiento, con poca dinámica y un sonido que no llena la sala tanto como los mejores rivales.",
+  "beneficios": [
+    {"titulo": "Una pieza con altavoces de altura", "texto": "11 altavoces, con dos orientados hacia arriba, para Dolby Atmos y DTS:X sin cajas adicionales."},
+    {"titulo": "HDMI 2.1 de paso", "texto": "Entrada HDMI 2.1 con 4K/120 Hz, VRR y ALLM, además de salida eARC."},
+    {"titulo": "Ampliable y conectada", "texto": "Admite traseros inalámbricos opcionales, Wi-Fi, Bluetooth 5.2, AirPlay 2 y Spotify Connect."}
+  ],
+  "pros": [
+    "Mucho detalle sonoro, según What Hi-Fi?",
+    "Paso HDMI con soporte de 4K/120 Hz",
+    "App de acompañamiento muy completa",
+    "Formato de una pieza ampliable con traseros opcionales"
+  ],
+  "contras": [
+    "Poca dinámica tanto a gran como a pequeña escala",
+    "No llena la sala tan bien como las mejores rivales",
+    "Diálogos y voces algo hundidos"
+  ],
+  "ideal_para": [
+    "Quien quiere Atmos en una sola barra con paso HDMI 2.1",
+    "Jugadores de consola con televisor 4K/120 Hz",
+    "Quien usa AirPlay 2 o Spotify Connect"
+  ],
+  "evitar_si": [
+    "Priorizas la dinámica y los diálogos nítidos",
+    "Buscas la mejor relación calidad-precio: What Hi-Fi? la considera por detrás de rivales a su precio"
+  ],
+  "caracteristicas": [
+    ["Configuración", "5.0.2, 11 altavoces"],
+    ["Formatos", "Dolby Atmos, DTS:X, IMAX Enhanced, 360 Reality Audio"],
+    ["HDMI", "Salida eARC y 1 entrada HDMI 2.1 (4K/120 Hz, VRR, ALLM)"],
+    ["Conectividad", "Wi-Fi, Bluetooth 5.2, AirPlay 2, Spotify Connect"],
+    ["Códecs Bluetooth (recepción)", "SBC, AAC, LDAC"],
+    ["Dimensiones", "110 x 6,4 x 11,3 cm"],
+    ["Peso", "4,7 kg (solo barra)"],
+    ["Ampliación", "Altavoces traseros inalámbricos opcionales"]
+  ],
+  "destacados": [
+    ["5.0.2", "Canales"],
+    ["11", "Altavoces"],
+    ["HDMI 2.1", "Paso de 4K/120 Hz"]
+  ],
+  "comparativa": {
+    "conectividad": "Wi-Fi, Bluetooth 5.2, HDMI eARC, 1 entrada HDMI 2.1, AirPlay 2, Spotify Connect",
+    "autonomia_h": null,
+    "anc": "–",
+    "potencia_w": null,
+    "canales": "5.0.2",
+    "formatos": ["Dolby Atmos", "DTS:X", "IMAX Enhanced", "360 Reality Audio"],
+    "resistencia": null,
+    "peso_g": 4700
+  },
+  "faq": [
+    {"q": "¿Tiene entrada HDMI?", "a": "Sí. Tiene una entrada HDMI 2.1 con 4K/120 Hz, VRR y ALLM, además de salida eARC, según What Hi-Fi?."},
+    {"q": "¿Se pueden añadir altavoces traseros?", "a": "Sí, la ficha de iElectro indica compatibilidad con altavoces traseros inalámbricos opcionales."},
+    {"q": "¿Qué conectividad inalámbrica tiene?", "a": "Wi-Fi, Bluetooth 5.2, AirPlay 2 y Spotify Connect."}
+  ],
+  "etiquetas": ["audio", "barra de sonido", "Sony", "Dolby Atmos", "DTS:X", "HT-A8000", "HDMI 2.1"],
+  "ofertas": [
+    {"tienda": "MediaMarkt", "precio": 698.00, "envio": "Envío gratis; versión negra", "enlace": "https://comprasmartphone.com/altavoces/sony-bravia-theatre-bar-8", "afiliado": false},
+    {"tienda": "Amazon.es", "precio": 698.00, "envio": "Vendido por Amazon; versión negra", "enlace": "https://comprasmartphone.com/altavoces/sony-bravia-theatre-bar-8", "afiliado": false},
+    {"tienda": "Fnac", "precio": 735.00, "envio": "Envío gratis; versión negra", "enlace": "https://comprasmartphone.com/altavoces/sony-bravia-theatre-bar-8", "afiliado": false}
+  ],
+  "fecha_precio": "2026-10-28",
+  "imagenes": [
+    "https://www.center.lv/cms/core_files2/thmb/1000-1000/0002/8000.THEATREBAR8_1_2400x2400-jpg.jpeg",
+    "https://www.center.lv/cms/core_files2/thmb/1000-1000/0002/8001.THEATREBAR8_2_2400x2400-jpg.jpeg",
+    "https://www.center.lv/cms/core_files2/thmb/1000-1000/0002/8002.THEATREBAR8_3_2400x2400-jpg.jpeg",
+    "https://thumbs.ielectro.es/product/med/30052.webp"
+  ],
+  "credito_imagen": "Center.lv (distribuidor Sony) e iElectro",
+  "fuentes": [
+    {"titulo": "What Hi-Fi?: Sony BRAVIA Theatre Bar 8 review", "url": "https://www.whathifi.com/tv-home-cinema/soundbars/sony-bravia-theatre-bar-8"},
+    {"titulo": "iElectro: Sony HT-A8000", "url": "https://www.ielectro.es/product/sony-ht-a8000-bravia-theatre-bar-8-black-barra-de-sonido-60w-502ch"},
+    {"titulo": "Compra Smartphone: precios Sony BRAVIA Theatre Bar 8", "url": "https://comprasmartphone.com/altavoces/sony-bravia-theatre-bar-8"}
+  ]
+}

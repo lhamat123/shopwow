@@ -1,0 +1,81 @@
+{
+  "slug": "nothing-ear-3",
+  "nombre": "Nothing Ear (3)",
+  "marca": "Nothing",
+  "categoria": "Gama alta",
+  "gancho": "Intraurales con ANC, LDAC, Bluetooth 5.4, IP54 y estuche con Super Mic para llamadas.",
+  "resumen": "Para usuarios de Android que valoran un diseño diferenciado, LDAC y un ecualizador muy personalizable. Su punto débil es la autonomía con ANC, de 5,5 h por carga.",
+  "descripcion": "Los Nothing Ear (3) son los auriculares intraurales true wireless de gama alta de Nothing, con diseño transparente y estuche de aluminio reciclado. Llevan un driver dinámico de 12 mm, cancelación activa con perfiles High, Mid, Low y Adaptive, y tres micrófonos por auricular. El estuche incluye el Super Mic, pensado para mejorar las llamadas.\n\nUsan Bluetooth 5.4 con multipunto a dos dispositivos y son compatibles con LDAC. Los auriculares tienen certificación IP54. Según los análisis, duran 5,5 h con ANC y 10 h sin ella, con 22 h y 38 h en total con el estuche; este admite carga rápida e inalámbrica. La app Nothing X ofrece ecualizador de 8 bandas y pruebas auditivas.",
+  "beneficios": [
+    {"titulo": "LDAC y personalización", "texto": "Compatibles con LDAC y con ecualizador avanzado de 8 bandas y perfil de sonido personal en la app Nothing X."},
+    {"titulo": "Super Mic en el estuche", "texto": "Mejora la captación de voz en llamadas, según las reseñas consultadas."},
+    {"titulo": "ANC con varios perfiles", "texto": "Cancelación de 45 dB declarados con perfiles High, Mid, Low y Adaptive."}
+  ],
+  "pros": [
+    "Sonido con mucho impacto y ecualizador de 8 bandas",
+    "Compatibles con LDAC",
+    "ANC sólido con varios perfiles",
+    "Diseño con estuche de aluminio reciclado y Super Mic para llamadas"
+  ],
+  "contras": [
+    "Autonomía limitada con ANC: 5,5 h por carga",
+    "Precio superior al de la generación anterior",
+    "Pueden resultar incómodos en oídos pequeños y los agudos a veces son ásperos"
+  ],
+  "ideal_para": [
+    "Usuarios de Android que quieren LDAC y mucha personalización del sonido",
+    "Quien hace llamadas con frecuencia y valora el Super Mic"
+  ],
+  "evitar_si": [
+    "Necesitas mucha autonomía con ANC activada",
+    "Priorizas la relación calidad-precio frente a las funciones"
+  ],
+  "caracteristicas": [
+    ["Tipo", "Intraurales true wireless"],
+    ["Cancelación de ruido", "Activa, 45 dB declarados"],
+    ["Autonomía por carga", "5,5 h con ANC / 10 h sin ANC"],
+    ["Autonomía con estuche", "22 h con ANC / 38 h sin ANC"],
+    ["Bluetooth", "5.4, multipunto a dos dispositivos"],
+    ["Códecs", "LDAC"],
+    ["Resistencia", "IP54 (auriculares)"],
+    ["Driver", "Dinámico de 12 mm"]
+  ],
+  "destacados": [
+    ["38 h", "Con estuche, sin ANC"],
+    ["LDAC", "Audio de alta resolución"],
+    ["IP54", "Auriculares"]
+  ],
+  "comparativa": {
+    "tipo": "Intraurales",
+    "anc": "Sí",
+    "autonomia_auricular_h": 10,
+    "autonomia_total_h": 38,
+    "bluetooth": "5.4",
+    "resistencia": "IP54",
+    "codecs": ["LDAC"]
+  },
+  "faq": [
+    {"q": "¿Cuánto duran los Nothing Ear (3)?", "a": "Según los análisis, 5,5 h con ANC y 10 h sin ANC por carga; con el estuche, 22 h con ANC y 38 h sin ANC."},
+    {"q": "¿Son compatibles con LDAC?", "a": "Sí. Admiten LDAC, útil sobre todo en Android, ya que los iPhone no lo soportan de forma nativa."},
+    {"q": "¿Qué es el Super Mic?", "a": "Es un micrófono en el estuche que, según las reseñas, mejora la captación de voz en llamadas."}
+  ],
+  "etiquetas": ["auriculares", "true wireless", "cancelación de ruido", "Nothing", "LDAC", "gama alta"],
+  "ofertas": [
+    {"tienda": "El Corte Inglés", "precio": 139.00, "envio": "Envío gratuito; versión negra", "enlace": "https://www.geeknetic.es/comparador-precios/auriculares-nothing-ear-3-inalambricos-bluetooth-con-cancelacion-de-ruido-y-super-mic-in-ear/comprar/", "afiliado": false},
+    {"tienda": "PcComponentes", "precio": 145.00, "envio": "Envío gratuito; versión blanca", "enlace": "https://www.geeknetic.es/comparador-precios/nothing-ear-3-auriculares-bluetooth-con-cancelacion-activa-de-ruido-blancos/comprar/", "afiliado": false},
+    {"tienda": "Fnac", "precio": 146.84, "envio": "Envío 3,99 €; versión blanca", "enlace": "https://www.geeknetic.es/comparador-precios/nothing-ear-3-auriculares-bluetooth-con-cancelacion-activa-de-ruido-blancos/comprar/", "afiliado": false}
+  ],
+  "fecha_precio": "2026-10-21",
+  "imagenes": [
+    "https://acf.geeknetic.es/cpi/imgp/products/30829/30829-nothing-ear-3-auriculares-bluetooth-con-cancelacion-activa-de-ruido-blancos-1758363960.png",
+    "https://acf.geeknetic.es/cpi/imgp/products/30827/30827-auriculares-nothing-ear-3-inalambricos-bluetooth-con-cancelacion-de-ruido-y-super-mic-in-ear-1758363513.png",
+    "https://hrd-live.cdn.scayle.cloud/images/c3caec20214060c3840deb54975fc691.jpg?brightness=1&width=922&height=1230&quality=75&bg=ffffff",
+    "https://hrd-live.cdn.scayle.cloud/images/e18b41f819963615a251d8ba3ea189e3.jpg?brightness=1&width=922&height=1230&quality=75&bg=ffffff"
+  ],
+  "credito_imagen": "Geeknetic y Harrods",
+  "fuentes": [
+    {"titulo": "TechRadar: Nothing Ear (3) review", "url": "https://www.techradar.com/audio/earbuds-airpods/nothing-ear-3-review"},
+    {"titulo": "Compra Smartphone: Nothing Ear (3)", "url": "https://comprasmartphone.com/auriculares/nothing-ear-3"},
+    {"titulo": "Geeknetic: comparador de precios Nothing Ear (3)", "url": "https://www.geeknetic.es/comparador-precios/nothing-ear-3-auriculares-bluetooth-con-cancelacion-activa-de-ruido-blancos/comprar/"}
+  ]
+}

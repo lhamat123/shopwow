@@ -1,0 +1,85 @@
+{
+  "slug": "sonos-era-100",
+  "nombre": "Sonos Era 100",
+  "marca": "Sonos",
+  "categoria": "Altavoces",
+  "gancho": "Altavoz estéreo Wi-Fi 6 con Bluetooth 5.3, AirPlay 2 y Trueplay, desde 229 €.",
+  "resumen": "Para quien quiere un altavoz doméstico estéreo con multiroom Sonos y buena calidad para su tamaño. Su punto débil es que la entrada de línea requiere un adaptador que se vende aparte y que suena áspero a volumen alto.",
+  "descripcion": "El Sonos Era 100 es un altavoz de red con tres amplificadores clase D, dos tweeters inclinados y un woofer, según la ficha de Sonos. Tiene Wi-Fi 6, Bluetooth 5.3, AirPlay 2, control por voz con Sonos Voice Control y Alexa, calibración Trueplay en iOS y Android y micrófonos con interruptor de apagado. Puede emparejarse como estéreo y usarse de trasera con ciertas barras Sonos.\n\nMide 182,5 x 120 x 130,5 mm, pesa 2,02 kg y funciona conectado a la corriente. Según What Hi-Fi, destaca por un sonido amplio con buenos graves y detalle, y por la app; entre los puntos débiles figuran la dureza a volumen alto, que el HomePod 2 suena más natural con voces y el coste del adaptador de línea.",
+  "beneficios": [
+    {"titulo": "Estéreo en formato compacto", "texto": "Dos tweeters angulados y un woofer; What Hi-Fi valora su sonido amplio, con detalle y graves."},
+    {"titulo": "Ecosistema Sonos", "texto": "Multiroom, par estéreo, AirPlay 2 y Bluetooth, con app de uso sencillo."},
+    {"titulo": "Trueplay", "texto": "Ajusta el sonido a la sala y funciona en iOS y Android."}
+  ],
+  "pros": [
+    "Sonido grande y detallado para su tamaño, según What Hi-Fi",
+    "Multiroom, AirPlay 2 y Bluetooth",
+    "Trueplay mejora el resultado en la sala",
+    "Se puede emparejar en estéreo"
+  ],
+  "contras": [
+    "El adaptador de línea de 3,5 mm se vende aparte",
+    "El sonido se endurece a volumen alto",
+    "El HomePod 2 suena más natural con voces, según What Hi-Fi"
+  ],
+  "ideal_para": [
+    "Quien ya usa Sonos y quiere sumar una habitación",
+    "Quien busca un altavoz doméstico estéreo con AirPlay 2",
+    "Quien quiere formar un par estéreo"
+  ],
+  "evitar_si": [
+    "Quieres audio espacial Dolby Atmos (mira el Era 300)",
+    "Necesitas un altavoz portátil con batería"
+  ],
+  "caracteristicas": [
+    ["Amplificación", "3 amplificadores clase D"],
+    ["Altavoces", "2 tweeters inclinados y 1 woofer"],
+    ["Conectividad", "Wi-Fi 6, Bluetooth 5.3, AirPlay 2"],
+    ["Entradas", "Línea vía adaptador de 3,5 mm (no incluido)"],
+    ["Voz", "Sonos Voice Control y Alexa"],
+    ["Trueplay", "iOS y Android"],
+    ["Dimensiones", "182,5 x 120 x 130,5 mm"],
+    ["Peso", "2,02 kg; negro o blanco"]
+  ],
+  "destacados": [
+    ["Wi-Fi 6", "Conectividad"],
+    ["3", "Amplificadores clase D"],
+    ["2,02 kg", "Peso"]
+  ],
+  "comparativa": {
+    "conectividad": "Wi-Fi 6, Bluetooth 5.3, AirPlay 2, línea con adaptador",
+    "autonomia_h": null,
+    "anc": "–",
+    "potencia_w": null,
+    "canales": null,
+    "formatos": [],
+    "resistencia": null,
+    "peso_g": 2020
+  },
+  "faq": [
+    {"q": "¿El Sonos Era 100 tiene entrada de línea?", "a": "Sí, por USB-C, pero necesita un adaptador y un cable de 3,5 mm que se venden por separado."},
+    {"q": "¿Tiene batería?", "a": "No, funciona conectado a la corriente."},
+    {"q": "¿Se puede usar como altavoz estéreo?", "a": "Sí, dos Era 100 pueden emparejarse como par estéreo, según Sonos."}
+  ],
+  "etiquetas": ["audio", "altavoz", "Sonos", "Wi-Fi", "AirPlay 2", "multiroom"],
+  "ofertas": [
+    {"tienda": "Sonos", "precio": 229.00, "envio": "Tienda oficial", "enlace": "https://www.sonos.com/es-es/shop/era-100", "afiliado": false},
+    {"tienda": "El Corte Inglés", "precio": 229.00, "envio": "Envío gratis, según el comparador", "enlace": "https://comprasmartphone.com/altavoces/sonos-era-100", "afiliado": false},
+    {"tienda": "MediaMarkt", "precio": 229.00, "envio": "Envío gratis, según el comparador", "enlace": "https://comprasmartphone.com/altavoces/sonos-era-100", "afiliado": false},
+    {"tienda": "PcComponentes", "precio": 300.42, "envio": "Versión negra", "enlace": "https://www.pccomponentes.com/sonos-era-100-altavoz-bluetooth-negro", "afiliado": false}
+  ],
+  "fecha_precio": "2026-10-28",
+  "imagenes": [
+    "https://img.pccomponentes.com/articles/1067/10674202/1343-sonos-era-100-altavoz-bluetooth-negro.jpg",
+    "https://thumb.pccomponentes.com/w-530-530/articles/1067/10674202/2427-sonos-era-100-altavoz-bluetooth-negro-comprar.jpg",
+    "https://thumb.pccomponentes.com/w-530-530/articles/1067/10674202/3573-sonos-era-100-altavoz-bluetooth-negro-mejor-precio.jpg",
+    "https://thumb.pccomponentes.com/w-530-530/articles/1067/10674202/4962-sonos-era-100-altavoz-bluetooth-negro-especificaciones.jpg"
+  ],
+  "credito_imagen": "PcComponentes",
+  "fuentes": [
+    {"titulo": "What Hi-Fi: Sonos Era 100 review", "url": "https://www.whathifi.com/reviews/sonos-era-100"},
+    {"titulo": "Sonos: ficha del Era 100", "url": "https://www.sonos.com/es-es/shop/era-100"},
+    {"titulo": "PcComponentes: Sonos Era 100", "url": "https://www.pccomponentes.com/sonos-era-100-altavoz-bluetooth-negro"},
+    {"titulo": "Compra Smartphone: dónde comprar el Era 100", "url": "https://comprasmartphone.com/altavoces/sonos-era-100"}
+  ]
+}

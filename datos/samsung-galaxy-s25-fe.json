@@ -1,0 +1,87 @@
+{
+  "slug": "samsung-galaxy-s25-fe",
+  "nombre": "Samsung Galaxy S25 FE",
+  "marca": "Samsung",
+  "categoria": "Calidad-precio",
+  "gancho": "AMOLED de 6,7\" a 120 Hz, Exynos 2400, triple cámara con zoom 3x, IP68 y hasta 7 años de actualizaciones.",
+  "resumen": "Para quien quiere un Samsung de tamaño grande con triple cámara y soporte de software muy largo. Su punto débil es la autonomía, que Tom's Guide califica de floja, y las pocas mejoras sobre el S24 FE.",
+  "descripcion": "El Samsung Galaxy S25 FE lleva una pantalla Dynamic AMOLED 2X de 6,7 pulgadas con resolución 1080 x 2340, 120 Hz, HDR10+ y un pico declarado de 1.900 nits. Monta el chip Exynos 2400 con 8 GB de RAM y triple cámara trasera: principal de 50 MP con OIS, teleobjetivo de 8 MP con zoom 3x y ultra gran angular de 12 MP. Incluye Android 16 con One UI 8 y Samsung promete hasta 7 actualizaciones principales de Android.\n\nLa batería es de 4.900 mAh, con carga por cable de 45 W y carga inalámbrica de 25 W según GSMArena; el cargador no se incluye. Tiene certificación IP68, pesa 190 g y admite 5G. Según los análisis, destaca por su software, su cámara equilibrada y el soporte largo, mientras que la autonomía y la falta de novedades de hardware respecto al modelo anterior son lo más criticado.",
+  "beneficios": [
+    {"titulo": "Soporte de software largo", "texto": "Siete años de actualizaciones principales de Android y de seguridad, según Tom's Guide y GSMArena."},
+    {"titulo": "Triple cámara", "texto": "Principal de 50 MP, ultra gran angular de 12 MP y teleobjetivo de 8 MP con zoom 3x; Tom's Guide la describe como un conjunto equilibrado."},
+    {"titulo": "Carga de 45 W", "texto": "Carga por cable de 45 W (65 % en 30 minutos según GSMArena) y carga inalámbrica, aunque el cargador se vende aparte."}
+  ],
+  "pros": [
+    "Software y funciones de IA completos",
+    "Siete años de actualizaciones",
+    "Cámaras con buen resultado general y zoom 3x",
+    "Pantalla OLED grande con 120 Hz y certificación IP68"
+  ],
+  "contras": [
+    "Autonomía floja: 9 h 46 min en la prueba de descarga de Tom's Guide",
+    "Pocas mejoras de hardware respecto al Galaxy S24 FE",
+    "No incluye cargador y la parte trasera se raya con facilidad según Tom's Guide"
+  ],
+  "ideal_para": [
+    "Quien valora un soporte de software muy largo",
+    "Usuarios que quieren zoom óptico 3x y pantalla grande sin pagar el precio de un S25"
+  ],
+  "evitar_si": [
+    "Priorizas la autonomía por encima de todo",
+    "Ya tienes un Galaxy S24 FE y buscas una mejora clara"
+  ],
+  "caracteristicas": [
+    ["Pantalla", "Dynamic AMOLED 2X 6,7\", 1080 x 2340, 120 Hz"],
+    ["Procesador", "Exynos 2400 (4 nm)"],
+    ["Memoria", "8 GB de RAM; 128, 256 o 512 GB, sin microSD"],
+    ["Cámaras traseras", "50 MP principal + 12 MP ultra gran angular + 8 MP teleobjetivo 3x"],
+    ["Batería", "4.900 mAh"],
+    ["Carga", "45 W por cable; 25 W inalámbrica"],
+    ["Sistema", "Android 16 con One UI 8, hasta 7 actualizaciones principales"],
+    ["Resistencia y peso", "IP68; 190 g"]
+  ],
+  "destacados": [
+    ["7 años", "Actualizaciones de Android"],
+    ["4.900 mAh", "Batería"],
+    ["50 MP", "Cámara principal"]
+  ],
+  "comparativa": {
+    "pantalla_pulgadas": 6.7,
+    "panel": "AMOLED",
+    "hz": 120,
+    "procesador": "Exynos 2400",
+    "ram_gb": 8,
+    "almacenamiento_gb": 128,
+    "bateria_mah": 4900,
+    "carga_w": 45,
+    "camara_mp": 50,
+    "sistema": "Android 16",
+    "actualizaciones_anos": 7,
+    "peso_g": 190,
+    "resistencia": "IP68",
+    "cinco_g": "Sí"
+  },
+  "faq": [
+    {"q": "¿Cuántos años de actualizaciones recibe el Galaxy S25 FE?", "a": "Hasta 7 años de actualizaciones principales de Android, según Tom's Guide y GSMArena."},
+    {"q": "¿Incluye cargador?", "a": "No. Para alcanzar los 45 W de carga hace falta un cargador compatible, como el de 45 W de Samsung, según GSMArena."},
+    {"q": "¿Qué versiones de memoria hay?", "a": "8 GB de RAM con 128, 256 o 512 GB de almacenamiento, sin ranura microSD."}
+  ],
+  "etiquetas": ["móvil", "Samsung", "Galaxy", "Android", "calidad-precio", "Exynos 2400", "One UI"],
+  "ofertas": [
+    {"tienda": "PcComponentes", "precio": 579.00, "envio": "Versión 8/128 GB negro azulado; envío gratuito", "enlace": "https://www.geeknetic.es/comparador-precios/smartphonebarramovil-samsung-galaxy-s25-fe-6punto7-pulgadas-8gb-128gb-5g-negro-azulado/comprar/", "afiliado": false},
+    {"tienda": "Coolmod", "precio": 639.94, "envio": "Versión 8/128 GB negro azulado; envío gratuito", "enlace": "https://www.geeknetic.es/comparador-precios/smartphonebarramovil-samsung-galaxy-s25-fe-6punto7-pulgadas-8gb-128gb-5g-negro-azulado/comprar/", "afiliado": false}
+  ],
+  "fecha_precio": "2026-10-25",
+  "imagenes": [
+    "https://www.powerplanetonline.com/cdnassets/products/98453/samsung_galaxy_s25_fe_azul_1_l_sf.webp?w=1280&q=75&format=webp",
+    "https://www.powerplanetonline.com/cdnassets/products/98453/samsung_galaxy_s25_fe_azul_2_ad_l.jpg?w=1280&q=75&format=webp",
+    "https://www.powerplanetonline.com/cdnassets/products/98453/samsung_galaxy_s25_fe_azul_3_ad_l.jpg?w=1280&q=75&format=webp",
+    "https://www.powerplanetonline.com/cdnassets/products/98453/samsung_galaxy_s25_fe_azul_4_ad_l.jpg?w=1280&q=75&format=webp"
+  ],
+  "credito_imagen": "Powerplanet",
+  "fuentes": [
+    {"titulo": "Tom's Guide: Samsung Galaxy S25 FE review", "url": "https://www.tomsguide.com/phones/samsung-phones/samsung-galaxy-s25-fe-review"},
+    {"titulo": "GSMArena: Samsung Galaxy S25 FE review", "url": "https://www.gsmarena.com/samsung_galaxy_s25_fe-review-2880.php"},
+    {"titulo": "Geeknetic: comparador de precios del Galaxy S25 FE", "url": "https://www.geeknetic.es/comparador-precios/smartphonebarramovil-samsung-galaxy-s25-fe-6punto7-pulgadas-8gb-128gb-5g-negro-azulado/comprar/"}
+  ]
+}

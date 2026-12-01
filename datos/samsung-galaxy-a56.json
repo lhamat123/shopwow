@@ -1,0 +1,89 @@
+{
+  "slug": "samsung-galaxy-a56",
+  "nombre": "Samsung Galaxy A56",
+  "marca": "Samsung",
+  "categoria": "Calidad-precio",
+  "gancho": "Super AMOLED de 6,7 pulgadas a 120 Hz, Exynos 1580, IP67, carga de 45 W y hasta 6 actualizaciones de Android.",
+  "resumen": "Para quien busca un gama media con buena pantalla, resistencia al agua y soporte de software largo. Su punto débil es la carga rápida, más lenta que la de varios rivales.",
+  "descripcion": "El Samsung Galaxy A56 monta una pantalla Super AMOLED de 6,7 pulgadas con resolución 1080 x 2340, 120 Hz, HDR10+ y un pico de 1.900 nits, protegida con Gorilla Glass Victus+. Lleva el Exynos 1580 (4 nm) y, en la versión de este precio, 8 GB de RAM y 256 GB de almacenamiento UFS 3.1, sin ranura microSD. La cámara principal es de 50 MP con OIS, con ultra gran angular de 12 MP y macro de 5 MP.\n\nLa batería es de 5.000 mAh, con carga por cable de 45 W. Tiene certificación IP67, pesa 198 g, admite 5G y sale con Android 15 y One UI, con hasta 6 actualizaciones principales de Android según GSMArena. Según los análisis, destacan la pantalla, el sonido y el soporte de software; la velocidad de carga, la grabación de vídeo y el gran angular quedan por detrás.",
+  "beneficios": [
+    {"titulo": "Pantalla mejorada", "texto": "GSMArena midió unos 1.213 nits en modo automático, una mejora clara frente al Galaxy A55."},
+    {"titulo": "Soporte de software largo", "texto": "Hasta 6 actualizaciones principales de Android, uno de los puntos que Compra Smartphone destaca a favor."},
+    {"titulo": "Resistencia IP67", "texto": "Protección contra polvo y agua hasta 1 m durante 30 minutos, poco habitual en móviles de este precio."}
+  ],
+  "pros": [
+    "Pantalla Super AMOLED de 120 Hz con buen brillo",
+    "Seis años de actualizaciones de Android",
+    "Sonido más profundo y cálido que el de la mayoría de rivales de precio similar, según GSMArena",
+    "Resistencia IP67 y buen sensor principal"
+  ],
+  "contras": [
+    "Carga de 45 W que tarda 1 h 13 min en completarse, por detrás de rivales; el cable de 5 A no se incluye",
+    "Grabación de vídeo y gran angular mejorables",
+    "Autonomía media y consumo elevado del procesador"
+  ],
+  "ideal_para": [
+    "Quien quiere un móvil duradero con muchos años de soporte",
+    "Usuarios que valoran pantalla y sonido para multimedia"
+  ],
+  "evitar_si": [
+    "Necesitas carga muy rápida",
+    "Grabas mucho vídeo o usas el gran angular a menudo"
+  ],
+  "caracteristicas": [
+    ["Pantalla", "Super AMOLED 6,7\", 1080 x 2340, 120 Hz, 1.900 nits de pico"],
+    ["Procesador", "Samsung Exynos 1580 (4 nm)"],
+    ["Memoria", "8 GB de RAM y 256 GB UFS 3.1; sin microSD"],
+    ["Cámara principal", "50 MP, f/1.8, con OIS; ultra gran angular de 12 MP y macro de 5 MP"],
+    ["Batería", "5.000 mAh"],
+    ["Carga", "45 W por cable"],
+    ["Sistema", "Android 15 con One UI, hasta 6 actualizaciones principales"],
+    ["Resistencia y peso", "IP67; 198 g"]
+  ],
+  "destacados": [
+    ["120 Hz", "Pantalla Super AMOLED"],
+    ["IP67", "Resistencia"],
+    ["6 años", "Actualizaciones de Android"]
+  ],
+  "comparativa": {
+    "pantalla_pulgadas": 6.7,
+    "panel": "AMOLED",
+    "hz": 120,
+    "procesador": "Exynos 1580",
+    "ram_gb": 8,
+    "almacenamiento_gb": 256,
+    "bateria_mah": 5000,
+    "carga_w": 45,
+    "camara_mp": 50,
+    "sistema": "Android 15",
+    "actualizaciones_anos": 6,
+    "peso_g": 198,
+    "resistencia": "IP67",
+    "cinco_g": "Sí"
+  },
+  "faq": [
+    {"q": "¿Qué versiones de memoria tiene el Galaxy A56?", "a": "GSMArena lista 128 GB con 6 u 8 GB de RAM y 256 GB con 6, 8 o 12 GB, todas UFS 3.1 y sin ranura microSD."},
+    {"q": "¿Cuánto tarda en cargarse?", "a": "Según GSMArena, con 45 W recupera el 65 % en 30 minutos y tarda 1 h 13 min en llegar al 100 %; hace falta un cable de 5 A que no se incluye."},
+    {"q": "¿Es resistente al agua?", "a": "Sí, tiene certificación IP67, con protección contra polvo y agua hasta 1 m durante 30 minutos."}
+  ],
+  "etiquetas": ["móvil", "Samsung", "Galaxy A", "Android", "calidad-precio", "Exynos 1580"],
+  "ofertas": [
+    {"tienda": "PcComponentes", "precio": 409.99, "envio": "Versión 8/256 GB, grafito; envío gratis", "enlace": "https://www.pccomponentes.com/samsung-galaxy-a56-5g-8gb-256gb-67-grafito", "afiliado": false},
+    {"tienda": "Powerplanet", "precio": 409.00, "envio": "Versión 8/256 GB, gris; temporalmente agotado en el momento de la consulta; envío gratis a la península", "enlace": "https://www.powerplanetonline.com/es/samsung-galaxy-a56-5g-8gb-256gb-gris", "afiliado": false}
+  ],
+  "fecha_precio": "2026-10-25",
+  "imagenes": [
+    "https://www.powerplanetonline.com/cdnassets/samsung_galaxy_a56_5g_gris_01_l_sf.webp?w=1280&q=75&format=webp",
+    "https://www.powerplanetonline.com/cdnassets/samsung_galaxy_a56_5g_gris_02_ad_l.jpg?w=1280&q=75&format=webp",
+    "https://www.powerplanetonline.com/cdnassets/samsung_galaxy_a56_5g_gris_03_ad_l.jpg?w=1280&q=75&format=webp",
+    "https://www.powerplanetonline.com/cdnassets/samsung_galaxy_a56_5g_gris_04_ad_l.jpg?w=1280&q=75&format=webp"
+  ],
+  "credito_imagen": "Powerplanet",
+  "fuentes": [
+    {"titulo": "GSMArena: Samsung Galaxy A56", "url": "https://m.gsmarena.com/samsung_galaxy_a56-ampp-13603.php"},
+    {"titulo": "GSMArena: Samsung Galaxy A56 review", "url": "https://m.gsmarena.com/samsung_galaxy_a56-review-2812p3.php"},
+    {"titulo": "Compra Smartphone: Samsung Galaxy A56 5G", "url": "https://comprasmartphone.com/telefonos/samsung-galaxy-a56-5g"},
+    {"titulo": "Xataka Selección: Galaxy A56 por menos de 300 euros", "url": "https://www.xataka.com/seleccion/buen-movil-gama-media-samsung-ahora-puedes-conseguirlo-300-euros"},
+    {"titulo": "PcComponentes: Galaxy A56 8/256 GB", "url": "https://www.pccomponentes.com/samsung-galaxy-a56-5g-8gb-256gb-67-grafito"}
+  ]
+}

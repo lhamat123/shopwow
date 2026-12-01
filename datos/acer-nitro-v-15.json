@@ -1,0 +1,82 @@
+{
+  "slug": "acer-nitro-v-15",
+  "nombre": "Acer Nitro V 15 ANV15-52 (Core i7-13620H, RTX 5050, 16 GB, 1 TB)",
+  "marca": "Acer",
+  "categoria": "Portátiles gaming",
+  "gancho": "Portátil gaming de 15,6\" con Core i7-13620H, RTX 5050 de 8 GB, pantalla IPS de 165 Hz y batería de 76 Wh.",
+  "resumen": "Es un portátil gaming de precio contenido para jugar a 1080p, con un diseño delgado para su categoría. Su punto débil principal es la refrigeración: la CPU llega a 102 °C en las pruebas de PC Gamer.",
+  "descripcion": "La referencia ANV15-52-746G combina un Intel Core i7-13620H de 10 núcleos, una NVIDIA GeForce RTX 5050 de 8 GB, 16 GB de RAM y un SSD NVMe PCIe 4.0 de 1 TB. La pantalla es un IPS mate de 15,6\" Full HD a 165 Hz y el equipo pesa unos 2,1 kg. La ficha de PowerPlanet indica que se entrega sin Windows (con ESHELL), por lo que hay que instalar un sistema operativo.\n\nLa batería es de 76 Wh y el cargador de 135 W. Incluye Wi-Fi 6, Bluetooth 5.2, Ethernet gigabit y HDMI. En el análisis de PC Gamer de una unidad con RTX 5050 de 75 W, la pantalla y el diseño salen bien parados, pero se critica la refrigeración, la memoria DDR4 de esa unidad y el precio frente a alternativas como el Lenovo LOQ o el Gigabyte Gaming A16.",
+  "beneficios": [
+    {"titulo": "Pantalla de 165 Hz", "texto": "Panel IPS Full HD mate de 15,6\" a 165 Hz; PC Gamer destaca poco sangrado de retroiluminación y ghosting controlado en su unidad."},
+    {"titulo": "SSD de 1 TB", "texto": "Esta configuración incluye 1 TB PCIe 4.0, el doble que la unidad de 500 GB analizada por PC Gamer, que se quedaba justa de espacio."},
+    {"titulo": "Batería de 76 Wh", "texto": "Más capacidad que la de 60 Wh de otros rivales de su gama; PC Gamer midió unos 141 minutos en la prueba de juegos de PCMark 10."}
+  ],
+  "pros": [
+    "Pantalla IPS de 165 Hz de buena calidad para su precio",
+    "Diseño delgado (24 mm) y de 2,1 kg",
+    "SSD de 1 TB y RAM ampliable hasta 32 GB",
+    "Teclado y touchpad bien valorados en PC Gamer"
+  ],
+  "contras": [
+    "Refrigeración menos eficaz que la de rivales: la CPU llegó a 102 °C en PC Gamer",
+    "Se entrega sin Windows en esta referencia",
+    "GPU de 75 W: Cyberpunk 2077 con trazado de rayos solo alcanzó 19 fps a 1080p sin DLSS"
+  ],
+  "ideal_para": [
+    "Jugar a 1080p con ajustes medios o altos y DLSS",
+    "Quien prioriza pantalla de 165 Hz y un chasis relativamente delgado"
+  ],
+  "evitar_si": [
+    "Quieres el máximo rendimiento sostenido de CPU y buena refrigeración",
+    "No quieres instalar tú el sistema operativo"
+  ],
+  "caracteristicas": [
+    ["Procesador", "Intel Core i7-13620H, 10 núcleos"],
+    ["Gráfica", "NVIDIA GeForce RTX 5050 8 GB"],
+    ["Memoria RAM", "16 GB (ampliable a 32 GB)"],
+    ["Almacenamiento", "SSD NVMe PCIe 4.0 de 1 TB"],
+    ["Pantalla", "15,6\" IPS Full HD, 165 Hz, mate"],
+    ["Batería", "76 Wh, cargador de 135 W"],
+    ["Peso", "2,1 kg"],
+    ["Sistema operativo", "Sin Windows (ESHELL) en esta referencia"]
+  ],
+  "destacados": [
+    ["RTX 5050", "Gráfica de 8 GB"],
+    ["165 Hz", "Pantalla IPS"],
+    ["1 TB", "SSD"]
+  ],
+  "comparativa": {
+    "procesador": "Core i7-13620H",
+    "grafica": "RTX 5050 8 GB",
+    "gpu_dedicada": "Sí",
+    "ram_gb": 16,
+    "almacenamiento_gb": 1000,
+    "pantalla_pulgadas": 15.6,
+    "panel": "IPS 165 Hz",
+    "peso_g": 2100,
+    "bateria_wh": 76,
+    "sistema": "Sin sistema"
+  },
+  "faq": [
+    {"q": "¿Trae Windows instalado?", "a": "La referencia de PowerPlanet con la que se ha fijado el precio se entrega sin Windows, con ESHELL. Otras referencias del Nitro V 15 sí incluyen Windows 11 Home."},
+    {"q": "¿Cuánta batería tiene?", "a": "76 Wh. PC Gamer midió unos 141 minutos en la prueba de juegos de PCMark 10 con una unidad con RTX 5050."},
+    {"q": "¿Se puede ampliar la RAM?", "a": "Según PowerPlanet, el equipo lleva un módulo de 16 GB, tiene la segunda ranura libre y admite hasta 32 GB."}
+  ],
+  "etiquetas": ["ordenador", "portátil gaming", "RTX 5050", "Core i7", "Acer Nitro", "165 Hz"],
+  "ofertas": [
+    {"tienda": "PowerPlanet", "precio": 1141.95, "envio": "IVA incluido. Sin sistema operativo. Figuraba temporalmente sin stock.", "enlace": "https://www.powerplanetonline.com/es/portatil-gaming-acer-nitro-v-15-anv15-52-746g-intel-core-i7-1tb", "afiliado": false}
+  ],
+  "fecha_precio": "2026-11-02",
+  "imagenes": [
+    "https://www.powerplanetonline.com/cdnassets/products/110406/acer-portatil-nitro-v-15-i7-principal_l.webp?w=1280&q=75&format=webp",
+    "https://www.powerplanetonline.com/cdnassets/products/110406/acer-portatil-nitro-v-15-i7-vista-1_ad_l.webp?w=1280&q=75&format=webp",
+    "https://www.powerplanetonline.com/cdnassets/products/110406/acer-portatil-nitro-v-15-i7-vista-2_ad_l.webp?w=1280&q=75&format=webp",
+    "https://www.powerplanetonline.com/cdnassets/products/110406/acer-portatil-nitro-v-15-i7-vista-3_ad_l.webp?w=1280&q=75&format=webp"
+  ],
+  "credito_imagen": "PowerPlanet",
+  "fuentes": [
+    {"titulo": "PC Gamer: análisis del Acer Nitro V15 (ANV15-52, RTX 5050)", "url": "https://www.pcgamer.com/hardware/gaming-laptops/acer-nitro-v15-gaming-laptop-review"},
+    {"titulo": "PowerPlanet: ficha del Acer Nitro V 15 ANV15-52-746G", "url": "https://www.powerplanetonline.com/es/portatil-gaming-acer-nitro-v-15-anv15-52-746g-intel-core-i7-1tb"},
+    {"titulo": "Notebookcheck: ficha del Acer Nitro V 15 ANV15-52 (reseña de TechRadar)", "url": "https://www.notebookcheck.org/Acer-Nitro-V-15-ANV15-52.1173597.0.html"}
+  ]
+}

@@ -1,0 +1,81 @@
+{
+ "slug": "jbl-tune-beam-2",
+ "nombre": "JBL Tune Beam 2",
+ "marca": "JBL",
+ "categoria": "Calidad-precio",
+ "gancho": "Intraurales con ANC, multipunto, IP54 y hasta 12 h por carga (48 h con estuche, sin ANC).",
+ "resumen": "Es una opción para quien busca autonomía, comodidad y una app completa a un precio contenido. Su punto débil principal es un ANC que, según los análisis, queda por detrás de rivales más caros, y la ausencia de códecs de alta resolución.",
+ "descripcion": "El JBL Tune Beam 2 son auriculares true wireless intraurales con cancelación activa de ruido, driver dinámico de 10 mm, Bluetooth 5.3 y emparejamiento multipunto. Cada auricular pesa 5,2 g y tienen certificación IP54 (solo los auriculares, no el estuche).\n\nSegún JBL, ofrecen hasta 12 h de música sin ANC y 10 h con ANC, y unas 48 h y 40 h en total con el estuche. En los análisis publicados se valoran la comodidad, la autonomía y la app JBL Headphones, y se señalan como puntos mejorables el ANC, los graves realzados por defecto, la falta de detección de colocación y la ausencia de LDAC.",
+ "beneficios": [
+  {"titulo": "Autonomía amplia", "texto": "Hasta 12 h sin ANC y 10 h con ANC por carga; con el estuche, unas 48 h y 40 h según JBL."},
+  {"titulo": "Multipunto y Fast Pair", "texto": "Se conectan a dos dispositivos a la vez y admiten Google Fast Pair en Android."},
+  {"titulo": "App con ecualizador", "texto": "La app JBL Headphones incluye ecualizador personalizable, siete preajustes, control del ANC y límite de volumen."}
+ ],
+ "pros": [
+  "Autonomía que cumple lo anunciado en las pruebas de Outlook Business",
+  "Ligeros (5,2 g) y cómodos en uso prolongado",
+  "Multipunto con cambio rápido entre dispositivos",
+  "App completa con ecualizador y varios preajustes"
+ ],
+ "contras": [
+  "ANC correcto con tráfico pero inferior al de rivales más caros",
+  "Graves realzados por defecto; hay que ajustar el ecualizador",
+  "Sin detección de colocación ni códecs de alta resolución como LDAC"
+ ],
+ "ideal_para": [
+  "Quien prioriza autonomía y comodidad a buen precio",
+  "Quien conecta a menudo móvil y ordenador con multipunto",
+  "Quien disfruta de unos graves marcados y quiere personalizar el sonido en la app"
+ ],
+ "evitar_si": [
+  "Necesitas una cancelación de ruido avanzada",
+  "Quieres detección de colocación o códecs de alta resolución"
+ ],
+ "caracteristicas": [
+  ["Tipo", "Intraurales true wireless"],
+  ["Cancelación de ruido", "Activa (ANC) y modo ambiente"],
+  ["Bluetooth", "5.3, con multipunto"],
+  ["Driver", "Dinámico de 10 mm"],
+  ["Autonomía por auricular", "Hasta 12 h sin ANC; hasta 10 h con ANC"],
+  ["Autonomía con estuche", "Hasta 48 h sin ANC; unas 40 h con ANC"],
+  ["Resistencia", "IP54 (solo auriculares)"],
+  ["Peso", "5,2 g por auricular; estuche 42 g"]
+ ],
+ "destacados": [
+  ["12 h", "Por carga, sin ANC"],
+  ["48 h", "Con estuche, sin ANC"],
+  ["IP54", "Polvo y agua"]
+ ],
+ "comparativa": {
+  "tipo": "Intraurales",
+  "anc": "Sí",
+  "autonomia_auricular_h": 12,
+  "autonomia_total_h": 48,
+  "bluetooth": "5.3",
+  "resistencia": "IP54",
+  "codecs": ["SBC", "AAC"]
+ },
+ "faq": [
+  {"q": "¿Tienen multipunto?", "a": "Sí. Se pueden conectar a dos dispositivos a la vez; Outlook Business destaca el cambio casi inmediato y el paso automático a llamadas."},
+  {"q": "¿Qué autonomía ofrecen?", "a": "Según JBL, hasta 12 h de música sin ANC y 10 h con ANC por carga, y unas 48 h y 40 h con el estuche."},
+  {"q": "¿Admiten códecs de alta resolución?", "a": "No. No soportan LDAC ni otros códecs de alta resolución. Según los comparadores consultados, admiten SBC y AAC."}
+ ],
+ "etiquetas": ["auriculares", "true wireless", "ANC", "JBL", "calidad-precio"],
+ "ofertas": [
+  {"tienda": "PcComponentes", "precio": 73.99, "envio": "Envío gratis; versión negra", "enlace": "https://www.geeknetic.es/comparador-precios/auriculares-jbl-tune-beam-2-inalambricos-bluetooth-5punto3-con-cancelacion-de-ruido-resistentes-ip54-uso-llamadas-y-musica-color-negro/comprar/", "afiliado": false},
+  {"tienda": "MediaMarkt", "precio": 73.99, "envio": "Envío gratis; versión negra", "enlace": "https://www.geeknetic.es/comparador-precios/auriculares-jbl-tune-beam-2-inalambricos-bluetooth-5punto3-con-cancelacion-de-ruido-resistentes-ip54-uso-llamadas-y-musica-color-negro/comprar/", "afiliado": false},
+  {"tienda": "Fnac", "precio": 77.90, "envio": "2,99 € de envío; versión negra", "enlace": "https://www.geeknetic.es/comparador-precios/auriculares-jbl-tune-beam-2-inalambricos-bluetooth-5punto3-con-cancelacion-de-ruido-resistentes-ip54-uso-llamadas-y-musica-color-negro/comprar/", "afiliado": false}
+ ],
+ "fecha_precio": "2026-10-21",
+ "imagenes": [
+  "https://img.pccomponentes.com/articles/1089/10899144/1822-auriculares-jbl-tune-beam-2-inalambricos-bluetooth-53-con-cancelacion-de-ruido-resistentes-ip54-uso-llamadas-y-musica-color-negro.jpg",
+  "https://acf.geeknetic.es/cpi/imgp/products/34314/34314-auriculares-jbl-tune-beam-2-inalambricos-bluetooth-5punto3-con-cancelacion-de-ruido-resistentes-ip54-uso-llamadas-y-musica-color-negro-1763828808.png"
+ ],
+ "credito_imagen": "PcComponentes y Geeknetic",
+ "fuentes": [
+  {"titulo": "JBL: hoja de especificaciones del Tune Beam 2 (ES)", "url": "https://support.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw86cc7620/pdfs/JBL_TUNE_BEAM_2_Specsheet_ES.pdf"},
+  {"titulo": "Outlook Business: JBL Tune Beam 2 Review", "url": "https://www.outlookbusiness.com/technology/jbl-tune-beam-2-review-long-lasting-mid-range-tws-earbuds-that-punch-above-their-weight"},
+  {"titulo": "Geeknetic: comparador de precios JBL Tune Beam 2", "url": "https://www.geeknetic.es/comparador-precios/auriculares-jbl-tune-beam-2-inalambricos-bluetooth-5punto3-con-cancelacion-de-ruido-resistentes-ip54-uso-llamadas-y-musica-color-negro/comprar/"},
+  {"titulo": "Comprasmartphone: JBL Tune Beam 2", "url": "https://comprasmartphone.com/auriculares/jbl-tune-beam-2"}
+ ]
+}

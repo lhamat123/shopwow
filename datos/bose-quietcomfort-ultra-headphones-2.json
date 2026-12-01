@@ -1,0 +1,82 @@
+{
+  "slug": "bose-quietcomfort-ultra-headphones-2",
+  "nombre": "Bose QuietComfort Ultra Headphones (2.ª generación)",
+  "marca": "Bose",
+  "categoria": "Auriculares over-ear",
+  "gancho": "Over-ear con ANC, Bluetooth 5.4, aptX Adaptive, 250 g y hasta 30 h con cancelación activa.",
+  "resumen": "Para quien prioriza el silencio y la comodidad en unos auriculares plegables y ligeros. Su punto débil es un detalle sonoro menos fino que el de algunos rivales y unos plásticos que se sienten algo duros.",
+  "descripcion": "Los Bose QuietComfort Ultra Headphones de 2.ª generación son la renovación de los over-ear de gama alta de Bose. Llevan Bluetooth 5.4 con compatibilidad con aptX Adaptive, AAC y SBC, 10 micrófonos para el modo de cancelación ActiveSense y conexión USB-C con audio por cable de hasta 24 bit/48 kHz. Pesan 250 g y el armazón se pliega.\n\nSegún TechRadar, ofrecen unas 30 h con ANC activado, hasta 45 h sin ANC y unas 23 h con audio Immersive; 15 minutos de carga dan unas 3 h de reproducción. El análisis destaca la cancelación de ruido, la comodidad y un sonido enérgico y equilibrado, y señala como puntos débiles el detalle fino, los plásticos y una app sencilla.",
+  "beneficios": [
+    {"titulo": "Cancelación de ruido destacada", "texto": "TechRadar la considera superior a la de muchos rivales de precio dos o tres veces mayor; el modo ActiveSense ajusta el nivel automáticamente."},
+    {"titulo": "Comodidad y portabilidad", "texto": "Pesan 250 g y el armazón se pliega; el análisis resalta su comodidad incluso en sesiones largas."},
+    {"titulo": "Autonomía mejorada", "texto": "Unas 30 h con ANC, hasta 45 h sin él y unas 23 h con audio Immersive, más que en el modelo anterior."}
+  ],
+  "pros": [
+    "Cancelación de ruido de primer nivel según TechRadar",
+    "Gran comodidad y peso ligero",
+    "Sonido enérgico, equilibrado y entretenido",
+    "Plegables y portátiles"
+  ],
+  "contras": [
+    "El detalle fino no es el mejor de su categoría",
+    "Plásticos que se sienten algo duros y finos para su precio",
+    "App sencilla, sin servicios de streaming integrados"
+  ],
+  "ideal_para": [
+    "Quien prioriza el silencio y la comodidad en viajes o desplazamientos",
+    "Quien quiere un sonido divertido más que analítico",
+    "Quien valora poder plegarlos para transportarlos"
+  ],
+  "evitar_si": [
+    "Buscas el máximo detalle sonoro o acabados más premium",
+    "Quieres una app con más funciones y servicios integrados"
+  ],
+  "caracteristicas": [
+    ["Conectividad", "Bluetooth 5.4; USB-C (audio por cable hasta 24 bit/48 kHz)"],
+    ["Códecs", "aptX Adaptive, AAC, SBC"],
+    ["Cancelación de ruido", "Sí, modo ActiveSense; 10 micrófonos"],
+    ["Autonomía", "Unas 30 h con ANC; hasta 45 h sin ANC; unas 23 h con audio Immersive"],
+    ["Carga rápida", "15 min de carga dan unas 3 h de reproducción"],
+    ["Peso", "250 g"],
+    ["Diseño", "Armazón plegable"],
+    ["Drivers", "Bose no publica sus especificaciones"]
+  ],
+  "destacados": [
+    ["30 h", "Autonomía con ANC"],
+    ["250 g", "Peso"],
+    ["BT 5.4", "Bluetooth"]
+  ],
+  "comparativa": {
+    "conectividad": "Bluetooth 5.4, USB-C",
+    "autonomia_h": 30,
+    "anc": "Sí",
+    "potencia_w": null,
+    "canales": null,
+    "formatos": ["aptX Adaptive", "AAC", "SBC"],
+    "resistencia": null,
+    "peso_g": 250
+  },
+  "faq": [
+    {"q": "¿Cuánta autonomía tienen los Bose QuietComfort Ultra de 2.ª generación?", "a": "Unas 30 h con ANC, hasta 45 h sin ANC y unas 23 h con audio Immersive, según TechRadar."},
+    {"q": "¿Qué códecs admiten?", "a": "aptX Adaptive, además de SBC y AAC, con Bluetooth 5.4."},
+    {"q": "¿Se pueden usar con cable?", "a": "Sí, por USB-C, con audio de hasta 24 bit/48 kHz."}
+  ],
+  "etiquetas": ["audio", "auriculares", "over-ear", "Bose", "cancelación de ruido", "aptX Adaptive", "Bluetooth"],
+  "ofertas": [
+    {"tienda": "Powerplanet", "precio": 343.95, "envio": "Envío gratis (península); versión blanca", "enlace": "https://www.powerplanetonline.com/es/bose-quietcomfort-ultra-2-gen-headphones-blanco", "afiliado": false},
+    {"tienda": "PcComponentes", "precio": 365.00, "envio": "Envío gratis", "enlace": "https://comprasmartphone.com/auriculares/bose-quietcomfort-ultra", "afiliado": false}
+  ],
+  "fecha_precio": "2026-10-28",
+  "imagenes": [
+    "https://www.powerplanetonline.com/cdnassets/products/101047/bose-quietcomfort-ultra-2-gen-headphones-blanco-1_l_sf.webp?w=1280&q=75&format=webp",
+    "https://www.powerplanetonline.com/cdnassets/products/101047/bose-quietcomfort-ultra-2-gen-headphones-blanco-5_ad_l.jpg?w=1280&q=75&format=webp",
+    "https://www.powerplanetonline.com/cdnassets/products/101047/bose-quietcomfort-ultra-2-gen-headphones-blanco-7_ad_l.jpg?w=1280&q=75&format=webp",
+    "https://comprasmartphone.com/_next/image?url=https%3A%2F%2Fstorage.comprasmartphone.com%2Fproducts%2Fbose-quietcomfort-ultra.jpg&w=3840&q=75"
+  ],
+  "credito_imagen": "Powerplanet y Compra Smartphone",
+  "fuentes": [
+    {"titulo": "TechRadar: Bose QuietComfort Ultra Headphones (2nd gen) review", "url": "https://www.techradar.com/audio/headphones/bose-quietcomfort-ultra-headphones-2nd-gen-review"},
+    {"titulo": "Powerplanet: Bose QuietComfort Ultra 2.ª gen", "url": "https://www.powerplanetonline.com/es/bose-quietcomfort-ultra-2-gen-headphones-blanco"},
+    {"titulo": "Compra Smartphone: dónde comprar los Bose QuietComfort Ultra", "url": "https://comprasmartphone.com/auriculares/bose-quietcomfort-ultra"}
+  ]
+}

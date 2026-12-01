@@ -1,0 +1,157 @@
+{
+ "slug": "tcl-p8l-65",
+ "nombre": "TCL QD-Mini LED P8L 65″ (65P8L)",
+ "marca": "TCL",
+ "seccion": "Televisores",
+ "categoria": "QLED y Mini-LED",
+ "gancho": "QD-Mini LED de 65″ con 144 Hz, Dolby Vision, Google TV y HDMI 2.1 desde 549 euros.",
+ "resumen": "Es un Mini-LED de entrada para quien quiere pantalla grande, 144 Hz y Google TV gastando poco. Su punto débil es el panel HVA, con peores ángulos de visión que los de las series C7L y C8L, y un HDR poco brillante.",
+ "descripcion": "El TCL 65P8L es un televisor QD-Mini LED de 65 pulgadas con 4K a 144 Hz nativos, Google TV, HDR10+, Dolby Vision y sonido Onkyo 2.1. Según LDLC pesa 16,9 kg sin peana. AVPasión lo califica de gama de entrada con prestaciones de gama media-alta: retroiluminación Full Array con sistema óptico que reduce el blooming, dos HDMI 2.1 de 40 Gbps con VRR y FreeSync Premium, chip Pentonic 700 y 64 GB de almacenamiento.\n\nEn su medición, el brillo en HDR llegó a unos 330 nits tras calibración y señala exceso de azul en SDR, un mapeo de tonos poco preciso, Ethernet 10/100 y un panel HVA con menos ángulo de visión que los de la C7L y la C8L. Calcula unas 60 zonas de atenuación en el 65″ (64 en sus conclusiones).",
+ "beneficios": [
+  {
+   "titulo": "144 Hz y HDMI 2.1",
+   "texto": "AVPasión cita dos HDMI 2.1 de 40 Gbps con 4K a 120/144 Hz, VRR y FreeSync Premium, e input lag de unos 5 ms a 144 Hz."
+  },
+  {
+   "titulo": "Buena imagen para el precio",
+   "texto": "AVPasión valora la combinación de Full Array y HDMI 2.1 a este precio y destaca el Dolby Vision en modo oscuro."
+  },
+  {
+   "titulo": "Google TV con buen hardware",
+   "texto": "Chip Pentonic 700, 2 GB de RAM y 64 GB de almacenamiento según AVPasión."
+  }
+ ],
+ "pros": [
+  "Relación calidad-precio muy alta según AVPasión",
+  "Dos HDMI 2.1 reales y 144 Hz nativos",
+  "Google TV, Dolby Vision y HDR10+",
+  "Retroiluminación Full Array con sistema óptico anti-blooming"
+ ],
+ "contras": [
+  "Panel HVA con peores ángulos de visión que la C7L y la C8L",
+  "HDR poco brillante (unos 330 nits tras calibración en la medición de AVPasión)",
+  "Exceso de azul en SDR y mapeo de tonos poco preciso; requiere ajustes"
+ ],
+ "ideal_para": [
+  "Quien busca un Mini-LED grande y barato para jugar",
+  "Salones donde se ve de frente, en pareja o en solitario"
+ ],
+ "evitar_si": [
+  "Quieres mucho brillo HDR para una sala muy luminosa: la C7L o la C8L rinden más",
+  "Tienes asientos muy laterales"
+ ],
+ "caracteristicas": [
+  [
+   "Tamaño",
+   "65 pulgadas"
+  ],
+  [
+   "Panel",
+   "QD-Mini LED, 4K, panel HVA"
+  ],
+  [
+   "Frecuencia",
+   "144 Hz nativos (hasta 288 Hz en modo Game Accelerator a menor resolución)"
+  ],
+  [
+   "HDR",
+   "HDR10+, HDR10, Dolby Vision, HLG"
+  ],
+  [
+   "Sistema",
+   "Google TV"
+  ],
+  [
+   "HDMI",
+   "2 HDMI 2.1 según AVPasión (LDLC indica 3)"
+  ],
+  [
+   "Sonido",
+   "Onkyo 2.1, 35 W (2 x 10 W + 15 W)"
+  ],
+  [
+   "Peso",
+   "16,9 kg sin peana"
+  ]
+ ],
+ "destacados": [
+  [
+   "144 Hz",
+   "Frecuencia nativa"
+  ],
+  [
+   "549 €",
+   "Precio en PcComponentes"
+  ],
+  [
+   "~5 ms",
+   "Input lag a 144 Hz"
+  ]
+ ],
+ "comparativa": {
+  "pulgadas": 65,
+  "panel": "Mini-LED",
+  "resolucion": "4K",
+  "hz": 144,
+  "hdr": "HDR10+, Dolby Vision",
+  "smart_tv": "Google TV",
+  "hdmi_21": null,
+  "peso_kg": 16.9
+ },
+ "faq": [
+  {
+   "q": "¿Cuántos HDMI 2.1 tiene?",
+   "a": "AVPasión cuenta dos de 40 Gbps y LDLC indica tres, así que conviene confirmarlo en la ficha oficial antes de comprar."
+  },
+  {
+   "q": "¿Es mejor que la TCL C7L?",
+   "a": "Según AVPasión, el panel de la P8L tiene peores ángulos de visión que los de la C7L y la C8L; es una gama inferior."
+  }
+ ],
+ "etiquetas": [
+  "televisor",
+  "Mini-LED",
+  "TCL",
+  "Google TV",
+  "144 Hz",
+  "65 pulgadas"
+ ],
+ "ofertas": [
+  {
+   "tienda": "PcComponentes",
+   "precio": 549.0,
+   "envio": "Versión de 65″; entrega indicada el 30 de noviembre en el listado",
+   "enlace": "https://www.pccomponentes.com/tv-tcl-qd-mini-led-p8l-65p8l-65-4k-ultra-hd-144hz-smart-tv-google-tv-hdr10-dolby-vision",
+   "afiliado": false
+  },
+  {
+   "tienda": "LDLC España",
+   "precio": 698.95,
+   "envio": "Versión de 65″; en stock, entrega en 3 a 5 días",
+   "enlace": "https://www.ldlc.com/es-es/ficha/PB00747940.html",
+   "afiliado": false
+  }
+ ],
+ "fecha_precio": "2026-11-25",
+ "imagenes": [
+  "https://media.ldlc.com/r1600/ld/products/00/06/36/05/LD0006360559.jpg",
+  "https://media.ldlc.com/r1600/ld/products/00/06/36/05/LD0006360537_0006360548.jpg",
+  "https://media.ldlc.com/r1600/ld/products/00/06/36/05/LD0006360538_0006360549.jpg",
+  "https://media.ldlc.com/r1600/ld/products/00/06/36/05/LD0006360539_0006360550.jpg"
+ ],
+ "credito_imagen": "LDLC",
+ "fuentes": [
+  {
+   "titulo": "AVPasión: review del TCL P8L",
+   "url": "https://www.avpasion.com/tcl-p8l-review-la-demostracion-de-como-debe-ser-un-verdadero-miniled-a-precio-de-derribo/"
+  },
+  {
+   "titulo": "LDLC España: ficha del TCL 65P8L",
+   "url": "https://www.ldlc.com/es-es/ficha/PB00747940.html"
+  },
+  {
+   "titulo": "PcComponentes: listado de televisores QLED de 65 pulgadas",
+   "url": "https://www.pccomponentes.com/televisores/65-pulgadas/nuevo/qled"
+  }
+ ]
+}

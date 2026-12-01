@@ -1,0 +1,81 @@
+{
+ "slug": "xiaomi-tv-a-pro-55",
+ "nombre": "Xiaomi TV A Pro 2026 55″ (ELA5974EU)",
+ "marca": "Xiaomi",
+ "seccion": "Televisores",
+ "categoria": "LED",
+ "gancho": "LED 4K de 55″ con panel QLED VA, Google TV y modo Game Boost a 120 Hz en 1080p por menos de 375 euros.",
+ "resumen": "Es una opción de entrada para series, noticias y YouTube en un salón sin demasiada luz, con Google TV y buen contraste para su precio. Su punto débil es el brillo bajo, un HDR casi testimonial y unos altavoces sin graves.",
+ "descripcion": "El Xiaomi TV A Pro 2026 de 55 pulgadas usa un panel LED con filtro QLED, 4K a 60 Hz nativos y cobertura declarada del 94 % DCI-P3. Admite HDR10+, HLG y Filmmaker Mode, incluye Google TV con Chromecast y AirPlay, tres HDMI (dos con eARC y ALLM) y sintonizadores DVB-T2, DVB-C y DVB-S2. Pesa 9,1 kg sin soporte.\n\nSegún las pruebas de Choose.tv, el panel es VA sin local dimming, con contraste de 4.900:1 a 7.300:1 y brillo de unos 334 cd/m². El modo Game Boost permite 120 Hz solo en 1080p y 1440p, con input lag de 8 ms. Pokde coincide en que el brillo es bajo y en que el sonido, de 2 x 10 W, es potente pero sin graves.",
+ "beneficios": [
+  {"titulo": "Precio muy contenido", "texto": "55 pulgadas 4K con Google TV por menos de 375 euros en PcComponentes, según el precio consultado."},
+  {"titulo": "Buen contraste para su gama", "texto": "Panel VA con contraste de 4.900:1 a 7.300:1 medido por Choose.tv y negros razonables según Pokde."},
+  {"titulo": "Juego casual a 120 Hz", "texto": "Game Boost a 120 Hz en 1080p y 1440p con input lag de 8 ms según Choose.tv; a 4K el límite son 60 Hz."}
+ ],
+ "pros": [
+  "Contraste y negros razonables gracias al panel VA",
+  "Google TV fluido, con amplio catálogo de apps",
+  "Cobertura de color de unos 94 % DCI-P3",
+  "Input lag bajo en el modo de 120 Hz a 1080p"
+ ],
+ "contras": [
+  "Brillo bajo y HDR débil (220 a 326 nits en HDR según Choose.tv)",
+  "120 Hz solo en 1080p, sin aprovechar consolas de nueva generación a 4K",
+  "Altavoces con prácticamente nada de graves; mejor con barra de sonido"
+ ],
+ "ideal_para": [
+  "Ver series, noticias y YouTube en un salón con luz controlada",
+  "Segundo televisor o dormitorio con presupuesto muy ajustado"
+ ],
+ "evitar_si": [
+  "Buscas HDR convincente, gaming a 4K/120 Hz o uso con ordenador"
+ ],
+ "caracteristicas": [
+  ["Tamaño", "55 pulgadas"],
+  ["Panel", "LED VA con filtro QLED, 4K (3840 x 2160)"],
+  ["Frecuencia", "60 Hz nativos; Game Boost 120 Hz en 1080p"],
+  ["HDR", "HDR10+, HLG, Filmmaker Mode"],
+  ["Smart TV", "Google TV, Chromecast, AirPlay"],
+  ["Conexiones", "3 HDMI (2 con eARC y ALLM), 1 USB 2.0, Ethernet"],
+  ["Sonido", "2 x 10 W, Dolby Audio y DTS:X"],
+  ["Peso", "9,1 kg sin soporte"]
+ ],
+ "destacados": [
+  ["94 %", "Cobertura DCI-P3 declarada"],
+  ["8 ms", "Input lag a 1080p/120 Hz"],
+  ["9,1 kg", "Peso sin soporte"]
+ ],
+ "comparativa": {
+  "pulgadas": 55,
+  "panel": "LED (VA)",
+  "resolucion": "4K",
+  "hz": 60,
+  "hdr": "HDR10+, HLG",
+  "smart_tv": "Google TV",
+  "hdmi_21": null,
+  "peso_kg": 9.1
+ },
+ "faq": [
+  {"q": "¿Tiene HDMI 2.1?", "a": "La ficha técnica de PcComponentes no menciona HDMI 2.1; indica tres HDMI, dos con eARC y ALLM. Choose.tv y Pokde señalan que los 120 Hz solo funcionan a 1080p."},
+  {"q": "¿Sirve para jugar a consola?", "a": "Para juego casual sí, con baja latencia en el modo Game Boost. Para PS5 o Xbox Series a 4K/120 Hz no, porque el panel es de 60 Hz."},
+  {"q": "¿Es QLED o LED?", "a": "Es un televisor LCD con retroiluminación LED y filtro de puntos cuánticos; no tiene local dimming, según Choose.tv."}
+ ],
+ "etiquetas": ["televisor", "LED", "QLED", "4K", "Google TV", "55 pulgadas", "económico", "Xiaomi"],
+ "ofertas": [
+  {"tienda": "PcComponentes", "precio": 372.12, "envio": "Gratis; modelo de 55″; vendido por OCASIONIA (marketplace)", "enlace": "https://www.pccomponentes.com/xiaomi-qled-55-a-pro-2026-ultrahd-4k-dolby-audio-google-tv", "afiliado": false},
+  {"tienda": "Eroski (vendedor ElectroMGD)", "precio": 419.60, "envio": "Gratis; modelo de 55″; entrega 7 a 12 días (marketplace)", "enlace": "https://supermercado.eroski.es/en/productdetail/mp116836-televisor-qled-55-4k-ultra-hd-gris-smart-ela5974eu-xiaomi", "afiliado": false}
+ ],
+ "fecha_precio": "2026-12-01",
+ "imagenes": [
+  "https://img.pccomponentes.com/articles/1087/10877100/1307-xiaomi-qled-55-a-pro-2026-ultrahd-4k-dolby-audio-google-tv-comprar.jpg",
+  "https://thumb.pccomponentes.com/w-530-530/articles/1087/10877100/2592-xiaomi-qled-55-a-pro-2026-ultrahd-4k-dolby-audio-google-tv-mejor-precio.jpg",
+  "https://thumb.pccomponentes.com/w-530-530/articles/1087/10877100/3847-xiaomi-qled-55-a-pro-2026-ultrahd-4k-dolby-audio-google-tv-especificaciones.jpg",
+  "https://thumb.pccomponentes.com/w-530-530/articles/1087/10877100/4910-xiaomi-qled-55-a-pro-2026-ultrahd-4k-dolby-audio-google-tv-51c56e7c-5201-4df7-8847-b4d6fa5561ee.jpg"
+ ],
+ "credito_imagen": "PcComponentes",
+ "fuentes": [
+  {"titulo": "Choose.tv: Xiaomi A Pro 2026 Review", "url": "https://www.choose.tv/uk/tv/reviews/xiaomi/xiaomi-a-pro-2026_AFY"},
+  {"titulo": "Pokde: Xiaomi TV A Pro 2026 55 inch review", "url": "https://pokde.net/review/xiaomi-tv-a-pro-2026-55-inch-review"},
+  {"titulo": "PcComponentes: ficha Xiaomi QLED 55 A Pro 2026", "url": "https://www.pccomponentes.com/xiaomi-qled-55-a-pro-2026-ultrahd-4k-dolby-audio-google-tv"}
+ ]
+}

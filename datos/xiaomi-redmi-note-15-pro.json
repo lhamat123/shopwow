@@ -1,0 +1,89 @@
+{
+  "slug": "xiaomi-redmi-note-15-pro",
+  "nombre": "Xiaomi Redmi Note 15 Pro",
+  "marca": "Xiaomi",
+  "categoria": "Económicos",
+  "gancho": "AMOLED de 6,83\" a 120 Hz, cámara de 200 MP, batería de 6.580 mAh e IP68 por unos 360 euros (versión 5G).",
+  "resumen": "Para quien prioriza batería, pantalla y resistencia al agua en un móvil de precio contenido. Su punto débil es un rendimiento de gama media, la ausencia de teleobjetivo y un software todavía con fallos.",
+  "descripcion": "La versión 5G del Xiaomi Redmi Note 15 Pro monta una pantalla AMOLED de 6,83 pulgadas con resolución 2772 x 1280, 120 Hz y un pico declarado de 3.200 nits, con Gorilla Glass Victus 2. Lleva el chip MediaTek Dimensity 7400 Ultra (4 nm) con 8 GB de RAM y 256 GB de almacenamiento UFS 2.2, cámara principal de 200 MP con OIS, ultra gran angular de 8 MP y cámara frontal de 20 MP. Funciona con Android 15 y HyperOS 2.\n\nLa batería es de 6.580 mAh de silicio-carbono, con carga por cable de 45 W y carga inversa de 22,5 W; no tiene carga inalámbrica. Tiene certificación IP68, pesa 210 g y admite 5G. Según los análisis, destaca por la batería, la resistencia y la pantalla, mientras que el rendimiento en juegos es de gama media y el peso es elevado. Existe también una versión 4G con otro procesador, que no es la que se describe aquí.",
+  "beneficios": [
+    {"titulo": "Batería de 6.580 mAh", "texto": "Batería de silicio-carbono bastante mayor que la de su predecesor (5.110 mAh), según GSMArena."},
+    {"titulo": "Resistencia IP68", "texto": "Certificación IP68 y frontal de Gorilla Glass Victus 2, algo poco habitual en este rango de precio."},
+    {"titulo": "Pantalla AMOLED de 120 Hz", "texto": "Panel de 6,83\" con resolución 1,5K y pico de 3.200 nits declarado por Xiaomi."}
+  ],
+  "pros": [
+    "Batería muy grande",
+    "Pantalla AMOLED de 120 Hz, casi sin marcos",
+    "Resistencia IP68 y buena protección del frontal",
+    "Seis años de parches de seguridad, según Notebookcheck"
+  ],
+  "contras": [
+    "Sin teleobjetivo",
+    "Sin carga inalámbrica",
+    "Rendimiento en juegos de gama media",
+    "Peso de 210 g y software con algunos fallos"
+  ],
+  "ideal_para": [
+    "Quien busca autonomía y resistencia al agua con presupuesto ajustado",
+    "Usuarios que valoran una pantalla grande y luminosa"
+  ],
+  "evitar_si": [
+    "Quieres zoom óptico o carga inalámbrica",
+    "Juegas a títulos muy exigentes con frecuencia"
+  ],
+  "caracteristicas": [
+    ["Pantalla", "AMOLED 6,83\", 2772 x 1280, 120 Hz"],
+    ["Procesador", "MediaTek Dimensity 7400 Ultra (4 nm)"],
+    ["Memoria", "8 GB de RAM; 256 GB UFS 2.2 (también 12 GB y 512 GB)"],
+    ["Cámaras", "200 MP principal con OIS + 8 MP ultra gran angular; 20 MP frontal"],
+    ["Batería", "6.580 mAh"],
+    ["Carga", "45 W por cable; sin carga inalámbrica"],
+    ["Sistema", "Android 15 con HyperOS 2"],
+    ["Resistencia y peso", "IP68; 210 g"]
+  ],
+  "destacados": [
+    ["6.580 mAh", "Batería"],
+    ["200 MP", "Cámara principal"],
+    ["IP68", "Resistencia"]
+  ],
+  "comparativa": {
+    "pantalla_pulgadas": 6.83,
+    "panel": "AMOLED",
+    "hz": 120,
+    "procesador": "MediaTek Dimensity 7400 Ultra",
+    "ram_gb": 8,
+    "almacenamiento_gb": 256,
+    "bateria_mah": 6580,
+    "carga_w": 45,
+    "camara_mp": 200,
+    "sistema": "Android 15",
+    "actualizaciones_anos": null,
+    "peso_g": 210,
+    "resistencia": "IP68",
+    "cinco_g": "Sí"
+  },
+  "faq": [
+    {"q": "¿Qué diferencia hay entre el Redmi Note 15 Pro 4G y 5G?", "a": "Xiaomi vende en España ambas versiones. Notebookcheck analizó una unidad 4G con procesador Helio G200, sin 5G ni eSIM; este perfil describe la versión 5G con Dimensity 7400 Ultra."},
+    {"q": "¿Incluye cargador?", "a": "GSMArena indica que en la UE puede no venir cargador en la caja. PcComponentes lista una variante con cargador de 45 W a un precio superior."},
+    {"q": "¿Cuántos años de actualizaciones recibe?", "a": "Notebookcheck cita seis años de parches de seguridad. No hemos encontrado una cifra oficial de actualizaciones de Android para la versión 5G."}
+  ],
+  "etiquetas": ["móvil", "Xiaomi", "Redmi", "Android", "económico", "5G", "200 MP"],
+  "ofertas": [
+    {"tienda": "Powerplanet", "precio": 337.99, "envio": "Versión 5G 8/256 GB negro; envío gratuito", "enlace": "https://www.powerplanetonline.com/es/xiaomi-redmi-note-15-pro-5g-8gb-256gb-negro", "afiliado": false},
+    {"tienda": "PcComponentes", "precio": 359.99, "envio": "Versión 5G 8/256 GB negro", "enlace": "https://www.pccomponentes.com/xiaomi-redmi-note-15-pro-5g-8gb-256gb-6-83-negro", "afiliado": false}
+  ],
+  "fecha_precio": "2026-10-25",
+  "imagenes": [
+    "https://www.powerplanetonline.com/cdnassets/products/101379/xiaomi-redmi-note-15-pro-5g-8gb-256gb-negro-pantalla-amoled_l.webp?w=1280&q=75&format=webp",
+    "https://www.powerplanetonline.com/cdnassets/products/101379/xiaomi-redmi-note-15-pro-5g-8gb-256gb-negro-mediatek_ad_l.webp?w=1280&q=75&format=webp",
+    "https://www.powerplanetonline.com/cdnassets/products/101379/xiaomi-redmi-note-15-pro-5g-8gb-256gb-negro-camara-200mpx_ad_l.webp?w=1280&q=75&format=webp",
+    "https://www.powerplanetonline.com/cdnassets/products/101379/xiaomi-redmi-note-15-pro-5g-8gb-256gb-negro-resistente-a-golpes_ad_l.webp?w=1280&q=75&format=webp"
+  ],
+  "credito_imagen": "Powerplanet",
+  "fuentes": [
+    {"titulo": "GSMArena: Xiaomi Redmi Note 15 Pro 5G review", "url": "https://m.gsmarena.com/xiaomi_redmi_note_15_pro_5g-review-2915.php"},
+    {"titulo": "Notebookcheck: Xiaomi Redmi Note 15 Pro 5G", "url": "https://www.notebookcheck.org/Xiaomi-Redmi-Note-15-Pro-5G.1219064.0.html"},
+    {"titulo": "Notebookcheck: análisis del Redmi Note 15 Pro (4G)", "url": "https://www.notebookcheck.org/Analisis-del-smartphone-Xiaomi-Redmi-Note-15-Pro-Pro-incluso-sin-5G.1245181.0.html"},
+    {"titulo": "Xataka Móvil: Redmi Note 15 en España", "url": "https://www.xatakamovil.com/xiaomi/xiaomi-tiene-nuevos-superventas-espana-redmi-note-15-realidad-llegan-a-tiempo-para-navidad"}
+  ]
+}

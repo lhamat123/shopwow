@@ -1,0 +1,84 @@
+{
+  "slug": "sonos-ace",
+  "nombre": "Sonos Ace",
+  "marca": "Sonos",
+  "categoria": "Auriculares over-ear",
+  "gancho": "Over-ear con ANC, Dolby Atmos con seguimiento de cabeza, TV Audio Swap con barras Sonos y 30 h de autonomía.",
+  "resumen": "Para quien ve mucho cine y tiene una barra Sonos, gracias al audio Dolby Atmos y a TV Audio Swap. Su punto débil es la música, donde los análisis lo colocan por detrás de Bose y Apple, además de una ANC menos eficaz.",
+  "descripcion": "Los Sonos Ace son los primeros auriculares over-ear de Sonos. Llevan un driver dinámico de 40 mm por auricular, ocho micrófonos para el ANC y el modo Aware, Bluetooth 5.4 con aptX (Snapdragon Sound) y audio sin pérdidas por USB-C. Pesan 312 g y se venden en negro y blanco.\n\nSonos declara hasta 30 h con ANC o modo Aware y una carga de 3 minutos que da hasta 3 h de reproducción. Su gran baza es el audio espacial Dolby Atmos con seguimiento dinámico de la cabeza y TV Audio Swap, que pasa el sonido de una barra Sonos compatible a los auriculares. TechRadar los considera excelentes para películas y menos brillantes con música.",
+  "beneficios": [
+    {"titulo": "Cine con Dolby Atmos", "texto": "Audio espacial con seguimiento dinámico de cabeza; TechRadar valora el Atmos como excelente para películas."},
+    {"titulo": "TV Audio Swap", "texto": "Con una barra Sonos compatible, un botón pasa el sonido de la tele a los auriculares; la integración con la Arc funciona de forma fluida según TechRadar."},
+    {"titulo": "Autonomía de 30 h con ANC", "texto": "Hasta 30 h con ANC o Aware activados; 3 minutos de carga dan hasta 3 h de reproducción según Sonos."}
+  ],
+  "pros": [
+    "Dolby Atmos con seguimiento de cabeza muy preciso",
+    "TV Audio Swap fluido con barras Sonos",
+    "Audio Hi-Res por USB-C y aptX",
+    "Buena autonomía, 30 h con ANC"
+  ],
+  "contras": [
+    "En música quedan por detrás de Bose QuietComfort Ultra y AirPods Max",
+    "Cancelación de ruido menos eficaz que la de Bose",
+    "App con EQ básico y modos ANC sin ajustes",
+    "No se pliegan y pesan 312 g"
+  ],
+  "ideal_para": [
+    "Quien ya tiene una barra Sonos y ve mucho cine",
+    "Quien quiere audio espacial con seguimiento de cabeza",
+    "Quien busca un diseño premium con USB-C y audio Hi-Res"
+  ],
+  "evitar_si": [
+    "Tu prioridad es la música o la mejor cancelación de ruido",
+    "Esperas integrarlos en el sistema multiroom de Sonos"
+  ],
+  "caracteristicas": [
+    ["Conectividad", "Bluetooth 5.4; USB-C (carga y audio sin pérdidas)"],
+    ["Códecs", "aptX (Snapdragon Sound); aptX Adaptive según TechRadar"],
+    ["Cancelación de ruido", "Sí, con modo Aware; ocho micrófonos"],
+    ["Drivers", "Dinámico de 40 mm por auricular"],
+    ["Autonomía", "Hasta 30 h con ANC o Aware"],
+    ["Carga rápida", "3 min dan hasta 3 h de reproducción; carga completa en unas 2 h"],
+    ["Peso", "312 g"],
+    ["Audio espacial", "Dolby Atmos con seguimiento dinámico de cabeza"]
+  ],
+  "destacados": [
+    ["30 h", "Autonomía con ANC"],
+    ["312 g", "Peso"],
+    ["Atmos", "Audio espacial"]
+  ],
+  "comparativa": {
+    "conectividad": "Bluetooth 5.4, USB-C",
+    "autonomia_h": 30,
+    "anc": "Sí",
+    "potencia_w": null,
+    "canales": null,
+    "formatos": ["aptX"],
+    "resistencia": null,
+    "peso_g": 312
+  },
+  "faq": [
+    {"q": "¿Qué es TV Audio Swap?", "a": "Una función que, con una barra Sonos compatible, mueve el sonido de la tele a los Ace pulsando un botón, según la ficha oficial de Sonos."},
+    {"q": "¿Cuánta autonomía tienen los Sonos Ace?", "a": "Hasta 30 h con ANC o modo Aware activados, según Sonos."},
+    {"q": "¿Son resistentes al agua?", "a": "TechRadar indica que no tienen resistencia al agua certificada."}
+  ],
+  "etiquetas": ["audio", "auriculares", "over-ear", "Sonos", "Dolby Atmos", "cancelación de ruido", "Bluetooth"],
+  "ofertas": [
+    {"tienda": "PcComponentes", "precio": 365.01, "envio": "Envío gratis; versión negra", "enlace": "https://www.geeknetic.es/comparador-precios/sonos-ace-auriculares-inalambricos-bluetooth-usb-c-negros/comprar/", "afiliado": false},
+    {"tienda": "MediaMarkt", "precio": 379.00, "envio": "Envío gratis; versión negra", "enlace": "https://www.geeknetic.es/comparador-precios/sonos-ace-auriculares-inalambricos-bluetooth-usb-c-negros/comprar/", "afiliado": false},
+    {"tienda": "Sonos (tienda oficial)", "precio": 379.00, "envio": "", "enlace": "https://www.sonos.com/es-es/shop/sonos-ace-black", "afiliado": false}
+  ],
+  "fecha_precio": "2026-10-28",
+  "imagenes": [
+    "https://acf.geeknetic.es/cpi/imgp/products/35816/35816-sonos-ace-auriculares-inalambricos-bluetooth-usb-c-negros-1767016763.png",
+    "https://www.audiohum.com/51920-large_default/sonos-ace.jpg",
+    "https://www.audiohum.com/51921/sonos-ace.jpg",
+    "https://comprasmartphone.com/_next/image?url=https%3A%2F%2Fstorage.comprasmartphone.com%2Fproducts%2Fsonos-ace.png&w=3840&q=75"
+  ],
+  "credito_imagen": "Geeknetic, Audiohum y Compra Smartphone",
+  "fuentes": [
+    {"titulo": "TechRadar: Sonos Ace review", "url": "https://www.techradar.com/audio/headphones/sonos-ace-review"},
+    {"titulo": "Sonos: ficha técnica del Sonos Ace", "url": "https://assets.sonos.com/media-kits/hardware/sonos-ace/ES_sonos-acefactsheet.pdf"},
+    {"titulo": "Geeknetic: comparador de precios Sonos Ace", "url": "https://www.geeknetic.es/comparador-precios/sonos-ace-auriculares-inalambricos-bluetooth-usb-c-negros/comprar/"}
+  ]
+}

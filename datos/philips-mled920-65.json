@@ -1,0 +1,156 @@
+{
+ "slug": "philips-mled920-65",
+ "nombre": "Philips Ambilight QD-MiniLED 65″ (65MLED920/12)",
+ "marca": "Philips",
+ "seccion": "Televisores",
+ "categoria": "QLED y Mini-LED",
+ "gancho": "QD-MiniLED de 65″ con Ambilight de tres lados, Dolby Vision, Dolby Atmos y 144 Hz por unos 650 euros.",
+ "resumen": "Es un Mini-LED para quien quiere Ambilight, buen contraste y funciones de juego a precio rebajado. Su punto débil es Titan OS, poco pulido, y los ángulos de visión del panel VA.",
+ "descripcion": "El Philips 65MLED920/12 es un televisor QD-MiniLED de 65 pulgadas con 4K, 120 Hz nativos y 144 Hz máximos con VRR y FreeSync Premium, según la ficha de El Corte Inglés. Incluye Ambilight, Dolby Vision, HDR10+, altavoces de 40 W con Dolby Atmos y Titan OS. Pesa 15,94 kg sin soporte.\n\nChoose.tv le da un 6,5/10 y lo valora por su contraste, Ambilight y funciones para jugar (144 Hz, VRR, ALLM, input lag por debajo de 10 ms a 120 Hz), con 144 zonas de atenuación y unos 900 nits en medidas estáticas. Critica Titan OS, los ángulos de visión del panel VA (la luminancia cae un 68 % a 45 grados), el sonido plano y su mal rendimiento como monitor de PC. Xataka añade que no lleva tratamiento antirreflejos.",
+ "beneficios": [
+  {
+   "titulo": "Ambilight de tres lados",
+   "texto": "Choose.tv lo considera su mayor atractivo: amplía visualmente la pantalla, incluso con el televisor apagado."
+  },
+  {
+   "titulo": "Contraste y HDR",
+   "texto": "Mini-LED con 144 zonas, Dolby Vision y HDR10+; unos 700-800 nits en escenas reales según Choose.tv."
+  },
+  {
+   "titulo": "Completo para jugar",
+   "texto": "144 Hz, VRR, ALLM y Dolby Vision Gaming, con input lag inferior a 10 ms a 120 Hz según Choose.tv."
+  }
+ ],
+ "pros": [
+  "Ambilight de tres lados",
+  "Negros y contraste buenos para su precio",
+  "Dolby Vision, HDR10+ y Dolby Atmos",
+  "Funciones de juego completas (144 Hz, VRR, ALLM)"
+ ],
+ "contras": [
+  "Titan OS poco desarrollado y con errores según Choose.tv",
+  "Ángulos de visión pobres del panel VA",
+  "Sin tratamiento antirreflejos, mal sitio frente a una ventana según Xataka"
+ ],
+ "ideal_para": [
+  "Quien quiere Ambilight y buen contraste en una sala con luz controlada",
+  "Jugadores que buscan 144 Hz y VRR sin pagar un OLED"
+ ],
+ "evitar_si": [
+  "Vas a usarlo como monitor de PC",
+  "Lo colocas frente a una ventana o con asientos muy laterales"
+ ],
+ "caracteristicas": [
+  [
+   "Tamaño",
+   "65 pulgadas"
+  ],
+  [
+   "Panel",
+   "QD-MiniLED, 4K, 144 zonas según Choose.tv"
+  ],
+  [
+   "Frecuencia",
+   "120 Hz nativos; 144 Hz máx. con VRR"
+  ],
+  [
+   "HDR",
+   "Dolby Vision, HDR10+"
+  ],
+  [
+   "Sistema",
+   "Titan OS"
+  ],
+  [
+   "Sonido",
+   "40 W, Dolby Atmos"
+  ],
+  [
+   "Ambilight",
+   "Sí, tres lados"
+  ],
+  [
+   "Peso",
+   "15,94 kg sin soporte"
+  ]
+ ],
+ "destacados": [
+  [
+   "6,5/10",
+   "Nota de Choose.tv"
+  ],
+  [
+   "144 Hz",
+   "Máx. con VRR"
+  ],
+  [
+   "3 lados",
+   "Ambilight"
+  ]
+ ],
+ "comparativa": {
+  "pulgadas": 65,
+  "panel": "Mini-LED",
+  "resolucion": "4K",
+  "hz": 120,
+  "hdr": "Dolby Vision, HDR10+",
+  "smart_tv": "Titan OS",
+  "hdmi_21": null,
+  "peso_kg": 15.94
+ },
+ "faq": [
+  {
+   "q": "¿Sirve como monitor de PC?",
+   "a": "No es lo más recomendable: Choose.tv le da un 4,0/10 con PC por el dithering y la lectura deficiente de textos."
+  },
+  {
+   "q": "¿Tiene antirreflejos?",
+   "a": "Xataka señala que no lo lleva, por lo que no conviene frente a una ventana."
+  }
+ ],
+ "etiquetas": [
+  "televisor",
+  "Mini-LED",
+  "Philips",
+  "Ambilight",
+  "65 pulgadas"
+ ],
+ "ofertas": [
+  {
+   "tienda": "El Corte Inglés",
+   "precio": 649.0,
+   "envio": "Versión de 65″",
+   "enlace": "https://www.elcorteingles.es/electronica/A55542311-8718863048597-pr-tv-qd-miniled-164-cm-65-philips-ambilight-65mled920-12-uhd-4k-dolby-vision-y-dolby-atmos-titan-os-smart-tv-negro/",
+   "afiliado": false
+  },
+  {
+   "tienda": "PcComponentes",
+   "precio": 659.0,
+   "envio": "Versión de 65″; entrega indicada el 30 de noviembre en el listado",
+   "enlace": "https://www.pccomponentes.com/philips-ambilight-qd-miniled-65-65mled920-4k-smart-tv-dolby-vision-y-dolby-atmos-titan-os",
+   "afiliado": false
+  }
+ ],
+ "fecha_precio": "2026-11-25",
+ "imagenes": [
+  "https://dam.elcorteingles.es/producto/www-001014842414394-00.jpg",
+  "https://dam.elcorteingles.es/producto/www-001014842414394-01.jpg",
+  "https://dam.elcorteingles.es/producto/www-001014842414394-02.jpg",
+  "https://dam.elcorteingles.es/producto/www-001014842414394-03.jpg"
+ ],
+ "credito_imagen": "El Corte Inglés",
+ "fuentes": [
+  {
+   "titulo": "Choose.tv: Philips MLED920/MLED910 Review",
+   "url": "https://www.choose.tv/au/tv/reviews/philips/philips-mled920-mled910_AGO/65"
+  },
+  {
+   "titulo": "Xataka Selección: Philips 65MLED920 en El Corte Inglés",
+   "url": "https://www.xataka.com/seleccion/corte-ingles-baja-57-precio-esta-tele-miniled-tecnologia-ambilight-ofertas-limite"
+  },
+  {
+   "titulo": "El Corte Inglés: ficha del Philips 65MLED920/12",
+   "url": "https://www.elcorteingles.es/electronica/A55542311-8718863048597-pr-tv-qd-miniled-164-cm-65-philips-ambilight-65mled920-12-uhd-4k-dolby-vision-y-dolby-atmos-titan-os-smart-tv-negro/"
+  }
+ ]
+}

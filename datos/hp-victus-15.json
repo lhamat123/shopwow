@@ -1,0 +1,82 @@
+{
+  "slug": "hp-victus-15",
+  "nombre": "HP Victus 15-fa2006ns (Core 7 240H, RTX 5050, 16 GB, 1 TB)",
+  "marca": "HP",
+  "categoria": "Portátiles gaming",
+  "gancho": "Portátil gaming de 15,6\" con Core 7 240H, RTX 5050 de 8 GB, SSD de 1 TB y batería de 70 Wh.",
+  "resumen": "Es un portátil gaming de precio ajustado para jugar a 1080p con DLSS, con refrigeración discreta en ruido. Su punto débil principal es la pantalla de color limitado (62,5 % sRGB) y que la RTX 5050 no siempre aprovecha todo su potencial.",
+  "descripcion": "El HP Victus 15-fa2006ns monta un Intel Core 7 240H de 10 núcleos y 16 hilos, una NVIDIA GeForce RTX 5050 de 8 GB GDDR7, 16 GB de RAM DDR5-5600 (un único módulo) y un SSD NVMe de 1 TB. La pantalla es un IPS antirreflejos de 15,6\" Full HD a 144 Hz, 300 nits y 62,5 % sRGB. Según PcComponentes, se vende con FreeDOS, es decir, sin Windows.\n\nLa batería es de 70 Wh y el peso de 2,29 kg. Notebookcheck, que analizó el Victus 15 con RTX 5050, destaca el rendimiento constante, las emisiones moderadas y las dos ranuras SO-DIMM y dos M.2 para ampliar, y critica la conectividad limitada, la autonomía y la gama de color de la pantalla. Profesional Review, que probó una variante con RTX 5060, valora la refrigeración y el ruido (unos 47 dBA a máxima carga) y considera escasos los 16 GB de RAM en canal único.",
+  "beneficios": [
+    {"titulo": "Ampliable", "texto": "Dos ranuras SO-DIMM y dos M.2, según Notebookcheck; con un solo módulo de 16 GB queda una ranura de RAM libre."},
+    {"titulo": "SSD de 1 TB", "texto": "Esta configuración incluye 1 TB PCIe NVMe, el doble de espacio que las versiones de 512 GB del mismo modelo."},
+    {"titulo": "Batería de 70 Wh", "texto": "Capacidad elevada para su gama; Profesional Review midió unas 6 horas en ofimática en la variante con RTX 5060."}
+  ],
+  "pros": [
+    "Rendimiento constante de CPU y GPU, con ruido y temperaturas moderados",
+    "Dos ranuras SO-DIMM y dos M.2 para ampliar",
+    "Batería de 70 Wh y SSD de 1 TB",
+    "Acceso a DLSS 4 y generación de fotogramas múltiple por unos 1.000 €"
+  ],
+  "contras": [
+    "Pantalla con gama de color reducida (62,5 % sRGB)",
+    "Solo 16 GB de RAM en un único módulo (canal único)",
+    "Conectividad limitada, sin lector de tarjetas ni USB4/Thunderbolt"
+  ],
+  "ideal_para": [
+    "Jugar a 1080p con DLSS a un precio contenido",
+    "Quien valora un equipo relativamente silencioso y ampliable"
+  ],
+  "evitar_si": [
+    "Necesitas una pantalla con buena cobertura de color para diseño",
+    "Quieres Windows ya instalado de serie"
+  ],
+  "caracteristicas": [
+    ["Procesador", "Intel Core 7 240H, 10 núcleos y 16 hilos"],
+    ["Gráfica", "NVIDIA GeForce RTX 5050 8 GB GDDR7"],
+    ["Memoria RAM", "16 GB DDR5-5600 (1 x 16 GB)"],
+    ["Almacenamiento", "SSD NVMe PCIe de 1 TB"],
+    ["Pantalla", "15,6\" IPS Full HD, 144 Hz, 62,5 % sRGB"],
+    ["Batería", "70 Wh"],
+    ["Peso", "2,29 kg"],
+    ["Sistema operativo", "Sin sistema (FreeDOS)"]
+  ],
+  "destacados": [
+    ["RTX 5050", "Gráfica de 8 GB"],
+    ["1 TB", "SSD"],
+    ["70 Wh", "Batería"]
+  ],
+  "comparativa": {
+    "procesador": "Core 7 240H",
+    "grafica": "RTX 5050 8 GB",
+    "gpu_dedicada": "Sí",
+    "ram_gb": 16,
+    "almacenamiento_gb": 1000,
+    "pantalla_pulgadas": 15.6,
+    "panel": "IPS 144 Hz",
+    "peso_g": 2290,
+    "bateria_wh": 70,
+    "sistema": "Sin sistema"
+  },
+  "faq": [
+    {"q": "¿Incluye Windows?", "a": "No. La ficha de PcComponentes indica FreeDOS 3.0, así que hay que instalar el sistema operativo."},
+    {"q": "¿Se puede ampliar la RAM y el SSD?", "a": "Sí. Notebookcheck indica dos ranuras SO-DIMM y dos M.2. Esta configuración trae un único módulo de 16 GB, con lo que queda una ranura libre."},
+    {"q": "¿Cómo es la pantalla?", "a": "Es un IPS de 15,6\" Full HD a 144 Hz, con 300 nits y 62,5 % sRGB según PcComponentes. Notebookcheck señala que su gama de color es reducida, algo habitual en portátiles gaming económicos."}
+  ],
+  "etiquetas": ["ordenador", "portátil gaming", "RTX 5050", "Core 7", "HP Victus", "144 Hz"],
+  "ofertas": [
+    {"tienda": "PcComponentes", "precio": 1099.00, "envio": "Versión rosa, FreeDOS. PVPR de 1.169,01 €.", "enlace": "https://www.pccomponentes.com/portatil-victus-hp-15-fa2006ns-intel-core-7-240h-16gb-ddr5-1tb-ssd-rtx-5050-15-6-fhd-144hz-rosa", "afiliado": false}
+  ],
+  "fecha_precio": "2026-11-02",
+  "imagenes": [
+    "https://img.pccomponentes.com/articles/1088/10881994/1834-portatil-victus-hp-15-fa2006ns-intel-core-7-240h-16gb-ddr5-1tb-ssd-rtx-5050-156-fhd-144hz-rosa-review.jpg",
+    "https://thumb.pccomponentes.com/w-530-530/articles/1088/10881994/2543-portatil-victus-hp-15-fa2006ns-intel-core-7-240h-16gb-ddr5-1tb-ssd-rtx-5050-156-fhd-144hz-rosa-comprar.jpg",
+    "https://thumb.pccomponentes.com/w-530-530/articles/1088/10881994/3899-portatil-victus-hp-15-fa2006ns-intel-core-7-240h-16gb-ddr5-1tb-ssd-rtx-5050-156-fhd-144hz-rosa-mejor-precio.jpg",
+    "https://thumb.pccomponentes.com/w-530-530/articles/1088/10881994/4508-portatil-victus-hp-15-fa2006ns-intel-core-7-240h-16gb-ddr5-1tb-ssd-rtx-5050-156-fhd-144hz-rosa-especificaciones.jpg"
+  ],
+  "credito_imagen": "PcComponentes",
+  "fuentes": [
+    {"titulo": "Notebookcheck: HP Victus 15 con RTX 5050", "url": "https://www.notebookcheck.com/Eines-der-guenstigsten-Blackwell-Notebooks-HP-Victus-15-mit-RTX-5050-angeschaut.1150510.0.html"},
+    {"titulo": "Profesional Review: análisis del HP Victus 15 (2025)", "url": "https://www.profesionalreview.com/2025/09/18/hp-victus-15-2025-review/amp/"},
+    {"titulo": "PcComponentes: ficha del HP Victus 15-fa2006ns", "url": "https://www.pccomponentes.com/portatil-victus-hp-15-fa2006ns-intel-core-7-240h-16gb-ddr5-1tb-ssd-rtx-5050-15-6-fhd-144hz-rosa"}
+  ]
+}

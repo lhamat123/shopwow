@@ -1,0 +1,82 @@
+{
+  "slug": "lenovo-loq-15",
+  "nombre": "Lenovo LOQ 15AHP10 (Ryzen 7 250, RTX 5050, 16 GB, 512 GB)",
+  "marca": "Lenovo",
+  "categoria": "Portátiles gaming",
+  "gancho": "Portátil gaming de 15,6\" con Ryzen 7 250, RTX 5050 de 8 GB y pantalla IPS de 144 Hz.",
+  "resumen": "Es un portátil gaming de gama de entrada para jugar a 1080p y para estudiar o trabajar con él. Su punto débil principal es el tamaño y el peso: 2,4 kg y batería de 60 Wh.",
+  "descripcion": "El Lenovo LOQ 15AHP10 de esta configuración monta un AMD Ryzen 7 250 de 8 núcleos y 16 hilos, una NVIDIA GeForce RTX 5050 de 8 GB (TGP de 105 W según el comparador de Geeknetic), 16 GB de RAM DDR5-5600 y un SSD NVMe de 512 GB. La pantalla es un IPS de 15,6\" Full HD a 144 Hz, con cobertura del 100 % sRGB, y el equipo llega con Windows 11 Home.\n\nEn conectividad ofrece Wi-Fi 6, Bluetooth 5.3, Ethernet gigabit, tres USB-A, un USB-C con Power Delivery, HDMI 2.1 y teclado retroiluminado con teclado numérico. El chasis es de plástico (ABS y policarbonato), pesa 2,4 kg y la batería es de 60 Wh, de modo que está pensado para usarse sobre todo enchufado.",
+  "beneficios": [
+    {"titulo": "GPU RTX 5050 de 8 GB", "texto": "Gráfica dedicada con 8 GB de GDDR7 para jugar a 1080p, con DLSS y trazado de rayos de la generación Blackwell."},
+    {"titulo": "Pantalla de 144 Hz", "texto": "Panel IPS Full HD de 15,6\" con 144 Hz, 300 nits y cobertura del 100 % sRGB, antirreflejo."},
+    {"titulo": "Ampliable", "texto": "Admite hasta 32 GB de RAM y tiene doble ranura M.2 para añadir un segundo SSD, según la ficha de PcComponentes."}
+  ],
+  "pros": [
+    "Gráfica RTX 5050 de 8 GB y CPU de 8 núcleos en un equipo de gama de entrada",
+    "Pantalla IPS de 144 Hz con 100 % sRGB",
+    "Buena variedad de puertos, con HDMI 2.1 y USB-C con Power Delivery",
+    "RAM y almacenamiento ampliables"
+  ],
+  "contras": [
+    "Pesado y voluminoso: 2,4 kg",
+    "Batería de 60 Wh, de capacidad moderada",
+    "Panel Full HD sin alto brillo (300 nits)"
+  ],
+  "ideal_para": [
+    "Jugar a 1080p con ajustes altos o medios en los títulos más exigentes",
+    "Quien busca un portátil gaming de precio contenido para estudios o trabajo ligero"
+  ],
+  "evitar_si": [
+    "Necesitas un portátil ligero para llevar a diario",
+    "Vas a hacer renderizado 3D intensivo"
+  ],
+  "caracteristicas": [
+    ["Procesador", "AMD Ryzen 7 250, 8 núcleos y 16 hilos"],
+    ["Gráfica", "NVIDIA GeForce RTX 5050 8 GB GDDR7 (TGP 105 W)"],
+    ["Memoria RAM", "16 GB DDR5-5600"],
+    ["Almacenamiento", "SSD NVMe de 512 GB"],
+    ["Pantalla", "15,6\" IPS Full HD, 144 Hz, 100 % sRGB"],
+    ["Batería", "60 Wh, cargador de 170 W"],
+    ["Peso", "2,4 kg"],
+    ["Sistema operativo", "Windows 11 Home"]
+  ],
+  "destacados": [
+    ["RTX 5050", "Gráfica de 8 GB"],
+    ["144 Hz", "Pantalla IPS"],
+    ["2,4 kg", "Peso"]
+  ],
+  "comparativa": {
+    "procesador": "Ryzen 7 250",
+    "grafica": "RTX 5050 8 GB",
+    "gpu_dedicada": "Sí",
+    "ram_gb": 16,
+    "almacenamiento_gb": 512,
+    "pantalla_pulgadas": 15.6,
+    "panel": "IPS 144 Hz",
+    "peso_g": 2400,
+    "bateria_wh": 60,
+    "sistema": "Windows 11"
+  },
+  "faq": [
+    {"q": "¿Se puede ampliar la memoria y el almacenamiento?", "a": "Según la ficha de PcComponentes, la RAM es ampliable hasta 32 GB y el SSD M.2 tiene una segunda ranura para añadir otro disco."},
+    {"q": "¿Qué sistema operativo trae?", "a": "La configuración de MediaMarkt que usamos como referencia incluye Windows 11 Home. Hay otras referencias del mismo modelo que se venden sin sistema operativo."},
+    {"q": "¿Cuánto pesa y qué batería tiene?", "a": "Pesa 2,4 kg y la batería es de 60 Wh, por lo que conviene usarlo conectado a la corriente para jugar."}
+  ],
+  "etiquetas": ["ordenador", "portátil gaming", "RTX 5050", "Ryzen 7", "Lenovo LOQ", "144 Hz"],
+  "ofertas": [
+    {"tienda": "MediaMarkt", "precio": 1199.00, "envio": "Envío gratuito. Referencia 83JG00F8SP, Windows 11 Home.", "enlace": "https://www.geeknetic.es/comparador-precios/portatil-lenovo-loq-15ahp10-156-pulgadas-amd-ryzen-7-250-16gb-rtx-5050-512gb-ssd-windows-11-pantalla-100porciento-srgb/comprar/", "afiliado": false}
+  ],
+  "fecha_precio": "2026-11-02",
+  "imagenes": [
+    "https://img.pccomponentes.com/articles/1116/11164171/1794-portatil-lenovo-loq-15ahp10-156-amd-ryzen-7-250-16gb-rtx-5050-512gb-ssd-windows-11-pantalla-100-srgb.jpg",
+    "https://thumb.pccomponentes.com/w-530-530/articles/1116/11164171/2657-portatil-lenovo-loq-15ahp10-156-amd-ryzen-7-250-16gb-rtx-5050-512gb-ssd-windows-11-pantalla-100-srgb-comprar.jpg",
+    "https://thumb.pccomponentes.com/w-530-530/articles/1116/11164171/3919-portatil-lenovo-loq-15ahp10-156-amd-ryzen-7-250-16gb-rtx-5050-512gb-ssd-windows-11-pantalla-100-srgb-mejor-precio.jpg",
+    "https://thumb.pccomponentes.com/w-530-530/articles/1116/11164171/8384-portatil-lenovo-loq-15ahp10-156-amd-ryzen-7-250-16gb-rtx-5050-512gb-ssd-windows-11-pantalla-100-srgb-foto.jpg"
+  ],
+  "credito_imagen": "PcComponentes",
+  "fuentes": [
+    {"titulo": "Notebookcheck: Lenovo LOQ 15AHP10 (RTX 5050), ficha y análisis", "url": "https://www.notebookcheck.org/Lenovo-LOQ-15AHP10-RTX-5050.1217197.0.html"},
+    {"titulo": "PcComponentes: ficha del Lenovo LOQ 15AHP10", "url": "https://www.pccomponentes.com/portatil-lenovo-loq-15ahp10-15-6-amd-ryzen-7-250-16gb-rtx-5050-512gb-ssd-windows-11-pantalla-100-srgb"},
+    {"titulo": "Geeknetic: comparador de precios del Lenovo LOQ 15AHP10", "url": "https://www.geeknetic.es/comparador-precios/portatil-lenovo-loq-15ahp10-156-pulgadas-amd-ryzen-7-250-16gb-rtx-5050-512gb-ssd-windows-11-pantalla-100porciento-srgb/comprar/"}
+  ]
+}

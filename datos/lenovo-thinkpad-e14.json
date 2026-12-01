@@ -1,0 +1,76 @@
+{
+ "slug": "lenovo-thinkpad-e14",
+ "nombre": "Lenovo ThinkPad E14 Gen 8 (Core Ultra 5 325, 16 GB / 512 GB)",
+ "marca": "Lenovo",
+ "categoria": "Portátiles trabajo",
+ "gancho": "Portátil de 14 pulgadas con Core Ultra 5 325, 16 GB de RAM, 512 GB de SSD, chasis de aluminio y Windows 11 Pro.",
+ "resumen": "Es un portátil de empresa de 14 pulgadas para ofimática y trabajo diario, con teclado ThinkPad, buena conectividad y memoria y SSD ampliables. Su punto débil es la pantalla IPS de 60 Hz, que en el análisis de la generación anterior tenía cobertura de color limitada.",
+ "descripcion": "La versión E14 Gen 8 (referencia 21Y6000ESP) que venden PcComponentes, Beep y PCBox lleva un Intel Core Ultra 5 325 con gráficos integrados, 16 GB de RAM DDR5 en dos ranuras y un SSD NVMe de 512 GB. La pantalla es un IPS de 14 pulgadas con resolución 1920 x 1200, 60 Hz y sin táctil. Incluye Windows 11 Pro, lector de huellas, webcam de 1080p con infrarrojos y obturador de privacidad, y teclado retroiluminado sin teclado numérico.\n\nSegún la ficha de Geeknetic, pesa 1,34 kg y mide 31,3 x 22 x 1,5 cm, con dos puertos Thunderbolt 4, HDMI 2.1, USB-A de 10 y 5 Gbps, Ethernet Gigabit y conector de audio, además de Wi-Fi 7 y Bluetooth 5.4. Notebookcheck, que analizó la generación E14 Gen 6, valoró que corrigiera la RAM soldada y el límite de SSD de la Gen 5, aunque la describe como un portátil de empresa económico con pantalla de color limitado. No hemos encontrado un análisis independiente de la Gen 8, por lo que esos juicios son de la serie anterior.",
+ "beneficios": [
+  {"titulo": "RAM y SSD ampliables", "texto": "La ficha indica dos ranuras de RAM DDR5 y un SSD M.2. Notebookcheck ya destacó en la Gen 6 el paso a RAM en ranuras SODIMM y a SSD de 80 mm."},
+  {"titulo": "Conectividad completa", "texto": "Dos Thunderbolt 4, HDMI 2.1, dos USB-A, Ethernet Gigabit, Wi-Fi 7 y lector de huellas, sin necesidad de adaptadores para uso de oficina."},
+  {"titulo": "Peso contenido", "texto": "1,34 kg según la ficha de Geeknetic, menos que los unos 1,5 kg que Notebookcheck indicó para la Gen 6."}
+ ],
+ "pros": [
+  "16 GB de RAM DDR5 en dos ranuras",
+  "Dos puertos Thunderbolt 4, HDMI 2.1 y Ethernet Gigabit",
+  "Windows 11 Pro, lector de huellas y webcam 1080p con obturador",
+  "Chasis de aluminio y 1,34 kg de peso"
+ ],
+ "contras": [
+  "Panel IPS de 60 Hz; en la Gen 6 Notebookcheck midió cobertura de color limitada (unos 62 % sRGB)",
+  "Gráficos integrados: no sirve para juegos exigentes",
+  "Precio superior a 1.400 euros en las tres tiendas, alto para esta configuración"
+ ],
+ "ideal_para": [
+  "Ofimática, reuniones y trabajo diario con seguridad empresarial",
+  "Quien valora el teclado ThinkPad y la posibilidad de ampliar memoria y SSD"
+ ],
+ "evitar_si": [
+  "Necesitas buen color para diseño o edición",
+  "Buscas un equipo barato: en otras marcas hay configuraciones similares por menos dinero"
+ ],
+ "caracteristicas": [
+  ["Procesador", "Intel Core Ultra 5 325"],
+  ["Gráfica", "Intel integrada"],
+  ["Memoria", "16 GB DDR5, 2 ranuras"],
+  ["Almacenamiento", "SSD NVMe de 512 GB (M.2 2242)"],
+  ["Pantalla", "14\" IPS, 1920 x 1200, 60 Hz, sin táctil"],
+  ["Batería", "48 Wh según la tabla de Geeknetic (la descripción menciona también una opción de 64 Wh), cargador de 65 W"],
+  ["Conectividad", "Wi-Fi 7, Bluetooth 5.4, 2x Thunderbolt 4, HDMI 2.1, 2x USB-A, RJ45"],
+  ["Peso", "1,34 kg"]
+ ],
+ "destacados": [["16 GB", "RAM"], ["512 GB", "SSD"], ["1,34 kg", "Peso"]],
+ "comparativa": {
+  "procesador": "Intel Core Ultra 5 325",
+  "grafica": "Intel integrada",
+  "gpu_dedicada": "No",
+  "ram_gb": 16,
+  "almacenamiento_gb": 512,
+  "pantalla_pulgadas": 14,
+  "panel": "IPS 60 Hz",
+  "peso_g": 1340,
+  "bateria_wh": 48,
+  "sistema": "Windows 11"
+ },
+ "faq": [
+  {"q": "¿Se puede ampliar la memoria?", "a": "La ficha de Geeknetic indica dos ranuras de RAM DDR5 y SSD M.2. Conviene confirmar en la documentación de Lenovo la capacidad máxima admitida."},
+  {"q": "¿Tiene gráfica dedicada?", "a": "No, usa los gráficos integrados del procesador, suficientes para ofimática pero no para juegos exigentes."},
+  {"q": "¿Qué sistema operativo incluye?", "a": "Windows 11 Pro."}
+ ],
+ "etiquetas": ["ordenador", "portátil", "trabajo", "Windows 11 Pro", "14 pulgadas", "ThinkPad"],
+ "ofertas": [
+  {"tienda": "PcComponentes", "precio": 1429.00, "envio": "Envío gratis, según Geeknetic", "enlace": "https://www.geeknetic.es/comparador-precios/portatil-lenovo-thinkpad-e14-gen-8-14-pulgadas-intel-core-ultra-5-325-16gb-intel-graphics-512gb-ssd-windows-11-pro-chasis-de-aluminio/comprar/", "afiliado": false},
+  {"tienda": "Beep", "precio": 1477.99, "envio": "Envío gratis, según Geeknetic", "enlace": "https://www.geeknetic.es/comparador-precios/portatil-lenovo-thinkpad-e14-gen-8-14-pulgadas-intel-core-ultra-5-325-16gb-intel-graphics-512gb-ssd-windows-11-pro-chasis-de-aluminio/comprar/", "afiliado": false},
+  {"tienda": "PCBox", "precio": 1477.99, "envio": "Envío gratis, según Geeknetic", "enlace": "https://www.geeknetic.es/comparador-precios/portatil-lenovo-thinkpad-e14-gen-8-14-pulgadas-intel-core-ultra-5-325-16gb-intel-graphics-512gb-ssd-windows-11-pro-chasis-de-aluminio/comprar/", "afiliado": false}
+ ],
+ "fecha_precio": "2026-11-02",
+ "imagenes": [
+  "https://acf.geeknetic.es/cpi/imgp/products/51608/51608-portatil-lenovo-thinkpad-e14-gen-8-14-pulgadas-intel-core-ultra-5-325-16gb-intel-graphics-512gb-ssd-windows-11-pro-chasis-de-aluminio-1789480467.png"
+ ],
+ "credito_imagen": "Geeknetic (comparador de precios)",
+ "fuentes": [
+  {"titulo": "Geeknetic: ficha y precios ThinkPad E14 Gen 8 (Core Ultra 5 325, 16 GB, 512 GB)", "url": "https://www.geeknetic.es/comparador-precios/portatil-lenovo-thinkpad-e14-gen-8-14-pulgadas-intel-core-ultra-5-325-16gb-intel-graphics-512gb-ssd-windows-11-pro-chasis-de-aluminio/comprar/"},
+  {"titulo": "Notebookcheck: análisis del ThinkPad E14 G6 (generación anterior)", "url": "https://notebookcheck.org/Analisis-del-portatil-Lenovo-ThinkPad-E14-G6-Soluciona-muchos-problemas-del-E14-G5.929638.0.html"}
+ ]
+}

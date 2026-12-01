@@ -1,0 +1,85 @@
+{
+ "slug": "apple-airpods-pro-3",
+ "nombre": "Apple AirPods Pro 3",
+ "marca": "Apple",
+ "categoria": "Gama alta",
+ "gancho": "Cancelación de ruido que Apple dice duplicar la de los Pro 2, IP57 y sensor de frecuencia cardiaca.",
+ "resumen": "Pensados para quien usa iPhone y quiere cancelación de ruido, ajuste estable y seguimiento de ejercicio sin reloj. Su punto débil en España es que Live Translation no está disponible.",
+ "descripcion": "Los AirPods Pro 3 salieron en septiembre de 2025 con precio oficial de 249 € en España. Mantienen el chip H2 y Bluetooth 5.3, e incorporan un sensor de frecuencia cardiaca, certificación IP57 en auriculares y estuche, y almohadillas de silicona en cinco tamaños (XXS a L).\n\nSegún Apple, la autonomía llega a 8 horas con cancelación activa de ruido (6,5 horas midiendo frecuencia cardiaca) y a 24 horas con el estuche. El estuche admite MagSafe, Apple Watch, Qi y USB-C. Applesfera señala que la función de traducción en directo no está disponible en España y la UE.",
+ "beneficios": [
+  {"titulo": "Cancelación de ruido", "texto": "Apple indica que cancela el doble de ruido que los AirPods Pro 2; Applesfera aprecia la diferencia en un trayecto de metro."},
+  {"titulo": "Ajuste y resistencia", "texto": "Almohadillas en cinco tamaños e IP57 contra polvo, sudor y agua en auriculares y estuche."},
+  {"titulo": "Frecuencia cardiaca", "texto": "El sensor integrado permite medir el pulso al entrenar sin Apple Watch; en la prueba de Applesfera coincidió con el reloj en una carrera de 10 km."}
+ ],
+ "pros": [
+  "Cancelación de ruido y modo transparencia mejorados respecto a los Pro 2 según Applesfera",
+  "IP57 en auriculares y estuche",
+  "Cinco tamaños de almohadilla",
+  "Sensor de frecuencia cardiaca integrado"
+ ],
+ "contras": [
+  "Live Translation no está disponible en España ni en la UE",
+  "Sin soporte de Apple Music Lossless ni Hi-Res Lossless (TechRadar)",
+  "Con medición de frecuencia cardiaca la autonomía baja a 6,5 horas"
+ ],
+ "ideal_para": [
+  "Usuarios de iPhone que quieren buena cancelación de ruido",
+  "Quien entrena y quiere medir el pulso sin reloj",
+  "Quien necesita un ajuste estable con almohadillas a medida"
+ ],
+ "evitar_si": [
+  "Usas Android: gran parte de las funciones dependen del ecosistema Apple",
+  "Buscas audio sin pérdida o códecs de alta resolución"
+ ],
+ "caracteristicas": [
+  ["Tipo", "Intraurales true wireless"],
+  ["Chip", "Apple H2"],
+  ["Bluetooth", "5.3"],
+  ["Resistencia", "IP57 (auriculares y estuche)"],
+  ["Autonomía con ANC", "Hasta 8 h por auricular"],
+  ["Autonomía con estuche", "Hasta 24 h con ANC"],
+  ["Carga", "USB-C, MagSafe, Apple Watch y Qi"],
+  ["Peso", "5,55 g por auricular; 43,99 g el estuche"]
+ ],
+ "destacados": [
+  ["8 h", "Con ANC"],
+  ["24 h", "Con estuche"],
+  ["IP57", "Polvo y agua"]
+ ],
+ "comparativa": {
+  "tipo": "Intraurales",
+  "anc": "Sí",
+  "autonomia_auricular_h": 8,
+  "autonomia_total_h": 24,
+  "bluetooth": "5.3",
+  "resistencia": "IP57",
+  "codecs": []
+ },
+ "faq": [
+  {"q": "¿Cuánto duran los AirPods Pro 3?", "a": "Según Apple, hasta 8 horas con cancelación de ruido activa (6,5 h midiendo frecuencia cardiaca) y hasta 24 horas con el estuche. Cinco minutos de carga dan aproximadamente 1 hora de reproducción."},
+  {"q": "¿Tienen traducción en directo en España?", "a": "No. Applesfera indica que Live Translation no está disponible en España ni en la UE por la regulación que afecta a las funciones de Apple Intelligence."},
+  {"q": "¿Son resistentes al agua y al sudor?", "a": "Sí. Apple les da certificación IP57 contra polvo, sudor y agua, tanto a los auriculares como al estuche. Apple advierte de que la resistencia puede disminuir con el uso."}
+ ],
+ "etiquetas": ["auriculares", "apple", "cancelación de ruido", "intraurales", "true wireless", "deporte"],
+ "ofertas": [
+  {"tienda": "El Corte Inglés", "precio": 215.00, "envio": "", "enlace": "https://comprasmartphone.com/auriculares/apple-airpods-pro-3", "afiliado": false},
+  {"tienda": "Amazon.es", "precio": 215.00, "envio": "", "enlace": "https://comprasmartphone.com/auriculares/apple-airpods-pro-3", "afiliado": false},
+  {"tienda": "MediaMarkt", "precio": 215.00, "envio": "", "enlace": "https://comprasmartphone.com/auriculares/apple-airpods-pro-3", "afiliado": false},
+  {"tienda": "PcComponentes", "precio": 229.00, "envio": "Recíbelo el lunes 26 de octubre", "enlace": "https://www.pccomponentes.com/opiniones/apple-airpods-pro-3-auriculares-bluetooth-con-cancelacion-activa-de-ruido-usb-c-blancos", "afiliado": false}
+ ],
+ "fecha_precio": "2026-10-21",
+ "imagenes": [
+  "https://dam.elcorteingles.es/producto/www-001038545742751-00.jpg",
+  "https://dam.elcorteingles.es/producto/www-001038545742751-01.jpg",
+  "https://dam.elcorteingles.es/producto/www-001038545742751-02.jpg",
+  "https://dam.elcorteingles.es/producto/www-001038545742751-03.jpg",
+  "https://www.apple.com/v/airpods-pro/s/images/specs/airpods__eqrzs6rwhu2q_large.jpg"
+ ],
+ "credito_imagen": "El Corte Inglés y Apple",
+ "fuentes": [
+  {"titulo": "Especificaciones técnicas de los AirPods Pro 3 (Apple)", "url": "https://www.apple.com/es/airpods-pro/specs/"},
+  {"titulo": "Análisis de los AirPods Pro 3 (Applesfera)", "url": "https://www.applesfera.com/analisis/airpods-pro-3-analisis-caracteristicas-precio-especificaciones"},
+  {"titulo": "5 cosas que necesitas saber sobre los AirPods Pro 3 (TechRadar España)", "url": "https://global.techradar.com/es-es/audio/earbuds-airpods/5-cosas-que-necesitas-saber-sobre-los-nuevos-airpods-pro-3-de-apple-incluido-el-precio"},
+  {"titulo": "Comparador de precios AirPods Pro 3 (Compra Smartphone)", "url": "https://comprasmartphone.com/auriculares/apple-airpods-pro-3"}
+ ]
+}

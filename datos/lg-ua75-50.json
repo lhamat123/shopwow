@@ -1,0 +1,168 @@
+{
+ "slug": "lg-ua75-50",
+ "nombre": "LG UHD AI UA75 50″ (50UA75006LA)",
+ "marca": "LG",
+ "seccion": "Televisores",
+ "categoria": "LED",
+ "gancho": "4K LED de 50″ con webOS 25, AirPlay y 3 HDMI, por debajo de 350 € en varias tiendas.",
+ "resumen": "Para quien quiere un 4K básico con webOS y buen ecosistema de apps en un salón o dormitorio con luz controlada. Su punto débil es el ángulo de visión estrecho y los reflejos de la pantalla.",
+ "descripcion": "El LG 50UA75006LA es un televisor LED de 50 pulgadas con resolución 4K, 60 Hz nativos y retroiluminación Direct LED. Incluye el procesador 4K con IA α7 Gen8, webOS 25, HDR10 y HLG, Filmmaker Mode, ALLM y VRR hasta 60 Hz, además de compatibilidad con AirPlay y Google Cast.\n\nLos análisis publicados lo sitúan como una opción de calidad suficiente para su precio: Test-Achats valora bien la imagen en HD y TDT y el sonido, y destaca como puntos débiles el ángulo de visión, los reflejos y la uniformidad de color. Con tres HDMI, un solo USB 2.0 y sin Dolby Vision ni Dolby Atmos, es un televisor pensado para uso general y no para cine en casa exigente.",
+ "beneficios": [
+  {
+   "titulo": "webOS 25 con AirPlay y Google Cast",
+   "texto": "Interfaz de LG con las apps habituales de streaming y envío de contenido desde iPhone o Android."
+  },
+  {
+   "titulo": "Modos de juego básicos",
+   "texto": "ALLM, VRR hasta 60 Hz y Game Optimizer para consolas a 4K y 60 fps."
+  },
+  {
+   "titulo": "Imagen correcta de serie",
+   "texto": "Test-Achats indica que los ajustes por defecto ya son decentes y que el movimiento se gestiona bien."
+  }
+ ],
+ "pros": [
+  "Buena imagen y sonido para su precio según Test-Achats",
+  "webOS 25 con AirPlay y Google Cast",
+  "Tres HDMI con eARC y VRR a 60 Hz",
+  "Fiabilidad valorada con 5 estrellas en Test-Achats"
+ ],
+ "contras": [
+  "Ángulo de visión estrecho y pantalla reflectante",
+  "Sin Dolby Vision ni Dolby Atmos; solo HDR10 y HLG",
+  "Un único USB 2.0 y reproducción de contenido 4K poco convincente según Test-Achats"
+ ],
+ "ideal_para": [
+  "Segundo televisor o dormitorio",
+  "Ver TDT y streaming sin complicaciones"
+ ],
+ "evitar_si": [
+  "Quieres cine HDR en una sala oscura o jugar a 120 Hz"
+ ],
+ "caracteristicas": [
+  [
+   "Tamaño",
+   "50″ (127 cm)"
+  ],
+  [
+   "Resolución",
+   "4K UHD (3840 x 2160)"
+  ],
+  [
+   "Panel",
+   "LED Direct LED, 60 Hz"
+  ],
+  [
+   "HDR",
+   "HDR10, HLG"
+  ],
+  [
+   "Sistema",
+   "webOS 25"
+  ],
+  [
+   "Procesador",
+   "α7 Gen8 4K con IA"
+  ],
+  [
+   "Conectividad",
+   "3 HDMI, 1 USB 2.0, Wi-Fi 5, Bluetooth 5.0, Ethernet"
+  ],
+  [
+   "Peso",
+   "9,4 kg sin peana (9,5 kg con peana)"
+  ]
+ ],
+ "destacados": [
+  [
+   "50″",
+   "tamaño"
+  ],
+  [
+   "60 Hz",
+   "panel nativo"
+  ],
+  [
+   "webOS 25",
+   "sistema"
+  ]
+ ],
+ "comparativa": {
+  "pulgadas": 50,
+  "panel": "LED",
+  "resolucion": "4K",
+  "hz": 60,
+  "hdr": "HDR10, HLG",
+  "smart_tv": "webOS",
+  "hdmi_21": null,
+  "peso_kg": 9.4
+ },
+ "faq": [
+  {
+   "q": "¿Tiene Dolby Vision?",
+   "a": "No. La ficha de LG solo indica HDR10 y HLG, con Dynamic Tone Mapping y Filmmaker Mode."
+  },
+  {
+   "q": "¿Sirve para jugar?",
+   "a": "Para consolas a 4K y 60 Hz sí: tiene ALLM y VRR hasta 60 Hz. No ofrece 120 Hz."
+  },
+  {
+   "q": "¿Es un modelo actual?",
+   "a": "Es de la gama LG UA75 de 2025 (webOS 25) y sigue a la venta en tiendas españolas, aunque Test-Achats lo marca como descatalogado en su comparador."
+  }
+ ],
+ "etiquetas": [
+  "televisor",
+  "LED",
+  "4K",
+  "webOS",
+  "50 pulgadas",
+  "económico"
+ ],
+ "ofertas": [
+  {
+   "tienda": "PcComponentes",
+   "precio": 299.0,
+   "envio": "Envío gratis; entrega 'mañana' en el listado de 50 pulgadas (50″, vendido por PcComponentes)",
+   "enlace": "https://www.pccomponentes.com/lg-led-50ua75006la-50-4k-ultra-hd-smart-tv-ai-hdr10-sin-marco-airplay-2-bluetooth",
+   "afiliado": false
+  },
+  {
+   "tienda": "Qubbos",
+   "precio": 351.0,
+   "envio": "Stock bajo; envío según código postal (50″)",
+   "enlace": "https://qubbos.es/products/tv-lg-50ua75006laaeu-led-4k-50",
+   "afiliado": false
+  },
+  {
+   "tienda": "Eroski (Megaprecios)",
+   "precio": 483.57,
+   "envio": "Envío gratis; entrega en 5 a 6 días (50″)",
+   "enlace": "https://supermercado.eroski.es/en/productdetail/26927848-tv-led-50-4k-uhd-smart-50ua75006la-lg/",
+   "afiliado": false
+  }
+ ],
+ "fecha_precio": "2026-11-29",
+ "imagenes": [
+  "https://supermercado.eroski.es/imagesMarket/26927848_1_l.webp",
+  "https://supermercado.eroski.es/imagesMarket/26927848_2_l.webp",
+  "https://supermercado.eroski.es/imagesMarket/26927848_3_l.webp",
+  "https://supermercado.eroski.es/imagesMarket/26927848_4_l.webp",
+  "https://supermercado.eroski.es/imagesMarket/26927848_5_l.webp"
+ ],
+ "credito_imagen": "Eroski Supermercado",
+ "fuentes": [
+  {
+   "titulo": "Test-Achats: LG 50UA75006LA, test y ficha técnica",
+   "url": "https://www.test-achats.be/hightech/televiseurs/comparateur/lg-50ua75006la/15/119546"
+  },
+  {
+   "titulo": "DECO Proteste: TV LG 50UA75006LA, resultados del test",
+   "url": "https://www.deco.proteste.pt/tecnologia/televisores/comparar/lg-50ua75006la/15/119546"
+  },
+  {
+   "titulo": "LG España: ficha del 50UA75006LA",
+   "url": "https://www.lg.com/es/tv-y-barras-de-sonido/ultra-hd/50ua75006la/buy"
+  }
+ ]
+}

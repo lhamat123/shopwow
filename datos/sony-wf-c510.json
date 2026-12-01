@@ -1,0 +1,80 @@
+{
+  "slug": "sony-wf-c510",
+  "nombre": "Sony WF-C510",
+  "marca": "Sony",
+  "categoria": "Básicos",
+  "gancho": "Intraurales ligeros de 4,6 g por auricular con 11 h de autonomía, IPX4 y multipunto, desde unos 32 euros.",
+  "resumen": "Para quien quiere unos auriculares Bluetooth pequeños, de marca conocida y muy baratos para el día a día. Su punto débil es que no tienen cancelación de ruido y su sonido se considera mejorable.",
+  "descripcion": "Los WF-C510 son auriculares true wireless intraurales de Sony lanzados en septiembre de 2024. Pesan 4,6 g cada auricular y 31 g el estuche, con driver dinámico de 6 mm, Bluetooth 5.3, códecs SBC y AAC, conexión multipunto y resistencia IPX4. Ofrecen unas 11 horas de música por carga y 22 horas con el estuche, que se carga por USB-C.\n\nLa review de Compra Smartphone les da un 6,5/10: valora la autonomía, la comodidad y los varios colores disponibles, y señala como puntos débiles que la calidad de sonido es mejorable, que no tienen cancelación de ruido y que los controles resultan incómodos.",
+  "beneficios": [
+    {"titulo": "Peso reducido", "texto": "4,6 g por auricular y 31 g el estuche, según los datos consultados."},
+    {"titulo": "Autonomía", "texto": "Unas 11 h de música por carga y 22 h con el estuche."},
+    {"titulo": "Multipunto y varios colores", "texto": "Conexión multipunto y cuatro acabados: amarillo, azul, blanco y negro."}
+  ],
+  "pros": [
+    "Unas 11 h de autonomía por carga",
+    "Cómodos y ligeros",
+    "Multipunto y códec AAC",
+    "Varios colores disponibles"
+  ],
+  "contras": [
+    "Sin cancelación de ruido",
+    "Calidad de sonido mejorable según Compra Smartphone",
+    "Controles táctiles incómodos"
+  ],
+  "ideal_para": [
+    "Quien busca unos auriculares básicos y baratos de una marca reconocida",
+    "Uso diario con móvil, con cambio entre dos dispositivos"
+  ],
+  "evitar_si": [
+    "Necesitas cancelación de ruido",
+    "Priorizas la calidad de sonido por encima del precio"
+  ],
+  "caracteristicas": [
+    ["Tipo", "True wireless intraural"],
+    ["Bluetooth", "5.3"],
+    ["Códecs", "SBC, AAC"],
+    ["Driver", "Dinámico de 6 mm"],
+    ["Autonomía por carga", "11 h"],
+    ["Autonomía con estuche", "22 h"],
+    ["Resistencia", "IPX4"],
+    ["Peso", "4,6 g cada auricular; 31 g el estuche"]
+  ],
+  "destacados": [
+    ["11 h", "Por carga"],
+    ["22 h", "Con estuche"],
+    ["4,6 g", "Por auricular"]
+  ],
+  "comparativa": {
+    "tipo": "Intraurales",
+    "anc": "No",
+    "autonomia_auricular_h": 11,
+    "autonomia_total_h": 22,
+    "bluetooth": "5.3",
+    "resistencia": "IPX4",
+    "codecs": ["SBC", "AAC"]
+  },
+  "faq": [
+    {"q": "¿Tienen cancelación de ruido?", "a": "No. Es una de las limitaciones que señala la review de Compra Smartphone."},
+    {"q": "¿Qué autonomía tienen?", "a": "Unas 11 horas de música por carga y 22 horas con el estuche; en conversación, unas 5 horas."}
+  ],
+  "etiquetas": ["auriculares", "intraurales", "básicos", "baratos", "multipunto", "Sony"],
+  "ofertas": [
+    {"tienda": "Powerplanet", "precio": 32.00, "envio": "35 € con envío", "enlace": "https://comprasmartphone.com/auriculares/sony-wf-c510", "afiliado": false},
+    {"tienda": "Amazon", "precio": 36.00, "envio": "", "enlace": "https://comprasmartphone.com/auriculares/sony-wf-c510", "afiliado": false},
+    {"tienda": "Fnac", "precio": 38.00, "envio": "", "enlace": "https://comprasmartphone.com/auriculares/sony-wf-c510", "afiliado": false},
+    {"tienda": "PcComponentes", "precio": 38.00, "envio": "", "enlace": "https://comprasmartphone.com/auriculares/sony-wf-c510", "afiliado": false}
+  ],
+  "fecha_precio": "2026-10-13",
+  "imagenes": [
+    "https://d2e6ccujb3mkqf.cloudfront.net/5a47204a-2e04-49f9-a459-db218a61dc60-1_b89b4b2e-7ef5-48ae-928b-b07e9d8751b4.jpg",
+    "https://heyupnow.com/cdn/shop/files/Frame5_21.png?v=1725250463",
+    "https://heyupnow.com/cdn/shop/files/Frame5_22_600x600.png?v=1725250463",
+    "https://heyupnow.com/cdn/shop/files/Frame5_24_600x600.png?v=1725250463"
+  ],
+  "credito_imagen": "Back Market y HeyUpNow",
+  "fuentes": [
+    {"titulo": "Compra Smartphone - Sony WF-C510 (precios, especificaciones y review)", "url": "https://comprasmartphone.com/auriculares/sony-wf-c510"},
+    {"titulo": "Back Market - Sony WF-C510", "url": "https://www.backmarket.es/es-es/p/auriculares-earbud-bluetooth-sony-wf-c510/5a47204a-2e04-49f9-a459-db218a61dc60"}
+  ]
+}

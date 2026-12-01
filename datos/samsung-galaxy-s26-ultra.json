@@ -1,0 +1,89 @@
+{
+  "slug": "samsung-galaxy-s26-ultra",
+  "nombre": "Samsung Galaxy S26 Ultra",
+  "marca": "Samsung",
+  "categoria": "Gama alta",
+  "gancho": "AMOLED LTPO de 6,9\" a 120 Hz, Snapdragon 8 Elite Gen 5, cámara de 200 MP, S Pen y Privacy Display.",
+  "resumen": "Para quien quiere el Android más completo, con S Pen, gran zoom y pantalla de privacidad. Su punto débil es el tamaño y el peso (214 g), además de un saliente de cámara que hace que baile sobre la mesa.",
+  "descripcion": "El Galaxy S26 Ultra es el tope de gama de Samsung. Lleva una pantalla LTPO AMOLED de 6,9 pulgadas con 120 Hz, el Snapdragon 8 Elite Gen 5 de 3 nm, 12 GB de RAM (16 GB en la versión de 1 TB) y una batería de 5.000 mAh con carga de 60 W. Incluye S Pen integrado, certificación IP68 y Android 16 con hasta 7 actualizaciones de sistema, según GSMArena.\n\nLa cámara principal es de 200 MP con apertura f/1.4, y el conjunto trasero suma sensores de 50, 50 y 10 MP con zoom óptico 3x y 5x. La novedad más comentada es Privacy Display, que limita la visibilidad de la pantalla desde los lados y se activa desde Ajustes rápidos. Tom's Guide midió unas 16 h 10 min en su prueba de navegación web y una carga del 77 % en 30 minutos.",
+  "beneficios": [
+    {"titulo": "Privacy Display", "texto": "Estrecha el ángulo de visión para que los curiosos no vean la pantalla; se puede activar por aplicación o para partes concretas, como las notificaciones."},
+    {"titulo": "Zoom y cámara de 200 MP", "texto": "Tom's Guide destaca el zoom, con más detalle que el iPhone a 10x y 40x, y mejoras en poca luz gracias a la apertura más amplia."},
+    {"titulo": "Carga de 60 W y S Pen", "texto": "Carga con cable de 60 W (77 % en 30 min según Tom's Guide) y S Pen integrado."}
+  ],
+  "pros": [
+    "Privacy Display, una función que no tiene competencia directa",
+    "Zoom potente y mejor rendimiento en poca luz",
+    "Autonomía sólida y carga más rápida que la generación anterior",
+    "S Pen integrado, IP68 y hasta 7 actualizaciones de sistema"
+  ],
+  "contras": [
+    "Saliente de cámara grande que hace que el móvil baile sobre la mesa",
+    "Ángulos de visión más estrechos que el S25 Ultra por la tecnología de privacidad",
+    "Sin imanes Qi2 integrados y con batería de iones de litio, no de silicio-carbono"
+  ],
+  "ideal_para": [
+    "Usuarios que quieren un Android de gama alta con S Pen y gran zoom",
+    "Quien consulta el móvil en público y valora la privacidad de la pantalla"
+  ],
+  "evitar_si": [
+    "Prefieres un móvil compacto y ligero",
+    "Buscas la mayor autonomía posible: Tom's Guide la sitúa por detrás de otros rivales"
+  ],
+  "caracteristicas": [
+    ["Pantalla", "6,9\" LTPO AMOLED, 120 Hz, QHD+"],
+    ["Procesador", "Snapdragon 8 Elite Gen 5 (3 nm)"],
+    ["Memoria", "12 GB de RAM; 256 GB, 512 GB o 1 TB (16 GB en la de 1 TB)"],
+    ["Cámara principal", "200 MP, f/1.4"],
+    ["Batería y carga", "5.000 mAh; 60 W por cable, 25 W inalámbrica"],
+    ["Sistema", "Android 16, hasta 7 actualizaciones de sistema"],
+    ["Resistencia", "IP68"],
+    ["Peso", "214 g"]
+  ],
+  "destacados": [
+    ["200 MP", "Cámara principal"],
+    ["60 W", "Carga rápida"],
+    ["6,9\"", "Pantalla LTPO 120 Hz"]
+  ],
+  "comparativa": {
+    "pantalla_pulgadas": 6.9,
+    "panel": "LTPO AMOLED",
+    "hz": 120,
+    "procesador": "Snapdragon 8 Elite Gen 5",
+    "ram_gb": 12,
+    "almacenamiento_gb": 256,
+    "bateria_mah": 5000,
+    "carga_w": 60,
+    "camara_mp": 200,
+    "sistema": "Android 16",
+    "actualizaciones_anos": 7,
+    "peso_g": 214,
+    "resistencia": "IP68",
+    "cinco_g": "Sí"
+  },
+  "faq": [
+    {"q": "¿Qué es Privacy Display?", "a": "Es una función de la pantalla que estrecha el ángulo de visión para que no se vea desde los lados. Se activa desde Ajustes rápidos y, según Tom's Guide, puede automatizarse por aplicación; a cambio, la pantalla se ve algo más oscura en ángulo."},
+    {"q": "¿Cuánto dura la batería del Galaxy S26 Ultra?", "a": "Tiene 5.000 mAh. En la prueba de navegación web de Tom's Guide duró unas 16 h 10 min, casi 2 h más que el S25 Ultra."},
+    {"q": "¿Cuántas actualizaciones recibe?", "a": "GSMArena indica que sale con Android 16 y que Samsung promete hasta 7 actualizaciones de sistema operativo."}
+  ],
+  "etiquetas": ["móvil", "Samsung", "Galaxy S26 Ultra", "Android 16", "gama alta", "S Pen"],
+  "ofertas": [
+    {"tienda": "Fnac", "precio": 957.99, "envio": "Envío gratuito; 12/256 GB, negro", "enlace": "https://www.geeknetic.es/comparador-precios/samsung-galaxy-s26-ultra-12gb-256gb-5g-smartphone-6punto9-pulgadas/comprar/", "afiliado": false},
+    {"tienda": "Powerplanet", "precio": 1098.00, "envio": "Envío gratuito (península); 12/256 GB, negro", "enlace": "https://www.powerplanetonline.com/es/samsung-galaxy-s26-ultra-5g-12gb-256gb-negro", "afiliado": false},
+    {"tienda": "PcComponentes", "precio": 1199.00, "envio": "Envío gratuito; 12/256 GB, negro", "enlace": "https://www.geeknetic.es/comparador-precios/samsung-galaxy-s26-ultra-12gb-256gb-5g-smartphone-6punto9-pulgadas/comprar/", "afiliado": false}
+  ],
+  "fecha_precio": "2026-10-25",
+  "imagenes": [
+    "https://acf.geeknetic.es/cpi/imgp/products/49551/49551-samsung-galaxy-s26-ultra-12gb-256gb-5g-smartphone-6punto9-pulgadas-1787701836.png",
+    "https://acf.geeknetic.es/cpi/imgp/products/54122/54122-smartphonebarramovil-samsung-galaxy-s26-ultra-6punto9-pulgadas-12gb-256gb-5g-blanco-1792000176.png",
+    "https://www.powerplanetonline.com/cdnassets/products/102847/samsung-galaxy-s26-ultra-5g-con-s-pen-con-baja-latencia_l.webp?w=1280&q=75&format=webp",
+    "https://www.powerplanetonline.com/cdnassets/products/102847/samsung-galaxy-s26-ultra-5g-negro-privacity-display_ad_l.webp?w=1280&q=75&format=webp"
+  ],
+  "credito_imagen": "Geeknetic y Powerplanet",
+  "fuentes": [
+    {"titulo": "Tom's Guide: Samsung Galaxy S26 Ultra review", "url": "https://www.tomsguide.com/phones/samsung-phones/samsung-galaxy-s26-ultra-review"},
+    {"titulo": "GSMArena: Samsung Galaxy S26 Ultra (ficha)", "url": "https://www.gsmarena.com/samsung_galaxy_s26_ultra-ampp-14320.php"},
+    {"titulo": "Compra Smartphone: Samsung Galaxy S26 Ultra", "url": "https://comprasmartphone.com/telefonos/samsung-galaxy-s26-ultra"},
+    {"titulo": "Geeknetic: comparador de precios Galaxy S26 Ultra", "url": "https://www.geeknetic.es/comparador-precios/samsung-galaxy-s26-ultra-12gb-256gb-5g-smartphone-6punto9-pulgadas/comprar/"}
+  ]
+}

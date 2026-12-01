@@ -1,0 +1,92 @@
+{
+  "slug": "motorola-moto-g86",
+  "nombre": "Motorola Moto G86",
+  "marca": "Motorola",
+  "categoria": "Económicos",
+  "gancho": "pOLED de 6,67\" a 120 Hz, Dimensity 7300, 8 GB de RAM, batería de 5.200 mAh e IP68/IP69.",
+  "resumen": "Para quien busca un móvil económico con pantalla muy luminosa, buen acabado y Android limpio. Su punto débil es la cámara, con zoom flojo, y una potencia solo correcta.",
+  "descripcion": "El Motorola Moto G86 es un móvil de gama media económica. Monta una pantalla pOLED de 6,67 pulgadas con resolución 2712 x 1220, 120 Hz, HDR10+ y un pico de 4.500 nits declarado, protegida con Gorilla Glass 7i. Lleva el chip MediaTek Dimensity 7300, 8 GB de RAM, 256 GB de almacenamiento, una cámara principal de 50 MP con OIS junto a un ultra gran angular de 8 MP y Android 15.\n\nLa batería es de 5.200 mAh, con carga por cable de 30 W y sin carga inalámbrica. Según GSMArena tiene certificación IP68/IP69 y MIL-STD-810H, y pesa 185 g. Los análisis destacan la pantalla y la construcción, y señalan como límites el zoom, el calentamiento bajo carga y el tamaño de la batería frente al Moto G86 Power. Motorola ofrece actualizaciones de seguridad al menos hasta junio de 2029.",
+  "beneficios": [
+    {"titulo": "Pantalla muy luminosa", "texto": "Notebookcheck midió picos de 1.456 cd/m² en el sensor de brillo y hasta 3.725 cd/m² en zonas pequeñas."},
+    {"titulo": "Construcción resistente", "texto": "Certificación IP68/IP69 y MIL-STD-810H, con acabado de calidad según los análisis."},
+    {"titulo": "Soporte de software", "texto": "Dos actualizaciones principales de Android y parches de seguridad hasta al menos junio de 2029, según Tech Advisor."}
+  ],
+  "pros": [
+    "Pantalla pOLED de 120 Hz muy luminosa",
+    "Buen diseño y resistencia al agua y al polvo",
+    "Autonomía de un día completo",
+    "Android limpio y parches hasta 2029"
+  ],
+  "contras": [
+    "Zoom débil y ultra gran angular justo",
+    "Se calienta bajo carga y rinde de forma solo correcta",
+    "Batería menor que la del Moto G86 Power",
+    "Aplicaciones preinstaladas y sin carga inalámbrica"
+  ],
+  "ideal_para": [
+    "Usuarios que priorizan una buena pantalla con presupuesto ajustado",
+    "Quien busca un móvil resistente para el día a día",
+    "Quien prefiere un Android cercano al original"
+  ],
+  "evitar_si": [
+    "Quieres buena cámara con zoom o gran rendimiento en juegos",
+    "Necesitas la máxima autonomía (existe la versión Power)"
+  ],
+  "caracteristicas": [
+    ["Pantalla", "pOLED 6,67\", 2712 x 1220, 120 Hz"],
+    ["Procesador", "MediaTek Dimensity 7300 (4 nm)"],
+    ["Memoria", "8 GB de RAM; 256 GB"],
+    ["Cámara principal", "50 MP, con OIS; ultra gran angular de 8 MP"],
+    ["Batería", "5.200 mAh"],
+    ["Carga", "30 W por cable; sin carga inalámbrica"],
+    ["Sistema", "Android 15"],
+    ["Resistencia y peso", "IP68/IP69; 185 g"]
+  ],
+  "destacados": [
+    ["120 Hz", "Pantalla pOLED"],
+    ["5.200 mAh", "Batería"],
+    ["IP68/IP69", "Resistencia"]
+  ],
+  "comparativa": {
+    "pantalla_pulgadas": 6.67,
+    "panel": "pOLED",
+    "hz": 120,
+    "procesador": "MediaTek Dimensity 7300",
+    "ram_gb": 8,
+    "almacenamiento_gb": 256,
+    "bateria_mah": 5200,
+    "carga_w": 30,
+    "camara_mp": 50,
+    "sistema": "Android 15",
+    "actualizaciones_anos": 2,
+    "peso_g": 185,
+    "resistencia": "IP68/IP69",
+    "cinco_g": "Sí"
+  },
+  "faq": [
+    {"q": "¿Cuánta RAM y almacenamiento tiene el Moto G86?", "a": "Hay versiones de 8 o 12 GB de RAM y 256 o 512 GB de almacenamiento, según GSMArena; el precio de la ficha corresponde a 8/256 GB."},
+    {"q": "¿Cuántas actualizaciones recibe?", "a": "Tech Advisor indica dos actualizaciones principales de Android y parches de seguridad hasta al menos junio de 2029."},
+    {"q": "¿Qué carga admite?", "a": "30 W por cable; no tiene carga inalámbrica. Según Tech Advisor, la caja solo incluye un cable USB-C a USB-A."}
+  ],
+  "etiquetas": ["móvil", "Motorola", "Moto G", "Android", "económico", "Dimensity 7300"],
+  "ofertas": [
+    {"tienda": "Fnac", "precio": 229.00, "envio": "Versión 8/256 GB; precio según comparador", "enlace": "https://comprasmartphone.com/telefonos/motorola-moto-g86-5g", "afiliado": false},
+    {"tienda": "Amazon.es", "precio": 259.00, "envio": "Versión 8/256 GB; precio según comparador", "enlace": "https://comprasmartphone.com/telefonos/motorola-moto-g86-5g", "afiliado": false},
+    {"tienda": "PcComponentes", "precio": 357.76, "envio": "Versión 8/256 GB, Golden Cypress", "enlace": "https://www.pccomponentes.com/motorola-moto-g86-5g-8gb-256gb-667-golden-cypress", "afiliado": false}
+  ],
+  "fecha_precio": "2026-10-25",
+  "imagenes": [
+    "https://img.pccomponentes.com/articles/1091/10918364/1769-motorola-moto-g86-5g-8gb-256gb-667-golden-cypress.jpg",
+    "https://thumb.pccomponentes.com/w-530-530/articles/1091/10918364/2999-motorola-moto-g86-5g-8gb-256gb-667-golden-cypress-comprar.jpg",
+    "https://thumb.pccomponentes.com/w-530-530/articles/1091/10918364/3118-motorola-moto-g86-5g-8gb-256gb-667-golden-cypress-mejor-precio.jpg",
+    "https://thumb.pccomponentes.com/w-530-530/articles/1091/10918364/4674-motorola-moto-g86-5g-8gb-256gb-667-golden-cypress-especificaciones.jpg",
+    "https://thumb.pccomponentes.com/w-530-530/articles/1091/10918364/5819-motorola-moto-g86-5g-8gb-256gb-667-golden-cypress-caracteristicas.jpg"
+  ],
+  "credito_imagen": "PcComponentes",
+  "fuentes": [
+    {"titulo": "Tech Advisor: Motorola Moto G86 5G review", "url": "https://www.techadvisor.com/article/2957147/motorola-moto-g86-5g-review.html"},
+    {"titulo": "Notebookcheck: Moto G86 review", "url": "https://www.notebookcheck.net/The-brightest-star-in-the-midrange-Motorola-Moto-G86-smartphone-review.1069107.0.html"},
+    {"titulo": "GSMArena: Motorola Moto G86", "url": "https://m.gsmarena.com/motorola_moto_g86-ampp-13917.php"},
+    {"titulo": "PcComponentes: Moto G86 8/256 GB", "url": "https://www.pccomponentes.com/motorola-moto-g86-5g-8gb-256gb-667-golden-cypress"}
+  ]
+}

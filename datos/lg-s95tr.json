@@ -1,0 +1,84 @@
+{
+  "slug": "lg-s95tr",
+  "nombre": "LG S95TR",
+  "marca": "LG",
+  "categoria": "Barras de sonido",
+  "gancho": "Sistema 9.1.5 de 810 W con subwoofer y altavoces traseros inalámbricos, Dolby Atmos, DTS:X y HDMI 2.1.",
+  "resumen": "Para quien quiere un sistema envolvente con altavoces traseros y paso HDMI 2.1 para consolas. Su punto débil es un sonido con poca profundidad y un subwoofer que puede resultar excesivo, según What Hi-Fi?.",
+  "descripcion": "La LG S95TR es la barra de sonido más completa de LG en su gama de 2024. Es un sistema 9.1.5 formado por la barra, dos altavoces traseros inalámbricos y un subwoofer inalámbrico. LG declara 810 W RMS en total, con 220 W en el subwoofer y 240 W en los altavoces traseros, y admite Dolby Atmos, DTS:X, Dolby TrueHD y DTS-HD Master Audio.\n\nTiene salida HDMI eARC y una entrada HDMI 2.1 que pasa 4K a 120 Hz con VRR y ALLM, además de entrada óptica, USB, Wi-Fi, Bluetooth 5.1 y AirPlay 2, Chromecast y Spotify Connect. What Hi-Fi? la califica de correcta pero sin el refinamiento de las mejores, con una escena sonora abierta pero poca sensación de tridimensionalidad.",
+  "beneficios": [
+    {"titulo": "Sistema 9.1.5 inalámbrico", "texto": "Barra, dos altavoces traseros y subwoofer inalámbricos con 810 W RMS declarados."},
+    {"titulo": "HDMI 2.1 para juegos", "texto": "Una entrada HDMI 2.1 con paso de 4K/120 Hz, VRR y ALLM, más salida eARC."},
+    {"titulo": "Múltiples formatos y servicios", "texto": "Dolby Atmos y DTS:X, con AirPlay 2, Chromecast, Spotify Connect, Alexa y Google Assistant."}
+  ],
+  "pros": [
+    "Sonido bastante contundente y detallado, según What Hi-Fi?",
+    "Escena sonora muy abierta y espaciosa",
+    "Paso HDMI 2.1 con 4K/120 Hz, VRR y ALLM",
+    "Altavoces traseros y subwoofer inalámbricos incluidos"
+  ],
+  "contras": [
+    "Diferencia de tono entre la barra y los altavoces traseros",
+    "Subwoofer que puede resultar excesivo en graves",
+    "Modo AI Sound Pro por defecto algo áspero y sin pantalla en la barra"
+  ],
+  "ideal_para": [
+    "Quien quiere altavoces traseros reales con una instalación sencilla",
+    "Jugadores que necesitan paso HDMI 2.1",
+    "Propietarios de un televisor LG por la integración con el mando"
+  ],
+  "evitar_si": [
+    "Priorizas la sensación 3D y el refinamiento tonal, donde queda por detrás de las mejores",
+    "Quieres colgar la barra en pared, ya que la ficha de PcComponentes indica que no admite montaje mural"
+  ],
+  "caracteristicas": [
+    ["Canales", "9.1.5"],
+    ["Potencia", "810 W RMS (subwoofer 220 W, traseros 240 W)"],
+    ["Formatos", "Dolby Atmos, DTS:X, Dolby TrueHD, DTS-HD Master Audio"],
+    ["HDMI", "Salida eARC/ARC y 1 entrada HDMI 2.1"],
+    ["Conectividad", "Wi-Fi, Bluetooth 5.1, AirPlay 2, Chromecast, Spotify Connect"],
+    ["Barra", "125 x 6,3 x 13,5 cm; 5,65 kg"],
+    ["Subwoofer", "Inalámbrico de 8\", 20,2 x 40,3 x 40,7 cm; 10 kg"],
+    ["Altavoces traseros", "Inalámbricos, 4,08 kg cada uno"]
+  ],
+  "destacados": [
+    ["9.1.5", "Canales"],
+    ["810 W", "Potencia RMS"],
+    ["HDMI 2.1", "Paso de 4K/120 Hz"]
+  ],
+  "comparativa": {
+    "conectividad": "Wi-Fi, Bluetooth 5.1, HDMI eARC, 1 entrada HDMI 2.1, AirPlay 2, Chromecast, Spotify Connect",
+    "autonomia_h": null,
+    "anc": "–",
+    "potencia_w": 810,
+    "canales": "9.1.5",
+    "formatos": ["Dolby Atmos", "DTS:X", "Dolby TrueHD", "DTS-HD Master Audio"],
+    "resistencia": null,
+    "peso_g": 5650
+  },
+  "faq": [
+    {"q": "¿Qué potencia tiene la LG S95TR?", "a": "La ficha de PcComponentes indica 810 W RMS en total, con 220 W en el subwoofer y 240 W en los altavoces traseros."},
+    {"q": "¿Sirve para consolas?", "a": "Sí. Su entrada HDMI 2.1 pasa 4K/120 Hz con VRR y ALLM, según What Hi-Fi?."},
+    {"q": "¿Los altavoces traseros son inalámbricos?", "a": "Sí, tanto los traseros como el subwoofer son inalámbricos, aunque necesitan conexión a la corriente."}
+  ],
+  "etiquetas": ["audio", "barra de sonido", "LG", "Dolby Atmos", "DTS:X", "9.1.5", "HDMI 2.1"],
+  "ofertas": [
+    {"tienda": "Powerplanet", "precio": 659.00, "envio": "14 € de envío; versión negra", "enlace": "https://comprasmartphone.com/barras-de-sonido/lg-s95tr", "afiliado": false},
+    {"tienda": "El Corte Inglés", "precio": 699.00, "envio": "Envío gratis; disponible en 10 días laborables", "enlace": "https://comprasmartphone.com/barras-de-sonido/lg-s95tr", "afiliado": false},
+    {"tienda": "Fnac", "precio": 709.00, "envio": "Envío gratis; vendido por Digital Bay Srl", "enlace": "https://comprasmartphone.com/barras-de-sonido/lg-s95tr", "afiliado": false},
+    {"tienda": "PcComponentes", "precio": 779.00, "envio": "Versión negra", "enlace": "https://www.pccomponentes.com/lg-s95tr-barra-de-sonido-915-810w-negro", "afiliado": false}
+  ],
+  "fecha_precio": "2026-10-28",
+  "imagenes": [
+    "https://img.pccomponentes.com/articles/1084/10847149/134-lg-s95tr-barra-de-sonido-915-810w-negro-b3c3ff44-cedf-46ff-9471-09faa1aa25c3.jpg",
+    "https://thumb.pccomponentes.com/w-530-530/articles/1084/10847149/2118-lg-s95tr-barra-de-sonido-915-810w-negro-fdf557d8-c868-44e2-8954-ab4db705b9d1.jpg",
+    "https://thumb.pccomponentes.com/w-530-530/articles/1084/10847149/3426-lg-s95tr-barra-de-sonido-915-810w-negro-2364f070-b82e-4a47-802a-19884095f7ce.jpg",
+    "https://thumb.pccomponentes.com/w-530-530/articles/1084/10847149/4759-lg-s95tr-barra-de-sonido-915-810w-negro-7e254df4-3245-429c-bd58-ea333c41a012.jpg"
+  ],
+  "credito_imagen": "PcComponentes",
+  "fuentes": [
+    {"titulo": "What Hi-Fi?: LG S95TR review", "url": "https://whathifi.com/reviews/lg-s95tr"},
+    {"titulo": "PcComponentes: LG S95TR", "url": "https://www.pccomponentes.com/lg-s95tr-barra-de-sonido-915-810w-negro"},
+    {"titulo": "Compra Smartphone: precios LG S95TR", "url": "https://comprasmartphone.com/barras-de-sonido/lg-s95tr"}
+  ]
+}

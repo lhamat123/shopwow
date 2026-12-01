@@ -1,0 +1,84 @@
+{
+  "slug": "google-pixel-buds-pro-2",
+  "nombre": "Google Pixel Buds Pro 2",
+  "marca": "Google",
+  "categoria": "Gama alta",
+  "gancho": "Intraurales con ANC, chip Tensor A1, Bluetooth 5.4 y hasta 30 h con estuche con la cancelación activada.",
+  "resumen": "Pensados para quien usa un móvil Android, sobre todo un Pixel, y busca cancelación de ruido y buena autonomía. Su punto débil es la limitada compatibilidad con iOS y la ausencia de códecs de alta resolución.",
+  "descripcion": "Los Pixel Buds Pro 2 son los auriculares intraurales true wireless de gama alta de Google. Incorporan el chip Tensor A1, cancelación activa de ruido, modo transparencia y un controlador dinámico de 11 mm, con tres micrófonos por auricular. Cada pieza pesa 4,7 g y están disponibles en colores como Porcelain, Hazel, Wintergreen y Peony.\n\nSegún Google, ofrecen hasta 30 h de escucha con el estuche y la cancelación activa; sin ANC, los análisis citan 12 h por carga y 48 h en total. Usan Bluetooth 5.4 con multipunto y admiten SBC, AAC y LC3. Se integran con Google (Gemini, Fast Pair), aunque las funciones para iOS son limitadas.",
+  "beneficios": [
+    {"titulo": "Autonomía amplia", "texto": "8 h con ANC y 12 h sin ella en los auriculares; el estuche eleva el total a 30 h con ANC y 48 h sin ANC, según los análisis consultados."},
+    {"titulo": "ANC y modo transparencia", "texto": "Cancelación activa descrita como sólida en las reseñas, con modo transparencia útil para el día a día."},
+    {"titulo": "Integración con Android", "texto": "Fast Pair, multipunto y funciones de Google como Gemini y Assistant."}
+  ],
+  "pros": [
+    "ANC sólido y modo transparencia útil",
+    "8 h con ANC y 12 h sin ANC por carga",
+    "Diseño pequeño y ligero, de 4,7 g por auricular",
+    "Buena integración con Android y multipunto"
+  ],
+  "contras": [
+    "Sin códecs de alta resolución como LDAC o aptX Adaptive",
+    "Funciones limitadas en iOS: sin app ni Siri",
+    "Ajuste poco fiable para algunos usuarios y audio espacial flojo"
+  ],
+  "ideal_para": [
+    "Usuarios de Android o Pixel que quieren integración con Google",
+    "Quien prioriza la cancelación de ruido y la autonomía"
+  ],
+  "evitar_si": [
+    "Usas un iPhone y quieres todas las funciones",
+    "Buscas códecs de alta resolución como LDAC"
+  ],
+  "caracteristicas": [
+    ["Tipo", "Intraurales true wireless"],
+    ["Cancelación de ruido", "Activa (Silent Seal 2.0)"],
+    ["Autonomía por carga", "8 h con ANC / 12 h sin ANC"],
+    ["Autonomía con estuche", "30 h con ANC / 48 h sin ANC"],
+    ["Bluetooth", "5.4, multipunto"],
+    ["Códecs", "SBC, AAC, LC3"],
+    ["Resistencia", "IP54 (auriculares), IPX4 (estuche)"],
+    ["Peso por auricular", "4,7 g"]
+  ],
+  "destacados": [
+    ["30 h", "Con estuche y ANC"],
+    ["8 h", "Por carga con ANC"],
+    ["IP54", "Auriculares"]
+  ],
+  "comparativa": {
+    "tipo": "Intraurales",
+    "anc": "Sí",
+    "autonomia_auricular_h": 12,
+    "autonomia_total_h": 48,
+    "bluetooth": "5.4",
+    "resistencia": "IP54",
+    "codecs": ["SBC", "AAC", "LC3"]
+  },
+  "faq": [
+    {"q": "¿Cuánto duran los Pixel Buds Pro 2?", "a": "Según los análisis, 12 h por carga sin ANC y 8 h con ANC; con el estuche, 48 h sin ANC y 30 h con ANC."},
+    {"q": "¿Funcionan bien con iPhone?", "a": "Se conectan por Bluetooth, pero las reseñas indican funciones limitadas en iOS: no hay app para iPhone ni soporte de Siri."},
+    {"q": "¿Admiten LDAC?", "a": "No. Los códecs indicados en los análisis son SBC, AAC y LC3; no incluyen códecs de alta resolución."}
+  ],
+  "etiquetas": ["auriculares", "true wireless", "cancelación de ruido", "Google", "Android", "gama alta"],
+  "ofertas": [
+    {"tienda": "Amazon", "precio": 199.00, "envio": "Según comparador; precio de Marketplace, varios colores", "enlace": "https://comprasmartphone.com/auriculares/google-pixel-buds-pro-2", "afiliado": false},
+    {"tienda": "Powerplanet", "precio": 210.00, "envio": "Según comparador", "enlace": "https://comprasmartphone.com/auriculares/google-pixel-buds-pro-2", "afiliado": false},
+    {"tienda": "MediaMarkt", "precio": 238.00, "envio": "Envío gratis; versión Porcelana", "enlace": "https://www.mediamarkt.es/es/product/_auriculares-true-wireless-google-pixel-buds-pro-2-autonomia-48-h-chip-tensor-a1-cancelacion-de-ruido-activa-porcelana-1579458.html", "afiliado": false},
+    {"tienda": "Google Store", "precio": 249.00, "envio": "Envío gratuito", "enlace": "https://store.google.com/es/product/pixel_buds_pro_2?hl=ES", "afiliado": false}
+  ],
+  "fecha_precio": "2026-10-21",
+  "imagenes": [
+    "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_143194139/fee_786_587_png",
+    "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_143194132?x=697&y=523&format=webp&quality=60&sp=yes&strip=yes&trim=yes&ex=697&ey=523&align=center&resizesource&unsharp=0.5x0.5",
+    "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_143194134?x=697&y=523&format=webp&quality=60&sp=yes&strip=yes&trim=yes&ex=697&ey=523&align=center&resizesource&unsharp=0.5x0.5",
+    "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_143194136?x=697&y=523&format=webp&quality=60&sp=yes&strip=yes&trim=yes&ex=697&ey=523&align=center&resizesource&unsharp=0.5x0.5",
+    "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_143194138?x=697&y=523&format=webp&quality=60&sp=yes&strip=yes&trim=yes&ex=697&ey=523&align=center&resizesource&unsharp=0.5x0.5"
+  ],
+  "credito_imagen": "MediaMarkt",
+  "fuentes": [
+    {"titulo": "Tom's Guide: Google Pixel Buds Pro 2 review", "url": "https://tomsguide.com/reviews/google-pixel-buds-pro-2"},
+    {"titulo": "Compra Smartphone: Google Pixel Buds Pro 2", "url": "https://comprasmartphone.com/auriculares/google-pixel-buds-pro-2"},
+    {"titulo": "Google Store España: Pixel Buds Pro 2", "url": "https://store.google.com/es/product/pixel_buds_pro_2?hl=ES"},
+    {"titulo": "MediaMarkt: Google Pixel Buds Pro 2 Porcelana", "url": "https://www.mediamarkt.es/es/product/_auriculares-true-wireless-google-pixel-buds-pro-2-autonomia-48-h-chip-tensor-a1-cancelacion-de-ruido-activa-porcelana-1579458.html"}
+  ]
+}

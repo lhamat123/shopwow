@@ -1,0 +1,88 @@
+{
+  "slug": "samsung-galaxy-a36",
+  "nombre": "Samsung Galaxy A36",
+  "marca": "Samsung",
+  "categoria": "Económicos",
+  "gancho": "Super AMOLED de 6,7 pulgadas a 120 Hz, Snapdragon 6 Gen 3, IP67, carga de 45 W y hasta 6 actualizaciones de Android.",
+  "resumen": "Para quien quiere un móvil económico de Samsung con buena pantalla, resistencia al agua y soporte de software largo. Su punto débil es un rendimiento irregular, sobre todo con poca RAM.",
+  "descripcion": "El Samsung Galaxy A36 monta una pantalla Super AMOLED de 6,7 pulgadas con resolución 1080 x 2340, 120 Hz y un pico de 1.900 nits, protegida con Gorilla Glass Victus+. Lleva el Snapdragon 6 Gen 3 (4 nm), con variantes de 6 a 12 GB de RAM y 128 o 256 GB de almacenamiento UFS 2.2, sin ranura microSD. La cámara principal es de 50 MP con OIS, con ultra gran angular de 8 MP y macro de 5 MP.\n\nLa batería es de 5.000 mAh, con carga por cable de 45 W. Tiene certificación IP67, pesa 195 g, admite 5G y sale con Android 15 y One UI 7, con hasta 6 actualizaciones principales de Android según GSMArena. Según los análisis recopilados por Notebookcheck, destacan la autonomía, la pantalla y el soporte de software; el rendimiento irregular y una cámara sin grandes avances son lo más criticado.",
+  "beneficios": [
+    {"titulo": "Pantalla Super AMOLED", "texto": "Panel de 6,7\" a 120 Hz con un pico de 1.900 nits, elogiado en varios análisis aunque Tom's Guide lo ve inferior a otros AMOLED."},
+    {"titulo": "Soporte de software largo", "texto": "Hasta 6 actualizaciones principales de Android, algo poco habitual en su rango de precio."},
+    {"titulo": "Resistencia y doble eSIM", "texto": "Certificación IP67 y doble eSIM, características poco comunes en móviles económicos, según Notebookcheck."}
+  ],
+  "pros": [
+    "Pantalla AMOLED de 120 Hz con brillo sólido",
+    "Buena autonomía, con mejora frente al modelo anterior",
+    "Actualizaciones de software de hasta seis años",
+    "Resistencia IP67 y diseño cuidado"
+  ],
+  "contras": [
+    "Rendimiento irregular, con tirones en algunos análisis",
+    "Cámara sin grandes avances, sobre todo con poca luz",
+    "Sin ranura microSD"
+  ],
+  "ideal_para": [
+    "Quien busca autonomía y soporte de software largo a precio contenido",
+    "Usuarios que valoran la resistencia al agua en un móvil económico"
+  ],
+  "evitar_si": [
+    "Juegas a títulos exigentes o quieres la mayor fluidez",
+    "La cámara con poca luz es una prioridad"
+  ],
+  "caracteristicas": [
+    ["Pantalla", "Super AMOLED 6,7\", 1080 x 2340, 120 Hz, 1.900 nits de pico"],
+    ["Procesador", "Qualcomm Snapdragon 6 Gen 3 (4 nm)"],
+    ["Memoria", "8 GB de RAM y 256 GB UFS 2.2 (también 6 GB y 128 GB); sin microSD"],
+    ["Cámara principal", "50 MP, f/1.8, con OIS; ultra gran angular de 8 MP y macro de 5 MP"],
+    ["Batería", "5.000 mAh"],
+    ["Carga", "45 W por cable"],
+    ["Sistema", "Android 15 con One UI 7, hasta 6 actualizaciones principales"],
+    ["Resistencia y peso", "IP67; 195 g"]
+  ],
+  "destacados": [
+    ["120 Hz", "Pantalla Super AMOLED"],
+    ["5.000 mAh", "Batería"],
+    ["IP67", "Resistencia"]
+  ],
+  "comparativa": {
+    "pantalla_pulgadas": 6.7,
+    "panel": "AMOLED",
+    "hz": 120,
+    "procesador": "Snapdragon 6 Gen 3",
+    "ram_gb": 8,
+    "almacenamiento_gb": 256,
+    "bateria_mah": 5000,
+    "carga_w": 45,
+    "camara_mp": 50,
+    "sistema": "Android 15",
+    "actualizaciones_anos": 6,
+    "peso_g": 195,
+    "resistencia": "IP67",
+    "cinco_g": "Sí"
+  },
+  "faq": [
+    {"q": "¿Qué versiones de memoria tiene el Galaxy A36?", "a": "Según GSMArena, de 6 a 12 GB de RAM con 128 o 256 GB de almacenamiento UFS 2.2, sin ranura microSD."},
+    {"q": "¿Cuántas actualizaciones recibe?", "a": "GSMArena indica hasta 6 actualizaciones principales de Android; Xataka Móvil cita 5 o 6 años en el mismo artículo, por lo que conviene confirmarlo en la web de Samsung."},
+    {"q": "¿Cuánto tarda en cargarse?", "a": "Con 45 W, GSMArena indica un 66 % en 30 minutos y el 100 % en 68 minutos."}
+  ],
+  "etiquetas": ["móvil", "Samsung", "Galaxy A", "Android", "económico", "Snapdragon 6 Gen 3"],
+  "ofertas": [
+    {"tienda": "Powerplanet", "precio": 338.99, "envio": "Versión 8/256 GB, blanco; temporalmente agotado en el momento de la consulta; envío gratis a la península", "enlace": "https://www.powerplanetonline.com/es/samsung-galaxy-a36-5g-8gb256gb-blanco", "afiliado": false},
+    {"tienda": "Amazon.es", "precio": 279.00, "envio": "Versión 8/256 GB; precio citado por Xataka Móvil el 30/05/2026, puede haber cambiado", "enlace": "https://www.amazon.es/dp/B0DWFYQPJN", "afiliado": false}
+  ],
+  "fecha_precio": "2026-10-25",
+  "imagenes": [
+    "https://www.powerplanetonline.com/cdnassets/products/93018/samsung_galaxy_a36_blanco_1_l_sf.webp?w=1280&q=75&format=webp",
+    "https://www.powerplanetonline.com/cdnassets/products/93018/samsung_galaxy_a36_blanco_2_ad_l.jpg?w=1280&q=75&format=webp",
+    "https://www.powerplanetonline.com/cdnassets/products/93018/samsung_galaxy_a36_blanco_3_ad_l.jpg?w=1280&q=75&format=webp",
+    "https://www.powerplanetonline.com/cdnassets/products/93018/samsung_galaxy_a36_blanco_4_ad_l.jpg?w=1280&q=75&format=webp"
+  ],
+  "credito_imagen": "Powerplanet",
+  "fuentes": [
+    {"titulo": "GSMArena: Samsung Galaxy A36", "url": "https://m.gsmarena.com/samsung_galaxy_a36-ampp-13497.php"},
+    {"titulo": "Notebookcheck: Samsung Galaxy A36, resumen de análisis", "url": "https://www.notebookcheck.org/Samsung-Galaxy-A36.988631.0.html"},
+    {"titulo": "Xataka Móvil: Galaxy A36 a precio mínimo", "url": "https://www.xatakamovil.com/territorio-samsung/momento-comprar-galaxy-a36-tienes-a-precio-minimo-version-superior-256-gb/amp"},
+    {"titulo": "Powerplanet: Galaxy A36 8/256 GB", "url": "https://www.powerplanetonline.com/es/samsung-galaxy-a36-5g-8gb256gb-blanco"}
+  ]
+}

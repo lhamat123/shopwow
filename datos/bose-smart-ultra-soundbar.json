@@ -1,0 +1,85 @@
+{
+  "slug": "bose-smart-ultra-soundbar",
+  "nombre": "Bose Smart Ultra Soundbar",
+  "marca": "Bose",
+  "categoria": "Barras de sonido",
+  "gancho": "Barra compacta 5.1.2 con Dolby Atmos, 9 altavoces, eARC, AirPlay 2 y Chromecast.",
+  "resumen": "Para quien busca una barra de una sola pieza, bien construida y con app cuidada, y quizá amplíe después con subwoofer. Su punto débil es un sonido con medios congestionados y poca dinámica, según What Hi-Fi?.",
+  "descripcion": "La Bose Smart Ultra Soundbar es la barra Dolby Atmos de gama alta de Bose, sucesora de la Smart Soundbar 900. Según What Hi-Fi?, combina 9 altavoces (tres tweeters y seis unidades de rango completo, dos de ellas orientadas hacia arriba) en un cuerpo de 105 cm de ancho y 5,8 kg. Admite Dolby Atmos, Dolby TrueHD y Dolby Digital Plus, e incorpora un modo de diálogo con IA.\n\nSe conecta a la televisión por HDMI eARC, sin entrada HDMI de paso, y añade óptico, Wi-Fi, Bluetooth 5.0, AirPlay 2, Chromecast, Spotify Connect, Alexa y Google Assistant. What Hi-Fi? elogia la sensación de anchura y altura y la calidad de construcción, pero la puntúa por debajo de rivales como la Sonos Arc en dinámica y calidad sonora global.",
+  "beneficios": [
+    {"titulo": "Dolby Atmos en una pieza", "texto": "Seis unidades de rango completo y tres tweeters, dos de ellas orientadas hacia arriba para el canal de altura."},
+    {"titulo": "App y ajustes", "texto": "What Hi-Fi? destaca una app intuitiva y receptiva con controles de ajuste útiles."},
+    {"titulo": "Servicios y asistentes", "texto": "AirPlay 2, Chromecast, Spotify Connect, Alexa y Google Assistant, con puerto para subwoofer Bose."}
+  ],
+  "pros": [
+    "Gran sensación de anchura y altura",
+    "Construcción sólida y bien acabada",
+    "App intuitiva con ajustes útiles",
+    "Compatible con AirPlay 2, Chromecast, Alexa y Google Assistant"
+  ],
+  "contras": [
+    "Medios congestionados y agudos algo duros en ocasiones",
+    "Poca expresión dinámica; los momentos fuertes pierden impacto",
+    "Los diálogos pueden quedar enterrados",
+    "Solo HDMI eARC, sin entrada HDMI de paso"
+  ],
+  "ideal_para": [
+    "Quien quiere una barra de una pieza con buen acabado y app sencilla",
+    "Quien valora un campo sonoro amplio sin instalar altavoces traseros",
+    "Quien usa AirPlay 2, Chromecast o asistentes de voz"
+  ],
+  "evitar_si": [
+    "Necesitas pasar consolas por la barra con HDMI",
+    "Priorizas la dinámica y el impacto, donde What Hi-Fi? la sitúa por detrás de la competencia"
+  ],
+  "caracteristicas": [
+    ["Canales", "5.1.2, Dolby Atmos con dos altavoces de altura"],
+    ["Altavoces", "9: tres tweeters y seis unidades de rango completo"],
+    ["Formatos", "Dolby Atmos, Dolby TrueHD, Dolby Digital Plus"],
+    ["HDMI", "Solo salida eARC; sin entrada HDMI"],
+    ["Conectividad", "Wi-Fi, Bluetooth 5.0, AirPlay 2, Chromecast, óptico"],
+    ["Asistentes", "Amazon Alexa y Google Assistant"],
+    ["Dimensiones", "105 x 5,8 x 11 cm"],
+    ["Peso", "5,8 kg"]
+  ],
+  "destacados": [
+    ["5.1.2", "Canales"],
+    ["9", "Altavoces"],
+    ["eARC", "Conexión HDMI"]
+  ],
+  "comparativa": {
+    "conectividad": "Wi-Fi, Bluetooth 5.0, HDMI eARC, óptico, AirPlay 2, Chromecast",
+    "autonomia_h": null,
+    "anc": "–",
+    "potencia_w": null,
+    "canales": "5.1.2",
+    "formatos": ["Dolby Atmos", "Dolby TrueHD", "Dolby Digital Plus"],
+    "resistencia": null,
+    "peso_g": 5800
+  },
+  "faq": [
+    {"q": "¿Tiene entrada HDMI?", "a": "No. Solo tiene salida HDMI eARC hacia la televisión, además de entrada óptica, según What Hi-Fi?."},
+    {"q": "¿Se le puede añadir un subwoofer?", "a": "Sí, dispone de puerto para subwoofer Bose, según What Hi-Fi?."},
+    {"q": "¿Admite AirPlay 2 y Chromecast?", "a": "Sí, admite ambos, además de Spotify Connect, Alexa y Google Assistant."}
+  ],
+  "etiquetas": ["audio", "barra de sonido", "Bose", "Dolby Atmos", "5.1.2", "AirPlay 2", "Chromecast"],
+  "ofertas": [
+    {"tienda": "PcComponentes", "precio": 549.00, "envio": "Envío gratis", "enlace": "https://comprasmartphone.com/barras-de-sonido/bose-smart-ultra-soundbar", "afiliado": false},
+    {"tienda": "Amazon.es", "precio": 549.00, "envio": "", "enlace": "https://comprasmartphone.com/barras-de-sonido/bose-smart-ultra-soundbar", "afiliado": false},
+    {"tienda": "El Corte Inglés", "precio": 749.00, "envio": "Envío gratis; disponible en 10 días laborables", "enlace": "https://comprasmartphone.com/barras-de-sonido/bose-smart-ultra-soundbar", "afiliado": false}
+  ],
+  "fecha_precio": "2026-10-28",
+  "imagenes": [
+    "https://assets.bosecreative.com/transform/1735f33c-b1a1-4cc7-af91-cb59ac2a83ba/SB900_Black_12_RGB?io=width:816,height:667,transform:fit",
+    "https://assets.bosecreative.com/transform/cb19d056-6c27-40c1-9884-a091a8e9ceb1/SF_SUSB_Design_456x456_x2?quality=95",
+    "https://thumbs.ielectro.es/product/med/29242.webp",
+    "https://comprasmartphone.com/_next/image?url=https%3A%2F%2Fstorage.comprasmartphone.com%2Fproducts%2Fbose-smart-ultra-soundbar.jpg&w=3840&q=75"
+  ],
+  "credito_imagen": "Bose, iElectro y Compra Smartphone",
+  "fuentes": [
+    {"titulo": "What Hi-Fi?: Bose Smart Ultra Soundbar review", "url": "https://www.whathifi.com/reviews/bose-smart-ultra-soundbar"},
+    {"titulo": "Bose: Smart Ultra Soundbar", "url": "https://www.bose.co.uk/SUSB-SOUNDBAR.html"},
+    {"titulo": "Galaxus: Bose Smart Ultra Soundbar (5.1.2)", "url": "https://galaxus.nl/en/s1/product/bose-smart-ultra-soundbar-512-channel-sound-bars-38687266"},
+    {"titulo": "Compra Smartphone: precios Bose Smart Ultra Soundbar", "url": "https://comprasmartphone.com/barras-de-sonido/bose-smart-ultra-soundbar"}
+  ]
+}

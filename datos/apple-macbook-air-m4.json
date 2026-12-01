@@ -1,0 +1,79 @@
+{
+ "slug": "apple-macbook-air-m4",
+ "nombre": "Apple MacBook Air 13\" M4 (16 GB / 256 GB)",
+ "marca": "Apple",
+ "categoria": "Portátiles trabajo",
+ "gancho": "Portátil de 1,24 kg sin ventilador, con 16 GB de RAM de serie y unas 12 a 13 horas de uso mixto.",
+ "resumen": "Es un portátil para quien busca algo ligero, silencioso y con mucha autonomía para ofimática, estudio o tareas creativas. Su punto débil es el panel de 60 Hz y la escasez de puertos, además de unas ampliaciones de RAM y SSD caras.",
+ "descripcion": "El MacBook Air de 13,6 pulgadas con chip Apple M4 (CPU de 10 núcleos y GPU de 8 núcleos) se configura de serie con 16 GB de memoria unificada y 256 GB de SSD. Pesa 1,24 kg, tiene unos 11 mm de grosor y usa refrigeración pasiva, por lo que no lleva ventilador. La batería es de 53,8 Wh y la pantalla Liquid Retina tiene 2560 x 1664 píxeles y 500 nits.\n\nEn conectividad ofrece dos puertos Thunderbolt 4, MagSafe 3, jack de 3,5 mm, Wi-Fi 6E y Bluetooth 5.3. No incluye USB-A ni HDMI, así que según el análisis de Xataka muchos usuarios necesitarán un adaptador. Funciona con macOS.",
+ "beneficios": [
+  {"titulo": "Autonomía amplia", "texto": "Xataka mide en torno a 12 o 13 horas de uso mixto con la batería de 53,8 Wh."},
+  {"titulo": "Silencio y poca temperatura", "texto": "La refrigeración es pasiva, funciona sin ruido y no se calienta de forma incómoda sobre las piernas, según Xataka."},
+  {"titulo": "16 GB de RAM en el modelo base", "texto": "La generación anterior partía de 8 GB; esta versión de entrada ya incluye 16 GB de memoria unificada."}
+ ],
+ "pros": [
+  "Ligero: 1,24 kg y unos 11 mm de grosor",
+  "Rendimiento alto para un equipo sin gráfica dedicada",
+  "Teclado y trackpad bien valorados",
+  "Cuatro altavoces con buen sonido para su tamaño"
+ ],
+ "contras": [
+  "Pantalla de 60 Hz",
+  "Solo dos puertos Thunderbolt 4, ambos en el lateral izquierdo",
+  "Ampliar RAM y almacenamiento sale caro"
+ ],
+ "ideal_para": [
+  "Ofimática, estudio y trabajo en movilidad",
+  "Edición ligera de foto y vídeo",
+  "Quien prioriza autonomía y silencio"
+ ],
+ "evitar_si": [
+  "Necesitas varios puertos sin adaptadores",
+  "Quieres una pantalla de alta frecuencia de refresco"
+ ],
+ "caracteristicas": [
+  ["Procesador", "Apple M4, 10 núcleos (4 de rendimiento y 6 de eficiencia)"],
+  ["Gráfica", "GPU integrada de 8 núcleos"],
+  ["Memoria", "16 GB unificada"],
+  ["Almacenamiento", "SSD de 256 GB"],
+  ["Pantalla", "13,6\" Liquid Retina, 2560 x 1664, 500 nits"],
+  ["Batería", "53,8 Wh"],
+  ["Conectividad", "Wi-Fi 6E, Bluetooth 5.3, 2x Thunderbolt 4, MagSafe 3, jack 3,5 mm"],
+  ["Peso", "1,24 kg"]
+ ],
+ "destacados": [["16 GB", "RAM"], ["1,24 kg", "Peso"], ["53,8 Wh", "Batería"]],
+ "comparativa": {
+  "procesador": "Apple M4",
+  "grafica": "GPU de 8 núcleos integrada",
+  "gpu_dedicada": "No",
+  "ram_gb": 16,
+  "almacenamiento_gb": 256,
+  "pantalla_pulgadas": 13.6,
+  "panel": "IPS 60 Hz",
+  "peso_g": 1240,
+  "bateria_wh": 53.8,
+  "sistema": "macOS"
+ },
+ "faq": [
+  {"q": "¿Cuánta RAM trae la versión base?", "a": "La versión de 256 GB incluye 16 GB de memoria unificada, según Xataka y la ficha de PcComponentes."},
+  {"q": "¿Qué puertos tiene?", "a": "Dos Thunderbolt 4, MagSafe 3 y jack de 3,5 mm. No hay USB-A ni HDMI."},
+  {"q": "¿Tiene ventilador?", "a": "No, usa refrigeración pasiva y funciona sin ruido."}
+ ],
+ "etiquetas": ["ordenador", "portátil", "trabajo", "macOS", "ultraligero"],
+ "ofertas": [
+  {"tienda": "PcComponentes", "precio": 899.01, "envio": "Versión azul cielo, 16 GB / 256 GB. La ficha figuraba sin stock en la consulta; la versión medianoche aparecía a 1179,00 € también sin stock.", "enlace": "https://www.pccomponentes.com/portatil-apple-macbook-air-apple-m4-10-nucleos-16-gb-256gb-ssd-gpu-8-nucleos-136-azul-cielo", "afiliado": false}
+ ],
+ "fecha_precio": "2026-11-02",
+ "imagenes": [
+  "https://img.pccomponentes.com/articles/1087/10872312/1356-apple-macbook-air-m4-10-nucleos-16-gb-256gb-ssd-gpu-8-nucleos-136-medianoche.jpg",
+  "https://thumb.pccomponentes.com/w-530-530/articles/1087/10872312/2539-apple-macbook-air-m4-10-nucleos-16-gb-256gb-ssd-gpu-8-nucleos-136-medianoche-comprar.jpg",
+  "https://thumb.pccomponentes.com/w-530-530/articles/1087/10872312/3990-apple-macbook-air-m4-10-nucleos-16-gb-256gb-ssd-gpu-8-nucleos-136-medianoche-mejor-precio.jpg",
+  "https://thumb.pccomponentes.com/w-530-530/articles/1087/10872312/4614-apple-macbook-air-m4-10-nucleos-16-gb-256gb-ssd-gpu-8-nucleos-136-medianoche-especificaciones.jpg"
+ ],
+ "credito_imagen": "PcComponentes",
+ "fuentes": [
+  {"titulo": "Xataka: MacBook Air M4, análisis", "url": "https://www.xataka.com/analisis/macbook-air-m4-2025-analisis-caracteristicas-precio-especificaciones"},
+  {"titulo": "PcComponentes: ficha MacBook Air M4 16 GB / 256 GB", "url": "https://www.pccomponentes.com/portatil-apple-macbook-air-m4-10-nucleos-16-gb-256gb-ssd-gpu-8-nucleos-136-medianoche"},
+  {"titulo": "Bechtle: ficha MacBook Air 13 M4 16/256 GB", "url": "https://www.bechtle.com/es/shop/macbook-air-13-apple-m4-16-256-gb-es-p--4890647-12--p"}
+ ]
+}

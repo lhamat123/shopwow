@@ -1,0 +1,85 @@
+{
+  "slug": "sony-ult-field-7",
+  "nombre": "Sony ULT Field 7",
+  "marca": "Sony",
+  "categoria": "Altavoces",
+  "gancho": "Altavoz de fiesta con IP67, 30 h de batería, LDAC y entradas de micrófono y guitarra.",
+  "resumen": "Para quien quiere un altavoz portátil potente para fiestas o exteriores, con graves marcados y entrada para micro o guitarra. Su punto débil es el peso de 6,3 kg y una app que TechRadar considera anticuada.",
+  "descripcion": "El Sony ULT Field 7 (SRS-ULT70) es un altavoz de fiesta con dos woofers X-Balanced, dos tweeters y radiadores pasivos. Según la ficha de Sony España, usa Bluetooth 5.2 con códecs SBC, AAC y LDAC, pesa unos 6,3 kg y mide 512 x 224 x 222 mm. Incluye los modos de graves ULT1 y ULT2, luces en los anillos, Party Connect y Stereo Pair, entradas de 3,5 mm y de 6,3 mm para micrófono o guitarra, y puerto USB-A para cargar otros dispositivos.\n\nLa autonomía declarada es de unas 30 horas y tiene certificación IP67. TechRadar estimó unas 27 horas con funciones activas. Según los análisis, destaca por los graves, la voz clara y la construcción; entre los puntos débiles figuran el tamaño, el diseño y la app Sony Music Center.",
+  "beneficios": [
+    {"titulo": "Graves ajustables", "texto": "Los modos ULT1 y ULT2 refuerzan los graves; TechRadar destaca su pegada."},
+    {"titulo": "Pensado para fiestas", "texto": "Entrada para micrófono o guitarra, Party Connect y Stereo Pair."},
+    {"titulo": "Resistente y con autonomía", "texto": "IP67 y unas 30 horas declaradas; TechRadar estimó unas 27 h con funciones activas."}
+  ],
+  "pros": [
+    "Graves profundos y contundentes",
+    "Voces claras",
+    "IP67 y construcción sólida",
+    "Códec LDAC y entradas de micro y guitarra"
+  ],
+  "contras": [
+    "Pesa 6,3 kg y es difícil de transportar lejos",
+    "La app Sony Music Center resulta lenta, según TechRadar",
+    "Carga con cable en forma de ocho, sin USB-C"
+  ],
+  "ideal_para": [
+    "Fiestas y reuniones al aire libre",
+    "Quien quiere cantar o tocar la guitarra con el altavoz",
+    "Quien necesita autonomía larga con mucho volumen"
+  ],
+  "evitar_si": [
+    "Buscas un altavoz ligero para llevar a todas partes",
+    "Lo usarás poco: TechRadar lo considera caro para un uso ocasional"
+  ],
+  "caracteristicas": [
+    ["Conectividad", "Bluetooth 5.2 (SBC, AAC, LDAC)"],
+    ["Altavoces", "2 woofers X-Balanced, 2 tweeters y radiadores pasivos"],
+    ["Autonomía", "Unas 30 h"],
+    ["Resistencia", "IP67"],
+    ["Entradas", "3,5 mm, 6,3 mm (micro/guitarra) y USB-A"],
+    ["Funciones", "ULT1/ULT2, Party Connect, Stereo Pair, luces"],
+    ["Dimensiones", "512 x 224 x 222 mm"],
+    ["Peso", "Unos 6,3 kg"]
+  ],
+  "destacados": [
+    ["30 h", "Autonomía"],
+    ["IP67", "Resistencia"],
+    ["6,3 kg", "Peso"]
+  ],
+  "comparativa": {
+    "conectividad": "Bluetooth 5.2, jack 3,5 mm, entrada 6,3 mm, USB-A",
+    "autonomia_h": 30,
+    "anc": "–",
+    "potencia_w": null,
+    "canales": null,
+    "formatos": ["SBC", "AAC", "LDAC"],
+    "resistencia": "IP67",
+    "peso_g": 6300
+  },
+  "faq": [
+    {"q": "¿Qué códecs admite el Sony ULT Field 7?", "a": "SBC, AAC y LDAC, según la ficha de Sony."},
+    {"q": "¿Cuánta batería tiene?", "a": "Unas 30 horas declaradas por Sony; TechRadar estimó unas 27 horas con funciones activas."},
+    {"q": "¿Se puede conectar un micrófono o una guitarra?", "a": "Sí, tiene una entrada de 6,3 mm para micrófono o guitarra."}
+  ],
+  "etiquetas": ["audio", "altavoz", "Sony", "Bluetooth", "fiesta", "IP67", "LDAC"],
+  "ofertas": [
+    {"tienda": "MediaMarkt", "precio": 299.00, "envio": "Envío gratis, según el comparador", "enlace": "https://comprasmartphone.com/altavoces/sony-ult-field-7", "afiliado": false},
+    {"tienda": "Sony Store", "precio": 299.00, "envio": "Envío gratis, según el comparador", "enlace": "https://comprasmartphone.com/altavoces/sony-ult-field-7", "afiliado": false},
+    {"tienda": "Fnac", "precio": 344.00, "envio": "", "enlace": "https://comprasmartphone.com/altavoces/sony-ult-field-7", "afiliado": false},
+    {"tienda": "PcComponentes", "precio": 364.00, "envio": "", "enlace": "https://comprasmartphone.com/altavoces/sony-ult-field-7", "afiliado": false}
+  ],
+  "fecha_precio": "2026-10-28",
+  "imagenes": [
+    "https://www.powerplanetonline.com/cdnassets/products/110332/sony-altavoz-bluetooth-ult-field-7-principal_l.webp?w=1280&q=75&format=webp",
+    "https://www.powerplanetonline.com/cdnassets/products/110332/sony-altavoz-bluetooth-ult-field-7-vista-1_ad_l.webp?w=1280&q=75&format=webp",
+    "https://www.powerplanetonline.com/cdnassets/products/110332/sony-altavoz-bluetooth-ult-field-7-vista-2_ad_l.webp?w=1280&q=75&format=webp",
+    "https://www.powerplanetonline.com/cdnassets/products/110332/sony-altavoz-bluetooth-ult-field-7-vista-3_ad_l.webp?w=1280&q=75&format=webp"
+  ],
+  "credito_imagen": "Powerplanet",
+  "fuentes": [
+    {"titulo": "TechRadar: Sony ULT Field 7 review", "url": "https://www.techradar.com/audio/hi-fi/wireless-bluetooth-speakers/sony-ult-field-7-review"},
+    {"titulo": "Sony España: especificaciones del ULT Field 7", "url": "https://www.sony.es/wireless-speakers/products/ult-field-7/spec"},
+    {"titulo": "Powerplanet: ficha del ULT Field 7", "url": "https://www.powerplanetonline.com/es/altavoz-bluetooth-sony-ult-field-7-srs-ult70"},
+    {"titulo": "Compra Smartphone: dónde comprar el ULT Field 7", "url": "https://comprasmartphone.com/altavoces/sony-ult-field-7"}
+  ]
+}

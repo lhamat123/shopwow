@@ -1,0 +1,84 @@
+{
+  "slug": "jbl-flip-7",
+  "nombre": "JBL Flip 7",
+  "marca": "JBL",
+  "categoria": "Altavoces",
+  "gancho": "Altavoz compacto de 35 W con IP68, hasta 16 h de batería, Bluetooth 5.4 y Auracast.",
+  "resumen": "Para quien quiere un altavoz portátil compacto y resistente con buen sonido para su tamaño. Sus puntos débiles son la carga lenta (unas 2,5 h) y que no empareja con los Flip anteriores.",
+  "descripcion": "El JBL Flip 7 es un altavoz Bluetooth portátil con 35 W de potencia (25 W para el woofer y 10 W para el tweeter), un driver de 45 x 80 mm y un tweeter de 16 mm. Tiene certificación IP68, Bluetooth 5.4 con códecs SBC y AAC, Auracast y USB-C con paso de audio de hasta 24 bits y 96 kHz. Mide 183 x 72 x 70 mm y pesa 560 g; no tiene entrada auxiliar ni micrófono.\n\nLa autonomía declarada es de hasta 16 horas (unas 14 h en uso normal y 2 h adicionales con Playtime Boost, a costa de menos graves) y tarda unas 2,5 horas en cargarse. TechRadar lo considera una gran mejora respecto al Flip 6, con sonido potente y detallado, buena batería y construcción robusta; como inconvenientes cita la carga lenta y que no se empareja con modelos Flip anteriores.",
+  "beneficios": [
+    {"titulo": "Sonido potente para su tamaño", "texto": "TechRadar lo describe como un sonido con pegada, detallado y de gran escala para un altavoz compacto."},
+    {"titulo": "Resistente al agua y al polvo", "texto": "Certificación IP68 y construcción robusta y de tacto firme, según TechRadar."},
+    {"titulo": "Autonomía de hasta 16 h", "texto": "Unas 14 h de uso normal; la cifra de 16 h se alcanza con Playtime Boost, con menos graves."}
+  ],
+  "pros": [
+    "Sonido potente y detallado para su tamaño",
+    "Batería de larga duración",
+    "Robusto, con IP68",
+    "Auracast y USB-C con audio digital de hasta 24 bits/96 kHz"
+  ],
+  "contras": [
+    "Carga relativamente lenta, unas 2,5 h",
+    "No se empareja con modelos Flip anteriores",
+    "Sin entrada auxiliar ni micrófono"
+  ],
+  "ideal_para": [
+    "Quien busca un altavoz compacto para llevar a todas partes",
+    "Playa, piscina y viajes por su resistencia IP68",
+    "Quien quiere compartir audio con Auracast"
+  ],
+  "evitar_si": [
+    "Necesitas función manos libres o entrada auxiliar",
+    "Quieres un altavoz con mucha más potencia para fiestas"
+  ],
+  "caracteristicas": [
+    ["Potencia", "35 W (woofer 25 W + tweeter 10 W)"],
+    ["Drivers", "Woofer de 45 x 80 mm y tweeter de 16 mm"],
+    ["Respuesta de frecuencia", "60 Hz - 20 kHz"],
+    ["Autonomía", "Hasta 16 h (unas 14 h en uso normal)"],
+    ["Bluetooth", "5.4, con SBC y AAC; Auracast"],
+    ["Resistencia", "IP68"],
+    ["Puerto", "USB-C con paso de audio de hasta 24 bits/96 kHz"],
+    ["Peso y medidas", "560 g; 183 x 72 x 70 mm"]
+  ],
+  "destacados": [
+    ["35 W", "Potencia"],
+    ["16 h", "Autonomía"],
+    ["IP68", "Agua y polvo"]
+  ],
+  "comparativa": {
+    "conectividad": "Bluetooth 5.4, Auracast, USB-C (audio digital)",
+    "autonomia_h": 16,
+    "anc": "–",
+    "potencia_w": 35,
+    "canales": null,
+    "formatos": ["SBC", "AAC"],
+    "resistencia": "IP68",
+    "peso_g": 560
+  },
+  "faq": [
+    {"q": "¿Cuánta batería tiene el JBL Flip 7?", "a": "Hasta 16 horas según JBL; TechRadar cifra el uso normal en unas 14 horas, y el resto se consigue con Playtime Boost y menos graves."},
+    {"q": "¿Es resistente al agua?", "a": "Sí, tiene certificación IP68 contra agua y polvo, según TechRadar y la ficha de PcComponentes."},
+    {"q": "¿Se puede emparejar con un Flip 6?", "a": "No. TechRadar señala que no se empareja con modelos Flip anteriores."}
+  ],
+  "etiquetas": ["audio", "altavoz", "Bluetooth", "JBL", "portátil", "IP68", "Auracast"],
+  "ofertas": [
+    {"tienda": "PcComponentes", "precio": 95.00, "envio": "Precio en el comparador", "enlace": "https://comprasmartphone.com/altavoces/jbl-flip-7", "afiliado": false},
+    {"tienda": "Fnac", "precio": 107.00, "envio": "Precio en el comparador", "enlace": "https://comprasmartphone.com/altavoces/jbl-flip-7", "afiliado": false},
+    {"tienda": "Amazon.es", "precio": 108.00, "envio": "", "enlace": "https://www.amazon.es/dp/B0DXKQY8XT", "afiliado": false},
+    {"tienda": "MediaMarkt", "precio": 108.00, "envio": "Versión roja", "enlace": "https://www.mediamarkt.es/es/product/_altavoz-inalambrico-jbl-flip-7-10w-rms-25w-potencia-total-bluetooth-14h-autonomia-ip68-rojo-1596312.html", "afiliado": false}
+  ],
+  "fecha_precio": "2026-11-07",
+  "imagenes": [
+    "https://img.pccomponentes.com/articles/1088/10886684/1665-altavoces-jbl-flip-7-portatiles-bluetooth-35w-ip68-16h-autonomia-auracast-rojo.jpg",
+    "https://thumb.pccomponentes.com/w-530-530/articles/1088/10886684/2283-altavoces-jbl-flip-7-portatiles-bluetooth-35w-ip68-16h-autonomia-auracast-rojo-comprar.jpg",
+    "https://thumb.pccomponentes.com/w-530-530/articles/1088/10886684/3954-altavoces-jbl-flip-7-portatiles-bluetooth-35w-ip68-16h-autonomia-auracast-rojo-mejor-precio.jpg",
+    "https://thumb.pccomponentes.com/w-530-530/articles/1088/10886684/4250-altavoces-jbl-flip-7-portatiles-bluetooth-35w-ip68-16h-autonomia-auracast-rojo-especificaciones.jpg"
+  ],
+  "credito_imagen": "PcComponentes",
+  "fuentes": [
+    {"titulo": "TechRadar: JBL Flip 7 review", "url": "https://www.techradar.com/audio/wireless-bluetooth-speakers/jbl-flip-7-review"},
+    {"titulo": "PcComponentes: JBL Flip 7", "url": "https://www.pccomponentes.com/altavoces-jbl-flip-7-portatiles-bluetooth-35w-ip68-16h-autonomia-auracast-rojo"},
+    {"titulo": "Compra Smartphone: JBL Flip 7, especificaciones y precios", "url": "https://comprasmartphone.com/altavoces/jbl-flip-7"}
+  ]
+}

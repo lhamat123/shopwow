@@ -1,0 +1,64 @@
+{
+ "slug": "hp-omnibook-5",
+ "nombre": "HP OmniBook 5 14-he0001nsx (Snapdragon X X1-26-100, 16 GB / 512 GB)",
+ "marca": "HP",
+ "categoria": "Portátiles trabajo",
+ "gancho": "Portátil de 14 pulgadas con OLED, Snapdragon X, 16 GB de RAM, 512 GB de SSD, batería de 59 Wh y 1,29 kg.",
+ "resumen": "Es un portátil ligero para ofimática, navegación y estudio que destaca por la autonomía y la pantalla OLED. Su punto débil es la compatibilidad con algunas aplicaciones por su procesador ARM y el rendimiento gráfico limitado.",
+ "descripcion": "El 14-he0001nsx monta un Qualcomm Snapdragon X X1-26-100 de 8 núcleos con gráficos Adreno integrados, 16 GB de RAM LPDDR5X soldada y un SSD NVMe de 512 GB, con Windows 11 Home. La pantalla es un OLED de 14 pulgadas a 1920 x 1200 y 60 Hz, con unos 300 nits según las fichas. Pesa 1,29 kg según TechRadar y Notebookcheck (Geeknetic lo lista con 1,35 kg).\n\nLa batería es de 59 Wh y el cargador de 65 W. Los puertos son USB-A, dos USB-C y HDMI, según las fichas consultadas, que no coinciden del todo entre sí. TechRadar mide cerca de 16 horas de batería en su prueba de la serie y critica que se calienta y que la construcción es de plástico. Al ser un equipo ARM, las aplicaciones no optimizadas funcionan mediante emulación, lo que puede afectar a rendimiento y compatibilidad.",
+ "beneficios": [
+  {"titulo": "Autonomía", "texto": "TechRadar mide unas 16 horas en su prueba de la serie, unas dos horas más que el MacBook Air M4 de 13 pulgadas, y la recarga al 50 % en unos 30 minutos."},
+  {"titulo": "Pantalla OLED", "texto": "El panel OLED cubre el 138 % de DCI-P3 según TechRadar. Notebookcheck señala como limitaciones los 60 Hz, los 300 nits y los reflejos."},
+  {"titulo": "Peso contenido", "texto": "Con 1,29 kg y unos 12,6 mm de grosor, es fácil de llevar a diario."}
+ ],
+ "pros": ["Autonomía de unas 16 horas en la prueba de TechRadar", "Pantalla OLED con colores vivos", "Peso de 1,29 kg", "Teclado y touchpad satisfactorios según TechRadar"],
+ "contras": ["Procesador ARM: algunas aplicaciones no optimizadas dependen de emulación", "Rendimiento gráfico limitado para juegos", "Brillo justo (300 nits), 60 Hz y construcción con plástico"],
+ "ideal_para": ["Ofimática, navegación y estudio con mucha autonomía", "Quien busca OLED y poco peso por un precio contenido"],
+ "evitar_si": ["Necesitas software que no funciona bien en Windows sobre ARM", "Quieres jugar o usar aplicaciones creativas exigentes"],
+ "caracteristicas": [
+  ["Procesador", "Qualcomm Snapdragon X X1-26-100 (8 núcleos)"],
+  ["Memoria", "16 GB LPDDR5X"],
+  ["Almacenamiento", "SSD NVMe 512 GB"],
+  ["Pantalla", "OLED 14\" 1920 x 1200, 60 Hz"],
+  ["Batería", "59 Wh, cargador de 65 W"],
+  ["Peso", "1,29 kg"],
+  ["Conectividad", "Wi-Fi 6E, Bluetooth 5.3"],
+  ["Sistema", "Windows 11 Home"]
+ ],
+ "destacados": [["59 Wh", "Batería"], ["OLED", "Pantalla"], ["1,29 kg", "Peso"]],
+ "comparativa": {
+  "procesador": "Snapdragon X X1-26-100",
+  "grafica": "Adreno integrada",
+  "gpu_dedicada": "No",
+  "ram_gb": 16,
+  "almacenamiento_gb": 512,
+  "pantalla_pulgadas": 14,
+  "panel": "OLED 60 Hz",
+  "peso_g": 1290,
+  "bateria_wh": 59,
+  "sistema": "Windows 11"
+ },
+ "faq": [
+  {"q": "¿Funciona todo el software de Windows?", "a": "Es un equipo con procesador ARM. Según Notebookcheck y TechRadar, las aplicaciones no optimizadas para ARM se ejecutan mediante emulación, con posible pérdida de rendimiento o compatibilidad."},
+  {"q": "¿Se puede ampliar la RAM?", "a": "No: Geeknetic indica que la memoria LPDDR5X va soldada y sin ranuras libres."},
+  {"q": "¿Sirve para jugar?", "a": "No es su objetivo. TechRadar obtiene unos 20 FPS en Death's Door y califica el rendimiento en juegos de deficiente."}
+ ],
+ "etiquetas": ["ordenador", "portátil", "trabajo", "OLED", "Snapdragon", "autonomía", "14 pulgadas"],
+ "ofertas": [
+  {"tienda": "NeoByte", "precio": 908.90, "envio": "5,90 € de envío", "enlace": "https://www.geeknetic.es/comparador-precios/hp-omnibook-5-ia-14-he0001nsx-portatil-14-pulgadas-snapdragon-x1-26-100-16gb-512gb-ssd-w11/comprar/", "afiliado": false},
+  {"tienda": "PcComponentes", "precio": 953.11, "envio": "Envío gratuito", "enlace": "https://www.pccomponentes.com/opiniones/portatil-hp-omnibook-5-14-he0001nsx-14-snapdragon-x1-26-100-16gb-512gb-ssd-adreno-gpu-windows-11-home", "afiliado": false}
+ ],
+ "fecha_precio": "2026-11-02",
+ "imagenes": [
+  "https://img.pccomponentes.com/articles/1116/11168871/1289-portatil-hp-omnibook-5-14-he0001nsx-14-snapdragon-x1-26-100-16gb-512gb-ssd-adreno-gpu-windows-11-home-adda4bd7-e4c3-4e3f-be90-c0db12b53b64.jpg",
+  "https://acf.geeknetic.es/cpi/imgp/products/38151/38151-portatil-hp-omnibook-5-14-pulgadas-snapdragon-x1-26-100-16gb-512gb-ssd-adreno-windows-11-1772140175.png",
+  "https://cdn.kelaptop.com/img/gallery_mediums/5f8c3c54524ff8aba19a251f7a7f1f9d8d4d694f.jpg"
+ ],
+ "credito_imagen": "PcComponentes, Geeknetic y Kelaptop (fichas de otras referencias del mismo modelo)",
+ "fuentes": [
+  {"titulo": "Geeknetic: comparador de precios HP OmniBook 5 14-HE0001NSX", "url": "https://www.geeknetic.es/comparador-precios/hp-omnibook-5-ia-14-he0001nsx-portatil-14-pulgadas-snapdragon-x1-26-100-16gb-512gb-ssd-w11/comprar/"},
+  {"titulo": "PcComponentes: HP OmniBook 5 14-he0001nsx", "url": "https://www.pccomponentes.com/opiniones/portatil-hp-omnibook-5-14-he0001nsx-14-snapdragon-x1-26-100-16gb-512gb-ssd-adreno-gpu-windows-11-home"},
+  {"titulo": "TechRadar: HP OmniBook 5 14-inch (2025) review", "url": "https://www.techradar.com/computing/windows-laptops/hp-omnibook-5-14-inch-2025"},
+  {"titulo": "Notebookcheck: HP OmniBook 5 14", "url": "https://www.notebookcheck.org/HP-Omnibook-5-14.1161500.0.html"}
+ ]
+}

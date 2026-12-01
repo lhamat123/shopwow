@@ -1,0 +1,87 @@
+{
+  "slug": "google-pixel-10-pro",
+  "nombre": "Google Pixel 10 Pro",
+  "marca": "Google",
+  "categoria": "Gama alta",
+  "gancho": "OLED LTPO de 6,3\" a 120 Hz, Tensor G5, 16 GB de RAM, IP68 y carga magnética Qi2.",
+  "resumen": "Para quien prioriza la fotografía, el software de Google y las funciones de IA en un móvil de tamaño contenido. Su punto débil es el rendimiento del Tensor G5, por detrás de otros Android de gama alta.",
+  "descripcion": "El Google Pixel 10 Pro es el modelo de gama alta de formato compacto de Google. Monta una pantalla OLED LTPO de 6,3 pulgadas con resolución 1280 x 2856, 120 Hz, HDR10+ y un pico de 3.300 nits declarado, protegida con Gorilla Glass Victus 2. Lleva el chip Google Tensor G5 (3 nm), 16 GB de RAM, una cámara principal de 50 MP con OIS y Android 16, con hasta 7 actualizaciones principales de Android según la ficha de GSMArena.\n\nLa batería es de 4.870 mAh, con carga por cable de 30 W y carga inalámbrica magnética Qi2 de 15 W compatible con accesorios magnéticos. Tiene certificación IP68, pesa 207 g y admite 5G. Según los análisis, destaca en pantalla, cámaras y software, mientras que el rendimiento y la autonomía quedan en un nivel más discreto.",
+  "beneficios": [
+    {"titulo": "Pantalla muy luminosa", "texto": "Panel LTPO OLED de 6,3\" a 120 Hz; en las pruebas de laboratorio de TechRadar superó los 2.500 nits."},
+    {"titulo": "Cámaras y software", "texto": "Los análisis consultados puntúan con la nota máxima las cámaras y el software, con buen detalle y rendimiento en poca luz."},
+    {"titulo": "Carga magnética Qi2", "texto": "Carga inalámbrica magnética de 15 W compatible con accesorios MagSafe y magnéticos."}
+  ],
+  "pros": [
+    "Pantalla brillante y nítida, con 120 Hz",
+    "Cámaras con buen detalle y rendimiento en poca luz",
+    "Carga magnética compatible con accesorios MagSafe",
+    "Funciones de IA menos intrusivas que las de otros fabricantes, según TechRadar"
+  ],
+  "contras": [
+    "El Tensor G5 rinde por detrás de otros Android de gama alta",
+    "Autonomía que mejora muy poco respecto al Pixel 9 Pro",
+    "Carga por cable de 30 W, más lenta que la del Pro XL",
+    "Algunas funciones de IA no funcionan como se anunciaron"
+  ],
+  "ideal_para": [
+    "Usuarios que valoran la fotografía, sobre todo nocturna",
+    "Quien quiere un móvil productivo con filtrado de llamadas y notas automáticas",
+    "Quien ya usa accesorios magnéticos o MagSafe"
+  ],
+  "evitar_si": [
+    "Juegas a títulos muy exigentes y buscas el máximo rendimiento",
+    "Quieres la mayor autonomía o una pantalla más grande (la alternativa es el Pixel 10 Pro XL)"
+  ],
+  "caracteristicas": [
+    ["Pantalla", "OLED LTPO 6,3\", 1280 x 2856, 120 Hz"],
+    ["Procesador", "Google Tensor G5 (3 nm)"],
+    ["Memoria", "16 GB de RAM; 128 GB a 1 TB, sin microSD"],
+    ["Cámara principal", "50 MP, f/1.7, con OIS"],
+    ["Batería", "4.870 mAh"],
+    ["Carga", "30 W por cable; 15 W inalámbrica magnética Qi2"],
+    ["Sistema", "Android 16, hasta 7 actualizaciones principales"],
+    ["Resistencia y peso", "IP68; 207 g"]
+  ],
+  "destacados": [
+    ["120 Hz", "Pantalla LTPO OLED"],
+    ["16 GB", "RAM"],
+    ["4.870 mAh", "Batería"]
+  ],
+  "comparativa": {
+    "pantalla_pulgadas": 6.3,
+    "panel": "LTPO OLED",
+    "hz": 120,
+    "procesador": "Google Tensor G5",
+    "ram_gb": 16,
+    "almacenamiento_gb": 128,
+    "bateria_mah": 4870,
+    "carga_w": 30,
+    "camara_mp": 50,
+    "sistema": "Android 16",
+    "actualizaciones_anos": 7,
+    "peso_g": 207,
+    "resistencia": "IP68",
+    "cinco_g": "Sí"
+  },
+  "faq": [
+    {"q": "¿Cuánta RAM y almacenamiento tiene el Pixel 10 Pro?", "a": "16 GB de RAM y versiones de 128 GB, 256 GB, 512 GB y 1 TB, sin ranura microSD, según GSMArena."},
+    {"q": "¿Cuántas actualizaciones recibe?", "a": "GSMArena indica hasta 7 actualizaciones principales de Android."},
+    {"q": "¿Qué carga admite?", "a": "30 W por cable y 15 W inalámbrica magnética Qi2, compatible con accesorios magnéticos."}
+  ],
+  "etiquetas": ["móvil", "Google", "Pixel", "Android", "gama alta", "Tensor G5"],
+  "ofertas": [
+    {"tienda": "MediaMarkt", "precio": 749.00, "envio": "Versión 16/128 GB, color porcelana", "enlace": "https://www.mediamarkt.es/es/product/_movil-google-pixel-10-pro-porcelana-128-gb-16-gb-ram-63-super-actua-oled-google-tensor-g5-4870-mah-android-16-1603386.html", "afiliado": false},
+    {"tienda": "El Corte Inglés", "precio": 899.90, "envio": "Versión 16/128 GB", "enlace": "https://www.elcorteingles.es/electronica/A56328864-google-pixel-10-pro-16gb-128gb-movil-libre/", "afiliado": false}
+  ],
+  "fecha_precio": "2026-10-06",
+  "imagenes": [
+    "https://comprasmartphone.com/_next/image?url=https%3A%2F%2Fstorage.comprasmartphone.com%2Fsmartphones%2Fgoogle-pixel-10-pro.png&w=3840&q=75"
+  ],
+  "credito_imagen": "Compra Smartphone",
+  "fuentes": [
+    {"titulo": "TechRadar: Google Pixel 10 Pro review", "url": "https://www.techradar.com/phones/google-pixel-phones/google-pixel-10-pro-review"},
+    {"titulo": "GSMArena: Google Pixel 10 Pro", "url": "https://m.gsmarena.com/google_pixel_10_pro_5g-13987.php"},
+    {"titulo": "Xataka Selección: precio del Pixel 10 Pro", "url": "https://www.xataka.com/seleccion/pixel-10-pro-google-vuelve-a-bajar-precio-acaba-alcanzar-su-minimo-esta-tienda"},
+    {"titulo": "Compra Smartphone: dónde comprar el Pixel 10 Pro", "url": "https://comprasmartphone.com/donde-comprar/google-pixel-10-pro"}
+  ]
+}

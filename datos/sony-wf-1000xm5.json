@@ -1,0 +1,82 @@
+{
+ "slug": "sony-wf-1000xm5",
+ "nombre": "Sony WF-1000XM5",
+ "marca": "Sony",
+ "categoria": "Gama alta",
+ "gancho": "Intraurales con ANC adaptativo, LDAC y 8 h de autonomía por auricular con cancelación activada",
+ "resumen": "Auriculares true wireless para quien prioriza cancelación de ruido, sonido detallado y buena calidad de llamadas. Su punto débil es un ajuste poco firme y unos controles táctiles que no se pueden personalizar.",
+ "descripcion": "Los WF-1000XM5 son los auriculares intraurales de gama alta de Sony. Reducen el tamaño en torno a un 25 % y el peso en torno a un 20 % respecto a los WF-1000XM4, e incorporan un driver dinámico de 8,4 mm según Digital Trends, seis micrófonos, el procesador V2 y el chip HD QN2e dedicado a la cancelación de ruido.\n\nConectan por Bluetooth 5.3 con multipunto y admiten los códecs SBC, AAC y LDAC (este último solo es útil en Android). Tienen certificación IPX4 en los auriculares. En los análisis consultados se les sitúa entre los mejores en sonido y cancelación de ruido, aunque Trusted Reviews da una ligera ventaja en ANC a los Bose QuietComfort Earbuds II.",
+ "beneficios": [
+  {"titulo": "Cancelación de ruido adaptativa", "texto": "Combinan los procesadores V2 y HD QN2e con seis micrófonos; los análisis de Digital Trends y Trusted Reviews la consideran mejor que la de los WF-1000XM4."},
+  {"titulo": "Códec LDAC y multipunto", "texto": "Admiten SBC, AAC y LDAC por Bluetooth 5.3, con conexión simultánea a dos dispositivos."},
+  {"titulo": "Más compactos que la generación anterior", "texto": "Son aproximadamente un 25 % más pequeños y un 20 % más ligeros que los WF-1000XM4, lo que mejora la comodidad."}
+ ],
+ "pros": [
+  "Cancelación de ruido muy buena, mejor que la de los WF-1000XM4",
+  "Sonido detallado y equilibrado, con LDAC en Android",
+  "Calidad de llamada destacada en los análisis",
+  "Más pequeños y ligeros que sus predecesores"
+ ],
+ "contras": [
+  "El ajuste en el oído no es firme y exige elegir bien las puntas",
+  "Los controles táctiles no son personalizables y subir el volumen requiere varios toques",
+  "Bose QuietComfort Earbuds II tienen una ligera ventaja en ANC según Trusted Reviews"
+ ],
+ "ideal_para": [
+  "Quien busca cancelación de ruido y sonido de gama alta en formato intraural",
+  "Usuarios de Android que quieran aprovechar el códec LDAC",
+  "Quien hace muchas llamadas con auriculares"
+ ],
+ "evitar_si": [
+  "Ya tienes los WF-1000XM4 y estás conforme con ellos: el salto no justifica el cambio según Digital Trends"
+ ],
+ "caracteristicas": [
+  ["Tipo", "Intraurales true wireless"],
+  ["Cancelación de ruido", "Activa, adaptativa, con modo ambiente"],
+  ["Bluetooth", "5.3 con multipunto"],
+  ["Códecs", "SBC, AAC, LDAC"],
+  ["Autonomía", "8 h con ANC y 12 h sin ANC (auriculares); 24 h con estuche"],
+  ["Resistencia", "IPX4 (auriculares)"],
+  ["Micrófonos", "6"],
+  ["Peso", "5,9 g cada auricular; 39 g el estuche"]
+ ],
+ "destacados": [
+  ["8 h", "Con ANC, por auricular"],
+  ["24 h", "Con estuche"],
+  ["LDAC", "Códec de alta resolución"]
+ ],
+ "comparativa": {
+  "tipo": "Intraurales",
+  "anc": "Sí",
+  "autonomia_auricular_h": 8,
+  "autonomia_total_h": 24,
+  "bluetooth": "5.3",
+  "resistencia": "IPX4",
+  "codecs": ["SBC", "AAC", "LDAC"]
+ },
+ "faq": [
+  {"q": "¿Cuánta batería tienen los Sony WF-1000XM5?", "a": "Según las fuentes consultadas, hasta 8 horas por auricular con la cancelación de ruido activada y 12 horas sin ella; con el estuche llegan a unas 24 horas en total. Una carga de 3 minutos aporta aproximadamente 1 hora de reproducción."},
+  {"q": "¿Admiten LDAC y conexión a dos dispositivos?", "a": "Sí, admiten los códecs SBC, AAC y LDAC y Bluetooth multipunto. LDAC solo aporta ventaja con dispositivos Android compatibles."},
+  {"q": "¿Son resistentes al agua?", "a": "Los auriculares cuentan con certificación IPX4, es decir, resisten salpicaduras y sudor. El estuche no parece tener clasificación según Trusted Reviews."}
+ ],
+ "etiquetas": ["auriculares", "true wireless", "cancelación de ruido", "Sony", "LDAC", "gama alta"],
+ "ofertas": [
+  {"tienda": "MediaMarkt", "precio": 179.00, "envio": "Versión plata. Envío gratis", "enlace": "https://www.mediamarkt.es/es/product/_auricular-true-wireless-sony-wf1000xm5s-cancelacion-de-ruido-noise-cancelling-hi-res-audio-google-assistant-alexa-siri-24-horas-ipx4-plata-1554290.html", "afiliado": false},
+  {"tienda": "PcComponentes", "precio": 179.00, "envio": "Precio según comparador comprasmartphone.com (22/10/2026)", "enlace": "https://comprasmartphone.com/auriculares/sony-wf-1000xm5", "afiliado": false},
+  {"tienda": "Fnac", "precio": 188.00, "envio": "191 € con gastos de envío, según comparador", "enlace": "https://comprasmartphone.com/auriculares/sony-wf-1000xm5", "afiliado": false}
+ ],
+ "fecha_precio": "2026-10-21",
+ "imagenes": [
+  "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_146546751/fee_786_587_png",
+  "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_146546754?x=697&y=523&format=webp&quality=60&sp=yes&strip=yes&trim=yes&ex=697&ey=523&align=center&resizesource&unsharp=0.5x0.5",
+  "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_146546756?x=697&y=523&format=webp&quality=60&sp=yes&strip=yes&trim=yes&ex=697&ey=523&align=center&resizesource&unsharp=0.5x0.5",
+  "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_146546757?x=697&y=523&format=webp&quality=60&sp=yes&strip=yes&trim=yes&ex=697&ey=523&align=center&resizesource&unsharp=0.5x0.5"
+ ],
+ "credito_imagen": "MediaMarkt",
+ "fuentes": [
+  {"titulo": "Análisis Sony WF-1000XM5 - Digital Trends en Español", "url": "https://es.digitaltrends.com/vestibles/analisis-sony-wf-1000xm5/"},
+  {"titulo": "Sony WF-1000XM5 Review - Trusted Reviews", "url": "https://www.trustedreviews.com/reviews/sony-wf-1000xm5"},
+  {"titulo": "Sony WF-1000XM5 precios y especificaciones - comprasmartphone.com", "url": "https://comprasmartphone.com/auriculares/sony-wf-1000xm5"},
+  {"titulo": "Sony WF-1000XM5 plata - MediaMarkt", "url": "https://www.mediamarkt.es/es/product/_auricular-true-wireless-sony-wf1000xm5s-cancelacion-de-ruido-noise-cancelling-hi-res-audio-google-assistant-alexa-siri-24-horas-ipx4-plata-1554290.html"}
+ ]
+}

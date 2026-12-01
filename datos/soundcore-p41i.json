@@ -1,0 +1,80 @@
+{
+  "slug": "soundcore-p41i",
+  "nombre": "Soundcore P41i",
+  "marca": "Soundcore",
+  "categoria": "Calidad-precio",
+  "gancho": "Intraurales con ANC adaptativo y estuche que funciona como powerbank de 3.000 mAh, por unos 50 euros.",
+  "resumen": "Una opción para quien viaja y quiere ANC y poder cargar el móvil desde el estuche. Su punto débil es un ajuste poco estable en movimiento y unos controles táctiles muy sensibles.",
+  "descripcion": "Los Soundcore P41i son auriculares true wireless intraurales con cancelación activa de ruido adaptativa, drivers compuestos de 11 mm con tecnología BassUp y Bluetooth 5.3 con conexión multipunto. El fabricante indica hasta 12 horas de uso por carga y 192 horas contando el estuche, que incluye una batería de 3.000 mAh con salida de 10 W para cargar otros dispositivos y un soporte plegable para el móvil.\n\nEl análisis de SoundGuys les da un 7,7 y los recomienda como opción de viaje, con buen ANC y una app completa con ecualizador de 8 bandas. Entre los reparos señala un sonido muy cargado de graves, un ajuste inestable en movimiento, controles táctiles que se activan sin querer, un estuche voluminoso y la ausencia de carga inalámbrica y de códecs superiores a AAC.",
+  "beneficios": [
+    {"titulo": "Estuche con powerbank", "texto": "Batería de 3.000 mAh con salida de 10 W según el fabricante, para cargar el móvil en viaje."},
+    {"titulo": "Cancelación de ruido", "texto": "ANC adaptativo con tres modos; SoundGuys mide una reducción media del 78 % y le da un 7,8/10 en este apartado."},
+    {"titulo": "App y ecualizador", "texto": "Ecualizador de 8 bandas, ajuste personalizado HearID y límite de volumen, según SoundGuys."}
+  ],
+  "pros": [
+    "Estuche que sirve de powerbank de 3.000 mAh con soporte para el móvil",
+    "ANC valorado como bueno para su precio",
+    "Autonomía de 12 h por carga según el fabricante (10 h 37 min en las pruebas de SoundGuys)",
+    "App completa con EQ de 8 bandas y multipunto"
+  ],
+  "contras": [
+    "Sonido muy orientado a los graves, con poca precisión",
+    "Ajuste poco seguro en movimiento y controles táctiles muy sensibles",
+    "Estuche grande, sin carga inalámbrica y sin modo de baja latencia"
+  ],
+  "ideal_para": [
+    "Viajes largos en los que interesa cargar también el móvil",
+    "Quien busca ANC con presupuesto ajustado"
+  ],
+  "evitar_si": [
+    "Prefieres un sonido equilibrado y natural",
+    "Los quieres para hacer deporte o llevarlos en un estuche de bolsillo"
+  ],
+  "caracteristicas": [
+    ["Tipo", "True wireless intraural"],
+    ["Cancelación de ruido", "Activa adaptativa (sin cifra en dB del fabricante)"],
+    ["Driver", "Compuesto de 11 mm con BassUp"],
+    ["Bluetooth", "5.3, con multipunto"],
+    ["Códecs", "SBC y AAC"],
+    ["Autonomía por carga", "12 h (10 h con ANC según el fabricante)"],
+    ["Autonomía con estuche", "192 h contando la batería del estuche"],
+    ["Resistencia", "IPX5 (auriculares)"]
+  ],
+  "destacados": [
+    ["3.000 mAh", "Estuche powerbank"],
+    ["12 h", "Por carga"],
+    ["IPX5", "Auriculares"]
+  ],
+  "comparativa": {
+    "tipo": "Intraurales",
+    "anc": "Sí",
+    "autonomia_auricular_h": 12,
+    "autonomia_total_h": 192,
+    "bluetooth": "5.3",
+    "resistencia": "IPX5",
+    "codecs": ["SBC", "AAC"]
+  },
+  "faq": [
+    {"q": "¿Puede el estuche cargar el móvil?", "a": "Sí. El fabricante indica una batería de 3.000 mAh con salida de 10 W y cable USB-C integrado; según su ficha, puede llevar un iPhone 16 Pro al 50 %."},
+    {"q": "¿Tienen carga inalámbrica?", "a": "No. SoundGuys señala que el estuche solo se carga por USB-C."},
+    {"q": "¿Admiten códecs de alta resolución?", "a": "No. Según SoundGuys solo admiten SBC y AAC, sin aptX ni LDAC."}
+  ],
+  "etiquetas": ["auriculares", "true wireless", "ANC", "calidad-precio", "powerbank", "Soundcore"],
+  "ofertas": [
+    {"tienda": "PowerPlanetOnline", "precio": 48.94, "envio": "Versión negra; en stock, envío desde 2,95 €", "enlace": "https://www.powerplanetonline.com/es/soundcore-p41i-negro", "afiliado": false}
+  ],
+  "fecha_precio": "2026-11-19",
+  "imagenes": [
+    "https://www.powerplanetonline.com/cdnassets/products/108596/anker-auriculares-soundcore-p41i-negro-principal_l.webp?w=1280&q=75&format=webp",
+    "https://www.powerplanetonline.com/cdnassets/products/108596/anker-auriculares-soundcore-p41i-negro-vista-1_ad_l.webp?w=1280&q=75&format=webp",
+    "https://www.powerplanetonline.com/cdnassets/products/108596/anker-auriculares-soundcore-p41i-negro-vista-2_ad_l.webp?w=1280&q=75&format=webp",
+    "https://www.powerplanetonline.com/cdnassets/products/108596/anker-auriculares-soundcore-p41i-negro-vista-3_ad_l.webp?w=1280&q=75&format=webp",
+    "https://cdn.shopify.com/s/files/1/0733/1171/5555/files/61nwCuqUvEL._AC_SL1500.jpg?v=1749202372"
+  ],
+  "credito_imagen": "PowerPlanetOnline y soundcore.com",
+  "fuentes": [
+    {"titulo": "Soundcore P41i, ficha oficial (Soundcore España)", "url": "https://www.soundcore.com/es/products/a3937-p41i-ture-wireless-earbuds"},
+    {"titulo": "Soundcore P41i review (SoundGuys)", "url": "https://www.soundguys.com/soundcore-p41i-review-a-bass-heavy-battery-powerhouse-151971/"},
+    {"titulo": "Soundcore P41i negro (PowerPlanetOnline)", "url": "https://www.powerplanetonline.com/es/soundcore-p41i-negro"}
+  ]
+}

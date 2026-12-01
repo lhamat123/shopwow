@@ -1,0 +1,83 @@
+{
+ "slug": "samsung-galaxy-buds3-fe",
+ "nombre": "Samsung Galaxy Buds3 FE",
+ "marca": "Samsung",
+ "categoria": "Calidad-precio",
+ "gancho": "Intraurales con ANC, Bluetooth 5.4, IP54 y hasta 30 h con estuche, pensados para móviles Samsung.",
+ "resumen": "Es una opción para quien tiene un móvil Galaxy y quiere cancelación de ruido y un ajuste cómodo y ligero. Su punto débil principal es una cancelación de ruido flaca en algunos análisis y que varias funciones solo se aprovechan dentro del ecosistema Samsung.",
+ "descripcion": "Los Galaxy Buds3 FE son auriculares true wireless con cancelación activa de ruido, modo ambiente y seis micrófonos. Cada auricular pesa 5 g, tiene certificación IP54 y el estuche carga por USB-C, sin carga inalámbrica. Usan Bluetooth 5.4 con los códecs SBC, AAC y el propio Samsung Seamless Codec (SSC).\n\nSegún el fabricante, ofrecen hasta 8,5 h de música con el ANC desactivado y 6 h con él activado, y hasta 30 h y 24 h respectivamente contando el estuche. Los análisis publicados destacan su sonido cálido, la buena transparencia y la comodidad, y señalan como límites la cancelación de ruido, la falta de multipunto fuera de Samsung y que funciones como Auto Switch o las de Galaxy AI requieren dispositivos Samsung.",
+ "beneficios": [
+  {"titulo": "Cancelación de ruido y modo ambiente", "texto": "Incluyen ANC y un modo ambiente que, según los análisis consultados, está bien resuelto."},
+  {"titulo": "Ligeros y con IP54", "texto": "Cada auricular pesa 5 g y la certificación IP54 protege frente a polvo y salpicaduras."},
+  {"titulo": "Hasta 30 h con el estuche", "texto": "Hasta 8,5 h por auricular sin ANC y 30 h en total; con ANC, 6 h y 24 h."}
+ ],
+ "pros": [
+  "Sonido cálido con graves limpios y controlados",
+  "Modo ambiente (transparencia) bien resuelto",
+  "Ligeros (5 g) y cómodos, con IP54",
+  "Cinco preajustes de ecualizador y ecualizador personalizable"
+ ],
+ "contras": [
+  "ANC floja en las pruebas de algún análisis (9 de 20 puntos en Scarbir)",
+  "Sin multipunto para la mayoría de dispositivos y varias funciones solo con Samsung",
+  "Sin carga inalámbrica y controles táctiles poco fiables según un análisis"
+ ],
+ "ideal_para": [
+  "Usuarios de móviles o tablets Samsung Galaxy",
+  "Quien prioriza un sonido cálido y ver vídeo o jugar con buena sincronía",
+  "Quien busca unos auriculares ligeros y cómodos en la oreja"
+ ],
+ "evitar_si": [
+  "Necesitas una cancelación de ruido potente o llamadas fiables en ambientes ruidosos",
+  "Tienes un móvil que no es Samsung y quieres aprovechar todas las funciones"
+ ],
+ "caracteristicas": [
+  ["Tipo", "Intraurales true wireless"],
+  ["Cancelación de ruido", "Activa (ANC) y modo ambiente"],
+  ["Bluetooth", "5.4"],
+  ["Códecs", "SBC, AAC y Samsung Seamless Codec (SSC)"],
+  ["Autonomía por auricular", "Hasta 8,5 h sin ANC; hasta 6 h con ANC"],
+  ["Autonomía con estuche", "Hasta 30 h sin ANC; hasta 24 h con ANC"],
+  ["Resistencia", "IP54 (auriculares)"],
+  ["Peso", "5 g por auricular; estuche 41,8 g"]
+ ],
+ "destacados": [
+  ["30 h", "Con estuche, sin ANC"],
+  ["IP54", "Polvo y salpicaduras"],
+  ["5 g", "Por auricular"]
+ ],
+ "comparativa": {
+  "tipo": "Intraurales",
+  "anc": "Sí",
+  "autonomia_auricular_h": 8.5,
+  "autonomia_total_h": 30,
+  "bluetooth": "5.4",
+  "resistencia": "IP54",
+  "codecs": ["SBC", "AAC", "SSC"]
+ },
+ "faq": [
+  {"q": "¿Tienen cancelación activa de ruido?", "a": "Sí, incluyen ANC y modo ambiente. Un análisis de Scarbir puntúa el ANC con 9 de 20 y lo califica de flojo, mientras que otro análisis consultado dice que bloquea bien el sonido exterior."},
+  {"q": "¿Qué autonomía tienen?", "a": "Según Samsung, hasta 8,5 h de música con ANC desactivado y 6 h con ANC activado por auricular, y hasta 30 h y 24 h con el estuche. Scarbir midió unas 6 h con ANC."},
+  {"q": "¿Funcionan bien con móviles que no son Samsung?", "a": "Se pueden usar, pero Galaxy AI y Auto Switch funcionan solo dentro del ecosistema Samsung y las opciones de ecualizador son más limitadas sin un dispositivo Samsung."}
+ ],
+ "etiquetas": ["auriculares", "true wireless", "ANC", "Samsung", "calidad-precio"],
+ "ofertas": [
+  {"tienda": "Powerplanet", "precio": 84.00, "envio": "Envío gratis", "enlace": "https://comprasmartphone.com/auriculares/samsung-galaxy-buds3-fe", "afiliado": false},
+  {"tienda": "Fnac", "precio": 86.00, "envio": "92 € con envío", "enlace": "https://comprasmartphone.com/auriculares/samsung-galaxy-buds3-fe", "afiliado": false},
+  {"tienda": "PcComponentes", "precio": 137.99, "envio": "Versión gris; envío gratis", "enlace": "https://www.pccomponentes.com/samsung-galaxy-buds3-fe-auriculares-bluetooth-ergonomicos-con-cancelacion-activa-de-ruido-gris", "afiliado": false}
+ ],
+ "fecha_precio": "2026-10-21",
+ "imagenes": [
+  "https://img.pccomponentes.com/articles/1095/10950174/1921-samsung-galaxy-buds3-fe-auriculares-bluetooth-ergonomicos-con-cancelacion-activa-de-ruido-gris.jpg",
+  "https://thumb.pccomponentes.com/w-530-530/articles/1095/10950174/2156-samsung-galaxy-buds3-fe-auriculares-bluetooth-ergonomicos-con-cancelacion-activa-de-ruido-gris-comprar.jpg",
+  "https://thumb.pccomponentes.com/w-530-530/articles/1095/10950174/3145-samsung-galaxy-buds3-fe-auriculares-bluetooth-ergonomicos-con-cancelacion-activa-de-ruido-gris-mejor-precio.jpg",
+  "https://thumb.pccomponentes.com/w-530-530/articles/1095/10950174/4884-samsung-galaxy-buds3-fe-auriculares-bluetooth-ergonomicos-con-cancelacion-activa-de-ruido-gris-especificaciones.jpg"
+ ],
+ "credito_imagen": "PcComponentes",
+ "fuentes": [
+  {"titulo": "Samsung España: ficha del Galaxy Buds3 FE", "url": "https://www.samsung.com/es/audio-sound/galaxy-buds/galaxy-buds3-fe-black-sm-r420nzkaeub/"},
+  {"titulo": "Scarbir: Samsung Galaxy Buds3 FE review", "url": "https://www.scarbir.com/tws/samsung-galaxy-buds3-fe-review"},
+  {"titulo": "Cultura Geek: review Samsung Galaxy Buds3 FE", "url": "https://culturageek.com.ar/review-samsung-galaxy-buds3-fe-los-auriculares-mas-accesibles-de-la-familia-con-cancelacion-de-ruido-y-funciones-impulsadas-por-ia/"},
+  {"titulo": "Comprasmartphone: comparador de precios Galaxy Buds3 FE", "url": "https://comprasmartphone.com/auriculares/samsung-galaxy-buds3-fe"}
+ ]
+}

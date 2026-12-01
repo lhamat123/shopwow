@@ -1,0 +1,157 @@
+{
+ "slug": "gmktec-nucbox-k11",
+ "nombre": "GMKtec NucBox K11 (Ryzen 9 8945HS, 32 GB / 1 TB)",
+ "marca": "GMKtec",
+ "categoria": "Mini PC",
+ "gancho": "Mini PC con Ryzen 9 8945HS, 32 GB DDR5, 1 TB, 2 x USB4, OCuLink y 2 x LAN de 2,5 Gbps.",
+ "resumen": "Para quien busca un mini PC ampliable con buen rendimiento de CPU y opción de eGPU. Su punto débil es el ruido de los ventiladores bajo carga y los gráficos integrados limitados.",
+ "descripcion": "El NucBox K11 combina un Ryzen 9 8945HS con Radeon 780M, 32 GB de DDR5-5600 en dos ranuras SODIMM y un SSD de 1 TB, con una segunda ranura M.2. Tiene 2 x USB4, OCuLink PCIe 4.0, HDMI 2.1, DisplayPort y 2 x Ethernet de 2,5 Gbps, y se entrega con Windows 11 Pro.\n\nNotebookcheck le dio un 78 % y lo describe como un equipo con buena relación entre precio y rendimiento, sin estrangulamiento apreciable; Techradar destaca su ampliabilidad y el OCuLink, pero señala el ruido bajo carga y la iluminación LED llamativa. En España el precio es notablemente superior al de EE. UU. citado en esos análisis.",
+ "beneficios": [
+  {
+   "titulo": "Ampliación sencilla",
+   "texto": "Dos ranuras de RAM (hasta 96 GB) y dos M.2 2280, según Notebookcheck."
+  },
+  {
+   "titulo": "OCuLink y USB4",
+   "texto": "Permite conectar una eGPU por OCuLink; Techradar valora los dos USB4 para discos externos rápidos."
+  },
+  {
+   "titulo": "CPU competitiva",
+   "texto": "Notebookcheck midió 16.506 puntos en Cinebench R23 multinúcleo, por encima de un Core i9-13900HK."
+  }
+ ],
+ "pros": [
+  "Buen rendimiento de CPU",
+  "RAM y SSD fáciles de ampliar",
+  "Buena selección de puertos y OCuLink",
+  "BIOS con ajuste de consumo y opción para apagar los LED (Techradar)"
+ ],
+ "contras": [
+  "Ventiladores audibles a plena carga (Techradar)",
+  "Sin Wi-Fi 6E/7 de serie según Notebookcheck (Powerplanet indica Wi-Fi 6E)",
+  "Tapa de plástico transparente que se raya con facilidad y RGB llamativo"
+ ],
+ "ideal_para": [
+  "Quien quiere un mini PC ampliable para trabajo y edición ligera",
+  "Juego moderado con ajustes reducidos o con eGPU"
+ ],
+ "evitar_si": [
+  "Necesitas un equipo muy silencioso",
+  "Quieres un aspecto discreto para oficina"
+ ],
+ "caracteristicas": [
+  [
+   "Procesador",
+   "Ryzen 9 8945HS, 8 núcleos / 16 hilos, hasta 5,2 GHz"
+  ],
+  [
+   "Gráfica",
+   "Radeon 780M integrada"
+  ],
+  [
+   "Memoria",
+   "32 GB DDR5-5600, 2 ranuras (hasta 96 GB)"
+  ],
+  [
+   "Almacenamiento",
+   "1 TB SSD M.2, 2 ranuras"
+  ],
+  [
+   "Puertos",
+   "2 x USB4, 2 x USB 3.2 Gen2, 2 x USB 2.0, OCuLink, HDMI 2.1, DisplayPort"
+  ],
+  [
+   "Red",
+   "2 x Ethernet 2,5 Gbps; Wi-Fi según tienda (6 o 6E)"
+  ],
+  [
+   "Peso",
+   "624 g (Techradar)"
+  ],
+  [
+   "Sistema",
+   "Windows 11 Pro"
+  ]
+ ],
+ "destacados": [
+  [
+   "32 GB",
+   "DDR5"
+  ],
+  [
+   "8 núcleos",
+   "Ryzen 9 8945HS"
+  ],
+  [
+   "OCuLink",
+   "eGPU"
+  ]
+ ],
+ "comparativa": {
+  "procesador": "Ryzen 9 8945HS",
+  "grafica": "Radeon 780M integrada",
+  "gpu_dedicada": "No",
+  "ram_gb": 32,
+  "almacenamiento_gb": 1000,
+  "pantalla_pulgadas": null,
+  "panel": null,
+  "peso_g": 624,
+  "bateria_wh": null,
+  "sistema": "Windows 11"
+ },
+ "faq": [
+  {
+   "q": "¿Se puede conectar una gráfica externa?",
+   "a": "Sí, mediante el puerto OCuLink PCIe 4.0, según Techradar y Notebookcheck."
+  },
+  {
+   "q": "¿Se pueden apagar las luces RGB?",
+   "a": "Techradar indica que la BIOS permite apagar la iluminación LED; Notebookcheck señala que no se apagan fácilmente. Conviene comprobarlo."
+  }
+ ],
+ "etiquetas": [
+  "ordenador",
+  "mini pc",
+  "amd",
+  "oculink",
+  "ampliable"
+ ],
+ "ofertas": [
+  {
+   "tienda": "Powerplanet",
+   "precio": 1249.0,
+   "envio": "Envío gratis a la península; versión negra",
+   "enlace": "https://www.powerplanetonline.com/es/gmktec-nucbox-k11-ryzen-9-8945hs32gb-ddr5-1tb-ssd-win-11-negro-mini-pc-gaming",
+   "afiliado": false
+  },
+  {
+   "tienda": "PcComponentes",
+   "precio": 1089.0,
+   "envio": "",
+   "enlace": "https://www.pccomponentes.com/mini-pc-gmktec-nucbox-k11-amd-ryzen-9-8945hs-32gb-1tb-ssd-radeon-780m-windows-11-pro-wi-fi-6",
+   "afiliado": false
+  }
+ ],
+ "fecha_precio": "2026-11-02",
+ "imagenes": [
+  "https://www.powerplanetonline.com/cdnassets/GMKtec-NucBox-K11-negro-001_l_sf.webp?w=1280&q=75&format=webp",
+  "https://www.powerplanetonline.com/cdnassets/GMKtec-NucBox-K11_32_1-negro-002jpg_ad_l.jpg?w=1280&q=75&format=webp",
+  "https://www.powerplanetonline.com/cdnassets/GMKtec-NucBox-K11_32_1-negro-003jpg_ad_l.jpg?w=1280&q=75&format=webp",
+  "https://www.powerplanetonline.com/cdnassets/GMKtec-NucBox-K11_32_1-negro-004jpg_ad_l.jpg?w=1280&q=75&format=webp"
+ ],
+ "credito_imagen": "Powerplanet",
+ "fuentes": [
+  {
+   "titulo": "Notebookcheck: GMK NucBox K11 review",
+   "url": "https://www.notebookcheck.net/GMK-NucBox-K11-mini-PC-review-Strong-performance-per-dollar-with-AMD-Zen-4.968377.0.html"
+  },
+  {
+   "titulo": "Techradar: GMKtec NucBox K11 review",
+   "url": "https://www.techradar.com/computing/gmktec-nucbox-k11-review"
+  },
+  {
+   "titulo": "PcComponentes: ficha del NucBox K11 32 GB / 1 TB",
+   "url": "https://www.pccomponentes.com/mini-pc-gmktec-nucbox-k11-amd-ryzen-9-8945hs-32gb-1tb-ssd-radeon-780m-windows-11-pro-wi-fi-6"
+  }
+ ]
+}

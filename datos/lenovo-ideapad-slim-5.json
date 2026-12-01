@@ -1,0 +1,75 @@
+{
+ "slug": "lenovo-ideapad-slim-5",
+ "nombre": "Lenovo IdeaPad Slim 5 16IMH9 (Core Ultra 5 125H, 32 GB / 1 TB)",
+ "marca": "Lenovo",
+ "categoria": "Portátiles trabajo",
+ "gancho": "Portátil de 16 pulgadas con Core Ultra 5 125H, 32 GB de RAM, 1 TB de SSD y batería de 76 Wh.",
+ "resumen": "Es un portátil de 16 pulgadas para ofimática y trabajo diario que ofrece mucha RAM y almacenamiento por su precio. Su punto débil es el panel IPS básico de 60 Hz, que en los análisis de la serie queda justo en color.",
+ "descripcion": "La versión 16IMH9 que vende El Corte Inglés combina el Intel Core Ultra 5 125H con gráficos integrados, 32 GB de RAM LPDDR5X y un SSD NVMe de 1 TB. La pantalla es un IPS de 16 pulgadas con resolución 1920 x 1200 y 60 Hz, sin táctil. Incluye Windows 11 Home, lector de huellas y cargador de 100 W.\n\nEl chasis mide 35,6 x 25,1 x 1,7 cm y pesa 1,82 kg, con una batería de 76 Wh. Los puertos son dos USB-C 3.2 Gen 1, dos USB-A 3.2 Gen 1 y HDMI 1.4, con Wi-Fi 6E y Bluetooth 5.2. Los análisis de Notebookcheck de otras variantes de la serie Slim 5 16 (con Intel Core 5 210H y AMD Ryzen AI 5 330) señalan buena autonomía y buen rendimiento para uso de oficina, con un panel base de color limitado.",
+ "beneficios": [
+  {"titulo": "RAM y SSD generosos", "texto": "32 GB de RAM y 1 TB de SSD en esta configuración, más de lo habitual en equipos de este rango de precio."},
+  {"titulo": "Batería de 76 Wh", "texto": "Notebookcheck destaca la buena autonomía de la serie en las variantes que ha analizado, con unas 10 horas de navegación en la versión AMD."},
+  {"titulo": "Conectividad completa", "texto": "Incluye USB-A, USB-C, HDMI y lector de huellas, de modo que no requiere adaptadores para el uso habitual."}
+ ],
+ "pros": [
+  "32 GB de RAM LPDDR5X y 1 TB de SSD",
+  "Buena autonomía según los análisis de la serie",
+  "Admite dos SSD M.2 y dos módulos de RAM en la variante Intel analizada por Notebookcheck",
+  "Puertos USB-A, USB-C y HDMI"
+ ],
+ "contras": [
+  "Panel IPS básico con color limitado (por debajo del 60 % de sRGB en las variantes analizadas)",
+  "Pesa 1,82 kg, bastante para un equipo que se presenta como delgado",
+  "Gráficos integrados: rendimiento 3D flojo"
+ ],
+ "ideal_para": [
+  "Ofimática y multitarea con muchas pestañas y aplicaciones",
+  "Estudiantes que quieren pantalla grande y mucha memoria"
+ ],
+ "evitar_si": [
+  "Necesitas una pantalla con buen color para diseño o edición",
+  "Buscas un equipo ligero para llevar a diario"
+ ],
+ "caracteristicas": [
+  ["Procesador", "Intel Core Ultra 5 125H"],
+  ["Gráfica", "Intel integrada"],
+  ["Memoria", "32 GB LPDDR5X 7467 MHz"],
+  ["Almacenamiento", "SSD NVMe de 1 TB"],
+  ["Pantalla", "16\" IPS, 1920 x 1200, 60 Hz"],
+  ["Batería", "76 Wh, cargador de 100 W"],
+  ["Conectividad", "Wi-Fi 6E, Bluetooth 5.2, 2x USB-C, 2x USB-A, HDMI 1.4"],
+  ["Peso", "1,82 kg"]
+ ],
+ "destacados": [["32 GB", "RAM"], ["1 TB", "SSD"], ["76 Wh", "Batería"]],
+ "comparativa": {
+  "procesador": "Intel Core Ultra 5 125H",
+  "grafica": "Intel integrada",
+  "gpu_dedicada": "No",
+  "ram_gb": 32,
+  "almacenamiento_gb": 1000,
+  "pantalla_pulgadas": 16,
+  "panel": "IPS 60 Hz",
+  "peso_g": 1820,
+  "bateria_wh": 76,
+  "sistema": "Windows 11"
+ },
+ "faq": [
+  {"q": "¿Tiene gráfica dedicada?", "a": "No, usa los gráficos integrados del procesador, suficientes para ofimática pero limitados para juegos y 3D."},
+  {"q": "¿Qué sistema operativo trae?", "a": "Windows 11 Home."},
+  {"q": "¿Se puede ampliar?", "a": "Notebookcheck indica que la variante Intel que analizó admite dos SSD M.2 y dos módulos de RAM; conviene comprobarlo en la versión concreta con RAM LPDDR5X, que suele ir soldada."}
+ ],
+ "etiquetas": ["ordenador", "portátil", "trabajo", "Windows 11", "16 pulgadas"],
+ "ofertas": [
+  {"tienda": "El Corte Inglés", "precio": 829.00, "envio": "Envío gratuito, según Geeknetic. Versión gris 32 GB / 1 TB.", "enlace": "https://www.geeknetic.es/comparador-precios/portatil-lenovo-ideapad-slim-5-16imh9-16-pulgadas-intel-core-ultra-5-125h-32gb-1tb-ssd-ips-gris/comprar/", "afiliado": false}
+ ],
+ "fecha_precio": "2026-11-02",
+ "imagenes": [
+  "https://acf.geeknetic.es/cpi/imgp/products/31474/31474-portatil-lenovo-ideapad-slim-5-16imh9-16-pulgadas-intel-core-ultra-5-125h-32gb-1tb-ssd-ips-gris-1759125322.png"
+ ],
+ "credito_imagen": "Geeknetic (comparador de precios)",
+ "fuentes": [
+  {"titulo": "Geeknetic: ficha y precio IdeaPad Slim 5 16IMH9", "url": "https://www.geeknetic.es/comparador-precios/portatil-lenovo-ideapad-slim-5-16imh9-16-pulgadas-intel-core-ultra-5-125h-32gb-1tb-ssd-ips-gris/comprar/"},
+  {"titulo": "Notebookcheck: IdeaPad Slim 5 16, Intel Core 5 vs AMD Ryzen 5", "url": "https://www.notebookcheck.org/Analisis-del-portatil-Lenovo-IdeaPad-Slim-5-16-Intel-Core-i5-vs-AMD-Ryzen-5.1174946.0.html"},
+  {"titulo": "Notebookcheck: IdeaPad Slim 5 16 con Ryzen AI 5 330", "url": "https://www.notebookcheck.net/Performance-vs-quality-Where-does-the-Lenovo-IdeaPad-Slim-5-16-land.1170505.0.html"}
+ ]
+}

@@ -1,0 +1,169 @@
+{
+ "slug": "philips-oled801-55",
+ "nombre": "Philips OLED801 55″ (55OLED801/12)",
+ "marca": "Philips",
+ "seccion": "Televisores",
+ "categoria": "OLED",
+ "gancho": "OLED con Ambilight de 3 lados, Dolby Vision, 4 HDMI 2.1 y Titan OS, desde unos 890 euros en 55″.",
+ "resumen": "Es un OLED de gama media para quien valora Ambilight y Dolby Vision a precio contenido. Su punto débil es Titan OS y un brillo de unos 1.000 nits, inferior al de los modelos superiores.",
+ "descripcion": "El Philips 55OLED801/12 usa un panel OLED EX de LG Display con 120 Hz, un pico de brillo de 1.000 nits (APL 3 %), procesador P5 AI Gen 7 y cuatro HDMI 2.1, según AVcesar. Admite Dolby Vision (no la versión 2), HDR10+ Adaptive y HLG, e incorpora Ambilight de tres lados con AmbiScape para sincronizar hasta cuatro lámparas.\n\nEl sonido es 2.0 de 20 W con Dolby Atmos y DTS:X. El sistema es Titan OS, que sustituye a Google TV; T3, en su análisis del OLED811 con la misma plataforma, critica anuncios con audio automático y una búsqueda por voz poco precisa. No hemos encontrado un análisis independiente de laboratorio de este modelo concreto.",
+ "beneficios": [
+  {
+   "titulo": "Ambilight de tres lados",
+   "texto": "Ambilight en tres lados con AmbiScape para sincronizar hasta cuatro lámparas compatibles."
+  },
+  {
+   "titulo": "Dolby Vision y juegos",
+   "texto": "Dolby Vision y HDR10+ Adaptive, con cuatro HDMI 2.1, VRR y 8 ms de latencia a 120 Hz según AVcesar."
+  },
+  {
+   "titulo": "Precio contenido",
+   "texto": "Entre 889 y 999 euros en tiendas españolas, frente a un PVPR de 1.499 euros citado por AVcesar."
+  }
+ ],
+ "pros": [
+  "Ambilight de tres lados y AmbiScape",
+  "Dolby Vision y HDR10+ Adaptive",
+  "Cuatro HDMI 2.1 con 4K a 120 Hz",
+  "Precio ajustado en tiendas españolas"
+ ],
+ "contras": [
+  "Titan OS recibe críticas por anuncios y búsqueda por voz (T3, sobre el OLED811)",
+  "Brillo de 1.000 nits, inferior a gamas superiores",
+  "Sonido 2.0 de 20 W, justo sin barra"
+ ],
+ "ideal_para": [
+  "Quien quiere Ambilight y Dolby Vision con presupuesto contenido",
+  "Jugadores con consola que necesitan HDMI 2.1"
+ ],
+ "evitar_si": [
+  "Prefieres Google TV o un sistema sin publicidad en pantalla",
+  "Necesitas el máximo brillo HDR"
+ ],
+ "caracteristicas": [
+  [
+   "Tamaño",
+   "55 pulgadas"
+  ],
+  [
+   "Panel",
+   "OLED EX, 4K (3840 x 2160)"
+  ],
+  [
+   "Frecuencia",
+   "120 Hz (la ficha de LDLC indica 100 Hz nativos)"
+  ],
+  [
+   "HDR",
+   "Dolby Vision, HDR10+ Adaptive, HDR10+, HLG"
+  ],
+  [
+   "HDMI 2.1",
+   "4 puertos"
+  ],
+  [
+   "Sistema",
+   "Titan OS"
+  ],
+  [
+   "Ambilight",
+   "3 lados, con AmbiScape"
+  ],
+  [
+   "Peso",
+   "17,3 kg sin peana (17,6 kg con peana)"
+  ]
+ ],
+ "destacados": [
+  [
+   "3 lados",
+   "Ambilight"
+  ],
+  [
+   "4",
+   "HDMI 2.1"
+  ],
+  [
+   "1.000 nits",
+   "Pico de brillo declarado"
+  ]
+ ],
+ "comparativa": {
+  "pulgadas": 55,
+  "panel": "OLED",
+  "resolucion": "4K",
+  "hz": 120,
+  "hdr": "Dolby Vision, HDR10+ Adaptive, HLG",
+  "smart_tv": "Titan OS",
+  "hdmi_21": 4,
+  "peso_kg": 17.3
+ },
+ "faq": [
+  {
+   "q": "¿Usa Google TV?",
+   "a": "No. Usa Titan OS, que sustituye a Google TV en los Philips de 2026."
+  },
+  {
+   "q": "¿Tiene Dolby Vision?",
+   "a": "Sí, aunque no la versión Dolby Vision 2, según AVcesar."
+  }
+ ],
+ "etiquetas": [
+  "televisor",
+  "OLED",
+  "Philips",
+  "55 pulgadas",
+  "Ambilight",
+  "Dolby Vision",
+  "Titan OS"
+ ],
+ "ofertas": [
+  {
+   "tienda": "PowerPlanet",
+   "precio": 889.0,
+   "envio": "Desde 13,95 €; 55″ (55OLED801/12)",
+   "enlace": "https://www.powerplanetonline.com/es/philips-ambilight-55-pulgadas-negro",
+   "afiliado": false
+  },
+  {
+   "tienda": "PcComponentes",
+   "precio": 899.0,
+   "envio": "Envío gratuito a partir de 50 €; entrega en 24 h; 55″",
+   "enlace": "https://www.pccomponentes.com/opiniones/tv-philips-oled-55oled801-12-55-4k-ultrahd-120hz-smart-tv-titan-os-hdr10-ambilight",
+   "afiliado": false
+  },
+  {
+   "tienda": "LDLC",
+   "precio": 999.0,
+   "envio": "En stock; oferta hasta el 30/11; 55″",
+   "enlace": "https://www.ldlc.com/es-es/ficha/PB00747503.html",
+   "afiliado": false
+  }
+ ],
+ "fecha_precio": "2026-11-25",
+ "imagenes": [
+  "https://media.ldlc.com/r1600/ld/products/00/06/35/84/LD0006358401.jpg",
+  "https://media.ldlc.com/r1600/ld/products/00/06/35/84/LD0006358402.jpg",
+  "https://media.ldlc.com/r1600/ld/products/00/06/35/84/LD0006358405.jpg",
+  "https://img.pccomponentes.com/articles/1118/11187805/1120-tv-philips-oled-55oled801-12-55-4k-ultrahd-120hz-smart-tv-titan-os-hdr10-ambilight-a3e38917-fc9e-48cd-a379-2573af248019.jpg"
+ ],
+ "credito_imagen": "LDLC y PcComponentes",
+ "fuentes": [
+  {
+   "titulo": "AVcesar - Philips OLED801 (características y precio)",
+   "url": "https://www.avcesar.com/tv-philips-oled801-55-65-avec-dalle-oled-se-1-000-nits-ambilight-3-cotes-et-titan-os-48162"
+  },
+  {
+   "titulo": "T3 - Philips OLED811 review (Titan OS)",
+   "url": "https://www.t3.com/tech/tvs/philips-oled-811-review"
+  },
+  {
+   "titulo": "LDLC - ficha Philips 55OLED801/12",
+   "url": "https://www.ldlc.com/es-es/ficha/PB00747503.html"
+  },
+  {
+   "titulo": "PowerPlanet - ficha Philips 55OLED801/12",
+   "url": "https://www.powerplanetonline.com/es/philips-ambilight-55-pulgadas-negro"
+  }
+ ]
+}

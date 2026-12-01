@@ -1,0 +1,151 @@
+{
+ "slug": "lg-qned86-65",
+ "nombre": "LG QNED evo MiniLED AI 65″ (65QNED86B6B)",
+ "marca": "LG",
+ "seccion": "Televisores",
+ "categoria": "QLED y Mini-LED",
+ "gancho": "Mini-LED de 65″ con 2.040 zonas, 4 HDMI 2.1, webOS y 144 Hz de VRR por 666 euros.",
+ "resumen": "Es una opción de pantalla grande para jugar y ver deporte en salones luminosos, con cuatro HDMI 2.1 y antirreflejos. Su punto débil es el sonido integrado (20 W, 2.0) y el blooming en escenas oscuras con objetos brillantes.",
+ "descripcion": "El LG 65QNED86B6B es un televisor 4K de 65 pulgadas con retroiluminación Mini-LED de 2.040 zonas de atenuación, procesador α8 AI 4K Gen3 y webOS. Según la ficha de PcComponentes declara hasta 800 nits de brillo, tratamiento antirreflejos, VRR hasta 144 Hz (Motion Booster hasta 288 Hz), FreeSync Premium y cuatro puertos HDMI 2.1. Admite HDR10, HLG y Dolby Vision, y no se indica compatibilidad con HDR10+.\n\nLa reseña de TechRadar del QNED85, modelo de la misma serie, lo describe como una imagen brillante y colorida, adecuada para salas iluminadas y con buen rendimiento en juegos y deporte, pero con blooming en escenas oscuras de alto contraste, ángulos de visión inferiores a los de un OLED y un sonido que se queda corto. OCU cita para este modelo un panel de 120 Hz nativos, sonido 2.0 de 20 W sin Dolby Atmos y clase energética E.",
+ "beneficios": [
+  {
+   "titulo": "Pensado para consolas y PC",
+   "texto": "Cuatro HDMI 2.1, VRR hasta 144 Hz, FreeSync Premium y Motion Booster hasta 288 Hz según la ficha de PcComponentes."
+  },
+  {
+   "titulo": "Control de iluminación Mini-LED",
+   "texto": "2.040 zonas de atenuación y hasta 800 nits declarados, con tratamiento antirreflejos para salas con luz."
+  },
+  {
+   "titulo": "webOS y sintonizadores completos",
+   "texto": "Mando Magic Remote y sintonizadores DVB-T2, DVB-C y DVB-S2 con CI+."
+  }
+ ],
+ "pros": [
+  "Cuatro puertos HDMI 2.1 con VRR",
+  "Imagen brillante y colorida según TechRadar (QNED85, misma serie)",
+  "Dolby Vision y antirreflejos",
+  "Buen precio frente al PVPR de 1.549 € que indica PcComponentes"
+ ],
+ "contras": [
+  "Blooming en escenas oscuras de alto contraste según TechRadar (QNED85)",
+  "Sonido de 20 W, 2.0 y sin Dolby Atmos según OCU",
+  "Sin HDR10+ y ángulos de visión peores que un OLED"
+ ],
+ "ideal_para": [
+  "Jugadores de consola o PC que necesitan varios HDMI 2.1",
+  "Salones luminosos donde se ve deporte y series de día"
+ ],
+ "evitar_si": [
+  "Ves la tele con la luz apagada y buscas negros profundos: un OLED lo hace mejor",
+  "No quieres comprar una barra de sonido aparte"
+ ],
+ "caracteristicas": [
+  [
+   "Tamaño",
+   "65 pulgadas"
+  ],
+  [
+   "Panel",
+   "Mini-LED, 4K (3840 x 2160), 2.040 zonas"
+  ],
+  [
+   "Frecuencia",
+   "120 Hz nativos según OCU; VRR hasta 144 Hz"
+  ],
+  [
+   "HDR",
+   "HDR10, HLG, Dolby Vision"
+  ],
+  [
+   "Brillo",
+   "Hasta 800 nits según la ficha"
+  ],
+  [
+   "Sistema",
+   "webOS con procesador α8 AI 4K Gen3"
+  ],
+  [
+   "HDMI",
+   "4 puertos HDMI 2.1"
+  ],
+  [
+   "Sonido",
+   "2.0, 20 W"
+  ]
+ ],
+ "destacados": [
+  [
+   "2.040",
+   "Zonas de atenuación"
+  ],
+  [
+   "4",
+   "Puertos HDMI 2.1"
+  ],
+  [
+   "144 Hz",
+   "VRR máximo"
+  ]
+ ],
+ "comparativa": {
+  "pulgadas": 65,
+  "panel": "Mini-LED",
+  "resolucion": "4K",
+  "hz": 120,
+  "hdr": "HDR10, HLG, Dolby Vision",
+  "smart_tv": "webOS",
+  "hdmi_21": 4,
+  "peso_kg": 21.5
+ },
+ "faq": [
+  {
+   "q": "¿Tiene HDR10+?",
+   "a": "La ficha de PcComponentes solo lista HDR10, HLG y Dolby Vision, y la reseña de TechRadar del QNED85 señala que no admite HDR10+."
+  },
+  {
+   "q": "¿Hace falta una barra de sonido?",
+   "a": "Lleva 20 W en 2.0 y OCU anota que no tiene Dolby Atmos; TechRadar recomienda una barra para una experiencia más completa."
+  }
+ ],
+ "etiquetas": [
+  "televisor",
+  "Mini-LED",
+  "LG",
+  "webOS",
+  "gaming",
+  "65 pulgadas"
+ ],
+ "ofertas": [
+  {
+   "tienda": "PcComponentes",
+   "precio": 666.0,
+   "envio": "Versión de 65″. Vendido y enviado por PcComponentes; envío desde 22,99 €",
+   "enlace": "https://www.pccomponentes.com/tv-lg-qned-evo-miniled-ai-65qned86b6b-4k-ultrahd-144hz-smart-tv-webos-dolby-vision",
+   "afiliado": false
+  }
+ ],
+ "fecha_precio": "2026-11-25",
+ "imagenes": [
+  "https://img.pccomponentes.com/articles/1107/11076111/1557-tv-lg-qned-evo-miniled-ai-65qned86b6b.jpg",
+  "https://thumb.pccomponentes.com/w-530-530/articles/1107/11076111/2922-tv-lg-qned-evo-miniled-ai-65qned86b6b-comprar.jpg",
+  "https://thumb.pccomponentes.com/w-530-530/articles/1107/11076111/345-tv-lg-qned-evo-miniled-ai-65qned86b6b-mejor-precio.jpg",
+  "https://thumb.pccomponentes.com/w-530-530/articles/1107/11076111/467-tv-lg-qned-evo-miniled-ai-65qned86b6b-especificaciones.jpg",
+  "https://thumb.pccomponentes.com/w-530-530/articles/1107/11076111/5313-tv-lg-qned-evo-miniled-ai-65qned86b6b-caracteristicas.jpg"
+ ],
+ "credito_imagen": "PcComponentes",
+ "fuentes": [
+  {
+   "titulo": "PcComponentes: ficha del LG 65QNED86B6B",
+   "url": "https://www.pccomponentes.com/tv-lg-qned-evo-miniled-ai-65qned86b6b-4k-ultrahd-144hz-smart-tv-webos-dolby-vision"
+  },
+  {
+   "titulo": "OCU: LG 65QNED86B6B",
+   "url": "https://www.ocu.org/tecnologia/television/comparador/lg-65qned86b6b-aeu/15/130186"
+  },
+  {
+   "titulo": "TechRadar: reseña del LG QNED evo AI QNED85 (modelo de la misma serie)",
+   "url": "https://global.techradar.com/es-mx/televisions/resena-lg-qned-evo-ai-qned85-una-miniled-brillante-rapida-y-lista-para-el-verano-futbolero"
+  }
+ ]
+}

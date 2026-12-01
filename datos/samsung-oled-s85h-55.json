@@ -1,0 +1,159 @@
+{
+ "slug": "samsung-oled-s85h-55",
+ "nombre": "Samsung OLED S85H 55″ (TQ55S85HAEXXC)",
+ "marca": "Samsung",
+ "seccion": "Televisores",
+ "categoria": "OLED",
+ "gancho": "OLED de acceso de Samsung con 100 Hz, antirreflejos y 7 años de actualizaciones; sin Dolby Vision.",
+ "resumen": "Es un OLED de gama media para quien busca buena imagen con presupuesto moderado y un modo de juego rápido. Su punto débil es que no soporta Dolby Vision y el brillo HDR queda por debajo del S90H.",
+ "descripcion": "El Samsung TQ55S85HAEXXC es el S85H de 55 pulgadas, con panel OLED antirreflejos de 100 Hz nativos, HDR10+ y Filmmaker Mode, Tizen con AirPlay 2 y 7 años de actualizaciones de sistema prometidos por Samsung, según Tom's Guide.\n\nTom's Guide lo considera un OLED de gama media muy competitivo, con buena imagen, muchos modos de imagen, un modo juego con 9,2 ms de latencia y diseño delgado. Midió 770 nits en HDR y 470 nits en SDR, y como contras cita la falta de Dolby Vision, los altavoces flojos y las patas poco firmes. La mejora sobre el S85F es incremental.",
+ "beneficios": [
+  {
+   "titulo": "Modo juego rápido",
+   "texto": "Latencia de entrada de 9,2 ms según Tom's Guide; Spider-Man 2 alcanzó 120 fps."
+  },
+  {
+   "titulo": "Soporte largo",
+   "texto": "Samsung promete hasta siete años de actualizaciones de sistema, según el análisis."
+  },
+  {
+   "titulo": "Diseño fino",
+   "texto": "Bisel muy delgado y perfil minimalista; 13,0 kg sin base según PowerPlanet."
+  }
+ ],
+ "pros": [
+  "Calidad de imagen destacada para su rango, según Tom's Guide",
+  "Modo juego con 9,2 ms de latencia",
+  "Muchos modos de imagen y AI Soccer Mode",
+  "Diseño delgado y ligero"
+ ],
+ "contras": [
+  "No soporta Dolby Vision",
+  "Sonido de los altavoces flojo",
+  "Las patas del soporte no transmiten firmeza",
+  "Menos brillo HDR que el S90H (770 nits medidos)"
+ ],
+ "ideal_para": [
+  "Quien quiere un OLED con presupuesto moderado",
+  "Ver deporte con los modos de imagen específicos"
+ ],
+ "evitar_si": [
+  "Necesitas Dolby Vision",
+  "Buscas el máximo brillo HDR para una sala muy luminosa"
+ ],
+ "caracteristicas": [
+  [
+   "Tamaño",
+   "55 pulgadas"
+  ],
+  [
+   "Panel",
+   "OLED, 4K (3840 x 2160), antirreflejos"
+  ],
+  [
+   "Frecuencia",
+   "100 Hz nativos"
+  ],
+  [
+   "HDR",
+   "HDR10+, Filmmaker Mode (sin Dolby Vision)"
+  ],
+  [
+   "HDMI",
+   "4 puertos (versión no confirmada en la ficha de tienda)"
+  ],
+  [
+   "Sistema",
+   "Tizen"
+  ],
+  [
+   "Brillo medido",
+   "770 nits HDR, 470 nits SDR (10 %)"
+  ],
+  [
+   "Peso",
+   "13,0 kg sin base (13,4 kg con soporte)"
+  ]
+ ],
+ "destacados": [
+  [
+   "100 Hz",
+   "Panel nativo"
+  ],
+  [
+   "9,2 ms",
+   "Latencia de entrada"
+  ],
+  [
+   "770 nits",
+   "Brillo HDR (10 %)"
+  ]
+ ],
+ "comparativa": {
+  "pulgadas": 55,
+  "panel": "OLED",
+  "resolucion": "4K",
+  "hz": 100,
+  "hdr": "HDR10+, HLG",
+  "smart_tv": "Tizen",
+  "hdmi_21": null,
+  "peso_kg": 13.0
+ },
+ "faq": [
+  {
+   "q": "¿Soporta Dolby Vision?",
+   "a": "No, según Tom's Guide."
+  },
+  {
+   "q": "¿Cuánto brilla?",
+   "a": "Tom's Guide midió 770 nits en HDR y 470 nits en SDR con ventana del 10 %."
+  }
+ ],
+ "etiquetas": [
+  "televisor",
+  "OLED",
+  "Samsung",
+  "55 pulgadas",
+  "100 Hz",
+  "Tizen",
+  "calidad-precio"
+ ],
+ "ofertas": [
+  {
+   "tienda": "PcComponentes",
+   "precio": 859.0,
+   "envio": "Envío gratuito a partir de 50 €; entrega en 24 h según listado; 55″",
+   "enlace": "https://www.pccomponentes.com/tv-samsung-oled-tq55s85haexxc-55-4k-ultrahd-100hz-smart-tv-tizen-hdr10-dolby-atmos",
+   "afiliado": false
+  },
+  {
+   "tienda": "PowerPlanet",
+   "precio": 909.0,
+   "envio": "Desde 13,95 €; 55″ (TQ55S85HAEXXC)",
+   "enlace": "https://www.powerplanetonline.com/es/televisor-samsung-tq55s85hae-negro",
+   "afiliado": false
+  }
+ ],
+ "fecha_precio": "2026-11-25",
+ "imagenes": [
+  "https://img.pccomponentes.com/articles/1116/11167551/1106-tv-samsung-oled-tq55s85haexxc-55-4k-ultrahd-100hz-smart-tv-tizen-hdr10-dolby-atmos.jpg",
+  "https://www.powerplanetonline.com/cdnassets/products/120724/samsung-tq55s85hae-55-pulgadas-negro-principal_l.webp?w=1280&q=75&format=webp",
+  "https://www.powerplanetonline.com/cdnassets/products/120724/samsung-tq55s85hae-55-pulgadas-negro-3_ad_l.webp?w=1280&q=75&format=webp",
+  "https://www.powerplanetonline.com/cdnassets/products/120724/samsung-tq55s85hae-55-pulgadas-negro-2_ad_l.webp?w=1280&q=75&format=webp"
+ ],
+ "credito_imagen": "PcComponentes y PowerPlanet",
+ "fuentes": [
+  {
+   "titulo": "Tom's Guide - Samsung S85H OLED review",
+   "url": "https://www.tomsguide.com/tvs/oled-tvs/samsung-s85h-oled-review"
+  },
+  {
+   "titulo": "Tom's Guide - Samsung S90H OLED review",
+   "url": "https://www.tomsguide.com/tvs/oled-tvs/samsung-s90h-oled-tv-review"
+  },
+  {
+   "titulo": "PowerPlanet - ficha Samsung TQ55S85HAEXXC",
+   "url": "https://www.powerplanetonline.com/es/televisor-samsung-tq55s85hae-negro"
+  }
+ ]
+}

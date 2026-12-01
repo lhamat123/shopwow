@@ -1,0 +1,89 @@
+{
+  "slug": "oneplus-15",
+  "nombre": "OnePlus 15",
+  "marca": "OnePlus",
+  "categoria": "Gama alta",
+  "gancho": "AMOLED LTPO de 6,78\" a 165 Hz, Snapdragon 8 Elite Gen 5, batería de 7.300 mAh y carga de 120 W.",
+  "resumen": "Para quien prioriza la autonomía, la carga rápida y el rendimiento sostenido en un móvil de gama alta. Su punto débil es que la política de actualizaciones (4 versiones de Android) queda por debajo de los 7 años de Google o Samsung.",
+  "descripcion": "El OnePlus 15 es el buque insignia de OnePlus para 2025-2026. Monta una pantalla LTPO AMOLED de 6,78 pulgadas con resolución 1272 x 2772, tasa de refresco de hasta 165 Hz y protección Gorilla Glass Victus 2. Lleva el chip Snapdragon 8 Elite Gen 5, 12 o 16 GB de RAM, almacenamiento UFS 4.1 de 256 GB a 1 TB sin ranura microSD, y Android 16 con OxygenOS 16. Su conjunto trasero son tres sensores de 50 MP: principal con OIS, ultra gran angular y teleobjetivo periscópico con zoom óptico 3,5x.\n\nLa batería es de 7.300 mAh, con carga por cable de 120 W SUPERVOOC y carga inalámbrica de 50 W. Según la ficha de GSMArena tiene certificación IP68 e IP69K y pesa entre 211 y 215 g según la versión. Los análisis destacan la autonomía, la pantalla y el rendimiento, y señalan como puntos mejorables el calentamiento en cargas prolongadas, la cámara frente a su antecesor y el tamaño.",
+  "beneficios": [
+    {"titulo": "Autonomía y carga rápida", "texto": "Batería de 7.300 mAh; en las pruebas de GSMArena registró 23:07 h de uso activo y la carga de 120 W llenó el móvil en unos 41 minutos."},
+    {"titulo": "Pantalla de 165 Hz", "texto": "Panel LTPO AMOLED de 6,78\" con HDR10+ y Dolby Vision; GSMArena midió picos de unos 3.390 nits en zonas pequeñas."},
+    {"titulo": "Rendimiento", "texto": "Con el Snapdragon 8 Elite Gen 5, Teknófilo registró más de 3,85 millones de puntos en AnTuTu v11."}
+  ],
+  "pros": [
+    "Autonomía muy alta y carga de 120 W por cable",
+    "Pantalla de 165 Hz muy luminosa con soporte HDR",
+    "Rendimiento de gama alta en benchmarks",
+    "Certificación IP68 e IP69K"
+  ],
+  "contras": [
+    "Rendimiento de la CPU baja un 23 % tras 15 minutos de carga según Teknófilo",
+    "Solo 4 actualizaciones de Android y 6 años de parches de seguridad",
+    "Grande y pesado (211-215 g), sin Qi2 ni jack de 3,5 mm"
+  ],
+  "ideal_para": [
+    "Usuarios que quieren máxima autonomía y recarga muy rápida",
+    "Quien juega o usa apps exigentes y valora una pantalla fluida",
+    "Quien busca un gama alta con resistencia al agua y al polvo"
+  ],
+  "evitar_si": [
+    "Quieres siete años de actualizaciones de Android como en Google o Samsung",
+    "Prefieres un móvil compacto y ligero"
+  ],
+  "caracteristicas": [
+    ["Pantalla", "LTPO AMOLED 6,78\", 1272 x 2772, 165 Hz"],
+    ["Procesador", "Qualcomm Snapdragon 8 Elite Gen 5"],
+    ["Memoria", "12 GB de RAM; 256 GB UFS 4.1 (también 16 GB y 512 GB / 1 TB), sin microSD"],
+    ["Cámara principal", "50 MP, f/1.8, con OIS; ultra gran angular 50 MP y periscopio 50 MP (3,5x)"],
+    ["Batería", "7.300 mAh"],
+    ["Carga", "120 W por cable; 50 W inalámbrica"],
+    ["Sistema", "Android 16 con OxygenOS 16"],
+    ["Resistencia y peso", "IP68 / IP69K; 211-215 g"]
+  ],
+  "destacados": [
+    ["7.300 mAh", "Batería"],
+    ["120 W", "Carga por cable"],
+    ["165 Hz", "Pantalla LTPO AMOLED"]
+  ],
+  "comparativa": {
+    "pantalla_pulgadas": 6.78,
+    "panel": "LTPO AMOLED",
+    "hz": 165,
+    "procesador": "Snapdragon 8 Elite Gen 5",
+    "ram_gb": 12,
+    "almacenamiento_gb": 256,
+    "bateria_mah": 7300,
+    "carga_w": 120,
+    "camara_mp": 50,
+    "sistema": "Android 16",
+    "actualizaciones_anos": 4,
+    "peso_g": 215,
+    "resistencia": "IP68/IP69K",
+    "cinco_g": "Sí"
+  },
+  "faq": [
+    {"q": "¿Cuánta RAM y almacenamiento tiene el OnePlus 15?", "a": "Se ofrece con 12 o 16 GB de RAM y 256 o 512 GB, además de una versión de 1 TB con 16 GB, sin ranura microSD, según GSMArena."},
+    {"q": "¿Cuántas actualizaciones recibe?", "a": "Teknófilo indica cuatro actualizaciones principales de Android y seis años de parches de seguridad."},
+    {"q": "¿Qué carga admite?", "a": "120 W por cable con el cargador propietario (55 W con un cargador PPS estándar) y 50 W inalámbrica, según Teknófilo y GSMArena."}
+  ],
+  "etiquetas": ["móvil", "OnePlus", "Android", "gama alta", "Snapdragon 8 Elite Gen 5", "carga rápida"],
+  "ofertas": [
+    {"tienda": "PcComponentes", "precio": 717.29, "envio": "Versión 12/256 GB, negro; sin fecha exacta de entrada al consultar", "enlace": "https://www.pccomponentes.com/oneplus-15-5g-12gb-256gb-6-78-negro", "afiliado": false},
+    {"tienda": "Carrefour", "precio": 819.00, "envio": "Versión 12/256 GB; precio según comparador", "enlace": "https://comprasmartphone.com/telefonos/oneplus-15", "afiliado": false}
+  ],
+  "fecha_precio": "2026-10-25",
+  "imagenes": [
+    "https://img.pccomponentes.com/articles/1097/10978354/1914-oneplus-15-5g-12gb-256gb-678-negro.jpg",
+    "https://img.pccomponentes.com/articles/1097/10978353/1952-oneplus-15-5g-16gb-512gb-678-ultra-violet-e7ed90b2-0e7d-4c9f-901b-80c505308139.jpg",
+    "https://comprasmartphone.com/_next/image?url=https%3A%2F%2Fstorage.comprasmartphone.com%2Fsmartphones%2Foneplus-15.png&w=3840&q=75"
+  ],
+  "credito_imagen": "PcComponentes y Compra Smartphone",
+  "fuentes": [
+    {"titulo": "Teknófilo: análisis del OnePlus 15", "url": "https://www.teknofilo.com/analisis-oneplus-15/"},
+    {"titulo": "GSMArena: OnePlus 15 (especificaciones)", "url": "https://m.gsmarena.com/oneplus_15_5g-14206.php"},
+    {"titulo": "GSMArena: OnePlus 15 review", "url": "https://m.gsmarena.com/oneplus_15-review-2898p3.php"},
+    {"titulo": "Geeknetic: el OnePlus 15 llega a España", "url": "https://www.geeknetic.es/Noticia/36557/El-OnePlus-15-desembarca-en-Espana-un-buque-insignia-con-una-bateria-enorme-y-lo-ultimo-de-Qualcomm.html"},
+    {"titulo": "Compra Smartphone: OnePlus 15", "url": "https://comprasmartphone.com/telefonos/oneplus-15"}
+  ]
+}

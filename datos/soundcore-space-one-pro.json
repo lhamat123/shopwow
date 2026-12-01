@@ -1,0 +1,84 @@
+{
+  "slug": "soundcore-space-one-pro",
+  "nombre": "Soundcore Space One Pro",
+  "marca": "Soundcore",
+  "categoria": "Auriculares over-ear",
+  "gancho": "Over-ear con ANC adaptativo, LDAC, Bluetooth 5.3 y hasta 40 h de batería con ANC (60 h sin ella).",
+  "resumen": "Para quien busca auriculares inalámbricos con muchas funciones, LDAC y mucha autonomía a precio contenido. Su punto débil es una cancelación de ruido correcta pero inferior a la de Bose o Apple.",
+  "descripcion": "Los Soundcore Space One Pro son unos auriculares over-ear plegables con drivers dinámicos de 40 mm, cancelación activa de ruido híbrida y adaptativa, Bluetooth 5.3 y conexión multipunto. Admiten los códecs SBC, AAC y LDAC, además de cable de 3,5 mm y USB-C. Pesan unos 286 g y se ofrecen en negro y blanco crema.\n\nLa autonomía declarada es de 40 horas con ANC y 60 horas sin ella. La app de Soundcore incluye HearID (ecualización personalizada), modo Dolby Audio y reducción de ruido del viento. Según Tom's Guide, el sonido tiene mucho bajo pero equilibrado y la ANC es buena sin llegar al nivel de los Bose QuietComfort; TechRadar señala que rivales de precio parecido rinden mejor y que el diseño es voluminoso.",
+  "beneficios": [
+    {"titulo": "Autonomía muy alta", "texto": "40 h con ANC y 60 h sin ella según el fabricante; Tom's Guide midió un 90 % de batería tras tres jornadas de trabajo."},
+    {"titulo": "LDAC y conexión por cable", "texto": "Admite LDAC para audio de alta resolución por Bluetooth y también jack de 3,5 mm y USB-C."},
+    {"titulo": "App con ecualización personalizada", "texto": "HearID crea un perfil de sonido a partir de una prueba auditiva; Tom's Guide considera la app clara y fácil de usar."}
+  ],
+  "pros": [
+    "Mucha autonomía, con 40 h con ANC",
+    "Sonido con graves marcados pero equilibrado, según Tom's Guide",
+    "Cascos blandos y cómodos en sesiones largas",
+    "Multipunto, LDAC y entrada de cable"
+  ],
+  "contras": [
+    "ANC buena pero por detrás de Bose QuietComfort y AirPods Pro 2",
+    "Botones poco táctiles y diseño voluminoso",
+    "Sin resistencia al agua"
+  ],
+  "ideal_para": [
+    "Viajes y uso diario con mucha autonomía",
+    "Quien quiere LDAC y ecualizador personalizable sin gastar de más",
+    "Quien alterna conexión Bluetooth y cable"
+  ],
+  "evitar_si": [
+    "Buscas la mejor cancelación de ruido del mercado",
+    "Prefieres un diseño compacto y ligero"
+  ],
+  "caracteristicas": [
+    ["Drivers", "Dinámicos de 40 mm"],
+    ["Cancelación de ruido", "Activa híbrida y adaptativa"],
+    ["Bluetooth", "5.3, con multipunto"],
+    ["Códecs", "SBC, AAC, LDAC"],
+    ["Autonomía", "40 h con ANC; 60 h sin ANC"],
+    ["Conexiones", "USB-C y jack de 3,5 mm"],
+    ["Peso", "286 g (TechRadar); plegable"],
+    ["Colores", "Negro y blanco crema"]
+  ],
+  "destacados": [
+    ["40 h", "Autonomía con ANC"],
+    ["LDAC", "Audio de alta resolución"],
+    ["286 g", "Peso"]
+  ],
+  "comparativa": {
+    "conectividad": "Bluetooth 5.3 con multipunto, USB-C y jack de 3,5 mm",
+    "autonomia_h": 40,
+    "anc": "Sí",
+    "potencia_w": null,
+    "canales": null,
+    "formatos": ["SBC", "AAC", "LDAC"],
+    "resistencia": null,
+    "peso_g": 286
+  },
+  "faq": [
+    {"q": "¿Cuánta batería tienen los Soundcore Space One Pro?", "a": "Hasta 40 horas con la cancelación de ruido activada y hasta 60 horas sin ella, según el fabricante y TechRadar."},
+    {"q": "¿Admiten LDAC?", "a": "Sí. Admiten SBC, AAC y LDAC, y también se pueden usar con cable de 3,5 mm."},
+    {"q": "¿Tienen conexión multipunto?", "a": "Sí, TechRadar y Tom's Guide indican que admiten multipunto con Bluetooth 5.3."}
+  ],
+  "etiquetas": ["audio", "auriculares", "over-ear", "Soundcore", "Anker", "ANC", "LDAC"],
+  "ofertas": [
+    {"tienda": "Powerplanet", "precio": 120.00, "envio": "Envío gratis; precio en el comparador", "enlace": "https://comprasmartphone.com/auriculares/soundcore-space-one-pro", "afiliado": false},
+    {"tienda": "Carrefour", "precio": 157.00, "envio": "Vendido por un vendedor externo; envío por confirmar", "enlace": "https://comprasmartphone.com/auriculares/soundcore-space-one-pro", "afiliado": false},
+    {"tienda": "PcComponentes", "precio": 158.00, "envio": "Envío gratis", "enlace": "https://comprasmartphone.com/auriculares/soundcore-space-one-pro", "afiliado": false}
+  ],
+  "fecha_precio": "2026-10-10",
+  "imagenes": [
+    "https://static01.galaxus.com/productimages/1/5/4/7/4/5/4/3/7/6/0/5/4/8/3/5/9/9/01a0d4e3-da55-782c-a4c6-8bd22311fd13_720.jpeg",
+    "https://static01.galaxus.com/productimages/8/3/1/3/2/5/7/9/0/1/1/8/1/5/0/4/9/3/7/01a0c3ca-c5ec-79bc-8453-b3dbb8a35c28_720.jpeg",
+    "https://static01.galaxus.com/productimages/9/1/0/0/4/1/6/5/8/3/4/3/6/9/3/4/2/5/6/01a0b683-07ee-7411-a082-c0fc7fad4c06_720.jpeg",
+    "https://static01.galaxus.com/productimages/5/5/5/6/7/6/7/3/5/9/4/7/5/7/2/0/5/9/2/01a0d4e3-d9eb-7b35-9def-46357b685274_720.jpeg"
+  ],
+  "credito_imagen": "Galaxus",
+  "fuentes": [
+    {"titulo": "Tom's Guide: Soundcore Space One Pro review", "url": "https://www.tomsguide.com/audio/headphones/soundcore-space-one-pro"},
+    {"titulo": "TechRadar: Anker Soundcore Space One Pro review", "url": "https://www.techradar.com/audio/wireless-headphones/anker-soundcore-space-one-pro-review"},
+    {"titulo": "Compra Smartphone: Soundcore Space One Pro, especificaciones y precios", "url": "https://comprasmartphone.com/auriculares/soundcore-space-one-pro"},
+    {"titulo": "Galaxus: Soundcore Space One Pro", "url": "https://www.galaxus.de/en/s1/product/soundcore-space-one-pro-anc-40-h-wireless-cable-headphones-51905141"}
+  ]
+}

@@ -1,0 +1,151 @@
+{
+ "slug": "metz-50muf7000z-50",
+ "nombre": "Metz 50MUF7000Z 50″",
+ "marca": "Metz",
+ "seccion": "Televisores",
+ "categoria": "LED",
+ "gancho": "4K LED de 50″ con Google TV, Dolby Atmos y 3 HDMI por 306,99 €.",
+ "resumen": "Para quien busca un 4K barato con Google TV y Chromecast integrado. Su punto débil es la falta de análisis independientes y las especificaciones poco claras (frecuencia y versión de HDMI).",
+ "descripcion": "El Metz 50MUF7000Z es un televisor LED Direct 4K de 50 pulgadas con Google TV, Chromecast integrado y control por voz. Según PcComponentes incluye HDR10 y HLG, procesador Motor S AI, sonido con Dolby Atmos y Dolby Audio, tres HDMI, tres USB y sintonizadores DVB-T2, DVB-C y DVB-S2.\n\nLa ficha anuncia 120 Hz con MEMC y menciona HDMI 2.1 en el texto promocional, pero la tabla no indica la versión y no he encontrado frecuencia nativa ni análisis independientes, por lo que esas cifras no están confirmadas. Con un peso de 7,7 kg es ligero y se puede montar en pared (VESA 200 x 100 y 200 x 200).",
+ "beneficios": [
+  {
+   "titulo": "Google TV con Chromecast",
+   "texto": "Sistema Google TV con control por voz y envío de contenido integrado."
+  },
+  {
+   "titulo": "Conectividad amplia",
+   "texto": "Tres HDMI, tres USB, Wi-Fi, Bluetooth, Ethernet y salida S/PDIF."
+  },
+  {
+   "titulo": "Ligero y fácil de montar",
+   "texto": "7,7 kg y soporte VESA 200 x 100 y 200 x 200."
+  }
+ ],
+ "pros": [
+  "Google TV con Chromecast integrado",
+  "Dolby Atmos y Dolby Audio en la ficha",
+  "Tres USB y sintonizadores TDT, cable y satélite",
+  "Entrega en 24 horas y devolución gratuita en PcComponentes"
+ ],
+ "contras": [
+  "Sin análisis independientes localizados",
+  "Especificaciones ambiguas: 120 Hz con MEMC y HDMI 2.1 no confirmados",
+  "Solo HDR10 y HLG, sin Dolby Vision ni HDR10+"
+ ],
+ "ideal_para": [
+  "Segundo televisor económico con Google TV",
+  "Quien quiere sintonizadores completos y varios USB"
+ ],
+ "evitar_si": [
+  "Necesitas rendimiento de imagen contrastado por análisis",
+  "Quieres Dolby Vision o juego a 120 Hz confirmado"
+ ],
+ "caracteristicas": [
+  [
+   "Tamaño",
+   "50″ (127 cm)"
+  ],
+  [
+   "Resolución",
+   "4K UHD (3840 x 2160)"
+  ],
+  [
+   "Panel",
+   "LED con retroiluminación directa"
+  ],
+  [
+   "HDR",
+   "HDR10, HLG"
+  ],
+  [
+   "Sistema",
+   "Google TV con Chromecast"
+  ],
+  [
+   "Procesador",
+   "Motor S AI"
+  ],
+  [
+   "Conectividad",
+   "3 HDMI, 2 USB 2.0, 1 USB 3.0, Wi-Fi, Bluetooth, Ethernet"
+  ],
+  [
+   "Peso",
+   "7,7 kg"
+  ]
+ ],
+ "destacados": [
+  [
+   "Google TV",
+   "sistema"
+  ],
+  [
+   "3 HDMI",
+   "conectividad"
+  ],
+  [
+   "7,7 kg",
+   "peso"
+  ]
+ ],
+ "comparativa": {
+  "pulgadas": 50,
+  "panel": "LED",
+  "resolucion": "4K",
+  "hz": null,
+  "hdr": "HDR10, HLG",
+  "smart_tv": "Google TV",
+  "hdmi_21": null,
+  "peso_kg": 7.7
+ },
+ "faq": [
+  {
+   "q": "¿Es de 120 Hz nativos?",
+   "a": "La ficha de PcComponentes dice 120 Hz con MEMC, pero no confirma la frecuencia nativa del panel; no se ha podido verificar."
+  },
+  {
+   "q": "¿Tiene HDMI 2.1?",
+   "a": "El texto promocional y la comparativa lo mencionan, pero la tabla de especificaciones no indica la versión, así que no está confirmado."
+  },
+  {
+   "q": "¿Hay reseñas?",
+   "a": "No he encontrado análisis independientes. En PcComponentes tiene 3,5 sobre 5 con 3 opiniones."
+  }
+ ],
+ "etiquetas": [
+  "televisor",
+  "LED",
+  "4K",
+  "Google TV",
+  "50 pulgadas",
+  "económico"
+ ],
+ "ofertas": [
+  {
+   "tienda": "PcComponentes",
+   "precio": 306.99,
+   "envio": "Envío gratis; entrega 'mañana' (50″, vendido y enviado por PcComponentes)",
+   "enlace": "https://www.pccomponentes.com/tv-metz-led-50muf7000z-50-4k-ultrahd-120hz-smart-tv-google-tv-hdr10-dolby-atmos",
+   "afiliado": false
+  }
+ ],
+ "fecha_precio": "2026-11-29",
+ "imagenes": [
+  "https://img.pccomponentes.com/articles/1106/11068201/1893-tv-metz-led-50muf7000z-50-4k-ultrahd-120hz-smart-tv-google-tv-hdr10-dolby-atmos.jpg",
+  "https://thumb.pccomponentes.com/w-530-530/articles/1106/11068201/2839-tv-metz-led-50muf7000z-50-4k-ultrahd-120hz-smart-tv-google-tv-hdr10-dolby-atmos-comprar.jpg",
+  "https://thumb.pccomponentes.com/w-530-530/articles/1106/11068201/3774-tv-metz-led-50muf7000z-50-4k-ultrahd-120hz-smart-tv-google-tv-hdr10-dolby-atmos-mejor-precio.jpg",
+  "https://thumb.pccomponentes.com/w-530-530/articles/1106/11068201/4622-tv-metz-led-50muf7000z-50-4k-ultrahd-120hz-smart-tv-google-tv-hdr10-dolby-atmos-especificaciones.jpg",
+  "https://thumb.pccomponentes.com/w-530-530/articles/1106/11068201/84-tv-metz-led-50muf7000z-50-4k-ultrahd-120hz-smart-tv-google-tv-hdr10-dolby-atmos-foto.jpg"
+ ],
+ "credito_imagen": "PcComponentes",
+ "fuentes": [
+  {
+   "titulo": "PcComponentes: ficha del Metz 50MUF7000Z",
+   "url": "https://www.pccomponentes.com/tv-metz-led-50muf7000z-50-4k-ultrahd-120hz-smart-tv-google-tv-hdr10-dolby-atmos"
+  },
+  {
+   "titulo": "PcComponentes: televisores de 50 pulgadas con Google TV",
+   "url": "https://www.pccomponentes.com/televisores/50-pulgadas/google-tv"
+  }
+ ]
+}

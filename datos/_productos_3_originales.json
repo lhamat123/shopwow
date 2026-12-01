@@ -1,0 +1,553 @@
+{
+  "sitio": {
+    "nombre": "Compra Lista",
+    "idioma": "es",
+    "moneda": "EUR",
+    "titular": "Auriculares inalámbricos: qué comprar según tu presupuesto",
+    "subtitulo": "Reunimos análisis de medios especializados y precios de tiendas españolas para que elijas mejor.",
+    "aviso_afiliado": "Este sitio contiene enlaces de afiliado. Si compras a través de ellos, podemos recibir una comisión sin coste adicional para ti. El orden de las tiendas depende solo del precio.",
+    "contacto": "hola@tudominio.com"
+  },
+  "productos": [
+    {
+      "slug": "xiaomi-redmi-buds-8-pro",
+      "nombre": "Xiaomi Redmi Buds 8 Pro",
+      "categoria": "Auriculares",
+      "marca": "Xiaomi",
+      "ofertas": [
+        {
+          "tienda": "MediaMarkt",
+          "precio": 54.0,
+          "envio": "Envío gratuito · versión azul",
+          "enlace": "https://www.geeknetic.es/comparador-precios/auriculares-xiaomi-redmi-buds-8-pro-inalambricos-bluetooth-con-cancelacion-de-ruido-triple-microfono-y-dolby-audio-color-azul/comprar/",
+          "afiliado": false
+        },
+        {
+          "tienda": "Fnac",
+          "precio": 56.9,
+          "envio": "Envío 2,99 € · versión azul",
+          "enlace": "https://www.geeknetic.es/comparador-precios/auriculares-xiaomi-redmi-buds-8-pro-inalambricos-bluetooth-con-cancelacion-de-ruido-triple-microfono-y-dolby-audio-color-azul/comprar/",
+          "afiliado": false
+        },
+        {
+          "tienda": "Coolmod",
+          "precio": 64.95,
+          "envio": "Envío gratuito · versión azul",
+          "enlace": "https://www.geeknetic.es/comparador-precios/auriculares-xiaomi-redmi-buds-8-pro-inalambricos-bluetooth-con-cancelacion-de-ruido-triple-microfono-y-dolby-audio-color-azul/comprar/",
+          "afiliado": false
+        },
+        {
+          "tienda": "Beep",
+          "precio": 66.99,
+          "envio": "Envío gratuito · versión azul",
+          "enlace": "https://www.geeknetic.es/comparador-precios/auriculares-xiaomi-redmi-buds-8-pro-inalambricos-bluetooth-con-cancelacion-de-ruido-triple-microfono-y-dolby-audio-color-azul/comprar/",
+          "afiliado": false
+        },
+        {
+          "tienda": "PcComponentes",
+          "precio": 69.99,
+          "envio": "Versión blanca",
+          "enlace": "https://www.pccomponentes.com/auriculares-xiaomi-redmi-buds-8-pro-inalambricos-bluetooth-blanco",
+          "afiliado": false
+        }
+      ],
+      "precio_anterior": null,
+      "fecha_precio": "2026-10-18",
+      "gancho": "Cancelación de ruido de hasta 55 dB y 35 horas de autonomía total, sin pagar gama alta.",
+      "resumen": "Unos auriculares con cancelación de ruido muy potente para su rango de precio, sonido equilibrado y buen ajuste. Su punto débil es la autonomía con la cancelación activada.",
+      "descripcion": "Los Redmi Buds 8 Pro son la evolución de los Buds 6 Pro. Montan un driver dinámico de titanio de 11 mm y dos cerámicos piezoeléctricos de 6,7 mm, con audio Hi-Res, Dolby Audio y códec LDAC.\n\nSu cancelación de ruido híbrida llega a 55 dB y tiene 20 niveles de ajuste. Según el análisis de Mundo Xiaomi, el sonido es equilibrado sin necesidad de ecualizar y los micrófonos de llamada están por encima de lo habitual en su segmento.",
+      "imagenes": [
+        "https://img.pccomponentes.com/articles/1102/11021968/1673-auriculares-xiaomi-redmi-buds-8-pro-inalambricos-bluetooth-con-cancelacion-de-ruido-triple-microfono-y-dolby-audio-blancos.jpg",
+        "https://acf.geeknetic.es/cpi/imgp/products/39692/39692-auriculares-xiaomi-redmi-buds-8-pro-inalambricos-bluetooth-con-cancelacion-de-ruido-triple-microfono-y-dolby-audio-color-azul-1774994097.png",
+        "https://acf.geeknetic.es/cpi/imgp/products/39056/39056-auriculares-xiaomi-redmi-buds-8-pro-inalambricos-bluetooth-negro-1774137088.png"
+      ],
+      "credito_imagen": "PcComponentes (blanco) y Geeknetic (azul y negro)",
+      "beneficios": [
+        {
+          "titulo": "Cancelación de ruido ajustable",
+          "texto": "Hasta 55 dB con 20 niveles y ajuste automático según el entorno."
+        },
+        {
+          "titulo": "Sonido equilibrado",
+          "texto": "Triple driver, Hi-Res, Dolby Audio y LDAC. Suenan bien sin tocar el ecualizador."
+        },
+        {
+          "titulo": "Conexión estable",
+          "texto": "Bluetooth 5.4 con conexión a dos dispositivos a la vez y baja latencia para vídeo y juegos."
+        }
+      ],
+      "pros": [
+        "Cancelación de ruido muy potente para su precio",
+        "Sonido equilibrado, con buenos medios y bajos",
+        "Cómodos y estables en el oído",
+        "Multipunto y gestos personalizables"
+      ],
+      "contras": [
+        "Autonomía mejorable con cancelación activada",
+        "Sin carga inalámbrica",
+        "Estuche de plástico mate algo resbaladizo"
+      ],
+      "ideal_para": [
+        "Quien viaja o trabaja con ruido alrededor",
+        "Quien quiere buena cancelación sin gastar más de 100 €",
+        "Quien usa Android o iPhone"
+      ],
+      "evitar_si": [
+        "Necesitas muchas horas seguidas con la cancelación activada",
+        "Quieres carga inalámbrica"
+      ],
+      "caracteristicas": [
+        [
+          "Cancelación de ruido",
+          "Híbrida, hasta 55 dB, 20 niveles"
+        ],
+        [
+          "Autonomía sin ANC",
+          "Hasta 8,5 h por auricular, 35 h con estuche"
+        ],
+        [
+          "Autonomía con ANC",
+          "Hasta 4,5 h por auricular, 16 h con estuche (ficha)"
+        ],
+        [
+          "Bluetooth",
+          "5.4, conexión a dos dispositivos"
+        ],
+        [
+          "Códecs",
+          "SBC, AAC y LDAC"
+        ],
+        [
+          "Resistencia",
+          "IP54"
+        ],
+        [
+          "Carga",
+          "USB-C; 5 min de carga dan hasta 2 h de uso"
+        ]
+      ],
+      "opiniones": [],
+      "faq": [
+        {
+          "q": "¿Cuánto duran con la cancelación de ruido activada?",
+          "a": "Según la ficha, hasta 4,5 h por auricular y 16 h con el estuche. En la prueba de Mundo Xiaomi superaron las 4 h con cancelación y rondaron las 9 h sin ella."
+        },
+        {
+          "q": "¿Funcionan con iPhone?",
+          "a": "Sí, son compatibles con Android e iOS. La app Xiaomi Earbuds ofrece más ajustes."
+        },
+        {
+          "q": "¿Tienen carga inalámbrica?",
+          "a": "No. Se cargan por USB-C y no incluyen adaptador de corriente."
+        }
+      ],
+      "alternativas": [
+        "soundcore-liberty-5",
+        "earfun-air-pro-4-plus"
+      ],
+      "etiquetas": [
+        "auriculares",
+        "cancelacionderuido",
+        "xiaomi"
+      ],
+      "fuentes": [
+        {
+          "titulo": "Análisis de Mundo Xiaomi, abril 2026 (nota del análisis: 8,2 sobre 10)",
+          "url": "https://www.mundoxiaomi.com/reviews/redmi-buds-8-pro-analisis-review-caracteristicas-precio-especificaciones"
+        },
+        {
+          "titulo": "Ficha y precio en PcComponentes (4,9 sobre 5 con 6 opiniones al consultarla)",
+          "url": "https://www.pccomponentes.com/auriculares-xiaomi-redmi-buds-8-pro-inalambricos-bluetooth-blanco"
+        },
+        {
+          "titulo": "Guía de auriculares Bluetooth calidad-precio, Xataka Móvil",
+          "url": "https://www.xatakamovil.com/guias-de-compra/mejores-auriculares-bluetooth-calidad-precio"
+        },
+        {
+          "titulo": "Comparador de precios de Geeknetic, versión azul (MediaMarkt, Fnac, Coolmod, Beep)",
+          "url": "https://www.geeknetic.es/comparador-precios/auriculares-xiaomi-redmi-buds-8-pro-inalambricos-bluetooth-con-cancelacion-de-ruido-triple-microfono-y-dolby-audio-color-azul/comprar/"
+        },
+        {
+          "titulo": "Comparador de precios de Geeknetic, versión negra",
+          "url": "https://www.geeknetic.es/comparador-precios/auriculares-xiaomi-redmi-buds-8-pro-inalambricos-bluetooth-negro/comprar/"
+        }
+      ],
+      "destacados": [
+        [
+          "55 dB",
+          "Cancelación"
+        ],
+        [
+          "35 h",
+          "Con estuche"
+        ],
+        [
+          "5.4",
+          "Bluetooth"
+        ]
+      ]
+    },
+    {
+      "slug": "soundcore-liberty-5",
+      "nombre": "Soundcore Liberty 5",
+      "categoria": "Auriculares",
+      "marca": "Soundcore (Anker)",
+      "ofertas": [
+        {
+          "tienda": "PcComponentes",
+          "precio": 95.07,
+          "envio": "Envío gratuito según Geeknetic · versión negra",
+          "enlace": "https://www.geeknetic.es/comparador-precios/auriculares-soundcore-liberty-5-inalambricos-bluetooth-con-cancelacion-adaptativa-de-ruido-microfono-y-proteccion-ip55-negros/comprar/",
+          "afiliado": false
+        },
+        {
+          "tienda": "Soundcore (tienda oficial)",
+          "precio": 99.99,
+          "envio": "Precio oficial; a veces con código de descuento",
+          "enlace": "https://www.soundcore.com/es/products/a3957-liberty-5-tws-earbuds",
+          "afiliado": false
+        }
+      ],
+      "precio_anterior": null,
+      "fecha_precio": "2026-10-18",
+      "gancho": "Cancelación adaptativa, LDAC, carga inalámbrica y hasta 48 horas con estuche.",
+      "resumen": "Una opción completa para quien quiere sonido potente, buena app de personalización y carga inalámbrica. El precio varía mucho de una tienda a otra, así que conviene comparar.",
+      "descripcion": "Los Soundcore Liberty 5 combinan cancelación de ruido adaptativa, Dolby, seis micrófonos y el códec LDAC. Ofrecen hasta 12 horas por carga y unas 48 con el estuche, que además admite carga inalámbrica.\n\nSu sonido es potente y con graves marcados, y la app de Soundcore permite ecualizar a mano y elegir presets que reducen el bajo.",
+      "imagenes": [
+        "https://cdn.shopify.com/s/files/1/0516/3761/6830/files/A3957Z11_DTC_listing_image_TD01_US_V1_1200x.jpg?v=1746620470",
+        "https://cdn.shopify.com/s/files/1/0501/7678/6607/files/A3957Z11_Product_image_02_No_Copy_V1_1200x.jpg?v=1745822846",
+        "https://cdn.shopify.com/s/files/1/0501/7678/6607/files/A3957Z11_Product_image_03_No_Copy_V1_1200x.jpg?v=1745822846",
+        "https://cdn.shopify.com/s/files/1/0501/7678/6607/files/A3957Z11_Product_image_04_No_Copy_V1_1200x.jpg?v=1745822846",
+        "https://cdn.shopify.com/s/files/1/0501/7678/6607/files/A3957Z11_Product_image_06_No_Copy_V1_1200x.jpg?v=1745822846"
+      ],
+      "credito_imagen": "Soundcore (tienda oficial)",
+      "beneficios": [
+        {
+          "titulo": "Autonomía de sobra",
+          "texto": "Hasta 12 h por carga y unas 48 h con el estuche, con carga rápida."
+        },
+        {
+          "titulo": "Mucho ajuste en la app",
+          "texto": "Ecualizador manual y presets para suavizar los graves."
+        },
+        {
+          "titulo": "Carga inalámbrica",
+          "texto": "El estuche admite carga inalámbrica, poco habitual en este rango de precio."
+        }
+      ],
+      "pros": [
+        "Cancelación de ruido y Dolby a buen precio",
+        "Gran autonomía",
+        "App completa",
+        "Carga inalámbrica"
+      ],
+      "contras": [
+        "Sin detección automática de uso",
+        "Construcción algo básica",
+        "No incluye Auracast"
+      ],
+      "ideal_para": [
+        "Quien busca autonomía y sonido potente",
+        "Quien quiere personalizar el sonido desde la app"
+      ],
+      "evitar_si": [
+        "Prefieres un sonido neutro sin graves marcados",
+        "Quieres detección automática al quitártelos"
+      ],
+      "caracteristicas": [
+        [
+          "Cancelación de ruido",
+          "Adaptativa (ANC 3.0)"
+        ],
+        [
+          "Bluetooth",
+          "5.4 con códec LDAC"
+        ],
+        [
+          "Autonomía",
+          "12 h por carga, hasta 48 h con estuche"
+        ],
+        [
+          "Resistencia",
+          "IP55"
+        ],
+        [
+          "Carga",
+          "USB-C e inalámbrica"
+        ],
+        [
+          "Micrófonos",
+          "6"
+        ]
+      ],
+      "opiniones": [],
+      "faq": [
+        {
+          "q": "¿Por qué el precio cambia tanto?",
+          "a": "Varía según la tienda y las ofertas. En noviembre de 2025 llegó a verse a 59,99 € en MediaMarkt frente a un precio habitual de 99,99 €. Compara antes de comprar."
+        },
+        {
+          "q": "¿Se pueden usar con iPhone?",
+          "a": "Sí, funcionan por Bluetooth con cualquier móvil. LDAC es un códec de Android."
+        }
+      ],
+      "alternativas": [
+        "xiaomi-redmi-buds-8-pro",
+        "earfun-air-pro-4-plus"
+      ],
+      "etiquetas": [
+        "auriculares",
+        "soundcore",
+        "anker"
+      ],
+      "fuentes": [
+        {
+          "titulo": "Ficha oficial en Soundcore España (precio y fotos)",
+          "url": "https://www.soundcore.com/es/products/a3957-liberty-5-tws-earbuds"
+        },
+        {
+          "titulo": "Comparador de precios de Geeknetic (precio y ficha)",
+          "url": "https://www.geeknetic.es/comparador-precios/auriculares-soundcore-liberty-5-inalambricos-bluetooth-con-cancelacion-adaptativa-de-ruido-microfono-y-proteccion-ip55-negros/comprar/"
+        },
+        {
+          "titulo": "12 mejores auriculares inalámbricos calidad-precio, El Independiente",
+          "url": "https://www.elindependiente.com/de-tiendas/2026/02/04/mejores-auriculares-inalambricos-calidad-precio/"
+        },
+        {
+          "titulo": "Oferta y análisis del Liberty 5, HIFI.DE (noviembre 2025)",
+          "url": "https://hifi.de/angebot/soundcore-liberty-5-endlich-unter-70-euro-der-beste-in-ear-deal-250735"
+        }
+      ],
+      "destacados": [
+        [
+          "48 h",
+          "Con estuche"
+        ],
+        [
+          "LDAC",
+          "Códec de alta calidad"
+        ],
+        [
+          "IP55",
+          "Resistencia"
+        ]
+      ],
+      "historial": [
+        {
+          "fecha": "2026-03-22",
+          "precio": 118
+        },
+        {
+          "fecha": "2026-04-11",
+          "precio": 118
+        },
+        {
+          "fecha": "2026-04-12",
+          "precio": 114
+        },
+        {
+          "fecha": "2026-04-14",
+          "precio": 118
+        },
+        {
+          "fecha": "2026-05-17",
+          "precio": 118
+        },
+        {
+          "fecha": "2026-05-18",
+          "precio": 77
+        },
+        {
+          "fecha": "2026-05-20",
+          "precio": 77
+        },
+        {
+          "fecha": "2026-05-21",
+          "precio": 95
+        },
+        {
+          "fecha": "2026-05-22",
+          "precio": 77
+        },
+        {
+          "fecha": "2026-05-26",
+          "precio": 100
+        },
+        {
+          "fecha": "2026-06-09",
+          "precio": 106
+        },
+        {
+          "fecha": "2026-06-25",
+          "precio": 95
+        },
+        {
+          "fecha": "2026-07-03",
+          "precio": 108
+        },
+        {
+          "fecha": "2026-07-04",
+          "precio": 107
+        },
+        {
+          "fecha": "2026-07-15",
+          "precio": 97
+        },
+        {
+          "fecha": "2026-07-28",
+          "precio": 95
+        },
+        {
+          "fecha": "2026-08-27",
+          "precio": 86
+        },
+        {
+          "fecha": "2026-09-03",
+          "precio": 77
+        },
+        {
+          "fecha": "2026-09-14",
+          "precio": 95.07
+        },
+        {
+          "fecha": "2026-10-18",
+          "precio": 95.07
+        }
+      ],
+      "historial_fuente": {
+        "texto": "Historial de precios de Geeknetic",
+        "url": "https://www.geeknetic.es/comparador-precios/auriculares-soundcore-liberty-5-inalambricos-bluetooth-con-cancelacion-adaptativa-de-ruido-microfono-y-proteccion-ip55-negros/comprar/",
+        "aproximado": true,
+        "tienda": "PcComponentes"
+      }
+    },
+    {
+      "slug": "earfun-air-pro-4-plus",
+      "nombre": "EarFun Air Pro 4+",
+      "categoria": "Auriculares",
+      "marca": "EarFun",
+      "ofertas": [
+        {
+          "tienda": "HeyUpNow",
+          "precio": null,
+          "envio": "Consulta precio y envío en la tienda",
+          "enlace": "https://heyupnow.com/es/products/earfun-air-pro-4-hi-res-adaptive-anc-earbuds",
+          "afiliado": false
+        }
+      ],
+      "precio_anterior": null,
+      "fecha_precio": "2026-10-18",
+      "gancho": "Más de 50 horas de autonomía con estuche, cancelación adaptativa y códecs LDAC y aptX Lossless.",
+      "resumen": "Pensados para quien da prioridad a los códecs de alta calidad y a la autonomía. Sacrifican certificación de resistencia al agua y un acabado más sencillo.",
+      "descripcion": "Los EarFun Air Pro 4+ llevan cancelación de ruido adaptativa con seis micrófonos, sonido de doble driver y compatibilidad con LDAC y aptX Lossless, con soporte de audio Hi-Res.\n\nOfrecen unas 12 horas de reproducción continua por carga y más de 50 con el estuche. Tienen carga USB-C e inalámbrica, detección en el oído y una app con muchas opciones.",
+      "imagenes": [
+        "https://heyupnow.com/cdn/shop/files/imgi_5_EarFun-Air-Pro-4-Plus-01_600x600.jpg?v=1779940060",
+        "https://heyupnow.com/cdn/shop/files/imgi_1_EarFun-Air-Pro-4-Plus-04_600x600.jpg?v=1779940034",
+        "https://heyupnow.com/cdn/shop/files/imgi_3_EarFun-Air-Pro-4-Plus-03_600x600.jpg?v=1779940034"
+      ],
+      "credito_imagen": "HeyUpNow",
+      "beneficios": [
+        {
+          "titulo": "Autonomía de varios días",
+          "texto": "Unas 12 h por carga y más de 50 h con el estuche; 10 minutos de carga rápida dan unas 3 h."
+        },
+        {
+          "titulo": "Códecs de alta calidad",
+          "texto": "LDAC y aptX Lossless para sacar partido a móviles compatibles."
+        },
+        {
+          "titulo": "Cancelación que se adapta",
+          "texto": "Seis micrófonos ajustan el nivel de cancelación varias veces por segundo."
+        }
+      ],
+      "pros": [
+        "Códecs premium (LDAC y aptX Lossless)",
+        "Gran autonomía",
+        "App con muchas opciones",
+        "Carga inalámbrica"
+      ],
+      "contras": [
+        "Sin resistencia al agua certificada",
+        "Acabado de plástico básico"
+      ],
+      "ideal_para": [
+        "Quien escucha música en alta calidad con móvil compatible",
+        "Quien quiere olvidarse de cargarlos"
+      ],
+      "evitar_si": [
+        "Los necesitas para hacer deporte con sudor o lluvia",
+        "Buscas un acabado premium"
+      ],
+      "caracteristicas": [
+        [
+          "Cancelación de ruido",
+          "Adaptativa, hasta 50 dB según El Independiente"
+        ],
+        [
+          "Autonomía",
+          "Unas 12 h por carga; 52 a 54 h con estuche según la fuente"
+        ],
+        [
+          "Códecs",
+          "LDAC y aptX Lossless"
+        ],
+        [
+          "Bluetooth",
+          "5.4 según El Independiente"
+        ],
+        [
+          "Carga",
+          "USB-C e inalámbrica, carga rápida"
+        ],
+        [
+          "Extras",
+          "Detección en el oído, app con ecualizador"
+        ]
+      ],
+      "opiniones": [],
+      "faq": [
+        {
+          "q": "¿Cuánto cuestan?",
+          "a": "El precio en euros cambia según la tienda y la oferta. Consúltalo en el botón de compra."
+        },
+        {
+          "q": "¿Son resistentes al agua?",
+          "a": "No tienen resistencia certificada, así que evítalos para deporte intenso o lluvia."
+        }
+      ],
+      "alternativas": [
+        "xiaomi-redmi-buds-8-pro",
+        "soundcore-liberty-5"
+      ],
+      "etiquetas": [
+        "auriculares",
+        "earfun",
+        "hires"
+      ],
+      "fuentes": [
+        {
+          "titulo": "Ficha del producto en HeyUpNow",
+          "url": "https://heyupnow.com/es/products/earfun-air-pro-4-hi-res-adaptive-anc-earbuds"
+        },
+        {
+          "titulo": "12 mejores auriculares inalámbricos calidad-precio, El Independiente",
+          "url": "https://www.elindependiente.com/de-tiendas/2026/02/04/mejores-auriculares-inalambricos-calidad-precio/"
+        }
+      ],
+      "destacados": [
+        [
+          "52–54 h",
+          "Con estuche"
+        ],
+        [
+          "LDAC",
+          "y aptX Lossless"
+        ],
+        [
+          "6",
+          "Micrófonos"
+        ]
+      ]
+    }
+  ]
+}

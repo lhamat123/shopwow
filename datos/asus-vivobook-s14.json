@@ -1,0 +1,78 @@
+{
+ "slug": "asus-vivobook-s14",
+ "nombre": "ASUS Vivobook S 14 OLED S5406MA-QD162W (Core Ultra 5 125H, 16 GB / 512 GB)",
+ "marca": "ASUS",
+ "categoria": "Portátiles trabajo",
+ "gancho": "Portátil de 14 pulgadas con panel OLED, Core Ultra 5 125H, 16 GB de RAM, 512 GB de SSD y batería de 75 Wh.",
+ "resumen": "Es un portátil de 14 pulgadas para trabajo y estudio que incorpora pantalla OLED y buena batería en un chasis de unos 1,3 kg. Su punto débil, según los análisis de la serie, es el refresco de pantalla limitado y los puertos USB de generación antigua.",
+ "descripcion": "La versión S5406MA-QD162W monta un Intel Core Ultra 5 125H con gráficos integrados, 16 GB de RAM LPDDR5X y un SSD de 512 GB, con Windows 11. La pantalla es un OLED de 14 pulgadas; las fuentes consultadas no coinciden en su resolución y frecuencia (PcComponentes la lista como 1920 x 1200 y 400 nits; Geeknetic como 2880 x 1800 a 90 Hz), por lo que conviene confirmarlo antes de comprar.\n\nLa batería es de 75 Wh y el peso ronda 1,3 kg según PcComponentes (1,38 kg según Geeknetic). Los puertos incluyen dos Thunderbolt 4, dos USB-A 3.2 Gen 1, HDMI 2.1, jack combo y lector microSD. El análisis de Profesional Review sobre la variante con Ryzen AI 9 HX 370 de la misma serie destaca el panel OLED, la autonomía y la construcción, y critica el refresco de 60 Hz y la conectividad sin cambios.",
+ "beneficios": [
+  {"titulo": "Pantalla OLED", "texto": "Profesional Review mide en la serie una cobertura del 100 % sRGB y 99,6 % DCI-P3 con contraste infinito, en la variante analizada."},
+  {"titulo": "Batería de 75 Wh", "texto": "En la variante con Ryzen que probó Profesional Review, la autonomía fue su punto más valorado, con unas 14,5 horas en ahorro de energía y tareas básicas."},
+  {"titulo": "Formato de 14 pulgadas", "texto": "Pesa en torno a 1,3 kg y tiene 15,6 a 17 mm de grosor según las fuentes, adecuado para llevarlo a diario."}
+ ],
+ "pros": [
+  "Panel OLED con buena precisión de color en la serie",
+  "Autonomía alta según el análisis de la serie",
+  "Construcción con tapa y base de teclado de aluminio",
+  "Dos Thunderbolt 4, USB-A, HDMI 2.1 y lector microSD"
+ ],
+ "contras": [
+  "Refresco de pantalla limitado según el análisis de la serie (60 Hz en la variante probada)",
+  "Los puertos USB-A son 3.2 Gen 1 y el Wi-Fi es 6E",
+  "Las fuentes no coinciden en resolución y frecuencia del panel de esta versión"
+ ],
+ "ideal_para": [
+  "Trabajo y estudio en movilidad",
+  "Quien quiere pantalla OLED sin subir a gama alta"
+ ],
+ "evitar_si": [
+  "Necesitas una gráfica dedicada para juegos o 3D",
+  "Quieres Wi-Fi 7 o puertos más rápidos"
+ ],
+ "caracteristicas": [
+  ["Procesador", "Intel Core Ultra 5 125H"],
+  ["Gráfica", "Intel integrada"],
+  ["Memoria", "16 GB LPDDR5X"],
+  ["Almacenamiento", "SSD de 512 GB"],
+  ["Pantalla", "14\" OLED, 16:10"],
+  ["Batería", "75 Wh"],
+  ["Puertos", "2x Thunderbolt 4, 2x USB-A 3.2 Gen 1, HDMI 2.1, microSD, jack combo"],
+  ["Peso", "1,3 kg (PcComponentes)"]
+ ],
+ "destacados": [["OLED", "Pantalla"], ["16 GB", "RAM"], ["75 Wh", "Batería"]],
+ "comparativa": {
+  "procesador": "Intel Core Ultra 5 125H",
+  "grafica": "Intel integrada",
+  "gpu_dedicada": "No",
+  "ram_gb": 16,
+  "almacenamiento_gb": 512,
+  "pantalla_pulgadas": 14,
+  "panel": "OLED",
+  "peso_g": 1300,
+  "bateria_wh": 75,
+  "sistema": "Windows 11"
+ },
+ "faq": [
+  {"q": "¿Qué resolución y frecuencia tiene la pantalla?", "a": "Las fuentes no coinciden: PcComponentes indica 1920 x 1200 y Geeknetic 2880 x 1800 a 90 Hz. Conviene comprobar la ficha del fabricante antes de comprar."},
+  {"q": "¿Tiene gráfica dedicada?", "a": "No, usa los gráficos integrados del procesador."},
+  {"q": "¿Qué sistema operativo incluye?", "a": "Windows 11."}
+ ],
+ "etiquetas": ["ordenador", "portátil", "trabajo", "OLED", "14 pulgadas"],
+ "ofertas": [
+  {"tienda": "PcComponentes", "precio": 949.00, "envio": "PVPR 999 €. La ficha figuraba sin stock en la consulta. Envío gratuito en pedidos desde 50 €.", "enlace": "https://www.pccomponentes.com/portatil-asus-vivobook-s-14-oled-s5406ma-qd162w-intel-core-ultra-5-125h-16gb-512gb-ssd-14-plus-win-11", "afiliado": false}
+ ],
+ "fecha_precio": "2026-11-02",
+ "imagenes": [
+  "https://img.pccomponentes.com/articles/1083/10839444/1942-asus-vivobook-s-14-oled-s5406ma-qd162w-intel-core-ultra-5-125h-16gb-512gb-ssd-14-win-11.jpg",
+  "https://thumb.pccomponentes.com/w-530-530/articles/1083/10839444/2942-asus-vivobook-s-14-oled-s5406ma-qd162w-intel-core-ultra-5-125h-16gb-512gb-ssd-14-win-11-mejor-precio.jpg",
+  "https://thumb.pccomponentes.com/w-530-530/articles/1083/10839444/344-asus-vivobook-s-14-oled-s5406ma-qd162w-intel-core-ultra-5-125h-16gb-512gb-ssd-14-win-11-ab068dbd-35d6-46c9-9e2f-782ffdec46aa.jpg",
+  "https://thumb.pccomponentes.com/w-530-530/articles/1083/10839444/4305-asus-vivobook-s-14-oled-s5406ma-qd162w-intel-core-ultra-5-125h-16gb-512gb-ssd-14-win-11-ad164d11-5288-4527-82fa-e177e511c4e2.jpg"
+ ],
+ "credito_imagen": "PcComponentes",
+ "fuentes": [
+  {"titulo": "PcComponentes: ficha ASUS Vivobook S 14 OLED S5406MA-QD162W", "url": "https://www.pccomponentes.com/portatil-asus-vivobook-s-14-oled-s5406ma-qd162w-intel-core-ultra-5-125h-16gb-512gb-ssd-14-plus-win-11"},
+  {"titulo": "Geeknetic: ficha Vivobook S 14 OLED S5406MA-QD162W", "url": "https://www.geeknetic.es/comparador-precios/asus-vivobook-s-14-oled-s5406ma-qd162w-intel-core-ultra-5-125hbarra16gbbarra512gb-ssdbarra14-pulgadas-mas-win-11/comprar/"},
+  {"titulo": "Profesional Review: Asus Vivobook S 14 OLED (M5406W), análisis", "url": "https://www.profesionalreview.com/2024/10/30/asus-vivobook-s-14-oled-m5406w-review/amp/"}
+ ]
+}

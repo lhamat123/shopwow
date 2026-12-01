@@ -1,0 +1,85 @@
+{
+  "slug": "sonos-beam-gen-2",
+  "nombre": "Sonos Beam (2.ª generación)",
+  "marca": "Sonos",
+  "categoria": "Barras de sonido",
+  "gancho": "Barra compacta de 65 cm con Dolby Atmos virtual, HDMI eARC, Wi-Fi, AirPlay 2 y Alexa o Asistente de Google.",
+  "resumen": "Para quien tiene un televisor pequeño o mediano y quiere una barra compacta, fácil de configurar y ampliable con otros altavoces Sonos. Su punto débil es el grave limitado y un efecto de altura Atmos menos marcado que en sistemas con altavoces verticales.",
+  "descripcion": "La Sonos Beam (2.ª generación) es la barra compacta de Sonos, de 65,1 cm de ancho y 2,8 kg. Según Sonos, lleva cinco amplificadores digitales de clase D, un tweeter central, cuatro altavoces de medios y tres radiadores pasivos. Procesa Dolby Atmos de forma virtual y admite Dolby Digital Plus y Dolby TrueHD a través de HDMI eARC.\n\nSe conecta por HDMI eARC (incluye cable y adaptador de óptico), Wi-Fi de 2,4 o 5 GHz, Ethernet y AirPlay 2, y funciona con Alexa y el Asistente de Google. Sound & Vision la considera una barra muy completa para su tamaño, con diálogos claros, escena amplia y buena construcción, aunque señala el grave moderado, una sola entrada HDMI y la ausencia de pantalla.",
+  "beneficios": [
+    {"titulo": "Formato compacto", "texto": "65,1 cm de ancho y 2,8 kg, pensada para televisores pequeños o medianos."},
+    {"titulo": "Dolby Atmos virtual", "texto": "Procesado Dolby Atmos con HDMI eARC y soporte de Dolby TrueHD y Dolby Digital Plus."},
+    {"titulo": "Ecosistema Sonos", "texto": "Configuración sencilla, ajuste Trueplay y posibilidad de ampliar con otros altavoces y un subwoofer Sonos."}
+  ],
+  "pros": [
+    "Compacta y con muy buena construcción",
+    "Configuración sencilla; Trueplay mejora notablemente el sonido",
+    "Escena amplia y profunda para su tamaño",
+    "Diálogos claros gracias al tweeter central"
+  ],
+  "contras": [
+    "Grave modesto",
+    "Una sola conexión HDMI (eARC)",
+    "Sin pantalla para volumen o modo de sonido",
+    "El efecto de altura Atmos virtual impacta menos que con altavoces verticales"
+  ],
+  "ideal_para": [
+    "Televisores pequeños o medianos",
+    "Quien quiere empezar con Sonos y ampliar después",
+    "Quien prioriza la facilidad de instalación y el uso con AirPlay 2 o voz"
+  ],
+  "evitar_si": [
+    "Quieres un efecto Atmos con altavoces verticales reales",
+    "Necesitas varias entradas HDMI en la barra"
+  ],
+  "caracteristicas": [
+    ["Amplificación", "5 amplificadores digitales de clase D"],
+    ["Altavoces", "1 tweeter central, 4 de medios y 3 radiadores pasivos"],
+    ["Formatos", "Dolby Atmos (virtual), Dolby TrueHD, Dolby Digital Plus"],
+    ["HDMI", "1 HDMI eARC/ARC; incluye adaptador de óptico"],
+    ["Conectividad", "Wi-Fi 802.11b/g/n/ac, Ethernet, AirPlay 2"],
+    ["Asistentes", "Amazon Alexa y Asistente de Google"],
+    ["Dimensiones", "65,1 x 6,9 x 10 cm"],
+    ["Peso", "2,8 kg"]
+  ],
+  "destacados": [
+    ["65 cm", "Ancho"],
+    ["eARC", "Conexión HDMI"],
+    ["2,8 kg", "Peso"]
+  ],
+  "comparativa": {
+    "conectividad": "Wi-Fi, Ethernet, HDMI eARC, AirPlay 2",
+    "autonomia_h": null,
+    "anc": "–",
+    "potencia_w": null,
+    "canales": null,
+    "formatos": ["Dolby Atmos", "Dolby TrueHD", "Dolby Digital Plus"],
+    "resistencia": null,
+    "peso_g": 2800
+  },
+  "faq": [
+    {"q": "¿La Beam tiene Dolby Atmos real?", "a": "Procesa Dolby Atmos de forma virtual; Sound & Vision señala que el efecto de altura es menos marcado que con un sistema con altavoces verticales."},
+    {"q": "¿Cuántas entradas HDMI tiene?", "a": "Una sola, HDMI eARC/ARC, con adaptador de óptico incluido, según Sonos."},
+    {"q": "¿Se puede ampliar?", "a": "Sí. Sound & Vision indica que es ampliable con otros altavoces Sonos y un subwoofer."}
+  ],
+  "etiquetas": ["audio", "barra de sonido", "Sonos", "Dolby Atmos", "compacta", "AirPlay 2", "Wi-Fi"],
+  "ofertas": [
+    {"tienda": "Carrefour", "precio": 411.00, "envio": "Versión blanca; Marketplace, envío 7-10 días laborables", "enlace": "https://comprasmartphone.com/altavoces/sonos-beam-gen-2", "afiliado": false},
+    {"tienda": "Amazon.es", "precio": 421.00, "envio": "Versión blanca", "enlace": "https://comprasmartphone.com/altavoces/sonos-beam-gen-2", "afiliado": false},
+    {"tienda": "MediaMarkt", "precio": 499.00, "envio": "Envío gratis; versión blanca", "enlace": "https://comprasmartphone.com/altavoces/sonos-beam-gen-2", "afiliado": false}
+  ],
+  "fecha_precio": "2026-10-28",
+  "imagenes": [
+    "https://www.powerplanetonline.com/cdnassets/products/107270/sonos-barra-de-sonido-beam-gen-2-negro-principal_l.webp?w=1280&q=75&format=webp",
+    "https://www.powerplanetonline.com/cdnassets/products/107270/sonos-barra-de-sonido-beam-gen-2-negro-vista-1_ad_l.webp?w=1280&q=75&format=webp",
+    "https://www.powerplanetonline.com/cdnassets/products/107270/sonos-barra-de-sonido-beam-gen-2-negro-vista-2_ad_l.webp?w=1280&q=75&format=webp",
+    "https://comprasmartphone.com/_next/image?url=https%3A%2F%2Fstorage.comprasmartphone.com%2Fproducts%2Fsonos-barra-de-sonido-sonos-beam-gen-2-wi-fi-hdmi-amazon-alexa-ecualizador-blanco.png&w=3840&q=75"
+  ],
+  "credito_imagen": "Powerplanet y Compra Smartphone",
+  "fuentes": [
+    {"titulo": "Sound & Vision: Sonos Beam Gen 2 review", "url": "https://www.soundandvision.com/content/sonos-beam-gen-2-soundbar-review"},
+    {"titulo": "Sonos: ficha técnica de la Beam (2.ª gen.)", "url": "https://assets.sonos.com/media-kits/hardware/beam-gen2/ES_beam-gen2factsheet.pdf"},
+    {"titulo": "Powerplanet: Sonos Beam Gen 2", "url": "https://www.powerplanetonline.com/es/barra-de-sonido-sonos-beam-gen-2-negro"},
+    {"titulo": "Compra Smartphone: precios Sonos Beam Gen 2", "url": "https://comprasmartphone.com/altavoces/sonos-beam-gen-2"}
+  ]
+}

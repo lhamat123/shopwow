@@ -1,0 +1,155 @@
+{
+ "slug": "philips-pus8001-50",
+ "nombre": "Philips PUS8001 Ambilight 50″ (50PUS8001/12)",
+ "marca": "Philips",
+ "seccion": "Televisores",
+ "categoria": "LED",
+ "gancho": "4K LED de 50″ con Ambilight en 3 lados, Titan OS, HDR10+ y Dolby Atmos por 399 €.",
+ "resumen": "Para quien quiere Ambilight en un 4K asequible, sobre todo con pared clara detrás. Su punto débil es una calidad de imagen que los análisis califican de estándar, con panel de 60 Hz y HDMI 2.0.",
+ "descripcion": "El Philips 50PUS8001/12 es un televisor LED 4K de 50 pulgadas con panel de 60 Hz, HDR10, HDR10+ y HLG, tres HDMI 2.0 con eARC, ALLM y VRR, y Titan OS como sistema. Su rasgo distintivo es el Ambilight en tres lados con AmbiScape, además de sonido de 20 W con Dolby Atmos y DTS:X.\n\nLas reseñas del PUS8000 de 2025, antecesor directo, valoran el Ambilight como su principal baza, aunque su efecto depende del color de la pared, y califican la imagen de estándar, con un Titan OS básico que algunos usuarios notan lento. La ficha de PcComponentes muestra el HDR como HDR10 en el título y HDR10+ en las características.",
+ "beneficios": [
+  {
+   "titulo": "Ambilight en tres lados",
+   "texto": "Proyecta luz en la pared tras el televisor y AmbiScape amplía el efecto."
+  },
+  {
+   "titulo": "Sonido con Dolby Atmos y DTS:X",
+   "texto": "Dos altavoces de 10 W (20 W RMS) con IntelliSound."
+  },
+  {
+   "titulo": "Compatible con Matter",
+   "texto": "Titan OS con Matter y control por voz para el hogar conectado."
+  }
+ ],
+ "pros": [
+  "Ambilight de 3 lados poco habitual en esta gama de precio",
+  "HDR10+ y HLG, con tres HDMI con eARC, ALLM y VRR",
+  "Sonido de 20 W con Dolby Atmos y DTS:X",
+  "Peso contenido: 8,22 kg sin peana"
+ ],
+ "contras": [
+  "Imagen calificada de estándar por el análisis del modelo anterior",
+  "Panel de 60 Hz y HDMI 2.0 (sin 4K a 120 Hz)",
+  "Titan OS básico; algún usuario nota lentitud"
+ ],
+ "ideal_para": [
+  "Quien valora Ambilight en un televisor económico",
+  "Salón con pared clara detrás del televisor"
+ ],
+ "evitar_si": [
+  "Quieres mejor contraste o HDR más potente",
+  "Buscas 4K a 120 Hz para consola"
+ ],
+ "caracteristicas": [
+  [
+   "Tamaño",
+   "50″ (126 cm)"
+  ],
+  [
+   "Resolución",
+   "4K UHD (3840 x 2160)"
+  ],
+  [
+   "Panel",
+   "LED, 60 Hz"
+  ],
+  [
+   "HDR",
+   "HDR10, HDR10+, HLG"
+  ],
+  [
+   "Sistema",
+   "Titan OS"
+  ],
+  [
+   "Ambilight",
+   "3 lados con AmbiScape"
+  ],
+  [
+   "Conectividad",
+   "3 HDMI 2.0 (eARC, ALLM, VRR)"
+  ],
+  [
+   "Peso",
+   "8,22 kg sin peana (8,76 kg con peana)"
+  ]
+ ],
+ "destacados": [
+  [
+   "3 lados",
+   "Ambilight"
+  ],
+  [
+   "20 W",
+   "Dolby Atmos y DTS:X"
+  ],
+  [
+   "60 Hz",
+   "panel nativo"
+  ]
+ ],
+ "comparativa": {
+  "pulgadas": 50,
+  "panel": "LED",
+  "resolucion": "4K",
+  "hz": 60,
+  "hdr": "HDR10, HDR10+, HLG",
+  "smart_tv": "Titan OS",
+  "hdmi_21": 0,
+  "peso_kg": 8.22
+ },
+ "faq": [
+  {
+   "q": "¿Cuánto se nota el Ambilight?",
+   "a": "Una reseña del modelo anterior en Coolblue indica que cuanto más oscura es la pared, menos se aprecia; funciona mejor con paredes claras."
+  },
+  {
+   "q": "¿Tiene HDMI 2.1?",
+   "a": "No: PcComponentes indica tres HDMI 2.0 con eARC, ALLM y VRR."
+  },
+  {
+   "q": "¿Hay análisis del PUS8001?",
+   "a": "No he encontrado análisis independientes del PUS8001 (2026); los juicios se basan en las reseñas de su antecesor, el PUS8000."
+  }
+ ],
+ "etiquetas": [
+  "televisor",
+  "LED",
+  "4K",
+  "Ambilight",
+  "Titan OS",
+  "50 pulgadas"
+ ],
+ "ofertas": [
+  {
+   "tienda": "PcComponentes",
+   "precio": 399.0,
+   "envio": "Envío gratis; entrega 'mañana' (50″, vendido y enviado por PcComponentes)",
+   "enlace": "https://www.pccomponentes.com/tv-philips-led-50pus8001-12-50-4k-ultrahd-60hz-smart-tv-titan-os-hdr10-ambilight-ambiscape",
+   "afiliado": false
+  }
+ ],
+ "fecha_precio": "2026-11-29",
+ "imagenes": [
+  "https://img.pccomponentes.com/articles/1117/11175951/1689-tv-philips-led-50pus8001-12-50-4k-ultrahd-60hz-smart-tv-titan-os-hdr10-ambilight-ambiscape.jpg",
+  "https://thumb.pccomponentes.com/w-530-530/articles/1117/11175951/2578-tv-philips-led-50pus8001-12-50-4k-ultrahd-60hz-smart-tv-titan-os-hdr10-ambilight-ambiscape-comprar.jpg",
+  "https://thumb.pccomponentes.com/w-530-530/articles/1117/11175951/3863-tv-philips-led-50pus8001-12-50-4k-ultrahd-60hz-smart-tv-titan-os-hdr10-ambilight-ambiscape-mejor-precio.jpg",
+  "https://thumb.pccomponentes.com/w-530-530/articles/1117/11175951/4886-tv-philips-led-50pus8001-12-50-4k-ultrahd-60hz-smart-tv-titan-os-hdr10-ambilight-ambiscape-especificaciones.jpg",
+  "https://thumb.pccomponentes.com/w-530-530/articles/1117/11175951/525-tv-philips-led-50pus8001-12-50-4k-ultrahd-60hz-smart-tv-titan-os-hdr10-ambilight-ambiscape-caracteristicas.jpg"
+ ],
+ "credito_imagen": "PcComponentes",
+ "fuentes": [
+  {
+   "titulo": "Coolblue: Philips Ambilight 50″ PUS8000 (2025), reseñas",
+   "url": "https://www.coolblue.nl/en/productreviews/962953"
+  },
+  {
+   "titulo": "Philips: ficha del 50PUS8001/12",
+   "url": "https://www.philips.co.uk/c-p/50PUS8001_12/led-4k-ambilight-tv"
+  },
+  {
+   "titulo": "PcComponentes: ficha del Philips 50PUS8001/12",
+   "url": "https://www.pccomponentes.com/tv-philips-led-50pus8001-12-50-4k-ultrahd-60hz-smart-tv-titan-os-hdr10-ambilight-ambiscape"
+  }
+ ]
+}

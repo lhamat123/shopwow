@@ -1,0 +1,83 @@
+{
+ "slug": "msi-mag-infinite-s3",
+ "nombre": "MSI MAG Infinite S3 14NVM5-3212EU (Core i5-14400F, RTX 5060 Ti 8 GB, 16 GB / 1 TB)",
+ "marca": "MSI",
+ "categoria": "Sobremesa",
+ "gancho": "Torre MSI de 32 L con Core i5-14400F, RTX 5060 Ti de 8 GB, 16 GB DDR5 y SSD de 1 TB, garantía de 3 años.",
+ "resumen": "Sobremesa de marca para jugar a 1080p y 1440p con buena nota de compradores en PcComponentes (4,8 sobre 5). Su punto débil es el precio de 1.599 € en esta configuración, muy por encima de los 1.100 €, y que la fuente de 500 W y la placa Micro-ATX limitan las ampliaciones.",
+ "descripcion": "La MAG Infinite S3 14NVM5-3212EU de PcComponentes lleva un Intel Core i5-14400F de 10 núcleos, una GeForce RTX 5060 Ti de 8 GB GDDR7, 16 GB de DDR5-5600 en dos módulos de 8 GB, un SSD NVMe de 1 TB, Wi-Fi 6E, Bluetooth 5.3 y fuente de 500 W 80 PLUS Bronze. El chasis vertical de 32 L (173,8 x 447 x 407,2 mm, 7,73 kg) lleva panel lateral de cristal e iluminación RGB, y se vende sin sistema operativo con 3 años de garantía. La ficha de PcComponentes contiene inconsistencias en el modelo y la placa (H610), por lo que conviene confirmar los detalles con la tienda.\n\nNo hemos encontrado un análisis técnico independiente de este modelo; el resumen de opiniones de PcComponentes (58 valoraciones, 4,8 sobre 5) destaca el rendimiento en juegos, el silencio y las temperaturas bajas. Entre las críticas están los 8 GB de VRAM, los 16 GB de RAM, la fuente de 500 W y la placa Micro-ATX que limitan las ampliaciones, y el frontal de plástico.",
+ "beneficios": [
+  {"titulo": "Silencio y temperaturas", "texto": "Los compradores de PcComponentes la describen como silenciosa y con temperaturas bajas bajo carga."},
+  {"titulo": "Garantía de 3 años", "texto": "La ficha de PcComponentes y la de MSI indican 3 años de garantía."},
+  {"titulo": "Conectividad inalámbrica", "texto": "Incluye Wi-Fi 6E (AX210) y Bluetooth 5.3 de serie."}
+ ],
+ "pros": [
+  "Buen rendimiento en juegos y edición según compradores",
+  "Silenciosa y con temperaturas bajas",
+  "Wi-Fi 6E y Bluetooth 5.3 incluidos",
+  "Garantía de 3 años"
+ ],
+ "contras": [
+  "1.599 € en esta configuración, bastante por encima de otras torres con RTX 5060",
+  "Fuente de 500 W y placa Micro-ATX limitan las ampliaciones",
+  "8 GB de VRAM y 16 GB de RAM se consideran justos",
+  "Sin sistema operativo"
+ ],
+ "ideal_para": [
+  "Jugar a 1080p y 1440p con una torre de marca y garantía",
+  "Quien prefiere comprar el equipo ya montado y silencioso"
+ ],
+ "evitar_si": [
+  "Buscas el mejor precio por rendimiento: hay torres con RTX 5060 por unos 1.100 € en PcComponentes",
+  "Quieres ampliar la gráfica o la fuente más adelante"
+ ],
+ "caracteristicas": [
+  ["Procesador", "Intel Core i5-14400F, 10 núcleos / 16 hilos, hasta 4,7 GHz"],
+  ["Gráfica", "NVIDIA GeForce RTX 5060 Ti, 8 GB GDDR7"],
+  ["Memoria", "16 GB DDR5-5600 (2 x 8 GB), ampliable a 64 GB"],
+  ["Almacenamiento", "SSD NVMe M.2 de 1 TB"],
+  ["Fuente", "500 W, 80 PLUS Bronze"],
+  ["Conectividad", "Wi-Fi 6E (AX210), Bluetooth 5.3, LAN Intel I219-V"],
+  ["Dimensiones y peso", "173,8 x 447 x 407,2 mm (32 L), 7,73 kg"],
+  ["Sistema", "Sin sistema operativo, garantía 3 años"]
+ ],
+ "destacados": [
+  ["RTX 5060 Ti", "8 GB"],
+  ["16 GB", "DDR5"],
+  ["1 TB", "SSD"]
+ ],
+ "comparativa": {
+  "procesador": "Core i5-14400F",
+  "grafica": "RTX 5060 Ti 8 GB",
+  "gpu_dedicada": "Sí",
+  "ram_gb": 16,
+  "almacenamiento_gb": 1000,
+  "pantalla_pulgadas": null,
+  "panel": null,
+  "peso_g": 7730,
+  "bateria_wh": null,
+  "sistema": "Sin sistema"
+ },
+ "faq": [
+  {"q": "¿Incluye Windows?", "a": "La ficha de PcComponentes indica que no incluye sistema operativo."},
+  {"q": "¿Se puede ampliar?", "a": "La RAM admite hasta 64 GB, pero las dos ranuras vienen ocupadas. Los compradores señalan que la fuente de 500 W y la placa Micro-ATX limitan otras ampliaciones."},
+  {"q": "¿Está disponible?", "a": "En la consulta PcComponentes la mostraba a 1.599 € con aviso de entrada sin fecha exacta. Una oferta de 1.059 € en Chollometro ya había caducado."}
+ ],
+ "etiquetas": ["ordenador", "sobremesa", "gaming", "RTX 5060 Ti", "MSI"],
+ "ofertas": [
+  {"tienda": "PcComponentes", "precio": 1599.00, "envio": "Vendido y enviado por PcComponentes; entrada sin fecha exacta", "enlace": "https://www.pccomponentes.com/pc-msi-mag-infinite-s3-14nvm5-3212eu-intel-core-i5-14400f-16gb-1tb-ssd-rtx-5060ti", "afiliado": false}
+ ],
+ "fecha_precio": "2026-11-02",
+ "imagenes": [
+  "https://img.pccomponentes.com/articles/1095/10952515/1894-pc-msi-mag-infinite-s3-14nvm5-3212eu-intel-core-i5-14400f-16gb-1tb-ssd-rtx-5060ti.jpg",
+  "https://thumb.pccomponentes.com/w-530-530/articles/1095/10952515/2768-pc-msi-mag-infinite-s3-14nvm5-3212eu-intel-core-i5-14400f-16gb-1tb-ssd-rtx-5060ti-comprar.jpg",
+  "https://thumb.pccomponentes.com/w-530-530/articles/1095/10952515/3420-pc-msi-mag-infinite-s3-14nvm5-3212eu-intel-core-i5-14400f-16gb-1tb-ssd-rtx-5060ti-mejor-precio.jpg",
+  "https://thumb.pccomponentes.com/w-530-530/articles/1095/10952515/45-pc-msi-mag-infinite-s3-14nvm5-3212eu-intel-core-i5-14400f-16gb-1tb-ssd-rtx-5060ti-especificaciones.jpg"
+ ],
+ "credito_imagen": "PcComponentes",
+ "fuentes": [
+  {"titulo": "PcComponentes: ficha MSI MAG Infinite S3 14NVM5-3212EU", "url": "https://www.pccomponentes.com/pc-msi-mag-infinite-s3-14nvm5-3212eu-intel-core-i5-14400f-16gb-1tb-ssd-rtx-5060ti"},
+  {"titulo": "PcComponentes: opiniones de compradores", "url": "https://www.pccomponentes.com/opiniones/pc-msi-mag-infinite-s3-14nvm5-3212eu-intel-core-i5-14400f-16gb-1tb-ssd-rtx-5060ti"},
+  {"titulo": "MSI: hoja de especificaciones MAG Infinite S3 14NVL5-2860EU", "url": "https://storage-asset.msi.com/specSheet/es/desktop/MAG%20Infinite%20S3%2014NVL5-2860EU.pdf"}
+ ]
+}

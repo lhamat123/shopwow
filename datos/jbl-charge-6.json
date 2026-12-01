@@ -1,0 +1,84 @@
+{
+  "slug": "jbl-charge-6",
+  "nombre": "JBL Charge 6",
+  "marca": "JBL",
+  "categoria": "Altavoces",
+  "gancho": "Altavoz portátil de 45 W con IP68, hasta 28 h de batería, USB-C con función powerbank y Auracast.",
+  "resumen": "Para quien quiere un altavoz portátil robusto, resistente al agua y con mucha autonomía que además cargue el móvil. Sus puntos débiles son la ausencia de micrófono y entrada auxiliar, y unos agudos algo marcados según Digital Trends.",
+  "descripcion": "El JBL Charge 6 es un altavoz Bluetooth portátil con 45 W de potencia, configuración de dos vías (woofer y tweeter), respuesta de frecuencia de 56 Hz a 20 kHz y resistencia IP68 (agua y polvo), con capacidad de flotar según Digital Trends. Usa Bluetooth 5.4 con códecs SBC y AAC, admite Auracast y emparejamiento estéreo, y su puerto USB-C sirve para cargar el altavoz, cargar otros dispositivos y recibir audio digital desde un ordenador o móvil.\n\nLa autonomía declarada es de hasta 28 horas (24 h con uso normal y 4 h más con Playtime Boost, que desactiva el ecualizador). Los análisis destacan su robustez, potencia y batería, y señalan como inconvenientes la falta de función manos libres y de entrada auxiliar, el menor rendimiento sonoro con Playtime Boost y que no es compatible con altavoces JBL antiguos con PartyBoost.",
+  "beneficios": [
+    {"titulo": "Autonomía de hasta 28 h", "texto": "24 h de uso normal más 4 h con Playtime Boost, según Digital Trends; el modo Boost reduce la calidad de sonido."},
+    {"titulo": "Resistente al agua y al polvo", "texto": "Certificación IP68; Digital Trends y SoundGuys destacan su robustez y durabilidad."},
+    {"titulo": "USB-C multifunción", "texto": "Carga el altavoz, funciona como powerbank para otros dispositivos y admite audio USB digital."}
+  ],
+  "pros": [
+    "Robusto, resistente al agua y al polvo (IP68)",
+    "Potente para su tamaño, con graves más marcados que su antecesor",
+    "Batería de hasta 28 h y función powerbank",
+    "Ecualizador personalizable de 7 bandas y Auracast"
+  ],
+  "contras": [
+    "Sin micrófono para llamadas ni entrada auxiliar",
+    "Playtime Boost reduce la calidad de sonido",
+    "No es compatible con altavoces JBL antiguos que usan PartyBoost"
+  ],
+  "ideal_para": [
+    "Playa, piscina y actividades al aire libre",
+    "Quien quiere cargar el móvil desde el propio altavoz",
+    "Quien busca mucha autonomía en un altavoz de tamaño medio"
+  ],
+  "evitar_si": [
+    "Necesitas función manos libres o entrada auxiliar",
+    "Quieres el altavoz más ligero y compacto posible"
+  ],
+  "caracteristicas": [
+    ["Potencia", "45 W (woofer 30 W + tweeter 10 W)"],
+    ["Respuesta de frecuencia", "56 Hz - 20 kHz"],
+    ["Autonomía", "Hasta 28 h (24 h + 4 h con Playtime Boost)"],
+    ["Bluetooth", "5.4, con SBC y AAC; Auracast"],
+    ["Resistencia", "IP68"],
+    ["Puerto", "USB-C con carga de otros dispositivos y audio USB"],
+    ["Emparejamiento", "Estéreo y multialtavoz"],
+    ["Colores", "Negro, azul, blanco, camuflaje, morado, rojo, rosa y Squad"]
+  ],
+  "destacados": [
+    ["45 W", "Potencia"],
+    ["28 h", "Autonomía"],
+    ["IP68", "Agua y polvo"]
+  ],
+  "comparativa": {
+    "conectividad": "Bluetooth 5.4, Auracast, USB-C (audio USB y powerbank)",
+    "autonomia_h": 28,
+    "anc": "–",
+    "potencia_w": 45,
+    "canales": "1.0",
+    "formatos": ["SBC", "AAC"],
+    "resistencia": "IP68",
+    "peso_g": null
+  },
+  "faq": [
+    {"q": "¿Cuánta batería tiene el JBL Charge 6?", "a": "Hasta 28 horas: unas 24 h de uso normal y 4 h adicionales con Playtime Boost, que desactiva el ecualizador, según Digital Trends."},
+    {"q": "¿Sirve como powerbank?", "a": "Sí, su puerto USB-C permite cargar otros dispositivos. Digital Trends no indica la potencia de salida."},
+    {"q": "¿Tiene micrófono o entrada auxiliar?", "a": "No. Digital Trends señala que carece de micrófono para llamadas y de entrada auxiliar."}
+  ],
+  "etiquetas": ["audio", "altavoz", "Bluetooth", "JBL", "portátil", "IP68", "Auracast"],
+  "ofertas": [
+    {"tienda": "Amazon.es", "precio": 138.00, "envio": "", "enlace": "https://www.amazon.es/dp/B0DXKMD2NH", "afiliado": false},
+    {"tienda": "MediaMarkt", "precio": 138.00, "envio": "Versión azul", "enlace": "https://www.mediamarkt.es/es/product/_altavoz-bluetooth-jbl-charge-6-45-w-bluetooth-hasta-24-horas-4-horas-con-playtime-boost-resistente-a-golpes-agua-y-polvo-azul-1596302.html", "afiliado": false},
+    {"tienda": "Powerplanet", "precio": 134.00, "envio": "Precio en el comparador", "enlace": "https://comprasmartphone.com/altavoces/jbl-charge-6", "afiliado": false}
+  ],
+  "fecha_precio": "2026-10-28",
+  "imagenes": [
+    "https://img.pccomponentes.com/articles/1091/10912918/1135-altavoces-jbl-de-2-vias-inalambricos-45w-bluetooth-cilindricos-azul-usb-c.jpg",
+    "https://thumb.pccomponentes.com/w-530-530/articles/1091/10912918/262-altavoces-jbl-de-2-vias-inalambricos-45w-bluetooth-cilindricos-azul-usb-c-comprar.jpg",
+    "https://thumb.pccomponentes.com/w-530-530/articles/1091/10912918/3543-altavoces-jbl-de-2-vias-inalambricos-45w-bluetooth-cilindricos-azul-usb-c-mejor-precio.jpg",
+    "https://thumb.pccomponentes.com/w-530-530/articles/1091/10912918/4793-altavoces-jbl-de-2-vias-inalambricos-45w-bluetooth-cilindricos-azul-usb-c-especificaciones.jpg"
+  ],
+  "credito_imagen": "PcComponentes",
+  "fuentes": [
+    {"titulo": "Digital Trends: JBL Charge 6 review", "url": "https://qa2.www.digitaltrends.com/home-theater/jbl-charge-6-review"},
+    {"titulo": "SoundGuys: JBL Charge 6", "url": "https://www.soundguys.com/product/jbl-charge-6/"},
+    {"titulo": "Compra Smartphone: JBL Charge 6, especificaciones y precios", "url": "https://comprasmartphone.com/altavoces/jbl-charge-6"},
+    {"titulo": "PcComponentes: JBL Charge 6", "url": "https://www.pccomponentes.com/altavoces-jbl-charge-6-inalambricos-de-2-vias-45w-bluetooth-cilindricos-azul-usb-c"}
+  ]
+}

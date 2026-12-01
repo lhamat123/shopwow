@@ -1,0 +1,149 @@
+{
+ "slug": "philips-pus7000-65",
+ "nombre": "Philips PUS7000 65″ (65PUS7000/12)",
+ "marca": "Philips",
+ "seccion": "Televisores",
+ "categoria": "LED",
+ "gancho": "LED 4K de 65″ con Titan OS, HDR10+ y Dolby Atmos por menos de 400 euros en PcComponentes.",
+ "resumen": "Es una opción para quien busca mucha pantalla por poco dinero y la va a usar para streaming y TDT. Su punto débil es que no lleva Ambilight, tiene ángulos de visión limitados y su imagen es menos viva y brillante que la de un QLED.",
+ "descripcion": "El Philips 65PUS7000/12 es un televisor LED 4K de 65 pulgadas con retroiluminación directa, 60 Hz, HDR10+, HDR10 y HLG, y sistema Titan OS. Según la ficha de PcComponentes tiene tres HDMI con eARC, VRR y ALLM, sonido de 2 x 10 W con Dolby Atmos y DTS:X, y pesa 13,91 kg sin soporte.\n\nXataka lo destaca por su relación pulgadas-precio, aunque advierte de que no incluye Ambilight y de que los ángulos de visión son limitados. En Coolblue, una reseña experta valora las imágenes HDR de alto contraste y el detalle en 4K, y señala como contras la falta de Ambilight y unos colores menos vivos y brillantes que en un QLED; la valoración media de usuarios es 8,4/10 con 24 opiniones.",
+ "beneficios": [
+  {
+   "titulo": "Mucha pantalla por poco",
+   "texto": "Xataka lo califica de relación pulgadas-precio insuperable para una marca de primer nivel."
+  },
+  {
+   "titulo": "HDR10+ y Dolby Atmos",
+   "texto": "Compatible con HDR10+, HDR10 y HLG, y con decodificación Dolby Atmos y DTS:X según la ficha de la tienda."
+  },
+  {
+   "titulo": "Pensado también para jugar",
+   "texto": "La ficha de PcComponentes indica VRR y ALLM, aunque el panel es de 60 Hz."
+  }
+ ],
+ "pros": [
+  "Pantalla de 65 pulgadas a un precio muy contenido",
+  "Imágenes HDR de buen contraste y nitidez 4K según Coolblue",
+  "Titan OS con acceso a las apps de streaming más usadas",
+  "Marcos finos y compatibilidad con Alexa, Google Home y AirPlay"
+ ],
+ "contras": [
+  "No incluye Ambilight, reservado a series superiores",
+  "Ángulos de visión limitados: pierde viveza si se ve de lado",
+  "Menos brillo y colores menos vivos que un QLED"
+ ],
+ "ideal_para": [
+  "Salón grande con presupuesto ajustado para ver series, deporte y TDT",
+  "Quien quiere una marca conocida y prefiere pantalla grande a funciones avanzadas"
+ ],
+ "evitar_si": [
+  "Buscas calidad de cine en una sala a oscuras, donde un OLED o Mini-LED rinde mucho más"
+ ],
+ "caracteristicas": [
+  [
+   "Tamaño",
+   "65 pulgadas"
+  ],
+  [
+   "Panel",
+   "LED Direct, 4K (3840 x 2160)"
+  ],
+  [
+   "Frecuencia",
+   "60 Hz"
+  ],
+  [
+   "HDR",
+   "HDR10+, HDR10, HLG"
+  ],
+  [
+   "Smart TV",
+   "Titan OS, Wi-Fi 5, Bluetooth 5.2"
+  ],
+  [
+   "Conexiones",
+   "3 HDMI con eARC, 2 USB"
+  ],
+  [
+   "Sonido",
+   "2 x 10 W, Dolby Atmos y DTS:X"
+  ],
+  [
+   "Peso",
+   "13,91 kg sin soporte"
+  ]
+ ],
+ "destacados": [
+  [
+   "65″",
+   "Tamaño de pantalla"
+  ],
+  [
+   "8,4/10",
+   "Valoración de usuarios en Coolblue"
+  ],
+  [
+   "60 Hz",
+   "Frecuencia"
+  ]
+ ],
+ "comparativa": {
+  "pulgadas": 65,
+  "panel": "LED",
+  "resolucion": "4K",
+  "hz": 60,
+  "hdr": "HDR10+, HDR10, HLG",
+  "smart_tv": "Titan OS",
+  "hdmi_21": null,
+  "peso_kg": 13.91
+ },
+ "faq": [
+  {
+   "q": "¿Tiene Ambilight?",
+   "a": "No. Xataka y la reseña experta de Coolblue lo señalan como contra: Ambilight queda para series superiores de Philips."
+  },
+  {
+   "q": "¿Tiene HDMI 2.1?",
+   "a": "PcComponentes habla de tres HDMI 2.1 con eARC, VRR y ALLM, pero Coolblue indica HDMI 2.0 y el panel es de 60 Hz, por lo que no se indica el dato."
+  }
+ ],
+ "etiquetas": [
+  "televisor",
+  "LED",
+  "4K",
+  "Titan OS",
+  "65 pulgadas",
+  "económico",
+  "Philips"
+ ],
+ "ofertas": [
+  {
+   "tienda": "PcComponentes",
+   "precio": 389.0,
+   "envio": "Vendido y enviado por PcComponentes; envío desde 22,99 €; modelo de 65″",
+   "enlace": "https://www.pccomponentes.com/tv-philips-led-65pus7000-65-4k-ultra-hd-smart-tv-hdr10-plus-wifi-dolby-atmos",
+   "afiliado": false
+  }
+ ],
+ "fecha_precio": "2026-12-01",
+ "imagenes": [
+  "https://img.pccomponentes.com/articles/1091/10911803/271-tv-philips-led-65pus7000-65-4k-ultra-hd-smart-tv-hdr10-wifi-dolby-atmos-review.jpg",
+  "https://thumb.pccomponentes.com/w-530-530/articles/1091/10911803/3614-tv-philips-led-65pus7000-65-4k-ultra-hd-smart-tv-hdr10-wifi-dolby-atmos-foto.jpg",
+  "https://thumb.pccomponentes.com/w-530-530/articles/1091/10911803/4237-tv-philips-led-65pus7000-65-4k-ultra-hd-smart-tv-hdr10-wifi-dolby-atmos-6d29f5b6-8385-4c8d-935c-e94e68f8ceb4.jpg"
+ ],
+ "credito_imagen": "PcComponentes",
+ "fuentes": [
+  {
+   "titulo": "Xataka: PcComponentes liquida esta tele Philips de 65 pulgadas",
+   "url": "https://www.xataka.com/seleccion/hoy-pccomponentes-puedes-llevarte-esta-enorme-tele-philips-65-pulgadas-a-precio-minimo-historico"
+  },
+  {
+   "titulo": "Coolblue: Philips 65 inches PUS7000 4K (2025), reseñas",
+   "url": "https://www.coolblue.nl/en/product/962961/philips-65-inches-pus7000-4k-2025.html"
+  },
+  {
+   "titulo": "PcComponentes: ficha Philips 65PUS7000",
+   "url": "https://www.pccomponentes.com/tv-philips-led-65pus7000-65-4k-ultra-hd-smart-tv-hdr10-plus-wifi-dolby-atmos"
+  }
+ ]
+}

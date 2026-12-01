@@ -1,0 +1,89 @@
+{
+  "slug": "xiaomi-15t",
+  "nombre": "Xiaomi 15T",
+  "marca": "Xiaomi",
+  "categoria": "Calidad-precio",
+  "gancho": "AMOLED de 6,83\" a 120 Hz, batería de 5.500 mAh, carga de 67 W, IP68 y 12 GB de RAM de serie.",
+  "resumen": "Para quien quiere un móvil de acabado premium, buena pantalla y mucha batería sin pagar precio de tope de gama. Su punto débil es el teleobjetivo, que solo ofrece zoom óptico 2x, y la ausencia de carga inalámbrica.",
+  "descripcion": "El Xiaomi 15T es el modelo de acceso de la serie T de Xiaomi. Monta una pantalla AMOLED de 6,83 pulgadas con 120 Hz, resolución de 1280 x 2772 y 3.200 nits de pico, el MediaTek Dimensity 8400 Ultra de 4 nm, 12 GB de RAM y 256 o 512 GB de almacenamiento UFS 4.1. Tiene certificación IP68 y sale con Android 15 y HyperOS, actualizable a Android 16.\n\nLa parte trasera combina una cámara principal de 50 MP, un teleobjetivo de 50 MP con zoom 2x y un ultra gran angular de 12 MP. La batería es de 5.500 mAh con carga de 67 W por cable. Según TechRadar, dura unos dos días con uso moderado, y Xiaomi promete cuatro años de actualizaciones de sistema y seis de parches de seguridad. No incluye carga inalámbrica, y en la Unión Europea el cargador no viene en la caja.",
+  "beneficios": [
+    {"titulo": "Pantalla de nivel superior", "texto": "AMOLED de 6,83\" con 120 Hz, HDR10+, Dolby Vision y 3.200 nits de pico; TechRadar la puntúa con 4,5 sobre 5 y dice que encajaría en un móvil mucho más caro."},
+    {"titulo": "Batería de dos días", "texto": "5.500 mAh con carga de 67 W; TechRadar obtuvo unas 5-6 horas de pantalla y casi dos días con uso moderado."},
+    {"titulo": "Acabado premium", "texto": "Cuerpo de 194 g con IP68 y trasera mate que resiste las huellas, según el análisis de TechRadar."}
+  ],
+  "pros": [
+    "Buena relación calidad-precio con 12 GB de RAM y 256 GB de serie",
+    "Pantalla AMOLED brillante y fluida a 120 Hz",
+    "Autonomía larga y carga de 67 W",
+    "Acabado premium e IP68"
+  ],
+  "contras": [
+    "Teleobjetivo de 50 MP con solo zoom óptico 2x",
+    "Sin carga inalámbrica y sin cargador en la caja en la UE",
+    "Rendimiento en juegos exigentes inferior al de rivales con chip Qualcomm"
+  ],
+  "ideal_para": [
+    "Quien busca un móvil de gama media-alta con gran pantalla y batería",
+    "Usuarios que cambian de móvil poco y valoran los 4 años de actualizaciones de sistema"
+  ],
+  "evitar_si": [
+    "Quieres un buen zoom óptico",
+    "Juegas a títulos muy exigentes o necesitas carga inalámbrica"
+  ],
+  "caracteristicas": [
+    ["Pantalla", "6,83\" AMOLED, 120 Hz, 1280 x 2772, 3.200 nits de pico"],
+    ["Procesador", "MediaTek Dimensity 8400 Ultra (4 nm)"],
+    ["Memoria", "12 GB de RAM; 256 GB o 512 GB UFS 4.1"],
+    ["Cámaras traseras", "50 MP principal, 50 MP teleobjetivo 2x, 12 MP ultra gran angular"],
+    ["Batería y carga", "5.500 mAh; 67 W por cable"],
+    ["Sistema", "Android 15 con HyperOS, actualizable a Android 16"],
+    ["Resistencia", "IP68"],
+    ["Peso", "194 g"]
+  ],
+  "destacados": [
+    ["5.500 mAh", "Batería"],
+    ["67 W", "Carga rápida"],
+    ["120 Hz", "Pantalla AMOLED"]
+  ],
+  "comparativa": {
+    "pantalla_pulgadas": 6.83,
+    "panel": "AMOLED",
+    "hz": 120,
+    "procesador": "MediaTek Dimensity 8400 Ultra",
+    "ram_gb": 12,
+    "almacenamiento_gb": 256,
+    "bateria_mah": 5500,
+    "carga_w": 67,
+    "camara_mp": 50,
+    "sistema": "Android 15",
+    "actualizaciones_anos": 4,
+    "peso_g": 194,
+    "resistencia": "IP68",
+    "cinco_g": "Sí"
+  },
+  "faq": [
+    {"q": "¿Cuántos años de actualizaciones tiene el Xiaomi 15T?", "a": "Según TechRadar, Xiaomi promete cuatro años de actualizaciones de sistema y seis de parches de seguridad; la actualización a Android 16 cuenta como una de las cuatro."},
+    {"q": "¿Tiene carga inalámbrica?", "a": "No. Solo admite carga por cable de 67 W, y en la Unión Europea el cargador no se incluye en la caja."},
+    {"q": "¿Qué almacenamiento tiene?", "a": "GSMArena lista versiones de 256 GB y 512 GB con 12 GB de RAM, sin ranura para tarjeta."}
+  ],
+  "etiquetas": ["móvil", "Xiaomi", "Xiaomi 15T", "HyperOS", "calidad-precio", "Dimensity 8400"],
+  "ofertas": [
+    {"tienda": "MediaMarkt", "precio": 469.00, "envio": "Versión negra, 12/256 GB", "enlace": "https://comprasmartphone.com/donde-comprar/xiaomi-15t", "afiliado": false},
+    {"tienda": "Powerplanet", "precio": 484.99, "envio": "Envío gratuito (península); versión gris", "enlace": "https://www.powerplanetonline.com/es/xiaomi-15t-12gb-256gb-gris", "afiliado": false},
+    {"tienda": "PcComponentes", "precio": 524.00, "envio": "", "enlace": "https://comprasmartphone.com/donde-comprar/xiaomi-15t", "afiliado": false}
+  ],
+  "fecha_precio": "2026-10-25",
+  "imagenes": [
+    "https://www.powerplanetonline.com/cdnassets/products/99214/xiaomi-15t-dorado_l.webp?w=1280&q=75&format=webp",
+    "https://www.powerplanetonline.com/cdnassets/products/98798/xiaomi-15t-12gb-512gb-gris-1_l_sf.webp?w=1280&q=75&format=webp",
+    "https://www.powerplanetonline.com/cdnassets/products/99214/xiaomi-15t-detalle-de-las-camaras_ad_l.webp?w=1280&q=75&format=webp",
+    "https://www.powerplanetonline.com/cdnassets/products/99214/xiaomi-15t-pantalla_ad_l.webp?w=1280&q=75&format=webp"
+  ],
+  "credito_imagen": "Powerplanet",
+  "fuentes": [
+    {"titulo": "TechRadar: Xiaomi 15T review", "url": "https://techradar.com/phones/xiaomi-phones/xiaomi-15t-review"},
+    {"titulo": "GSMArena: Xiaomi 15T (ficha)", "url": "https://m.gsmarena.com/xiaomi_15t-ampp-14177.php"},
+    {"titulo": "Compra Smartphone: dónde comprar el Xiaomi 15T", "url": "https://comprasmartphone.com/donde-comprar/xiaomi-15t"},
+    {"titulo": "Powerplanet: Xiaomi 15T 12/256 GB", "url": "https://www.powerplanetonline.com/es/xiaomi-15t-12gb-256gb-gris"}
+  ]
+}

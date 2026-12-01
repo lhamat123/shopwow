@@ -1,0 +1,91 @@
+{
+  "slug": "google-pixel-10a",
+  "nombre": "Google Pixel 10a",
+  "marca": "Google",
+  "categoria": "Calidad-precio",
+  "gancho": "OLED de 6,3\" a 120 Hz, Tensor G4, 8 GB de RAM, IP68 y 7 años de actualizaciones de Android.",
+  "resumen": "Para quien busca un móvil compacto con buena cámara principal, software de Google y soporte a muy largo plazo. Su punto débil es el rendimiento sostenido del Tensor G4, por detrás de otros móviles de precio similar.",
+  "descripcion": "El Google Pixel 10a es el modelo asequible de la gama Pixel. Monta una pantalla OLED de 6,3 pulgadas con resolución 1080 x 2424, hasta 120 Hz y protección Gorilla Glass 7i. Lleva el chip Google Tensor G4, 8 GB de RAM, 128 o 256 GB de almacenamiento sin microSD, una cámara principal de 48 MP con OIS junto a un ultra gran angular de 13 MP y Android 16, con siete años de actualizaciones según Teknófilo.\n\nLa batería es de 5.100 mAh, con carga por cable de hasta 30 W y carga inalámbrica de 10 W. Tiene certificación IP68, pesa 183 g y admite 5G. Según el análisis de Teknófilo, destaca por la cámara principal, la pantalla y el soporte, mientras que el rendimiento sostenido, el ultra gran angular con poca luz y el lector de huellas óptico quedan por debajo.",
+  "beneficios": [
+    {"titulo": "Soporte a largo plazo", "texto": "Siete años de actualizaciones de Android, Pixel Drops y parches de seguridad, según Teknófilo."},
+    {"titulo": "Pantalla luminosa", "texto": "Panel OLED de 6,3\" hasta 120 Hz; Teknófilo midió unos 2.100 nits en modo automático."},
+    {"titulo": "Cámara principal", "texto": "Sensor de 48 MP con OIS, buen resultado nocturno y vídeo 4K a 60 fps con buena estabilización, según el análisis."}
+  ],
+  "pros": [
+    "Siete años de actualizaciones de Android",
+    "Cámara principal con buen rendimiento nocturno",
+    "Compacto y ligero (183 g) con IP68",
+    "Funciones de IA de Google y SOS por satélite"
+  ],
+  "contras": [
+    "Rendimiento sostenido inferior al de rivales, con throttling en cargas largas",
+    "Ultra gran angular flojo con poca luz",
+    "Marcos gruesos y lector de huellas óptico más lento que uno ultrasónico",
+    "Sin Wi-Fi 7, sin microSD y sin jack de 3,5 mm"
+  ],
+  "ideal_para": [
+    "Usuarios que valoran fotografía sencilla y software limpio",
+    "Quien quiere un móvil que se actualice durante muchos años",
+    "Quien prefiere un tamaño contenido"
+  ],
+  "evitar_si": [
+    "Juegas a títulos muy exigentes",
+    "Quieres carga rápida de más de 30 W o una gran autonomía"
+  ],
+  "caracteristicas": [
+    ["Pantalla", "OLED 6,3\", 1080 x 2424, hasta 120 Hz"],
+    ["Procesador", "Google Tensor G4"],
+    ["Memoria", "8 GB de RAM; 128 GB (también 256 GB), sin microSD"],
+    ["Cámara principal", "48 MP, f/1.7, con OIS; ultra gran angular de 13 MP"],
+    ["Batería", "5.100 mAh"],
+    ["Carga", "30 W por cable; 10 W inalámbrica"],
+    ["Sistema", "Android 16, 7 años de actualizaciones"],
+    ["Resistencia y peso", "IP68; 183 g"]
+  ],
+  "destacados": [
+    ["7 años", "Actualizaciones"],
+    ["120 Hz", "Pantalla OLED"],
+    ["5.100 mAh", "Batería"]
+  ],
+  "comparativa": {
+    "pantalla_pulgadas": 6.3,
+    "panel": "OLED",
+    "hz": 120,
+    "procesador": "Google Tensor G4",
+    "ram_gb": 8,
+    "almacenamiento_gb": 128,
+    "bateria_mah": 5100,
+    "carga_w": 30,
+    "camara_mp": 48,
+    "sistema": "Android 16",
+    "actualizaciones_anos": 7,
+    "peso_g": 183,
+    "resistencia": "IP68",
+    "cinco_g": "Sí"
+  },
+  "faq": [
+    {"q": "¿Cuánta RAM y almacenamiento tiene el Pixel 10a?", "a": "8 GB de RAM y versiones de 128 GB y 256 GB, sin ranura microSD, según Teknófilo."},
+    {"q": "¿Cuántas actualizaciones recibe?", "a": "Siete años de actualizaciones de Android, Pixel Drops y parches de seguridad, según Teknófilo."},
+    {"q": "¿Qué carga admite?", "a": "Hasta 30 W por cable (USB-PD PPS) y 10 W inalámbrica."}
+  ],
+  "etiquetas": ["móvil", "Google", "Pixel", "Android", "calidad-precio", "Tensor G4"],
+  "ofertas": [
+    {"tienda": "Fnac", "precio": 420.00, "envio": "Versión 8/128 GB; precio según comparador", "enlace": "https://comprasmartphone.com/donde-comprar/google-pixel-10a", "afiliado": false},
+    {"tienda": "MediaMarkt", "precio": 429.00, "envio": "Versión 8/128 GB, gris niebla; precio según comparador", "enlace": "https://www.mediamarkt.es/es/product/_movil-google-pixel-10a-gris-niebla-128gb-8gb-ram-63-poled-a-4222-ppp-google-tensor-g4-5100-mah-1619525.html", "afiliado": false},
+    {"tienda": "PcComponentes", "precio": 448.99, "envio": "Versión 8/128 GB, lavanda; sin fecha exacta de entrada al consultar", "enlace": "https://www.pccomponentes.com/google-pixel-10a-5g-8gb-128gb-63-lavanda", "afiliado": false}
+  ],
+  "fecha_precio": "2026-10-25",
+  "imagenes": [
+    "https://img.pccomponentes.com/articles/1105/11050124/1544-google-pixel-10a-5g-8gb-128gb-63-lavanda-foto.jpg",
+    "https://thumb.pccomponentes.com/w-530-530/articles/1105/11050124/2773-google-pixel-10a-5g-8gb-128gb-63-lavanda-ae6e971c-797f-4ce7-a839-2826e9eb7393.jpg",
+    "https://thumb.pccomponentes.com/w-530-530/articles/1105/11050124/3969-google-pixel-10a-5g-8gb-128gb-63-lavanda-92f3e868-a0f5-4a59-9e77-0e5f4caced08.jpg",
+    "https://thumb.pccomponentes.com/w-530-530/articles/1105/11050124/497-google-pixel-10a-5g-8gb-128gb-63-lavanda-cc2db37c-880a-48fc-8901-c195a2289a59.jpg",
+    "https://thumb.pccomponentes.com/w-530-530/articles/1105/11050124/5759-google-pixel-10a-5g-8gb-128gb-63-lavanda-15fab4a6-edbe-4e11-83e4-ba7ffa3dd7ed.jpg"
+  ],
+  "credito_imagen": "PcComponentes",
+  "fuentes": [
+    {"titulo": "Teknófilo: análisis del Pixel 10a", "url": "https://www.teknofilo.com/analisis-pixel-10a/amp/"},
+    {"titulo": "PcComponentes: Google Pixel 10a 8/128 GB", "url": "https://www.pccomponentes.com/google-pixel-10a-5g-8gb-128gb-63-lavanda"},
+    {"titulo": "Compra Smartphone: dónde comprar el Pixel 10a", "url": "https://comprasmartphone.com/donde-comprar/google-pixel-10a"}
+  ]
+}

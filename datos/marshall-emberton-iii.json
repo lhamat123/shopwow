@@ -1,0 +1,85 @@
+{
+  "slug": "marshall-emberton-iii",
+  "nombre": "Marshall Emberton III",
+  "marca": "Marshall",
+  "categoria": "Altavoces",
+  "gancho": "Altavoz Bluetooth 5.3 con 32 h de batería, IP67, 360° y menos de 700 g.",
+  "resumen": "Para quien busca un altavoz portátil compacto, resistente al agua y con mucha autonomía y estética de ampli Marshall. Su punto débil es el ecualizador limitado (tres presets) y que no tiene entrada de audio por cable.",
+  "descripcion": "El Marshall Emberton III es un altavoz portátil estéreo con sonido 360 grados. Según la ficha de Powerplanet, monta dos amplificadores clase D de 38 W, un controlador de rango completo de 2 pulgadas y dos radiadores pasivos, con respuesta de 65 Hz a 20 kHz y un SPL máximo de 90 dB a 1 m. Se conecta por Bluetooth 5.3 con LE Audio, tiene micrófono integrado y se controla con la app de Marshall y con la rueda metálica superior.\n\nLa autonomía declarada es de más de 32 horas, con carga completa en unas 2 horas por USB-C (20 minutos dan unas 6 horas, según la tienda). Tiene certificación IP67, pesa 0,67 kg y usa materiales reciclados. Según los análisis, destaca por la batería, el diseño y un graves sólido para su tamaño; los puntos flojos son los medios, la ausencia de EQ personalizable y de conector jack.",
+  "beneficios": [
+    {"titulo": "Autonomía de más de 32 horas", "texto": "TechRadar da 32+ horas declaradas y Tom's Guide midió unas 31 horas en su prueba."},
+    {"titulo": "Resistente a agua y polvo", "texto": "Certificación IP67 en un cuerpo de 0,67 kg que cabe en una mochila."},
+    {"titulo": "Control físico", "texto": "Rueda metálica para volumen, pista y reproducción, además de la app de Marshall."}
+  ],
+  "pros": [
+    "Batería de más de 32 horas",
+    "Sonido equilibrado con buenos graves para su tamaño, según TechRadar",
+    "IP67 y construcción robusta",
+    "Función de loudness dinámico que mantiene los graves a volumen bajo"
+  ],
+  "contras": [
+    "Solo tres presets de ecualizador en la app",
+    "El sonido se vuelve áspero a volumen alto",
+    "Sin entrada jack de 3,5 mm ni asistente de voz"
+  ],
+  "ideal_para": [
+    "Quien quiere un altavoz de mochila con mucha autonomía",
+    "Quien valora el diseño estilo ampli Marshall",
+    "Uso en exteriores, playa o piscina por el IP67"
+  ],
+  "evitar_si": [
+    "Necesitas entrada de audio por cable",
+    "Quieres ecualizar con detalle o escuchar a volumen muy alto"
+  ],
+  "caracteristicas": [
+    ["Conectividad", "Bluetooth 5.3 con LE Audio; Auracast previsto por actualización"],
+    ["Potencia", "2 x 38 W clase D"],
+    ["Altavoces", "Rango completo de 2\" y 2 radiadores pasivos"],
+    ["Respuesta en frecuencia", "65 Hz - 20 kHz"],
+    ["Autonomía", "Más de 32 h; carga completa en unas 2 h por USB-C"],
+    ["Resistencia", "IP67"],
+    ["Peso", "0,67 kg"],
+    ["Colores", "Black and Brass, Cream y Midnight Blue"]
+  ],
+  "destacados": [
+    ["32 h", "Autonomía"],
+    ["IP67", "Resistencia"],
+    ["0,67 kg", "Peso"]
+  ],
+  "comparativa": {
+    "conectividad": "Bluetooth 5.3 (LE Audio), USB-C solo carga",
+    "autonomia_h": 32,
+    "anc": "–",
+    "potencia_w": 76,
+    "canales": "2.0",
+    "formatos": [],
+    "resistencia": "IP67",
+    "peso_g": 670
+  },
+  "faq": [
+    {"q": "¿Cuánta batería tiene el Marshall Emberton III?", "a": "Más de 32 horas según el fabricante; Tom's Guide midió unas 31 horas. Una carga completa por USB-C tarda unas 2 horas."},
+    {"q": "¿Es resistente al agua?", "a": "Sí, tiene certificación IP67 contra agua y polvo."},
+    {"q": "¿Tiene entrada jack de 3,5 mm?", "a": "No. Según TechRadar y Tom's Guide solo se conecta por Bluetooth."}
+  ],
+  "etiquetas": ["audio", "altavoz", "Bluetooth", "portátil", "Marshall", "IP67"],
+  "ofertas": [
+    {"tienda": "Fnac", "precio": 138.00, "envio": "Con envío, 141 €", "enlace": "https://comprasmartphone.com/altavoces/marshall-emberton-iii", "afiliado": false},
+    {"tienda": "El Corte Inglés", "precio": 152.00, "envio": "", "enlace": "https://comprasmartphone.com/altavoces/marshall-emberton-iii", "afiliado": false},
+    {"tienda": "Powerplanet", "precio": 165.95, "envio": "Versión Black and Brass", "enlace": "https://www.powerplanetonline.com/es/altavoz-marshall-emberton-iii-black-and-brass", "afiliado": false},
+    {"tienda": "MediaMarkt", "precio": 179.00, "envio": "", "enlace": "https://comprasmartphone.com/altavoces/marshall-emberton-iii", "afiliado": false}
+  ],
+  "fecha_precio": "2026-10-28",
+  "imagenes": [
+    "https://www.powerplanetonline.com/cdnassets/products/95256/1_l_sf.webp?w=1280&q=75&format=webp",
+    "https://www.powerplanetonline.com/cdnassets/products/95256/3_ad_l.jpg?w=1280&q=75&format=webp",
+    "https://www.powerplanetonline.com/cdnassets/products/95256/4_ad_l.jpg?w=1280&q=75&format=webp",
+    "https://www.powerplanetonline.com/cdnassets/products/95256/5_ad_l.jpg?w=1280&q=75&format=webp"
+  ],
+  "credito_imagen": "Powerplanet",
+  "fuentes": [
+    {"titulo": "TechRadar: Marshall Emberton III review", "url": "https://www.techradar.com/audio/wireless-bluetooth-speakers/marshall-emberton-iii-bluetooth-speaker-review"},
+    {"titulo": "Tom's Guide: Marshall Emberton III review", "url": "https://www.tomsguide.com/audio/marshal-emberton-iii-review"},
+    {"titulo": "Powerplanet: ficha del Emberton III", "url": "https://www.powerplanetonline.com/es/altavoz-marshall-emberton-iii-black-and-brass"},
+    {"titulo": "Compra Smartphone: dónde comprar el Emberton III", "url": "https://comprasmartphone.com/altavoces/marshall-emberton-iii"}
+  ]
+}

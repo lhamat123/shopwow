@@ -1,0 +1,62 @@
+[
+  {
+    "semilla": "portátil gaming",
+    "seccion": "Ordenadores"
+  },
+  {
+    "semilla": "portátil barato",
+    "seccion": "Ordenadores"
+  },
+  {
+    "semilla": "mini pc",
+    "seccion": "Ordenadores"
+  },
+  {
+    "semilla": "ordenador sobremesa gaming",
+    "seccion": "Ordenadores"
+  },
+  {
+    "semilla": "móvil barato",
+    "seccion": "Móviles"
+  },
+  {
+    "semilla": "mejor móvil calidad precio",
+    "seccion": "Móviles"
+  },
+  {
+    "semilla": "auriculares bluetooth",
+    "seccion": "Auriculares"
+  },
+  {
+    "semilla": "auriculares cancelación de ruido",
+    "seccion": "Auriculares"
+  },
+  {
+    "semilla": "altavoz bluetooth",
+    "seccion": "Audio"
+  },
+  {
+    "semilla": "barra de sonido",
+    "seccion": "Audio"
+  },
+  {
+    "semilla": "auriculares over-ear",
+    "seccion": "Audio"
+  },
+  {
+    "semilla": "televisor 55 pulgadas",
+    "seccion": "Televisores"
+  },
+  {
+    "semilla": "smart tv 4k barata",
+    "seccion": "Televisores"
+  },
+  {
+    "semilla": "televisor oled",
+    "seccion": "Televisores"
+  },
+  {
+    "semilla": "tv 65 pulgadas",
+    "seccion": "Televisores"
+  }
+]

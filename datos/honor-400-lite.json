@@ -1,0 +1,90 @@
+{
+  "slug": "honor-400-lite",
+  "nombre": "Honor 400 Lite",
+  "marca": "Honor",
+  "categoria": "Económicos",
+  "gancho": "AMOLED de 6,7 pulgadas a 120 Hz, cámara de 108 MP, batería de 5.230 mAh, 171 g y carga de 35 W.",
+  "resumen": "Para quien busca un móvil económico, ligero y con muy buena pantalla para su precio. Su punto débil es un rendimiento básico y unas cámaras secundarias por debajo de la principal.",
+  "descripcion": "El Honor 400 Lite monta una pantalla AMOLED de 6,7 pulgadas con resolución 1080 x 2412, 120 Hz y un pico declarado de 3.500 nits. Lleva el MediaTek Dimensity 7025-Ultra, 8 GB de RAM y 256 GB de almacenamiento. La cámara principal es de 108 MP, con un ultra gran angular de 5 MP y una cámara frontal de 16 MP, y añade un botón de captura con control de zoom. Pesa 171 g y tiene 7,3 mm de grosor.\n\nLa batería es de 5.230 mAh, con carga por cable de 35 W y sin cargador en la caja. Tiene certificación IP64, admite 5G y sale con Android 15 y MagicOS 9. Según los análisis, destacan la pantalla, el peso y la autonomía; el rendimiento en juegos exigentes, la ausencia de OIS en la cámara principal y el altavoz único son lo más criticado.",
+  "beneficios": [
+    {"titulo": "Pantalla destacada", "texto": "AMOLED de 6,7\" a 120 Hz con un pico de 3.500 nits; Hipertextual la califica de excelente para su precio."},
+    {"titulo": "Ligero y fino", "texto": "171 g y 7,3 mm de grosor, entre los más cómodos de su rango según la comparativa de m8d."},
+    {"titulo": "Batería de 5.230 mAh", "texto": "Los análisis consultados coinciden en que aguanta bien el uso diario; la carga es de 35 W."}
+  ],
+  "pros": [
+    "Pantalla AMOLED de 120 Hz muy valorada para su precio",
+    "Muy ligero y con diseño cuidado",
+    "Buena autonomía en el uso diario",
+    "Cámara principal de 108 MP con buenos resultados en exteriores"
+  ],
+  "contras": [
+    "Rendimiento básico: algunos juegos exigentes van con dificultades",
+    "Cámara principal sin estabilización óptica y ultra gran angular flojo",
+    "Un solo altavoz, IP64 y sin carga inalámbrica"
+  ],
+  "ideal_para": [
+    "Quien busca un móvil ligero con buena pantalla a precio contenido",
+    "Usuarios que consumen sobre todo multimedia y redes sociales"
+  ],
+  "evitar_si": [
+    "Juegas a títulos exigentes",
+    "Haces mucha fotografía nocturna o grabas vídeo en movimiento"
+  ],
+  "caracteristicas": [
+    ["Pantalla", "AMOLED 6,7\", 1080 x 2412, 120 Hz, 3.500 nits de pico"],
+    ["Procesador", "MediaTek Dimensity 7025-Ultra"],
+    ["Memoria", "8 GB de RAM y 256 GB; sin ranura microSD"],
+    ["Cámara principal", "108 MP, f/1.7; ultra gran angular de 5 MP; frontal de 16 MP"],
+    ["Batería", "5.230 mAh"],
+    ["Carga", "35 W por cable; sin cargador en la caja"],
+    ["Sistema", "Android 15 con MagicOS 9"],
+    ["Resistencia y peso", "IP64; 171 g"]
+  ],
+  "destacados": [
+    ["120 Hz", "Pantalla AMOLED"],
+    ["108 MP", "Cámara principal"],
+    ["171 g", "Peso"]
+  ],
+  "comparativa": {
+    "pantalla_pulgadas": 6.7,
+    "panel": "AMOLED",
+    "hz": 120,
+    "procesador": "MediaTek Dimensity 7025-Ultra",
+    "ram_gb": 8,
+    "almacenamiento_gb": 256,
+    "bateria_mah": 5230,
+    "carga_w": 35,
+    "camara_mp": 108,
+    "sistema": "Android 15",
+    "actualizaciones_anos": null,
+    "peso_g": 171,
+    "resistencia": "IP64",
+    "cinco_g": "Sí"
+  },
+  "faq": [
+    {"q": "¿Qué versión se vende en España?", "a": "Hipertextual indica que en España solo se vende la versión de 8 GB de RAM y 256 GB de almacenamiento."},
+    {"q": "¿Cuántas actualizaciones recibe?", "a": "Las fuentes consultadas no coinciden: GSMArena habla de hasta 6 actualizaciones principales y m8d de cinco años de parches de seguridad sin nuevas versiones de Android, por lo que conviene confirmarlo con Honor."},
+    {"q": "¿Incluye cargador?", "a": "No. La carga es de 35 W y la caja no incluye adaptador de corriente, según PcComponentes y m8d."}
+  ],
+  "etiquetas": ["móvil", "Honor", "Android", "económico", "AMOLED", "108 MP"],
+  "ofertas": [
+    {"tienda": "Fnac", "precio": 285.00, "envio": "Versión 8/256 GB, precio según el comparador m8d", "enlace": "https://m8d.io/moviles/honor-400-lite/", "afiliado": false},
+    {"tienda": "Amazon.es", "precio": 289.00, "envio": "Versión 8/256 GB, precio según el comparador m8d", "enlace": "https://m8d.io/moviles/honor-400-lite/", "afiliado": false},
+    {"tienda": "PcComponentes", "precio": 295.74, "envio": "Versión 8/256 GB, negro; vendido por Maxmovil; envío gratis", "enlace": "https://www.pccomponentes.com/honor-400-lite-5g-8gb-256gb-67-negro", "afiliado": false}
+  ],
+  "fecha_precio": "2026-10-25",
+  "imagenes": [
+    "https://img.pccomponentes.com/articles/1088/10883709/1851-honor-400-lite-5g-8gb-256gb-67-negro-foto.jpg",
+    "https://thumb.pccomponentes.com/w-530-530/articles/1088/10883709/2370-honor-400-lite-5g-8gb-256gb-67-negro-48eb28fc-c809-4974-a818-3474c2cf12f7.jpg",
+    "https://thumb.pccomponentes.com/w-530-530/articles/1088/10883709/3116-honor-400-lite-5g-8gb-256gb-67-negro-fa44ca61-6634-4047-9ce6-48b33ba9453b.jpg",
+    "https://thumb.pccomponentes.com/w-530-530/articles/1088/10883709/4932-honor-400-lite-5g-8gb-256gb-67-negro-260be9db-ce8a-4de3-8579-6f6f34166b37.jpg"
+  ],
+  "credito_imagen": "PcComponentes",
+  "fuentes": [
+    {"titulo": "Hipertextual: análisis del Honor 400 Lite", "url": "https://hipertextual.com/analisis/he-pasado-15-dias-con-el-honor-400-lite-estos-son-los-motivos-por-el-que-tiene-que-ser-tu-proximo-movil/"},
+    {"titulo": "Notebookcheck: Honor 400 Lite, resumen de análisis", "url": "https://www.notebookcheck.org/Honor-400-Lite.1063160.0.html"},
+    {"titulo": "Compra Smartphone: Honor 400 Lite", "url": "https://comprasmartphone.com/telefonos/honor-400-lite"},
+    {"titulo": "m8d: Honor 400 Lite", "url": "https://m8d.io/moviles/honor-400-lite/"},
+    {"titulo": "PcComponentes: Honor 400 Lite 8/256 GB", "url": "https://www.pccomponentes.com/honor-400-lite-5g-8gb-256gb-67-negro"}
+  ]
+}

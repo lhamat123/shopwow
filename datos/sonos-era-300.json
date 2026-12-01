@@ -1,0 +1,84 @@
+{
+  "slug": "sonos-era-300",
+  "nombre": "Sonos Era 300",
+  "marca": "Sonos",
+  "categoria": "Altavoces",
+  "gancho": "Altavoz Wi-Fi 6 con Dolby Atmos, seis amplificadores clase D y AirPlay 2.",
+  "resumen": "Para quien quiere un altavoz doméstico con audio espacial Dolby Atmos para música y como trasera de una barra Sonos. Su punto débil es el precio y que el adaptador de línea se vende aparte.",
+  "descripcion": "El Sonos Era 300 es un altavoz doméstico de red con seis amplificadores digitales clase D, cuatro tweeters y dos woofers orientados al frente, hacia arriba y a los lados. Según la ficha de Sonos, tiene Wi-Fi 6, Bluetooth 5.3, AirPlay 2, control por voz con Sonos Voice Control y Alexa, y calibración Trueplay para iOS y Android. Admite Dolby Atmos Music a través de la app de Sonos con servicios compatibles.\n\nMide 185 x 260 x 160 mm y pesa 4,47 kg, y se alimenta de red. La entrada de línea y el Ethernet requieren adaptadores que se venden por separado. Según TechRadar, destaca por la amplitud del campo sonoro y el detalle; entre sus puntos débiles están los graves, que podrían bajar más, y la escasez de música en Atmos.",
+  "beneficios": [
+    {"titulo": "Audio espacial", "texto": "Dolby Atmos Music mediante la app de Sonos con servicios compatibles; no funciona por AirPlay ni Bluetooth, según TechRadar."},
+    {"titulo": "Sistema ampliable", "texto": "Puede emparejarse como estéreo o actuar de trasera en un sistema Sonos de cine en casa."},
+    {"titulo": "Ajuste a la sala", "texto": "Trueplay calibra el sonido a la habitación y funciona en iOS y Android."}
+  ],
+  "pros": [
+    "Campo sonoro amplio y detallado para un solo altavoz, según TechRadar",
+    "Wi-Fi 6, Bluetooth y AirPlay 2",
+    "Puede usarse como trasera en un sistema Sonos",
+    "Trueplay disponible también en Android"
+  ],
+  "contras": [
+    "El adaptador de entrada de línea se vende aparte",
+    "Graves menos profundos de lo esperable por tamaño y precio, según TechRadar",
+    "Poca música disponible en Dolby Atmos"
+  ],
+  "ideal_para": [
+    "Quien escucha música en streaming con Atmos",
+    "Quien ya tiene una barra Sonos y quiere traseras",
+    "Quien busca un altavoz de salón para la casa"
+  ],
+  "evitar_si": [
+    "Quieres un altavoz portátil con batería",
+    "Buscas un altavoz económico solo para escuchar música a volumen bajo"
+  ],
+  "caracteristicas": [
+    ["Amplificación", "6 amplificadores clase D"],
+    ["Altavoces", "4 tweeters y 2 woofers"],
+    ["Conectividad", "Wi-Fi 6, Bluetooth 5.3, AirPlay 2"],
+    ["Entradas", "USB-C (línea y Ethernet con adaptadores, no incluidos)"],
+    ["Audio espacial", "Dolby Atmos Music vía app de Sonos"],
+    ["Voz", "Sonos Voice Control y Alexa"],
+    ["Dimensiones", "185 x 260 x 160 mm"],
+    ["Peso", "4,47 kg; negro o blanco"]
+  ],
+  "destacados": [
+    ["Atmos", "Audio espacial"],
+    ["6", "Amplificadores clase D"],
+    ["4,47 kg", "Peso"]
+  ],
+  "comparativa": {
+    "conectividad": "Wi-Fi 6, Bluetooth 5.3, AirPlay 2, USB-C",
+    "autonomia_h": null,
+    "anc": "–",
+    "potencia_w": null,
+    "canales": null,
+    "formatos": ["Dolby Atmos"],
+    "resistencia": null,
+    "peso_g": 4470
+  },
+  "faq": [
+    {"q": "¿El Era 300 funciona con Dolby Atmos por Bluetooth?", "a": "No. Según TechRadar, Atmos funciona a través de la app de Sonos con servicios compatibles, no por AirPlay ni Bluetooth."},
+    {"q": "¿Tiene entrada de línea?", "a": "Por USB-C, con un adaptador y un cable de 3,5 mm que se venden por separado, según Sonos."},
+    {"q": "¿Tiene batería?", "a": "No, funciona conectado a la corriente."}
+  ],
+  "etiquetas": ["audio", "altavoz", "Sonos", "Dolby Atmos", "Wi-Fi", "AirPlay 2"],
+  "ofertas": [
+    {"tienda": "Amazon.es", "precio": 499.00, "envio": "Precio del comparador; envío por confirmar", "enlace": "https://comprasmartphone.com/altavoces/sonos-era-300", "afiliado": false},
+    {"tienda": "PcComponentes", "precio": 545.86, "envio": "Versión negra, vendedor externo", "enlace": "https://www.pccomponentes.com/sonos-era-300-altavoz-bluetooth-negro", "afiliado": false},
+    {"tienda": "Sonos", "precio": 549.00, "envio": "Tienda oficial", "enlace": "https://www.sonos.com/es-es/shop/era-300", "afiliado": false}
+  ],
+  "fecha_precio": "2026-10-28",
+  "imagenes": [
+    "https://img.pccomponentes.com/articles/1067/10674210/1754-sonos-era-300-altavoz-bluetooth-negro-619bcb7e-245e-47fa-a926-8ca6cfc524dc.jpg",
+    "https://thumb.pccomponentes.com/w-530-530/articles/1067/10674210/2522-sonos-era-300-altavoz-bluetooth-negro-dc19fa70-ba99-4792-a73c-f23b4e60349e.jpg",
+    "https://thumb.pccomponentes.com/w-530-530/articles/1067/10674210/3877-sonos-era-300-altavoz-bluetooth-negro-91ecf423-5936-41c9-a66c-98ea22c84e5a.jpg",
+    "https://thumb.pccomponentes.com/w-530-530/articles/1067/10674210/4722-sonos-era-300-altavoz-bluetooth-negro-28b00af0-ad51-4c55-b8e1-eb4eece43f70.jpg"
+  ],
+  "credito_imagen": "PcComponentes",
+  "fuentes": [
+    {"titulo": "TechRadar: Sonos Era 300 review", "url": "https://www.techradar.com/reviews/sonos-era-300"},
+    {"titulo": "Sonos: ficha del Era 300", "url": "https://www.sonos.com/es-es/shop/era-300"},
+    {"titulo": "PcComponentes: Sonos Era 300", "url": "https://www.pccomponentes.com/sonos-era-300-altavoz-bluetooth-negro"},
+    {"titulo": "Compra Smartphone: dónde comprar el Era 300", "url": "https://comprasmartphone.com/altavoces/sonos-era-300"}
+  ]
+}

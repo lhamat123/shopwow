@@ -1,0 +1,70 @@
+{
+ "slug": "huawei-freeclip-2",
+ "nombre": "Huawei FreeClip 2",
+ "marca": "Huawei",
+ "categoria": "Open-ear",
+ "gancho": "Open-ear de clip con Bluetooth 6.0, IP57, 5,1 g por auricular y hasta 38 h con estuche.",
+ "resumen": "Para quien quiere oír el entorno mientras escucha música o podcasts, o entrena, con un ajuste muy cómodo. Su punto débil principal es que no tienen ANC, los graves son limitados y las llamadas flojean con ruido.",
+ "descripcion": "Los Huawei FreeClip 2 son auriculares open-ear con diseño de clip que se sujeta al pabellón auricular sin tapar el canal. Llevan drivers de 10,8 mm de doble diafragma, Bluetooth 6.0 con conexión dual, resistencia IP57 en los auriculares (IP54 en el estuche) y un peso de 5,1 g por auricular.\n\nHuawei anuncia hasta 9 h por carga y 38 h con el estuche, con carga inalámbrica. Los análisis destacan la comodidad y la autonomía, pero señalan graves ligeros, llamadas mejorables en ruido y que no son adecuados para transporte ruidoso. La app Huawei Audio no está en Google Play, por lo que en Android hay que instalarla por APK.",
+ "beneficios": [
+  {"titulo": "Comodidad para uso prolongado", "texto": "El clip se ajusta sin colgar ni presionar y los auriculares son intercambiables entre oídos; los análisis los califican de muy cómodos."},
+  {"titulo": "Conciencia del entorno", "texto": "Al ser open-ear dejan oír el entorno, algo útil para entrenar, trabajar o caminar por la calle."},
+  {"titulo": "Controles por gestos", "texto": "Deslizar para el volumen, toques personalizables y contestar o rechazar llamadas con gestos de cabeza."}
+ ],
+ "pros": [
+  "Muy cómodos y con ajuste seguro",
+  "Buen sonido para ser un open-ear",
+  "9 h por carga y 38 h con estuche, con carga inalámbrica",
+  "IP57 en los auriculares y estuche compacto"
+ ],
+ "contras": [
+  "Graves ligeros y sonido que no iguala al de los intraurales cerrados",
+  "Calidad de llamadas mediocre, sobre todo con ruido",
+  "Sin ANC y app no disponible en Google Play"
+ ],
+ "ideal_para": [
+  "Entrenar o caminar sin aislarse del entorno",
+  "Escuchar podcasts y música a volumen moderado en casa o la oficina"
+ ],
+ "evitar_si": [
+  "Viajas en transporte ruidoso (metro, avión), donde no son recomendables",
+  "Quieres graves potentes o cancelación de ruido"
+ ],
+ "caracteristicas": [
+  ["Tipo", "Open-ear con clip"],
+  ["Drivers", "10,8 mm de doble diafragma"],
+  ["Bluetooth", "6.0, conexión dual"],
+  ["Autonomía auricular", "9 h"],
+  ["Autonomía con estuche", "38 h"],
+  ["Resistencia", "IP57 (estuche IP54)"],
+  ["Peso", "5,1 g por auricular"],
+  ["Carga", "USB-C e inalámbrica"]
+ ],
+ "destacados": [["38 h", "Con estuche"], ["5,1 g", "Por auricular"], ["IP57", "Auriculares"]],
+ "comparativa": {"tipo": "Open-ear", "anc": "No", "autonomia_auricular_h": 9, "autonomia_total_h": 38, "bluetooth": "6.0", "resistencia": "IP57", "codecs": []},
+ "faq": [
+  {"q": "¿Tienen cancelación de ruido?", "a": "No. Son open-ear y no sellan el oído, por lo que dejan pasar el sonido del entorno."},
+  {"q": "¿Cuánta batería tienen?", "a": "Según Huawei, 9 h por carga y 38 h con el estuche; GSMArena midió unas 8 h 30 min."},
+  {"q": "¿Se pueden usar en Android?", "a": "Sí, pero la app Huawei Audio no está en Google Play, por lo que en la mayoría de móviles Android hay que instalar el APK."}
+ ],
+ "etiquetas": ["auriculares", "open-ear", "clip", "deporte", "Bluetooth 6.0", "Huawei"],
+ "ofertas": [
+  {"tienda": "MediaMarkt", "precio": 169.0, "envio": "Versión morada; envío gratuito", "enlace": "https://www.geeknetic.es/comparador-precios/auriculares-huawei-freeclip-2-inalambricos-bluetooth-6punto0-open-ear-ip57-microfono-morado/comprar/", "afiliado": false},
+  {"tienda": "Fnac", "precio": 169.99, "envio": "Versión blanca; 2,99 €", "enlace": "https://www.geeknetic.es/comparador-precios/auriculares-huawei-freeclip-2-inalambricos-bluetooth-true-wireless-para-musica-con-control-tactil-y-proteccion-ip57-color-blanco/comprar/", "afiliado": false},
+  {"tienda": "PcComponentes", "precio": 190.0, "envio": "Versión morada; envío gratuito", "enlace": "https://www.geeknetic.es/comparador-precios/auriculares-huawei-freeclip-2-inalambricos-bluetooth-6punto0-open-ear-ip57-microfono-morado/comprar/", "afiliado": false}
+ ],
+ "fecha_precio": "2026-10-21",
+ "imagenes": [
+  "https://www.vodafone.es/c/tienda/tol/img/1500392854340/frontal-huawei-buds-freeclip-2-azul/",
+  "https://www.vodafone.es/c/tienda/tol/img/1500392854692/trasera-huawei-buds-freeclip-2-azul/",
+  "https://www.vodafone.es/c/tienda/tol/img/1500392854636/lateral-huawei-buds-freeclip-2-azul/",
+  "https://www.vodafone.es/c/tienda/tol/img/1500392854641/canto-huawei-buds-freeclip-2-azul/"
+ ],
+ "credito_imagen": "Vodafone España",
+ "fuentes": [
+  {"titulo": "Expert Reviews: Huawei FreeClip 2 review", "url": "https://www.expertreviews.co.uk/technology/headphones-audio/huawei-freeclip-2-review"},
+  {"titulo": "GSMArena: Huawei FreeClip 2 review", "url": "https://m.gsmarena.com/huawei_freeclip_2_review-amp-71346.php"},
+  {"titulo": "Vodafone España: Huawei FreeClip 2", "url": "https://www.vodafone.es/c/tienda-online/particulares/catalogo-hogar-inteligente/huawei-freeclip-2-301563/"},
+  {"titulo": "Geeknetic: comparador de precios Huawei FreeClip 2", "url": "https://www.geeknetic.es/comparador-precios/auriculares-huawei-freeclip-2-inalambricos-bluetooth-6punto0-open-ear-ip57-microfono-morado/comprar/"}
+ ]
+}

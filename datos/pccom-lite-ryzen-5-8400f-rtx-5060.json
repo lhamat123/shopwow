@@ -1,0 +1,155 @@
+{
+ "slug": "pccom-lite-ryzen-5-8400f-rtx-5060",
+ "nombre": "PcCom Lite (Ryzen 5 8400F, RTX 5060 8 GB, 16 GB, 1 TB)",
+ "marca": "PcCom",
+ "categoria": "Sobremesa",
+ "gancho": "Sobremesa gaming nuevo con Ryzen 5 8400F, RTX 5060 de 8 GB, 16 GB DDR5 y SSD de 1 TB.",
+ "resumen": "Es un sobremesa para jugar a 1080p a buen precio y con margen para ampliar. Su punto débil principal es que se vende sin sistema operativo y con 8 GB de VRAM, que los análisis de la RTX 5060 señalan como límite.",
+ "descripcion": "El PcCom Lite V2 de esta configuración monta un AMD Ryzen 5 8400F (6 núcleos, 4,2/4,7 GHz, sin gráficos integrados), una Palit GeForce RTX 5060 Dual de 8 GB GDDR7, 16 GB de RAM DDR5-4800 y un SSD WD Green SN3000 NVMe de 1 TB (QLC). La placa es una ASUS PRIME A620AM-A (AM5, microATX), la fuente una Tempest Pulse de 650 W y la caja una Tempest Garrison ARGB de cristal templado.\n\nPor delante tiene dos USB 2.0 y un USB 3.0; por detrás, cuatro USB-A de 5 Gbps, dos USB 2.0, HDMI, DisplayPort y red de 2,5 Gbps. Incluye una tarjeta Wi-Fi 11n de 300 Mbps y mide 367 x 216 x 465 mm. No incluye sistema operativo; hay una variante con Windows 11 Home por 40 euros más.",
+ "beneficios": [
+  {
+   "titulo": "RTX 5060 de 8 GB",
+   "texto": "Según TechSpot, rinde un 22 % más que la RTX 4060 a 1080p y sirve para esports y juegos actuales a esa resolución."
+  },
+  {
+   "titulo": "Plataforma AM5",
+   "texto": "Placa AM5 con DDR5 y dos ranuras M.2, que permite cambiar de procesador más adelante."
+  },
+  {
+   "titulo": "Fuente de 650 W",
+   "texto": "Fuente ATX 3.1 de 650 W, con margen para una gráfica más potente."
+  }
+ ],
+ "pros": [
+  "RTX 5060 con GDDR7 para 1080p",
+  "Plataforma AM5 ampliable",
+  "1 TB de SSD y fuente de 650 W",
+  "Equipo montado y con garantía de la tienda"
+ ],
+ "contras": [
+  "Se vende sin sistema operativo",
+  "8 GB de VRAM, el principal problema de la RTX 5060 según TechSpot",
+  "El Ryzen 5 8400F no tiene gráficos integrados y Profesional Review lo ve más limitado que el 7600",
+  "Wi-Fi 11n de 300 Mbps y RAM a 4800 MHz"
+ ],
+ "ideal_para": [
+  "Jugar a 1080p con presupuesto contenido",
+  "Montar un equipo ampliable sin ensamblarlo uno mismo"
+ ],
+ "evitar_si": [
+  "Quieres jugar a 1440p con ajustes altos o con trazado de rayos",
+  "Necesitas Windows ya instalado"
+ ],
+ "caracteristicas": [
+  [
+   "Procesador",
+   "AMD Ryzen 5 8400F, 6 núcleos"
+  ],
+  [
+   "Gráfica",
+   "Palit GeForce RTX 5060 Dual 8 GB GDDR7"
+  ],
+  [
+   "RAM",
+   "16 GB DDR5-4800"
+  ],
+  [
+   "Almacenamiento",
+   "SSD NVMe PCIe 4.0 de 1 TB (WD Green SN3000)"
+  ],
+  [
+   "Placa base",
+   "ASUS PRIME A620AM-A (AM5, microATX)"
+  ],
+  [
+   "Fuente",
+   "650 W ATX 3.1"
+  ],
+  [
+   "Red",
+   "RJ45 2,5 G y Wi-Fi 11n 300 Mbps"
+  ],
+  [
+   "Sistema",
+   "No incluido"
+  ]
+ ],
+ "destacados": [
+  [
+   "RTX 5060",
+   "GPU"
+  ],
+  [
+   "16 GB",
+   "RAM"
+  ],
+  [
+   "1 TB",
+   "SSD"
+  ]
+ ],
+ "comparativa": {
+  "procesador": "Ryzen 5 8400F",
+  "grafica": "RTX 5060 8 GB",
+  "gpu_dedicada": "Sí",
+  "ram_gb": 16,
+  "almacenamiento_gb": 1000,
+  "pantalla_pulgadas": null,
+  "panel": null,
+  "peso_g": null,
+  "bateria_wh": null,
+  "sistema": "Sin sistema"
+ },
+ "faq": [
+  {
+   "q": "¿Incluye Windows?",
+   "a": "No en esta versión. PcComponentes vende una variante con Windows 11 Home por 1.239 euros."
+  },
+  {
+   "q": "¿Aguanta juegos a 1440p?",
+   "a": "TechSpot ve la RTX 5060 adecuada para 1080p y advierte de caídas fuertes a 1440p por los 8 GB de VRAM."
+  },
+  {
+   "q": "¿Se puede ampliar?",
+   "a": "La placa AM5 tiene DDR5 y dos ranuras M.2, y la fuente es de 650 W, según la ficha de PcComponentes."
+  }
+ ],
+ "etiquetas": [
+  "ordenador",
+  "sobremesa",
+  "PcCom",
+  "RTX 5060",
+  "gaming"
+ ],
+ "ofertas": [
+  {
+   "tienda": "PcComponentes",
+   "precio": 1199.0,
+   "envio": "Sin sistema operativo; con Windows 11 Home 1.239 €",
+   "enlace": "https://www.pccomponentes.com/pccom-lite-amd-ryzen-5-8400f-16gb-1tb-ssd-rtx-5060-8gb-v2",
+   "afiliado": false
+  }
+ ],
+ "fecha_precio": "2026-11-02",
+ "imagenes": [
+  "https://img.pccomponentes.com/articles/1099/10996367/112-pccom-lite-amd-ryzen-5-8400f-16gb-1tb-ssd-rtx-5060-8gb-v2.jpg",
+  "https://thumb.pccomponentes.com/w-530-530/articles/1099/10996367/4172-pccom-lite-amd-ryzen-5-8400f-16gb-1tb-ssd-rtx-5060-8gb-v2-foto.jpg",
+  "https://thumb.pccomponentes.com/w-530-530/articles/1099/10996367/5545-pccom-lite-amd-ryzen-5-8400f-16gb-1tb-ssd-rtx-5060-8gb-v2-122e6a98-0d8a-4e4e-a78e-751f8538a29a.jpg",
+  "https://thumb.pccomponentes.com/w-530-530/articles/1099/10996367/6625-pccom-lite-amd-ryzen-5-8400f-16gb-1tb-ssd-rtx-5060-8gb-v2-5de0022b-650a-4da8-8840-f4bf792fbf98.jpg"
+ ],
+ "credito_imagen": "PcComponentes",
+ "fuentes": [
+  {
+   "titulo": "PcComponentes: PcCom Lite Ryzen 5 8400F RTX 5060 8GB V2",
+   "url": "https://www.pccomponentes.com/pccom-lite-amd-ryzen-5-8400f-16gb-1tb-ssd-rtx-5060-8gb-v2"
+  },
+  {
+   "titulo": "TechSpot: análisis de la GeForce RTX 5060",
+   "url": "https://www.techspot.com/review/2992-nvidia-geforce-rtx-5060/"
+  },
+  {
+   "titulo": "Profesional Review: Ryzen 5 8400F vs Ryzen 5 7600",
+   "url": "https://www.profesionalreview.com/2025/04/18/amd-ryzen-5-8400f-vs-7600/amp/"
+  }
+ ]
+}

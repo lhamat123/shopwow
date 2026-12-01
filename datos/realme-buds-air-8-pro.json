@@ -1,0 +1,80 @@
+{
+ "slug": "realme-buds-air-8-pro",
+ "nombre": "Realme Buds Air 8 Pro",
+ "marca": "Realme",
+ "categoria": "Calidad-precio",
+ "gancho": "Intraurales con ANC de hasta 55 dB, Bluetooth 6.1, IP55, multipunto y hasta 50 h con estuche.",
+ "resumen": "Es una opción para quien quiere ANC eficaz, buenas llamadas y conexión a varios dispositivos por menos de 100 euros. Su punto débil principal es una autonomía por auricular algo corta con ANC y el sonido por defecto con graves dominantes.",
+ "descripcion": "Los Realme Buds Air 8 Pro son auriculares true wireless intraurales con cancelación activa de ruido de hasta 55 dB, drivers duales (woofer de 11 mm y tweeter de 6 mm) y Bluetooth 6.1 con multipunto para tres dispositivos. Admiten SBC, AAC y LHDC 5.0 (este último, solo en Android compatible), tienen certificación IP55 y no incluyen carga inalámbrica.\n\nSegún el fabricante, ofrecen hasta 12 h por carga con AAC y hasta 50 h con el estuche. Los análisis consultados valoran el ANC, las llamadas y el multipunto; indican que el sonido por defecto es cálido y con graves marcados, que mejora con la función Golden Sound, y que con ANC la autonomía real ronda las 6,5 h.",
+ "beneficios": [
+  {"titulo": "ANC de hasta 55 dB", "texto": "Cancelación adaptativa con varios modos; Scarbir le da 17 de 20 puntos en sus pruebas."},
+  {"titulo": "Multipunto con tres dispositivos", "texto": "Conexión simultánea a tres dispositivos con cambio automático en llamadas."},
+  {"titulo": "Hasta 50 h con estuche", "texto": "Hasta 12 h por carga con AAC y 50 h con el estuche, según Realme, con carga rápida por USB-C."}
+ ],
+ "pros": [
+  "ANC sólido para su precio, con modos adaptativos",
+  "Llamadas buenas incluso con viento o ruido de fondo",
+  "Multipunto con tres dispositivos y Bluetooth 6.1",
+  "IP55 frente a lluvia y sudor, y soporte de LHDC 5.0"
+ ],
+ "contras": [
+  "Unas 6,5 h con ANC en las pruebas de Scarbir, y unas 5 h con LHDC",
+  "Sonido por defecto oscuro y con graves dominantes; requiere ajustar con Golden Sound",
+  "Sin carga inalámbrica y acabado brillante que atrae huellas"
+ ],
+ "ideal_para": [
+  "Quien busca ANC y buenas llamadas por menos de 100 euros",
+  "Quien conecta a menudo varios dispositivos a la vez",
+  "Quien los usa en exteriores o desplazamientos con viento y tráfico"
+ ],
+ "evitar_si": [
+  "Necesitas la máxima autonomía por auricular con ANC activo",
+  "Quieres un sonido brillante y equilibrado desde el primer uso sin ajustes"
+ ],
+ "caracteristicas": [
+  ["Tipo", "Intraurales true wireless"],
+  ["Cancelación de ruido", "Activa, hasta 55 dB, con modo ambiente"],
+  ["Bluetooth", "6.1, con multipunto de tres dispositivos"],
+  ["Códecs", "SBC, AAC y LHDC 5.0"],
+  ["Drivers", "Woofer de 11 mm y tweeter micro-planar de 6 mm"],
+  ["Autonomía por auricular", "Hasta 12 h con AAC y sin ANC; unas 6,5 h con ANC"],
+  ["Autonomía con estuche", "Hasta 50 h con AAC y sin ANC"],
+  ["Resistencia", "IP55"]
+ ],
+ "destacados": [
+  ["55 dB", "ANC adaptativo"],
+  ["50 h", "Con estuche, sin ANC"],
+  ["BT 6.1", "Multipunto x3"]
+ ],
+ "comparativa": {
+  "tipo": "Intraurales",
+  "anc": "Sí",
+  "autonomia_auricular_h": 12,
+  "autonomia_total_h": 50,
+  "bluetooth": "6.1",
+  "resistencia": "IP55",
+  "codecs": ["SBC", "AAC", "LHDC 5.0"]
+ },
+ "faq": [
+  {"q": "¿Qué autonomía real tienen con ANC?", "a": "Scarbir midió unas 6,5 h con ANC activado y unas 5 h usando el códec LHDC. El fabricante anuncia hasta 12 h con AAC y sin ANC."},
+  {"q": "¿Admiten códecs de alta resolución?", "a": "Admiten LHDC 5.0 (solo en Android compatible), además de SBC y AAC. Según Scarbir, LHDC mejora los graves pero reduce la batería y puede afectar a la estabilidad."},
+  {"q": "¿Resisten el agua?", "a": "Tienen certificación IP55, que protege frente a polvo, lluvia ligera y sudor, pero no frente a la inmersión."}
+ ],
+ "etiquetas": ["auriculares", "true wireless", "ANC", "Realme", "calidad-precio"],
+ "ofertas": [
+  {"tienda": "PcComponentes", "precio": 73.67, "envio": "Envío gratis; versión blanca", "enlace": "https://www.geeknetic.es/comparador-precios/auriculares-realme-buds-air-8-pro-inalambricos-bluetooth-6punto1-con-cancelacion-activa-de-ruido-y-resistencia-ip55-blancos/comprar/", "afiliado": false}
+ ],
+ "fecha_precio": "2026-10-21",
+ "imagenes": [
+  "https://acf.geeknetic.es/cpi/imgp/products/43441/43441-auriculares-realme-buds-air-8-pro-inalambricos-bluetooth-6punto1-con-cancelacion-activa-de-ruido-y-resistencia-ip55-blancos-1781127011.png",
+  "https://acf.geeknetic.es/cpi/imgp/products/43442/43442-auriculares-realme-buds-air-8-pro-inalambricos-bluetooth-6punto1-con-cancelacion-de-ruido-y-microfono-negros-1781127067.png",
+  "https://storage.comprasmartphone.com/products/realme-buds-air-8-pro.jpg"
+ ],
+ "credito_imagen": "Geeknetic y Comprasmartphone",
+ "fuentes": [
+  {"titulo": "Scarbir: Realme Buds Air8 Pro review", "url": "https://www.scarbir.com/tws/realme-buds-air8-pro-review"},
+  {"titulo": "FoneArena: realme Buds Air8 Pro Review", "url": "https://www.fonearena.com/blog/483395/realme-buds-air-8-pro-review.html"},
+  {"titulo": "Geeknetic: comparador de precios Realme Buds Air 8 Pro", "url": "https://www.geeknetic.es/comparador-precios/auriculares-realme-buds-air-8-pro-inalambricos-bluetooth-6punto1-con-cancelacion-activa-de-ruido-y-resistencia-ip55-blancos/comprar/"},
+  {"titulo": "Comprasmartphone: Realme Buds Air 8 Pro", "url": "https://comprasmartphone.com/auriculares/realme-buds-air-8-pro"}
+ ]
+}

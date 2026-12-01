@@ -1,0 +1,159 @@
+{
+ "slug": "beelink-ser8-8745hs",
+ "nombre": "Beelink SER8 (Ryzen 7 8745HS, 32 GB, 1 TB)",
+ "marca": "Beelink",
+ "categoria": "Mini PC",
+ "gancho": "Mini PC con Ryzen 7 8745HS, Radeon 780M, 32 GB DDR5, SSD de 1 TB, USB4 y Windows 11 Pro.",
+ "resumen": "Es un mini PC potente para trabajo, ofimática avanzada y juegos ligeros a 1080p. Su punto débil principal es que no tiene soporte VESA y el Wi-Fi es solo Wi-Fi 6.",
+ "descripcion": "El Beelink SER8 de esta versión lleva un AMD Ryzen 7 8745HS de 8 núcleos y 16 hilos con turbo de hasta 4,9 GHz, gráfica integrada Radeon 780M, 32 GB de RAM DDR5-5600 en SODIMM (ampliable) y un SSD NVMe PCIe 4.0 de 1 TB. Viene con Windows 11 Pro. La ficha de PcComponentes tiene incoherencias (habla de Ryzen 9 y de GPU dedicada en algunos textos), así que los datos se han tomado de su tabla de especificaciones.\n\nIncluye USB4 de 40 Gbps, HDMI 2.1, DisplayPort 1.4, Ethernet de 2,5 Gbps y Wi-Fi 6. El chasis es de metal, mide 135 x 135 mm y se puede ampliar con dos ranuras M.2. En los análisis de Profesional Review y Notebookcheck la versión Ryzen 7 8845HS, muy similar, mantiene un ruido bajo y la CPU en torno a 65-75 ºC bajo carga.",
+ "beneficios": [
+  {
+   "titulo": "Ryzen 7 con 32 GB",
+   "texto": "8 núcleos, 32 GB DDR5 y 1 TB de SSD de serie para trabajar con muchas aplicaciones a la vez."
+  },
+  {
+   "titulo": "Conectividad",
+   "texto": "USB4, HDMI 2.1, DisplayPort 1.4 y red de 2,5 Gbps, con soporte para varias pantallas."
+  },
+  {
+   "titulo": "Ampliable",
+   "texto": "RAM SODIMM y dos ranuras M.2, accesibles retirando la tapa inferior (Notebookcheck)."
+  }
+ ],
+ "pros": [
+  "Rendimiento alto para su tamaño (Profesional Review)",
+  "Ruido bajo: 31 dBA en reposo y 40 dBA a plena carga (Profesional Review)",
+  "Chasis metálico y ampliable",
+  "USB4 y red de 2,5 Gbps"
+ ],
+ "contras": [
+  "Sin soporte VESA",
+  "Wi-Fi 6, sin Wi-Fi 6E ni 7",
+  "El modo de 65 W requiere cambiar la BIOS (en la variante 8845HS analizada)"
+ ],
+ "ideal_para": [
+  "Trabajo y ofimática avanzada en poco espacio",
+  "Juego casual a 1080p con ajustes bajos o medios"
+ ],
+ "evitar_si": [
+  "Quieres jugar a títulos exigentes con ajustes altos",
+  "Necesitas anclarlo detrás del monitor"
+ ],
+ "caracteristicas": [
+  [
+   "Procesador",
+   "AMD Ryzen 7 8745HS, 8 núcleos / 16 hilos"
+  ],
+  [
+   "Gráfica",
+   "AMD Radeon 780M integrada"
+  ],
+  [
+   "RAM",
+   "32 GB DDR5-5600 SODIMM"
+  ],
+  [
+   "Almacenamiento",
+   "SSD NVMe PCIe 4.0 de 1 TB"
+  ],
+  [
+   "Conectividad",
+   "Wi-Fi 6, Bluetooth, Ethernet 2,5 Gbps"
+  ],
+  [
+   "Puertos",
+   "USB4, 2x USB 3.2, 2x USB 2.0, HDMI 2.1, DisplayPort 1.4"
+  ],
+  [
+   "Dimensiones",
+   "135 x 135 mm"
+  ],
+  [
+   "Sistema",
+   "Windows 11 Pro"
+  ]
+ ],
+ "destacados": [
+  [
+   "8 núcleos",
+   "CPU"
+  ],
+  [
+   "32 GB",
+   "RAM"
+  ],
+  [
+   "1 TB",
+   "SSD"
+  ]
+ ],
+ "comparativa": {
+  "procesador": "Ryzen 7 8745HS",
+  "grafica": "Radeon 780M integrada",
+  "gpu_dedicada": "No",
+  "ram_gb": 32,
+  "almacenamiento_gb": 1000,
+  "pantalla_pulgadas": null,
+  "panel": null,
+  "peso_g": null,
+  "bateria_wh": null,
+  "sistema": "Windows 11"
+ },
+ "faq": [
+  {
+   "q": "¿Se puede jugar con él?",
+   "a": "Profesional Review lo ve adecuado para 1080p con ajustes bajos o medios, y Notebookcheck habla de juego casual a 1080p; no es un equipo para juegos exigentes."
+  },
+  {
+   "q": "¿Se puede ampliar?",
+   "a": "Sí. Tiene dos ranuras SODIMM y dos M.2 2280, según la ficha de Beelink y el análisis de Notebookcheck."
+  },
+  {
+   "q": "¿Cuál es la diferencia con el SER8 8845HS analizado?",
+   "a": "Los análisis citados son de la versión Ryzen 7 8845HS; la de PcComponentes lleva el 8745HS, de la misma familia, por lo que los resultados pueden variar ligeramente."
+  }
+ ],
+ "etiquetas": [
+  "ordenador",
+  "mini PC",
+  "Beelink",
+  "Ryzen 7",
+  "barato"
+ ],
+ "ofertas": [
+  {
+   "tienda": "PcComponentes",
+   "precio": 1378.99,
+   "envio": "Versión Ryzen 7 8745HS, 32 GB, 1 TB, Windows 11 Pro",
+   "enlace": "https://www.pccomponentes.com/mini-pc-beelink-ser8-amd-ryzen-9-8745hs-32gb-1tb-ssd-radeon-780m-windows-11-pro",
+   "afiliado": false
+  }
+ ],
+ "fecha_precio": "2026-11-02",
+ "imagenes": [
+  "https://img.pccomponentes.com/articles/1112/11123990/1986-mini-pc-beelink-ser8-amd-ryzen-9-8745hs-32gb-1tb-ssd-radeon-780m-windows-11-pro-foto.jpg",
+  "https://thumb.pccomponentes.com/w-530-530/articles/1112/11123990/2621-mini-pc-beelink-ser8-amd-ryzen-9-8745hs-32gb-1tb-ssd-radeon-780m-windows-11-pro-e307e5a4-9181-43d9-9983-cc0158435cd8.jpg",
+  "https://thumb.pccomponentes.com/w-530-530/articles/1112/11123990/3556-mini-pc-beelink-ser8-amd-ryzen-9-8745hs-32gb-1tb-ssd-radeon-780m-windows-11-pro-0c42b883-2147-4e0e-85e6-339b9464004b.jpg",
+  "https://thumb.pccomponentes.com/w-530-530/articles/1112/11123990/4930-mini-pc-beelink-ser8-amd-ryzen-9-8745hs-32gb-1tb-ssd-radeon-780m-windows-11-pro-6054a627-caf2-49b2-902a-0f181d9f70cf.jpg",
+  "https://www.bee-link.com/cdn/shop/files/2_cdcbfcc1-2a7d-4028-a00c-aa921e600839_large.png?v=1752343503"
+ ],
+ "credito_imagen": "PcComponentes y Beelink",
+ "fuentes": [
+  {
+   "titulo": "PcComponentes: Beelink SER8 Ryzen 7 8745HS 32GB 1TB",
+   "url": "https://www.pccomponentes.com/mini-pc-beelink-ser8-amd-ryzen-9-8745hs-32gb-1tb-ssd-radeon-780m-windows-11-pro"
+  },
+  {
+   "titulo": "Beelink: SER8 8845HS (ficha oficial)",
+   "url": "https://www.bee-link.com/es/products/beelink-ser8-8845hs"
+  },
+  {
+   "titulo": "Profesional Review: análisis del Beelink SER8 8845HS",
+   "url": "https://www.profesionalreview.com/2024/05/23/beelink-ser8-8845hs-review/amp/"
+  },
+  {
+   "titulo": "Notebookcheck: Beelink SER8 con Ryzen 7 8845HS",
+   "url": "https://www.notebookcheck.net/Beelink-SER8-PC-review-with-an-AMD-Ryzen-7-8845HS.857066.0.html"
+  }
+ ]
+}

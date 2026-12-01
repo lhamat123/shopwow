@@ -1,0 +1,82 @@
+{
+  "slug": "samsung-galaxy-buds3-pro",
+  "nombre": "Samsung Galaxy Buds3 Pro",
+  "marca": "Samsung",
+  "categoria": "Gama alta",
+  "gancho": "Auriculares intraurales con ANC adaptativa, IP57 y hasta 30 h con estuche, pensados para móviles Galaxy.",
+  "resumen": "Son una opción para quien usa un móvil Samsung reciente y quiere cancelación de ruido, buen sonido y resistencia al agua. Su punto débil es que varias funciones dependen de un Galaxy y con iPhone se pierde gran parte de la app.",
+  "descripcion": "Los Galaxy Buds3 Pro son unos auriculares intraurales con almohadillas de tres tallas, cancelación activa de ruido adaptativa y un diseño de dos transductores por auricular (uno dinámico y otro magnético plano, cada uno con su amplificador). Pesan 5,4 g por auricular, tienen certificación IP57 y el estuche admite carga por USB-C e inalámbrica. Soportan Bluetooth 5.4 y los códecs SBC, AAC y el Samsung Seamless Codec (SSC UHQ y HiFi).\n\nSegún los análisis consultados, el sonido es detallado y con buen volumen máximo, y la cancelación de ruido es eficaz aunque algo inferior a la de algunos rivales como los AirPods Pro 2. El audio de alta resolución (24 bit/96 kHz) solo funciona con móviles Samsung recientes (Galaxy S23 o posterior, Z Fold5/Flip5 o posterior, Tab S9 o posterior), y con un iPhone la aplicación Galaxy Wearable no reconoce el modelo.",
+  "beneficios": [
+    {"titulo": "Cancelación de ruido adaptativa", "texto": "Ofrece cancelación activa, control adaptativo y modo ambiente, con cuatro niveles de cancelación."},
+    {"titulo": "Resistencia al agua y al polvo", "texto": "Los auriculares cuentan con certificación IP57 (inmersión de hasta 1 m durante 30 minutos); el estuche no está certificado."},
+    {"titulo": "Carga flexible", "texto": "El estuche se carga por USB-C o de forma inalámbrica y alcanza 26 h de reproducción totales con ANC y 30 h sin ella."}
+  ],
+  "pros": [
+    "Sonido detallado y volumen máximo alto, según los análisis consultados",
+    "Certificación IP57 en los auriculares, apta para deporte",
+    "Autonomía de 6 h con ANC (26 h con estuche)",
+    "Controles táctiles con deslizamiento para el volumen y app Galaxy Wearable completa en Android"
+  ],
+  "contras": [
+    "Varias funciones, como el audio de 24 bit/96 kHz, requieren un móvil Samsung reciente",
+    "Con iPhone se pierden la mayoría de funciones y no se puede actualizar el firmware",
+    "La cancelación de ruido queda algo por debajo de la de algunos competidores y el estuche transparente se raya con facilidad"
+  ],
+  "ideal_para": [
+    "Usuarios de móviles Samsung Galaxy recientes",
+    "Quien busca unos auriculares con certificación IP57 para hacer deporte",
+    "Quien prioriza cancelación de ruido y carga inalámbrica del estuche"
+  ],
+  "evitar_si": [
+    "Usas un iPhone, porque se pierden la mayoría de funciones",
+    "No te convence un diseño con almohadillas de silicona y tallo vistoso"
+  ],
+  "caracteristicas": [
+    ["Tipo", "Intraurales true wireless"],
+    ["Cancelación de ruido", "Activa adaptativa, 4 niveles"],
+    ["Autonomía auricular", "6 h con ANC / 7 h sin ANC"],
+    ["Autonomía con estuche", "26 h con ANC / 30 h sin ANC"],
+    ["Bluetooth", "5.4"],
+    ["Códecs", "SBC, AAC, SSC UHQ, SSC HiFi"],
+    ["Resistencia", "IP57 (auriculares)"],
+    ["Peso", "5,4 g por auricular; 46,5 g el estuche"]
+  ],
+  "destacados": [
+    ["30 h", "Con estuche, sin ANC"],
+    ["IP57", "Auriculares"],
+    ["BT 5.4", "Con SSC y AAC"]
+  ],
+  "comparativa": {
+    "tipo": "Intraurales",
+    "anc": "Sí",
+    "autonomia_auricular_h": 6,
+    "autonomia_total_h": 26,
+    "bluetooth": "5.4",
+    "resistencia": "IP57",
+    "codecs": ["SBC", "AAC", "SSC"]
+  },
+  "faq": [
+    {"q": "¿Funcionan con iPhone?", "a": "Se conectan por Bluetooth, pero según el análisis de Teknófilo la app Galaxy Wearable no lista este modelo en iPhone, por lo que se pierden la mayoría de funciones y no se puede actualizar el firmware."},
+    {"q": "¿Qué autonomía tienen?", "a": "Según las cifras publicadas, hasta 6 h con ANC y 7 h sin ella por auricular, y 26 h o 30 h en total con el estuche."},
+    {"q": "¿Qué códecs soportan?", "a": "SBC, AAC y el Samsung Seamless Codec (UHQ y HiFi). El modo UHQ de 24 bit/96 kHz requiere un móvil Samsung reciente."}
+  ],
+  "etiquetas": ["auriculares", "true wireless", "cancelación de ruido", "Samsung", "gama alta", "IP57"],
+  "ofertas": [
+    {"tienda": "PcComponentes", "precio": 249.99, "envio": "Versión gris. Envío gratis (vendido por BLACK PEARL SARL)", "enlace": "https://www.pccomponentes.com/samsung-galaxy-buds3-pro-auriculares-inalambricos-bluetooth-grises", "afiliado": false},
+    {"tienda": "PcComponentes (Maxmovil)", "precio": 179.30, "envio": "Versión blanca importada UE. Envío gratis", "enlace": "https://www.pccomponentes.com/samsung-galaxy-buds3-pro-auriculares-inalambricos-bluetooth-blancos-version-importada-eu", "afiliado": false}
+  ],
+  "fecha_precio": "2026-10-21",
+  "imagenes": [
+    "https://img.pccomponentes.com/articles/1084/10843976/146-samsung-galaxy-buds3-pro-auriculares-inalambricos-bluetooth-grises.jpg",
+    "https://thumb.pccomponentes.com/w-530-530/articles/1084/10843976/2257-samsung-galaxy-buds3-pro-auriculares-inalambricos-bluetooth-grises-comprar.jpg",
+    "https://thumb.pccomponentes.com/w-530-530/articles/1084/10843976/3631-samsung-galaxy-buds3-pro-auriculares-inalambricos-bluetooth-grises-mejor-precio.jpg",
+    "https://img.pccomponentes.com/articles/1089/10892323/134-samsung-galaxy-buds3-pro-auriculares-inalambricos-bluetooth-blancos-version-importada-eu.jpg"
+  ],
+  "credito_imagen": "PcComponentes",
+  "fuentes": [
+    {"titulo": "Teknófilo: Análisis de los Samsung Galaxy Buds3 Pro", "url": "https://www.teknofilo.com/analisis-samsung-galaxy-buds3-pro/"},
+    {"titulo": "NextPit: Samsung Galaxy Buds 3 Pro Test", "url": "https://www.nextpit.de/tests/samsung-galaxy-buds-3-test"},
+    {"titulo": "TechRadar España: Samsung Galaxy Buds 3 Pro, precio y características", "url": "https://global.techradar.com/es-es/audio/earbuds-airpods/samsung-galaxy-buds-3-pro-precio-oficial-fecha-de-lanzamiento-y-nuevas-caracteristicas"},
+    {"titulo": "PcComponentes: Samsung Galaxy Buds3 Pro grises", "url": "https://www.pccomponentes.com/samsung-galaxy-buds3-pro-auriculares-inalambricos-bluetooth-grises"}
+  ]
+}

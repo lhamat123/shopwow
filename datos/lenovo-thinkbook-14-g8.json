@@ -1,0 +1,76 @@
+{
+ "slug": "lenovo-thinkbook-14-g8",
+ "nombre": "Lenovo ThinkBook 14 G8 IAL (Core Ultra 5 135H, 16 GB / 512 GB)",
+ "marca": "Lenovo",
+ "categoria": "Portátiles trabajo",
+ "gancho": "Portátil de trabajo de 14 pulgadas con Core Ultra 5 135H, 16 GB de RAM, 512 GB de SSD y chasis de aluminio.",
+ "resumen": "Es un portátil de trabajo económico y fácil de ampliar, pensado para ofimática y estudio. Su punto débil es la pantalla IPS básica, con cobertura de color baja según Notebookcheck.",
+ "descripcion": "La versión ThinkBook 14 G8 IAL (referencia 21SJ00D3SP) combina el Intel Core Ultra 5 135H con gráficos Intel Arc integrados, 16 GB de RAM DDR5 en dos ranuras SO-DIMM y un SSD NVMe de 512 GB. La pantalla es un IPS de 14 pulgadas con resolución 1920 x 1200 y 60 Hz, sin táctil. Incluye Windows 11 Pro, chasis de aluminio, teclado retroiluminado sin teclado numérico y, según Geeknetic, batería de 60 Wh y cargador de 100 W.\n\nGeeknetic indica 1,38 kg de peso, Wi-Fi 7, Thunderbolt 4, USB-A, USB-C, HDMI 2.1, Ethernet Gigabit y lector microSD. Notebookcheck analizó otra configuración (Core Ultra 7 255H, 32 GB, 1 TB, batería de 45 Wh) y le dio un 84 %: destaca el rendimiento de la CPU, los puertos y lo actualizable que es, y critica la pantalla de color limitado, los altavoces y la autonomía por su batería pequeña. Esos resultados no corresponden exactamente a esta versión.",
+ "beneficios": [
+  {"titulo": "Muy ampliable", "texto": "Notebookcheck señala dos ranuras SO-DIMM, dos ranuras M.2 y Wi-Fi no soldado en la unidad que analizó."},
+  {"titulo": "Buena selección de puertos", "texto": "Incluye Ethernet RJ45, HDMI 2.1, Thunderbolt 4 y lector de tarjetas, según la ficha de Geeknetic y el análisis de Notebookcheck."},
+  {"titulo": "Precio contenido", "texto": "Notebookcheck lo califica de asequible para su rendimiento; en esta configuración está por debajo de los 1.150 euros en las tiendas comparadas."}
+ ],
+ "pros": [
+  "Rendimiento de CPU sólido según Notebookcheck",
+  "RAM y SSD ampliables (2 SO-DIMM, 2 M.2 en la unidad analizada)",
+  "Ethernet, HDMI 2.1, Thunderbolt 4 y lector de tarjetas",
+  "Chasis de aluminio y 1,38 kg de peso"
+ ],
+ "contras": [
+  "Pantalla con cobertura de color baja (unos 60 % sRGB en la unidad analizada)",
+  "Autonomía por debajo de la media en la unidad analizada, con batería de 45 Wh; esta versión indica 60 Wh",
+  "Altavoces sin graves, según Notebookcheck"
+ ],
+ "ideal_para": [
+  "Ofimática, estudio y trabajo diario con presupuesto ajustado",
+  "Quien quiere ampliar RAM y SSD más adelante"
+ ],
+ "evitar_si": [
+  "Necesitas una pantalla con buen color para diseño o edición",
+  "Priorizas la máxima autonomía"
+ ],
+ "caracteristicas": [
+  ["Procesador", "Intel Core Ultra 5 135H"],
+  ["Gráfica", "Intel Arc integrada"],
+  ["Memoria", "16 GB DDR5-5600, 2 ranuras SO-DIMM"],
+  ["Almacenamiento", "SSD NVMe de 512 GB"],
+  ["Pantalla", "14\" IPS, 1920 x 1200, 60 Hz, sin táctil"],
+  ["Batería", "60 Wh, cargador de 100 W"],
+  ["Conectividad", "Wi-Fi 7, Bluetooth 5.3, Thunderbolt 4, USB-A, USB-C, HDMI 2.1, RJ45, microSD"],
+  ["Peso", "1,38 kg"]
+ ],
+ "destacados": [["16 GB", "RAM"], ["512 GB", "SSD"], ["1,38 kg", "Peso"]],
+ "comparativa": {
+  "procesador": "Intel Core Ultra 5 135H",
+  "grafica": "Intel Arc integrada",
+  "gpu_dedicada": "No",
+  "ram_gb": 16,
+  "almacenamiento_gb": 512,
+  "pantalla_pulgadas": 14,
+  "panel": "IPS 60 Hz",
+  "peso_g": 1380,
+  "bateria_wh": 60,
+  "sistema": "Windows 11"
+ },
+ "faq": [
+  {"q": "¿Se puede ampliar?", "a": "En la unidad que analizó Notebookcheck hay dos ranuras SO-DIMM (hasta 64 GB) y dos ranuras M.2 2280. La ficha de Geeknetic de esta versión indica también dos ranuras de RAM."},
+  {"q": "¿Tiene gráfica dedicada?", "a": "No, usa los gráficos Intel Arc integrados del procesador."},
+  {"q": "¿Qué sistema operativo incluye?", "a": "Windows 11 Pro."}
+ ],
+ "etiquetas": ["ordenador", "portátil", "trabajo", "Windows 11 Pro", "14 pulgadas", "ThinkBook"],
+ "ofertas": [
+  {"tienda": "Informaticabarata.com", "precio": 933.83, "envio": "Envío gratuito, según Geeknetic", "enlace": "https://www.geeknetic.es/comparador-precios/portatil-lenovo-thinkbook-14-g8-ial-14-pulgadas-intel-core-ultra-5-135h-16gb-intel-arc-graphics-512gb-ssd-windows-11-pro-chasis-aluminio/comprar/", "afiliado": false},
+  {"tienda": "PcComponentes", "precio": 1035.11, "envio": "Envío gratuito, según Geeknetic", "enlace": "https://www.geeknetic.es/comparador-precios/portatil-lenovo-thinkbook-14-g8-ial-14-pulgadas-intel-core-ultra-5-135h-16gb-intel-arc-graphics-512gb-ssd-windows-11-pro-chasis-aluminio/comprar/", "afiliado": false},
+  {"tienda": "Beep", "precio": 1136.00, "envio": "Envío gratuito, según Geeknetic", "enlace": "https://www.geeknetic.es/comparador-precios/portatil-lenovo-thinkbook-14-g8-ial-14-pulgadas-intel-core-ultra-5-135h-16gb-intel-arc-graphics-512gb-ssd-windows-11-pro-chasis-aluminio/comprar/", "afiliado": false}
+ ],
+ "fecha_precio": "2026-11-02",
+ "imagenes": [
+  "https://acf.geeknetic.es/cpi/imgp/products/42538/42538-portatil-lenovo-thinkbook-14-g8-ial-14-pulgadas-intel-core-ultra-5-135h-16gb-intel-arc-graphics-512gb-ssd-windows-11-pro-chasis-aluminio-1779650266.png"
+ ],
+ "credito_imagen": "Geeknetic (comparador de precios)",
+ "fuentes": [
+  {"titulo": "Geeknetic: ficha y precios ThinkBook 14 G8 IAL (Core Ultra 5 135H, 16 GB, 512 GB)", "url": "https://www.geeknetic.es/comparador-precios/portatil-lenovo-thinkbook-14-g8-ial-14-pulgadas-intel-core-ultra-5-135h-16gb-intel-arc-graphics-512gb-ssd-windows-11-pro-chasis-aluminio/comprar/"},
+  {"titulo": "Notebookcheck: análisis del ThinkBook 14 Gen 8 IAL", "url": "https://www.notebookcheck.net/This-affordable-Lenovo-laptop-is-more-upgradeable-than-most-ThinkPads-ThinkBook-14-Gen-8-IAL-review.1031134.0.html"}
+ ]
+}

@@ -1,0 +1,90 @@
+{
+  "slug": "nothing-phone-3",
+  "nombre": "Nothing Phone (3)",
+  "marca": "Nothing",
+  "categoria": "Gama alta",
+  "gancho": "AMOLED de 6,67 pulgadas a 120 Hz, Snapdragon 8s Gen 4, triple cámara de 50 MP, IP68 y Glyph Matrix trasero.",
+  "resumen": "Para quien busca un móvil de gama alta con diseño y software propios, teleobjetivo periscópico y carga de 65 W. Su punto débil es que el chip y las cámaras no justifican su precio de lanzamiento frente a otros gama alta, según los análisis.",
+  "descripcion": "El Nothing Phone (3) es el primer móvil que Nothing plantea como buque insignia. Monta una pantalla AMOLED de 6,67 pulgadas con resolución 1260 x 2800, 120 Hz, HDR10+ y un pico de 4.500 nits, con Gorilla Glass 7i. Lleva el Snapdragon 8s Gen 4 (4 nm), 12 GB de RAM y 256 GB de almacenamiento UFS 4.0 en la versión base, o 16 GB y 512 GB en la superior, sin ranura de tarjeta. Las tres cámaras traseras son de 50 MP (principal con OIS, teleobjetivo periscópico 3x y ultra gran angular) y la frontal también es de 50 MP.\n\nLa batería es de 5.150 mAh, con carga por cable de 65 W y carga inalámbrica de 15 W. Tiene certificación IP68, pesa 218 g, admite 5G y sale con Android 15 y Nothing OS, con hasta 5 actualizaciones principales de Android según GSMArena. En la parte trasera incluye la matriz Glyph de LED para avisos y temporizadores. Según los análisis, destacan el diseño y el software; el rendimiento de las cámaras y el precio son lo más criticado.",
+  "beneficios": [
+    {"titulo": "Pantalla muy luminosa", "texto": "Panel AMOLED de 6,67\" a 120 Hz con un pico declarado de 4.500 nits, el más brillante de Nothing hasta la fecha según Engadget."},
+    {"titulo": "Teleobjetivo periscópico", "texto": "Zoom óptico 3x con sensor de 50 MP; Engadget lo considera el punto fuerte de las cámaras, con buen rendimiento también en macro."},
+    {"titulo": "Software distintivo", "texto": "Nothing OS es una de las partes más elogiadas en los análisis: ligero, personalizable y con poco software superfluo."}
+  ],
+  "pros": [
+    "Diseño y software con personalidad propia",
+    "Pantalla grande y brillante a 120 Hz",
+    "Teleobjetivo 3x útil y buen modo macro",
+    "Carga de 65 W por cable y 15 W inalámbrica"
+  ],
+  "contras": [
+    "Resultados de cámara irregulares, con diferencias de color entre lentes",
+    "Chip de gama alta-baja para su precio de lanzamiento",
+    "Se calienta en uso intenso y la autonomía queda por detrás de rivales con baterías mayores"
+  ],
+  "ideal_para": [
+    "Quien quiere un móvil distinto y un Android limpio",
+    "Usuarios que valoran un teleobjetivo en un gama alta de formato grande",
+    "Quien usa el móvil sobre todo para multimedia y juegos ligeros"
+  ],
+  "evitar_si": [
+    "Buscas el máximo rendimiento en juegos muy exigentes",
+    "Prefieres un fabricante con más años de actualizaciones de Android, como Samsung o Google"
+  ],
+  "caracteristicas": [
+    ["Pantalla", "AMOLED 6,67\", 1260 x 2800, 120 Hz, 4.500 nits de pico"],
+    ["Procesador", "Qualcomm Snapdragon 8s Gen 4 (4 nm)"],
+    ["Memoria", "12 GB de RAM y 256 GB UFS 4.0 (también 16/512 GB); sin microSD"],
+    ["Cámara principal", "50 MP, f/1.7, con OIS; teleobjetivo 3x de 50 MP y ultra gran angular de 50 MP"],
+    ["Batería", "5.150 mAh"],
+    ["Carga", "65 W por cable; 15 W inalámbrica"],
+    ["Sistema", "Android 15 con Nothing OS, hasta 5 actualizaciones principales de Android"],
+    ["Resistencia y peso", "IP68; 218 g"]
+  ],
+  "destacados": [
+    ["120 Hz", "Pantalla AMOLED"],
+    ["65 W", "Carga por cable"],
+    ["5.150 mAh", "Batería"]
+  ],
+  "comparativa": {
+    "pantalla_pulgadas": 6.67,
+    "panel": "AMOLED",
+    "hz": 120,
+    "procesador": "Snapdragon 8s Gen 4",
+    "ram_gb": 12,
+    "almacenamiento_gb": 256,
+    "bateria_mah": 5150,
+    "carga_w": 65,
+    "camara_mp": 50,
+    "sistema": "Android 15",
+    "actualizaciones_anos": 5,
+    "peso_g": 218,
+    "resistencia": "IP68",
+    "cinco_g": "Sí"
+  },
+  "faq": [
+    {"q": "¿Qué versiones tiene el Nothing Phone (3)?", "a": "12 GB de RAM con 256 GB y 16 GB con 512 GB, ambas con almacenamiento UFS 4.0 y sin ranura microSD, según GSMArena."},
+    {"q": "¿Cuántas actualizaciones recibe?", "a": "GSMArena indica hasta 5 actualizaciones principales de Android; Notebookcheck cita 5 años de Android y 7 de seguridad."},
+    {"q": "¿Qué carga admite?", "a": "65 W por cable y 15 W inalámbrica, con carga inversa. En Europa no incluye cargador en la caja."}
+  ],
+  "etiquetas": ["móvil", "Nothing", "Android", "gama alta", "Snapdragon 8s Gen 4", "Glyph Matrix"],
+  "ofertas": [
+    {"tienda": "PcComponentes", "precio": 489.00, "envio": "Versión 12/256 GB, negro; vendido por un vendedor del marketplace; envío gratis", "enlace": "https://www.pccomponentes.com/nothing-phone-3-5g-12gb-256gb-6-67-negro", "afiliado": false},
+    {"tienda": "Miravia", "precio": 490.00, "envio": "Versión 12/256 GB, precio según el comparador Compra Smartphone", "enlace": "https://comprasmartphone.com/telefonos/nothing-phone-3", "afiliado": false}
+  ],
+  "fecha_precio": "2026-10-25",
+  "imagenes": [
+    "https://img.pccomponentes.com/articles/1092/10928850/1535-nothing-phone-3-5g-12gb-256gb-667-negro.jpg",
+    "https://thumb.pccomponentes.com/w-530-530/articles/1092/10928850/355-nothing-phone-3-5g-12gb-256gb-667-negro-foto.jpg",
+    "https://thumb.pccomponentes.com/w-530-530/articles/1092/10928850/453-nothing-phone-3-5g-12gb-256gb-667-negro-35acc760-e45d-4c32-acb0-f53f75ef606a.jpg",
+    "https://thumb.pccomponentes.com/w-530-530/articles/1092/10928850/5157-nothing-phone-3-5g-12gb-256gb-667-negro-1118a90b-fe9f-4ec4-888c-7b6f95eb3ca5.jpg"
+  ],
+  "credito_imagen": "PcComponentes",
+  "fuentes": [
+    {"titulo": "GSMArena: Nothing Phone (3)", "url": "https://m.gsmarena.com/nothing_phone_(3)_5g-13969.php"},
+    {"titulo": "Engadget: Nothing Phone 3 review", "url": "https://www.engadget.com/mobile/smartphones/nothing-phone-3-review-143006151.html"},
+    {"titulo": "Notebookcheck: Nothing Phone (3), resumen de análisis", "url": "https://www.notebookcheck.org/Nothing-Phone-3.1076095.0.html"},
+    {"titulo": "Compra Smartphone: Nothing Phone (3)", "url": "https://comprasmartphone.com/telefonos/nothing-phone-3"},
+    {"titulo": "PcComponentes: Nothing Phone 3 12/256 GB", "url": "https://www.pccomponentes.com/nothing-phone-3-5g-12gb-256gb-6-67-negro"}
+  ]
+}

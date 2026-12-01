@@ -1,0 +1,162 @@
+{
+ "slug": "msi-cyborg-15-b13wekg",
+ "nombre": "MSI Cyborg 15 B13WEKG-815XES (Core i7-13620H, RTX 5050, 16 GB, 1 TB)",
+ "marca": "MSI",
+ "categoria": "Portátiles gaming",
+ "gancho": "Portátil gaming de 15,6\" con Core i7-13620H, RTX 5050 de 8 GB, 16 GB DDR5 y SSD de 1 TB.",
+ "resumen": "Es un portátil gaming de gama de entrada para jugar a 1080p con una gráfica RTX 5050 y mucho almacenamiento. Su punto débil principal es que el análisis de Notebookcheck de la variante con Core 7 240H señala una pantalla de color limitado y poca potencia gráfica.",
+ "descripcion": "El MSI Cyborg 15 B13WEKG-815XES monta un Intel Core i7-13620H de 10 núcleos (6 P y 4 E) y 16 hilos, una NVIDIA GeForce RTX 5050 Laptop de 8 GB GDDR7, 16 GB de RAM DDR5-5600 en un solo módulo (dos ranuras, hasta 96 GB) y un SSD NVMe PCIe Gen4 de 1 TB. La pantalla es un IPS de 15,6\" Full HD a 144 Hz y el equipo se entrega con FreeDOS, es decir, sin Windows.\n\nEn conectividad ofrece Wi-Fi 6E, Bluetooth 5.3, Ethernet gigabit, dos USB-A 3.2 Gen2, un USB-C con DisplayPort y Power Delivery, HDMI 2.1 y teclado RGB de cuatro zonas. Pesa 2,1 kg, mide entre 22,15 y 23,15 mm de grosor y lleva una batería de 55,2 Wh con cargador de 120 W. MSI da 3 años de garantía en su tienda.",
+ "beneficios": [
+  {
+   "titulo": "RTX 5050 de 8 GB",
+   "texto": "Gráfica dedicada con 8 GB de GDDR7 para jugar a 1080p con ajustes medios o altos."
+  },
+  {
+   "titulo": "SSD de 1 TB y RAM ampliable",
+   "texto": "Lleva 1 TB de SSD PCIe Gen4 y dos ranuras de RAM, con un solo módulo de 16 GB instalado."
+  },
+  {
+   "titulo": "Pantalla de 144 Hz",
+   "texto": "Panel IPS Full HD de 15,6\" con 144 Hz y cubierta física para la webcam."
+  }
+ ],
+ "pros": [
+  "RTX 5050 de 8 GB para 1080p",
+  "1 TB de SSD de serie",
+  "Diseño translúcido y cubierta de webcam (Notebookcheck)",
+  "Emisiones moderadas (Notebookcheck)"
+ ],
+ "contras": [
+  "Sin sistema operativo (FreeDOS)",
+  "Sin Thunderbolt ni lector de tarjetas (Notebookcheck, variante B2RWEKG)",
+  "Pantalla poco luminosa y de gama de color reducida en la variante analizada"
+ ],
+ "ideal_para": [
+  "Jugar a 1080p con presupuesto ajustado",
+  "Quien ya tenga licencia de Windows"
+ ],
+ "evitar_si": [
+  "Necesitas una pantalla con buena cobertura de color para diseño",
+  "Quieres un portátil ligero y con mucha autonomía"
+ ],
+ "caracteristicas": [
+  [
+   "Procesador",
+   "Intel Core i7-13620H, 10 núcleos / 16 hilos"
+  ],
+  [
+   "Gráfica",
+   "NVIDIA GeForce RTX 5050 Laptop 8 GB GDDR7"
+  ],
+  [
+   "RAM",
+   "16 GB DDR5-5600 (1 módulo, 2 ranuras)"
+  ],
+  [
+   "Almacenamiento",
+   "SSD NVMe PCIe Gen4 de 1 TB"
+  ],
+  [
+   "Pantalla",
+   "15,6\" FHD IPS 144 Hz"
+  ],
+  [
+   "Batería",
+   "55,2 Wh, cargador de 120 W"
+  ],
+  [
+   "Peso",
+   "2,1 kg"
+  ],
+  [
+   "Sistema",
+   "FreeDOS"
+  ]
+ ],
+ "destacados": [
+  [
+   "RTX 5050",
+   "GPU"
+  ],
+  [
+   "16 GB",
+   "RAM"
+  ],
+  [
+   "1 TB",
+   "SSD"
+  ]
+ ],
+ "comparativa": {
+  "procesador": "Core i7-13620H",
+  "grafica": "RTX 5050 8 GB",
+  "gpu_dedicada": "Sí",
+  "ram_gb": 16,
+  "almacenamiento_gb": 1000,
+  "pantalla_pulgadas": 15.6,
+  "panel": "IPS 144 Hz",
+  "peso_g": 2100,
+  "bateria_wh": 55.2,
+  "sistema": "Sin sistema"
+ },
+ "faq": [
+  {
+   "q": "¿Incluye Windows?",
+   "a": "No. Según la ficha de MSI España viene con FreeDOS, por lo que hay que instalar el sistema operativo."
+  },
+  {
+   "q": "¿Se puede ampliar la RAM?",
+   "a": "Sí. Tiene 2 ranuras y admite hasta 96 GB; esta versión trae un único módulo de 16 GB."
+  },
+  {
+   "q": "¿Qué diferencia hay con la variante analizada por Notebookcheck?",
+   "a": "Notebookcheck probó la B2RWEKG con Core 7 240H y RTX 5050 limitada a 45 W; la B13WEKG-815XES lleva Core i7-13620H, por lo que sus resultados pueden diferir."
+  }
+ ],
+ "etiquetas": [
+  "ordenador",
+  "portátil gaming",
+  "MSI",
+  "RTX 5050",
+  "barato"
+ ],
+ "ofertas": [
+  {
+   "tienda": "Coolmod",
+   "precio": 898.95,
+   "envio": "Precio visto en el comparador de Geeknetic; disponibilidad no confirmada",
+   "enlace": "https://www.geeknetic.es/comparador-precios/msi-cyborg-15-b13wekg-815xes-portatil-15punto6-pulgadas-i7-13620h-16gb-rtx-5050-1tb-ssd/comprar/",
+   "afiliado": false
+  },
+  {
+   "tienda": "MSI Store España",
+   "precio": 1199.0,
+   "envio": "Envío gratuito en península en pedidos de más de 80 €",
+   "enlace": "https://es-store.msi.com/products/cyborg-15-b13wekg-815xes-portatiles",
+   "afiliado": false
+  }
+ ],
+ "fecha_precio": "2026-11-02",
+ "imagenes": [
+  "https://es-store.msi.com/cdn/shop/files/portatil-gaming-msi-cyborg-15-b13wekg-815xes.png?crop=center&height=1500&v=1763456952&width=1500",
+  "https://es-store.msi.com/cdn/shop/files/portatil-gaming-msi-cyborg-15-b13wekg-815xes-1.png?crop=center&height=1500&v=1763456960&width=1500",
+  "https://es-store.msi.com/cdn/shop/files/portatil-gaming-msi-cyborg-15-b13wekg-815xes-3.png?crop=center&height=1500&v=1763457082&width=1500",
+  "https://es-store.msi.com/cdn/shop/files/portatil-gaming-msi-cyborg-15-b13wekg-815xes-2.png?crop=center&height=1500&v=1763457082&width=1500",
+  "https://es-store.msi.com/cdn/shop/files/portatil-gaming-msi-cyborg-15-b13wekg-815xes-4.png?crop=center&height=1500&v=1763456986&width=1500"
+ ],
+ "credito_imagen": "MSI Store España (es-store.msi.com)",
+ "fuentes": [
+  {
+   "titulo": "MSI Store España: Cyborg 15 B13WEKG-815XES",
+   "url": "https://es-store.msi.com/products/cyborg-15-b13wekg-815xes-portatiles"
+  },
+  {
+   "titulo": "Notebookcheck: análisis del MSI Cyborg 15 (variante B2RWEKG)",
+   "url": "https://www.notebookcheck.org/Analisis-del-MSI-Cyborg-15-El-portatil-de-juegos-economico-perfecto-para-2026.1218865.0.html"
+  },
+  {
+   "titulo": "Geeknetic: comparador de precios del Cyborg 15 B13WEKG-815XES",
+   "url": "https://www.geeknetic.es/comparador-precios/msi-cyborg-15-b13wekg-815xes-portatil-15punto6-pulgadas-i7-13620h-16gb-rtx-5050-1tb-ssd/comprar/"
+  }
+ ]
+}

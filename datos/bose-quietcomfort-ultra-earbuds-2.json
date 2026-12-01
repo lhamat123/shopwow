@@ -1,0 +1,83 @@
+{
+ "slug": "bose-quietcomfort-ultra-earbuds-2",
+ "nombre": "Bose QuietComfort Ultra Earbuds (2.ª generación)",
+ "marca": "Bose",
+ "categoria": "Gama alta",
+ "gancho": "Cancelación de ruido muy valorada, 6 h por auricular, Bluetooth 5.3 y aptX Adaptive.",
+ "resumen": "Para quien prioriza la cancelación de ruido y un ajuste seguro en unos auriculares válidos para iOS y Android. Su autonomía es solo correcta y baja a unas 4 horas con audio inmersivo.",
+ "descripcion": "Los QuietComfort Ultra Earbuds de 2.ª generación se lanzaron en junio de 2025 con un PVP de 329 € en España. Usan Bluetooth 5.3, tienen certificación IPX4, estuche con carga inalámbrica y conexión multipunto con dos dispositivos. Cada auricular pesa 7,7 g.\n\nSegún What Hi-Fi y TechRadar, destacan por la cancelación de ruido, el sonido con cuerpo y la mejora en llamadas. Como puntos débiles, ambos citan una autonomía normal (6 horas, unas 4 con Immersive Audio) y que sigue sin haber LDAC. What Hi-Fi añade que solo incluye tres tamaños de puntas.",
+ "beneficios": [
+  {"titulo": "Cancelación de ruido", "texto": "TechRadar la considera la mejor entre auriculares intraurales; hay modos Quiet, Aware e Immersion."},
+  {"titulo": "Conectividad", "texto": "Bluetooth 5.3 con multipunto para dos dispositivos y aptX Adaptive con fuentes compatibles."},
+  {"titulo": "Carga inalámbrica", "texto": "El estuche admite carga inalámbrica, una función que la 1.ª generación no tenía."}
+ ],
+ "pros": [
+  "Cancelación de ruido entre las mejores del mercado según TechRadar y What Hi-Fi",
+  "Sonido potente y detallado, con buena claridad en llamadas",
+  "Multipunto y carga inalámbrica en el estuche",
+  "Ajuste cómodo y seguro con puntas y bandas de estabilidad"
+ ],
+ "contras": [
+  "Autonomía de unas 6 horas, que baja a unas 4 con Immersive Audio",
+  "Sin LDAC; aptX Adaptive solo con móviles compatibles",
+  "Solo tres tamaños de puntas y auriculares algo voluminosos"
+ ],
+ "ideal_para": [
+  "Quien viaja o trabaja en entornos ruidosos",
+  "Usuarios de iPhone o Android que quieren multipunto",
+  "Quien valora las llamadas con buena captación de voz"
+ ],
+ "evitar_si": [
+  "Necesitas más de 6 horas seguidas de autonomía",
+  "Prefieres auriculares pequeños y discretos"
+ ],
+ "caracteristicas": [
+  ["Tipo", "Intraurales true wireless"],
+  ["Bluetooth", "5.3"],
+  ["Códecs", "SBC, AAC, aptX Adaptive"],
+  ["Resistencia", "IPX4"],
+  ["Autonomía por auricular", "Hasta 6 h (unas 4 h con audio inmersivo)"],
+  ["Autonomía con estuche", "Hasta 24 h"],
+  ["Peso", "7,7 g por auricular"],
+  ["Colores", "Negro, blanco y ciruela profundo"]
+ ],
+ "destacados": [
+  ["6 h", "Por auricular"],
+  ["24 h", "Con estuche"],
+  ["IPX4", "Salpicaduras"]
+ ],
+ "comparativa": {
+  "tipo": "Intraurales",
+  "anc": "Sí",
+  "autonomia_auricular_h": 6,
+  "autonomia_total_h": 24,
+  "bluetooth": "5.3",
+  "resistencia": "IPX4",
+  "codecs": ["SBC", "AAC", "aptX Adaptive"]
+ },
+ "faq": [
+  {"q": "¿Cuánto dura la batería?", "a": "Hasta 6 horas por auricular y 24 horas en total con el estuche. Con el audio inmersivo de Bose activado baja a unas 4 horas."},
+  {"q": "¿Tienen carga inalámbrica?", "a": "Sí, el estuche admite carga inalámbrica. What Hi-Fi también señala que incorporan conexión multipunto con dos dispositivos."},
+  {"q": "¿Admiten LDAC?", "a": "No. TechRadar indica que no tienen LDAC; usan SBC, AAC y aptX Adaptive, este último solo con dispositivos compatibles."}
+ ],
+ "etiquetas": ["auriculares", "bose", "cancelación de ruido", "intraurales", "true wireless", "aptX"],
+ "ofertas": [
+  {"tienda": "Powerplanet", "precio": 238.00, "envio": "", "enlace": "https://comprasmartphone.com/auriculares/bose-quietcomfort-ultra-earbuds-gen-2", "afiliado": false},
+  {"tienda": "PcComponentes", "precio": 243.90, "envio": "Versión violeta. Recíbelo el lunes 26 de octubre", "enlace": "https://www.pccomponentes.com/opiniones/auriculares-bose-quiet-comfort-ultra-2a-generacion-bluetooth-tws-con-cancelacion-de-ruido-violeta", "afiliado": false},
+  {"tienda": "Amazon.es", "precio": 245.00, "envio": "", "enlace": "https://comprasmartphone.com/auriculares/bose-quietcomfort-ultra-earbuds-gen-2", "afiliado": false},
+  {"tienda": "iElectro", "precio": 255.00, "envio": "Versión blanca. Envío 4,95 €", "enlace": "https://www.ielectro.es/product/bose-quietcomfort-ultra-earbuds-2a-generacion-blancos-auriculares-inear-true-wireless", "afiliado": false}
+ ],
+ "fecha_precio": "2026-10-21",
+ "imagenes": [
+  "https://img.pccomponentes.com/articles/1095/10955983/1980-auriculares-bose-quiet-comfort-ultra-inalambricos-bluetooth-tws-con-cancelacion-de-ruido-blancos.jpg",
+  "https://img.pccomponentes.com/articles/1101/11015320/1435-auriculares-bose-quietcomfort-ultra-inalambricos-bluetooth-con-cancelacion-de-ruido-microfono-y-proteccion-ipx4-color-violeta.jpg",
+  "https://thumbs.ielectro.es/product/med/33080.webp"
+ ],
+ "credito_imagen": "PcComponentes e iElectro",
+ "fuentes": [
+  {"titulo": "Bose QuietComfort Ultra Earbuds (2nd Gen) review (What Hi-Fi?)", "url": "https://www.whathifi.com/headphones/wireless-earbuds/bose-quietcomfort-ultra-earbuds-2nd-gen"},
+  {"titulo": "Bose QuietComfort Ultra Earbuds (2nd Gen) review (TechRadar)", "url": "https://www.techradar.com/audio/earbuds-airpods/bose-quietcomfort-ultra-earbuds-2nd-gen-review"},
+  {"titulo": "Bose QuietComfort Ultra Earbuds (2nd Gen) review (Expert Reviews)", "url": "https://www.expertreviews.co.uk/technology/headphones-audio/bose-quietcomfort-ultra-earbuds-2nd-gen-review"},
+  {"titulo": "Comparador de precios Bose QC Ultra Earbuds Gen 2 (Compra Smartphone)", "url": "https://comprasmartphone.com/auriculares/bose-quietcomfort-ultra-earbuds-gen-2"}
+ ]
+}

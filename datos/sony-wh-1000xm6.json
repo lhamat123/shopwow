@@ -1,0 +1,82 @@
+{
+  "slug": "sony-wh-1000xm6",
+  "nombre": "Sony WH-1000XM6",
+  "marca": "Sony",
+  "categoria": "Auriculares over-ear",
+  "gancho": "Over-ear con ANC de 12 micrófonos, LDAC, hasta 30 h con cancelación y 254 g de peso.",
+  "resumen": "Para quien busca cancelación de ruido, voces nítidas y buena autonomía en unos auriculares cómodos para sesiones largas. Su punto débil es el precio frente al XM5 y unas bisagras de plástico que algunos análisis ven frágiles.",
+  "descripcion": "Los Sony WH-1000XM6 son los auriculares over-ear inalámbricos de gama alta de Sony. Incorporan el procesador QN3 y 12 micrófonos con beamforming para la cancelación de ruido (8 en el XM5), Bluetooth 5.3 y compatibilidad con los códecs LDAC, AAC, SBC y LC3. Pesan 254 g y se venden en negro, blanco y azul marino, entre otros colores.\n\nSegún Sony, ofrecen hasta 40 h de autonomía sin ANC y unas 30 h con la cancelación activa, y 3 minutos de carga por USB-C dan unas 3 h de reproducción. Los análisis destacan la claridad de las voces, la comodidad de la diadema ancha y la mejora en llamadas, mientras que señalan un escenario sonoro limitado y graves discretos.",
+  "beneficios": [
+    {"titulo": "Cancelación de ruido con 12 micrófonos", "texto": "El procesador QN3 y los 12 micrófonos con beamforming gestionan la cancelación; el ANC no tapa todo el ruido, por ejemplo llantos de bebé a volumen alto, según Tom's Guide."},
+    {"titulo": "Autonomía de unas 30 h con ANC", "texto": "Hasta 40 h sin cancelación y unas 30 h con ella activa; 3 minutos de carga dan unas 3 h de reproducción según Sony."},
+    {"titulo": "Códecs y llamadas", "texto": "Admite LDAC (hasta 990 kbps y 24 bits/96 kHz), AAC, SBC y LC3; los análisis señalan una calidad de llamada muy mejorada."}
+  ],
+  "pros": [
+    "Comodidad alta en sesiones largas gracias a la diadema más ancha",
+    "Voces muy nítidas",
+    "Autonomía sólida, unas 30 h con ANC",
+    "Buen soporte de códecs, incluido LDAC"
+  ],
+  "contras": [
+    "Bisagras de plástico que se sienten frágiles",
+    "Escenario sonoro limitado y graves discretos",
+    "Precio más alto que el de modelos anteriores con prestaciones parecidas"
+  ],
+  "ideal_para": [
+    "Quien prioriza la cancelación de ruido y la claridad de las voces",
+    "Usuarios de Android o iPhone que quieren LDAC y buena autonomía",
+    "Quien hace muchas llamadas con auriculares"
+  ],
+  "evitar_si": [
+    "Buscas graves potentes o un escenario sonoro amplio",
+    "Quieres el mejor precio y te vale un XM5, con prestaciones muy parecidas según Tom's Guide"
+  ],
+  "caracteristicas": [
+    ["Conectividad", "Bluetooth 5.3; USB-C"],
+    ["Cancelación de ruido", "Sí, procesador QN3 y 12 micrófonos con beamforming"],
+    ["Códecs", "LDAC, AAC, SBC, LC3"],
+    ["Autonomía", "Hasta 40 h sin ANC; unas 30 h con ANC"],
+    ["Carga rápida", "3 min de carga dan unas 3 h de reproducción"],
+    ["Peso", "254 g"],
+    ["Colores", "Negro, blanco y azul marino, entre otros"],
+    ["Compatibilidad", "iOS y Android"]
+  ],
+  "destacados": [
+    ["30 h", "Autonomía con ANC"],
+    ["12", "Micrófonos para ANC"],
+    ["254 g", "Peso"]
+  ],
+  "comparativa": {
+    "conectividad": "Bluetooth 5.3, USB-C",
+    "autonomia_h": 30,
+    "anc": "Sí",
+    "potencia_w": null,
+    "canales": null,
+    "formatos": ["LDAC", "AAC", "SBC", "LC3"],
+    "resistencia": null,
+    "peso_g": 254
+  },
+  "faq": [
+    {"q": "¿Cuánta autonomía tienen los Sony WH-1000XM6?", "a": "Hasta 40 h sin ANC y unas 30 h con ANC activado, según Sony citada por Tom's Guide."},
+    {"q": "¿Qué códecs Bluetooth admiten?", "a": "LDAC, SBC, AAC y LC3. LDAC llega a 990 kbps y 24 bits/96 kHz."},
+    {"q": "¿Valen la pena frente a los Sony WH-1000XM5?", "a": "Tom's Guide los describe como una mejora moderada: más claridad vocal, mejores llamadas y más micrófonos, pero un precio mayor y poca diferencia respecto al XM5."}
+  ],
+  "etiquetas": ["audio", "auriculares", "over-ear", "Sony", "cancelación de ruido", "LDAC", "Bluetooth"],
+  "ofertas": [
+    {"tienda": "PcComponentes", "precio": 379.00, "envio": "Envío gratis; versión plata", "enlace": "https://www.pccomponentes.com/sony-wh-1000xm6-auriculares-bluetooth-noise-cancelling-hi-res-audio-plata", "afiliado": false},
+    {"tienda": "Sony Store", "precio": 379.00, "envio": "Envío gratis, 1-5 días", "enlace": "https://comprasmartphone.com/auriculares/sony-wh-1000xm6", "afiliado": false},
+    {"tienda": "MediaMarkt", "precio": 397.00, "envio": "Envío gratis; versión rosa", "enlace": "https://www.mediamarkt.es/es/product/_auriculares-inalambricos-sony-wh-1000xm6-cancelacion-ruido-30h-autonomia-hi-res-carga-rapida-comodo-plegable-iosandroid-rosa-1618775.html", "afiliado": false}
+  ],
+  "fecha_precio": "2026-10-28",
+  "imagenes": [
+    "https://img.pccomponentes.com/articles/1088/10888795/15-sony-wh-1000xm6-auriculares-bluetooth-con-cancelacion-de-ruido-y-estuche-resistente-plata-mejor-precio.jpg",
+    "https://cdn.manomano.com/pim-media/images/medium/af248870505a09077bd33859a19f5fe89ab5c091.jpg",
+    "https://comprasmartphone.com/_next/image?url=https%3A%2F%2Fstorage.comprasmartphone.com%2Fheadphones%2Fsony-wh-1000xm6.png&w=3840&q=75"
+  ],
+  "credito_imagen": "PcComponentes, ManoMano y Compra Smartphone",
+  "fuentes": [
+    {"titulo": "Tom's Guide: Sony WH-1000XM6 review", "url": "https://tomsguide.com/audio/over-ear-headphones/sony-wh-1000xm6-review"},
+    {"titulo": "PcComponentes: Sony WH-1000XM6", "url": "https://www.pccomponentes.com/sony-wh-1000xm6-auriculares-bluetooth-noise-cancelling-hi-res-audio-plata"},
+    {"titulo": "Compra Smartphone: dónde comprar los Sony WH-1000XM6", "url": "https://comprasmartphone.com/auriculares/sony-wh-1000xm6"}
+  ]
+}

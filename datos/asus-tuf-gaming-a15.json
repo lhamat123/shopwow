@@ -1,0 +1,84 @@
+{
+  "slug": "asus-tuf-gaming-a15",
+  "nombre": "ASUS TUF Gaming A16 TUF608UMI-TU296 (Ryzen 7 260, RTX 5060, 16 GB, 512 GB)",
+  "marca": "ASUS",
+  "categoria": "Portátiles gaming",
+  "gancho": "Portátil gaming de 16\" con Ryzen 7 260, RTX 5060 de hasta 115 W y batería de 90 Wh.",
+  "resumen": "Es un portátil gaming de gama media para jugar a 1080p/1200p con buena autonomía para su categoría. Su punto débil principal es el ruido del ventilador a máxima carga, de unos 58 dBA en las pruebas de Profesional Review.",
+  "descripcion": "El ASUS TUF Gaming A16 es el modelo que ASUS vende ahora en lugar del TUF A15. Esta referencia (TUF608UMI-TU296) lleva un AMD Ryzen 7 260 de 8 núcleos, una NVIDIA GeForce RTX 5060 de 8 GB con TGP de 115 W, 16 GB de RAM DDR5-5600 (dos ranuras, hasta 64 GB), un SSD NVMe PCIe 4.0 de 512 GB y una pantalla IPS de 16\" WUXGA (1920x1200) a 144 Hz. Según el comparador de Geeknetic, se vende sin sistema operativo (FreeDOS).\n\nLa batería es de 90 Wh con cargador de 240 W y el peso es de 2,2 kg. Profesional Review, que analizó una unidad con 32 GB de RAM y panel de 165 Hz, destaca el rendimiento de la gráfica, la refrigeración, la construcción y la autonomía, y critica que la pantalla baje de QHD a Full HD, que la CPU sea menos potente que la del modelo anterior y que el ventilador sea ruidoso.",
+  "beneficios": [
+    {"titulo": "RTX 5060 de hasta 115 W", "texto": "Gráfica con 8 GB GDDR7 y 115 W de TGP; Profesional Review indica que rinde por encima del A14 con el mismo hardware."},
+    {"titulo": "Batería de 90 Wh", "texto": "Capacidad alta para un portátil gaming; la reseña le da un 94 % en el apartado de batería."},
+    {"titulo": "Ampliable", "texto": "RAM ampliable hasta 64 GB y dos ranuras PCIe Gen4 para SSD."}
+  ],
+  "pros": [
+    "RTX 5060 de hasta 115 W con buen rendimiento en juegos",
+    "Batería de 90 Wh",
+    "Refrigeración y construcción bien valoradas",
+    "RAM hasta 64 GB y dos ranuras SSD PCIe Gen4"
+  ],
+  "contras": [
+    "Ventilador ruidoso bajo carga: unos 58 dBA al máximo rendimiento",
+    "Pantalla Full HD (1920x1200), por debajo del QHD del modelo de 2024",
+    "Ryzen 7 260 menos potente que la CPU de la generación anterior; Wi-Fi 6E, sin Wi-Fi 7"
+  ],
+  "ideal_para": [
+    "Jugar a 1080p/1200p con ajustes altos y buena refrigeración",
+    "Quien quiere más autonomía que la media de portátiles gaming de su precio"
+  ],
+  "evitar_si": [
+    "Buscas un equipo silencioso al jugar",
+    "Quieres pantalla QHD o la CPU más potente posible"
+  ],
+  "caracteristicas": [
+    ["Procesador", "AMD Ryzen 7 260, 8 núcleos y 16 hilos"],
+    ["Gráfica", "NVIDIA GeForce RTX 5060 8 GB GDDR7 (TGP 115 W)"],
+    ["Memoria RAM", "16 GB DDR5-5600 (hasta 64 GB)"],
+    ["Almacenamiento", "SSD NVMe PCIe 4.0 de 512 GB"],
+    ["Pantalla", "16\" IPS WUXGA 1920x1200, 144 Hz"],
+    ["Batería", "90 Wh, cargador de 240 W"],
+    ["Peso", "2,2 kg"],
+    ["Sistema operativo", "Sin sistema (FreeDOS)"]
+  ],
+  "destacados": [
+    ["RTX 5060", "Gráfica de 8 GB"],
+    ["90 Wh", "Batería"],
+    ["16\"", "Pantalla 144 Hz"]
+  ],
+  "comparativa": {
+    "procesador": "Ryzen 7 260",
+    "grafica": "RTX 5060 8 GB",
+    "gpu_dedicada": "Sí",
+    "ram_gb": 16,
+    "almacenamiento_gb": 512,
+    "pantalla_pulgadas": 16,
+    "panel": "IPS 144 Hz",
+    "peso_g": 2200,
+    "bateria_wh": 90,
+    "sistema": "Sin sistema"
+  },
+  "faq": [
+    {"q": "¿Por qué es el A16 y no el A15?", "a": "ASUS comercializa ahora el TUF Gaming A16 como sucesor del A15, por lo que se ha elegido este modelo."},
+    {"q": "¿Incluye Windows?", "a": "Esta referencia se vende sin sistema operativo (FreeDOS), según Geeknetic y PowerPlanet. Hay otras referencias del A16 con Windows 11."},
+    {"q": "¿Se puede ampliar?", "a": "Sí. Admite hasta 64 GB de RAM con dos ranuras SO-DIMM y tiene dos ranuras SSD PCIe Gen4."}
+  ],
+  "etiquetas": ["ordenador", "portátil gaming", "RTX 5060", "Ryzen 7", "ASUS TUF", "16 pulgadas"],
+  "ofertas": [
+    {"tienda": "Coolmod", "precio": 1208.95, "envio": "Gastos de envío no indicados. Sin sistema operativo.", "enlace": "https://www.geeknetic.es/comparador-precios/asus-tuf-gaming-a16-tuf608umi-tu296-portatil-16-pulgadas-amd-ryzen-7-260-16gb-rtx-5060-512gb-ssd/comprar/", "afiliado": false},
+    {"tienda": "NeoByte", "precio": 1322.91, "envio": "5,90 € de envío. Sin sistema operativo.", "enlace": "https://www.geeknetic.es/comparador-precios/asus-tuf-gaming-a16-tuf608umi-tu296-portatil-16-pulgadas-amd-ryzen-7-260-16gb-rtx-5060-512gb-ssd/comprar/", "afiliado": false},
+    {"tienda": "PowerPlanet", "precio": 1357.95, "envio": "IVA incluido. Sin sistema operativo.", "enlace": "https://www.powerplanetonline.com/es/portatil-gaming-asus-tuf-a16-tuf608umi-tu296-ryzen-7-260-512gb", "afiliado": false}
+  ],
+  "fecha_precio": "2026-11-02",
+  "imagenes": [
+    "https://www.powerplanetonline.com/cdnassets/products/111031/asus-portatil-gaming-tuf-gaming-a16-tuf608umi-tu296-ryzen-7-principal_l.webp?w=1280&q=75&format=webp",
+    "https://www.powerplanetonline.com/cdnassets/products/111031/asus-portatil-gaming-tuf-gaming-a16-tuf608umi-tu296-ryzen-7-vista-1_ad_l.webp?w=1280&q=75&format=webp",
+    "https://www.powerplanetonline.com/cdnassets/products/111031/asus-portatil-gaming-tuf-gaming-a16-tuf608umi-tu296-ryzen-7-vista-2_ad_l.webp?w=1280&q=75&format=webp",
+    "https://www.powerplanetonline.com/cdnassets/products/111031/asus-portatil-gaming-tuf-gaming-a16-tuf608umi-tu296-ryzen-7-vista-3_ad_l.webp?w=1280&q=75&format=webp"
+  ],
+  "credito_imagen": "PowerPlanet",
+  "fuentes": [
+    {"titulo": "Profesional Review: análisis del ASUS TUF Gaming A16 (2025)", "url": "https://www.profesionalreview.com/2025/12/26/asus-tuf-gaming-a16-2025-review/amp/"},
+    {"titulo": "Geeknetic: comparador de precios del ASUS TUF Gaming A16 TUF608UMI-TU296", "url": "https://www.geeknetic.es/comparador-precios/asus-tuf-gaming-a16-tuf608umi-tu296-portatil-16-pulgadas-amd-ryzen-7-260-16gb-rtx-5060-512gb-ssd/comprar/"},
+    {"titulo": "PowerPlanet: ficha del ASUS TUF A16 TUF608UMI-TU296", "url": "https://www.powerplanetonline.com/es/portatil-gaming-asus-tuf-a16-tuf608umi-tu296-ryzen-7-260-512gb"}
+  ]
+}

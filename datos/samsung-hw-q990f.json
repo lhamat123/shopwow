@@ -1,0 +1,84 @@
+{
+  "slug": "samsung-hw-q990f",
+  "nombre": "Samsung HW-Q990F",
+  "marca": "Samsung",
+  "categoria": "Barras de sonido",
+  "gancho": "Sistema 11.1.4 con 756 W, subwoofer inalámbrico, altavoces traseros, Dolby Atmos y DTS:X.",
+  "resumen": "Para quien quiere un cine en casa completo con Dolby Atmos sin recurrir a un receptor AV ni a altavoces sueltos. Su punto débil es el diseño algo anticuado y una pantalla de puntos difícil de leer.",
+  "descripcion": "La Samsung HW-Q990F es el sistema insignia de barras de sonido de Samsung para 2025. Es un conjunto 11.1.4 con 23 altavoces repartidos entre la barra, dos altavoces traseros inalámbricos y un subwoofer inalámbrico de formato cúbico. Según la ficha, declara 756 W RMS en total (210 W la barra y 300 W el subwoofer) y decodifica Dolby Atmos, DTS:X, Dolby TrueHD y DTS-HD Master Audio; What Hi-Fi? añade soporte de Eclipsa Audio.\n\nEn conexiones ofrece salida HDMI eARC y dos entradas HDMI 2.1 con paso de 4K/120 Hz, HDR10+ y Dolby Vision, además de entrada óptica, Wi-Fi, Bluetooth 5.3 y AirPlay 2. What Hi-Fi? la considera una mejora sobre la HW-Q990D gracias al nuevo subwoofer y destaca la facilidad de configuración, aunque critica su aspecto algo anticuado.",
+  "beneficios": [
+    {"titulo": "Sistema 11.1.4 completo", "texto": "Barra, dos altavoces traseros inalámbricos y subwoofer inalámbrico con 23 altavoces y 756 W RMS declarados."},
+    {"titulo": "Conexiones para consola y TV", "texto": "Dos entradas HDMI 2.1 con 4K/120 Hz, HDR10+ y Dolby Vision, más salida eARC."},
+    {"titulo": "Formatos completos", "texto": "Dolby Atmos, DTS:X, Dolby TrueHD y DTS-HD Master Audio, con Wi-Fi, Bluetooth 5.3 y AirPlay 2."}
+  ],
+  "pros": [
+    "Sonido claro, detallado y dinámico, según What Hi-Fi?",
+    "Subwoofer con graves ricos y controlados",
+    "Configuración sencilla y buena conectividad",
+    "Dos entradas HDMI 2.1 con paso de 4K/120 Hz"
+  ],
+  "contras": [
+    "Diseño algo anticuado",
+    "Pantalla de puntos difícil de leer",
+    "Precio muy superior al de barras de una sola pieza"
+  ],
+  "ideal_para": [
+    "Quien busca Dolby Atmos con altavoces traseros reales sin receptor AV",
+    "Jugadores con consola que quieren paso de 4K/120 Hz",
+    "Quien tiene un televisor Samsung y quiere sacar partido a la integración de marca"
+  ],
+  "evitar_si": [
+    "No tienes espacio para colocar altavoces traseros y un subwoofer",
+    "Buscas una barra compacta de una sola pieza"
+  ],
+  "caracteristicas": [
+    ["Canales", "11.1.4, 23 altavoces"],
+    ["Potencia", "756 W RMS (barra 210 W, subwoofer 300 W)"],
+    ["Formatos", "Dolby Atmos, DTS:X, Dolby TrueHD, DTS-HD MA, Eclipsa Audio"],
+    ["HDMI", "Salida eARC y 2 entradas HDMI 2.1 (4K/120 Hz, HDR10+, Dolby Vision)"],
+    ["Conectividad", "Wi-Fi, Bluetooth 5.3, AirPlay 2, Spotify Connect, óptica"],
+    ["Barra", "123,2 x 7,1 x 13,8 cm; 7,3 kg"],
+    ["Subwoofer", "Cúbico inalámbrico, 24,9 x 25,2 x 24,9 cm; 8,3 kg"],
+    ["Altavoces traseros", "Inalámbricos, 3,4 kg cada uno"]
+  ],
+  "destacados": [
+    ["11.1.4", "Canales"],
+    ["756 W", "Potencia RMS"],
+    ["2 x HDMI 2.1", "Entradas con 4K/120 Hz"]
+  ],
+  "comparativa": {
+    "conectividad": "Wi-Fi, Bluetooth 5.3, HDMI eARC, 2 entradas HDMI 2.1, AirPlay 2, Spotify Connect",
+    "autonomia_h": null,
+    "anc": "–",
+    "potencia_w": 756,
+    "canales": "11.1.4",
+    "formatos": ["Dolby Atmos", "DTS:X", "Dolby TrueHD", "DTS-HD Master Audio", "Eclipsa Audio"],
+    "resistencia": null,
+    "peso_g": 7300
+  },
+  "faq": [
+    {"q": "¿Qué potencia tiene la Samsung HW-Q990F?", "a": "La ficha de Samsung declara 756 W RMS en total: 210 W la barra y 300 W el subwoofer."},
+    {"q": "¿Incluye altavoces traseros y subwoofer?", "a": "Sí. Es un sistema 11.1.4 con dos altavoces traseros inalámbricos y un subwoofer inalámbrico."},
+    {"q": "¿Admite AirPlay 2 y 4K a 120 Hz?", "a": "Sí. Admite AirPlay 2 y sus dos entradas HDMI 2.1 pasan 4K/120 Hz, HDR10+ y Dolby Vision."}
+  ],
+  "etiquetas": ["audio", "barra de sonido", "Samsung", "Dolby Atmos", "DTS:X", "11.1.4", "AirPlay 2"],
+  "ofertas": [
+    {"tienda": "Amazon.es", "precio": 928.00, "envio": "Versión negra; bajo pedido", "enlace": "https://comprasmartphone.com/barras-de-sonido/samsung-barra-de-sonido-hw-q990f", "afiliado": false},
+    {"tienda": "Eroski", "precio": 960.63, "envio": "Vendido por Electronix Store; 3,99 € de envío a domicilio", "enlace": "https://supermercado.eroski.es/en/productdetail/mp134947-samsung-hw-q990f-negro-1114-canales-756-w", "afiliado": false},
+    {"tienda": "Carrefour", "precio": 1116.00, "envio": "Marketplace; envío estándar 3-5 días laborables", "enlace": "https://comprasmartphone.com/barras-de-sonido/samsung-barra-de-sonido-hw-q990f", "afiliado": false}
+  ],
+  "fecha_precio": "2026-10-28",
+  "imagenes": [
+    "https://thumb.pccomponentes.com/w-530-530/articles/1088/10888805/1927-barra-de-sonido-samsung-hw-q990f-zf-inalambrica-756w-dolby-atmos-q-symphony-subwoofer-300w-opiniones.jpg",
+    "https://thumb.pccomponentes.com/w-530-530/articles/1088/10888805/2486-barra-de-sonido-samsung-hw-q990f-zf-inalambrica-756w-dolby-atmos-q-symphony-subwoofer-300w-review.jpg",
+    "https://thumb.pccomponentes.com/w-530-530/articles/1088/10888805/3207-barra-de-sonido-samsung-hw-q990f-zf-inalambrica-756w-dolby-atmos-q-symphony-subwoofer-300w-foto.jpg",
+    "https://comprasmartphone.com/_next/image?url=https%3A%2F%2Fstorage.comprasmartphone.com%2Fproducts%2Fsamsung-barra-de-sonido-hw-q990f.png&w=3840&q=75"
+  ],
+  "credito_imagen": "PcComponentes y Compra Smartphone",
+  "fuentes": [
+    {"titulo": "What Hi-Fi?: Samsung HW-Q990F review", "url": "https://www.whathifi.com/tv-home-cinema/soundbars/samsung-hw-q990f"},
+    {"titulo": "Ficha técnica Samsung HW-Q990F/ZF", "url": "https://shop.aodatacloud.es/wp-content/uploads/datasheet_hw-q990fzf.pdf"},
+    {"titulo": "Eroski: Samsung HW-Q990F", "url": "https://supermercado.eroski.es/en/productdetail/mp134947-samsung-hw-q990f-negro-1114-canales-756-w"},
+    {"titulo": "Compra Smartphone: precios Samsung HW-Q990F", "url": "https://comprasmartphone.com/barras-de-sonido/samsung-barra-de-sonido-hw-q990f"}
+  ]
+}

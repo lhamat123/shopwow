@@ -1,0 +1,150 @@
+{
+ "slug": "motorola-moto-buds-loop",
+ "nombre": "Motorola Moto Buds Loop",
+ "marca": "Motorola",
+ "categoria": "Calidad-precio",
+ "gancho": "Auriculares open-ear con gancho, sonido Bose, ANC híbrida y 9 h por carga.",
+ "resumen": "Para quien quiere un formato abierto cómodo y estable en movimiento sin perder el contacto con el entorno. Su punto débil principal es que no aíslan del ruido exterior y varias funciones avanzadas dependen de móviles Motorola.",
+ "descripcion": "Los Moto Buds Loop son unos auriculares de diseño abierto con gancho, con driver dinámico de 12 mm y sello Sound by Bose. Incluyen ANC híbrida con una reducción de hasta unos 25 dB según El Grupo Informático, Bluetooth 5.3, códecs AAC y SBC e IP54.\n\nLa autonomía declarada es de unas 9 horas por auricular y 37 horas con el estuche, con carga rápida de 10 minutos para unas 3 horas de uso. Pesan 9,5 g por auricular. El PVP en España indicado en el análisis es de 149 euros, con una edición con cristales Swarovski a 259 euros.",
+ "beneficios": [
+  {
+   "titulo": "Diseño abierto estable",
+   "texto": "El gancho resulta cómodo en sesiones largas y estable en movimiento, según El Grupo Informático."
+  },
+  {
+   "titulo": "Autonomía y carga rápida",
+   "texto": "Unas 9 horas por auricular, 37 con estuche y 3 horas de uso con 10 minutos de carga."
+  },
+  {
+   "titulo": "Sonido con sello Bose",
+   "texto": "El análisis destaca graves con cuerpo, medios claros y agudos nítidos, con audio espacial y ecualizador en la app."
+  }
+ ],
+ "pros": [
+  "Cómodos y estables en movimiento",
+  "Graves con cuerpo y medios claros",
+  "Buena autonomía y carga rápida",
+  "ANC funcional para un formato abierto"
+ ],
+ "contras": [
+  "No aíslan del ruido exterior, por diseño",
+  "Sin almohadillas intercambiables",
+  "App no disponible en iOS y funciones ligadas a móviles Motorola"
+ ],
+ "ideal_para": [
+  "Quienes prefieren oír el entorno mientras caminan o hacen deporte",
+  "Sesiones largas de uso con formato abierto"
+ ],
+ "evitar_si": [
+  "Necesitas aislamiento del ruido en transporte o ruido intenso"
+ ],
+ "caracteristicas": [
+  [
+   "Tipo",
+   "Open-ear con gancho"
+  ],
+  [
+   "Driver",
+   "Dinámico de 12 mm (Sound by Bose)"
+  ],
+  [
+   "ANC",
+   "Híbrida, hasta unos 25 dB"
+  ],
+  [
+   "Bluetooth",
+   "5.3"
+  ],
+  [
+   "Códecs",
+   "AAC, SBC"
+  ],
+  [
+   "Autonomía",
+   "9 h por auricular, 37 h con estuche"
+  ],
+  [
+   "Resistencia",
+   "IP54"
+  ],
+  [
+   "Peso",
+   "9,5 g por auricular; 48,5 g el estuche"
+  ]
+ ],
+ "destacados": [
+  [
+   "37 h",
+   "Con estuche"
+  ],
+  [
+   "9 h",
+   "Por auricular"
+  ],
+  [
+   "IP54",
+   "Polvo y salpicaduras"
+  ]
+ ],
+ "comparativa": {
+  "tipo": "Open-ear",
+  "anc": "Sí",
+  "autonomia_auricular_h": 9,
+  "autonomia_total_h": 37,
+  "bluetooth": "5.3",
+  "resistencia": "IP54",
+  "codecs": [
+   "AAC",
+   "SBC"
+  ]
+ },
+ "faq": [
+  {
+   "q": "¿Aíslan del ruido exterior?",
+   "a": "No, al ser de diseño abierto. Tienen ANC híbrida de hasta unos 25 dB, pero sin aislamiento físico."
+  },
+  {
+   "q": "¿Admiten LDAC?",
+   "a": "No, solo AAC y SBC."
+  },
+  {
+   "q": "¿Cuánto cuestan en España?",
+   "a": "El análisis de El Grupo Informático indica 149 euros de PVP para la versión estándar, sin verificar en tienda. PcComponentes lista la versión beige con cristales Swarovski a 259 euros."
+  }
+ ],
+ "etiquetas": [
+  "auriculares",
+  "open-ear",
+  "ANC",
+  "Bose",
+  "Motorola"
+ ],
+ "ofertas": [
+  {
+   "tienda": "PcComponentes",
+   "precio": 259.00,
+   "envio": "Versión beige (edición con cristales Swarovski); envío gratuito. El PVP de 149 EUR de la versión estándar no se ha verificado en tienda",
+   "enlace": "https://www.pccomponentes.com/auriculares-motorola-moto-buds-loop-inalambricos-bluetooth-con-cancelacion-de-ruido-microfono-y-proteccion-repelente-al-agua-color-beige",
+   "afiliado": false
+  }
+ ],
+ "fecha_precio": "2026-10-23",
+ "imagenes": [
+  "https://img.pccomponentes.com/articles/1096/10965371/1420-auriculares-motorola-moto-buds-loop-inalambricos-bluetooth-con-cancelacion-de-ruido-microfono-y-proteccion-repelente-al-agua-color-beige.jpg",
+  "https://thumb.pccomponentes.com/w-530-530/articles/1096/10965371/2521-auriculares-motorola-moto-buds-loop-inalambricos-bluetooth-con-cancelacion-de-ruido-microfono-y-proteccion-repelente-al-agua-color-beige-comprar.jpg",
+  "https://thumb.pccomponentes.com/w-530-530/articles/1096/10965371/3640-auriculares-motorola-moto-buds-loop-inalambricos-bluetooth-con-cancelacion-de-ruido-microfono-y-proteccion-repelente-al-agua-color-beige-mejor-precio.jpg",
+  "https://p3-ofp.static.pub//fes/cms/2025/07/08/q73zh70ppha918ntwdwj4avp275g2k103504.png",
+  "https://assets.motorola.com/global/oboe/moto_buds_loop_row_pdp_catchall_02_d_.jpg"
+ ],
+ "credito_imagen": "PcComponentes y Motorola (motorola.com)",
+ "fuentes": [
+  {
+   "titulo": "Review Moto Buds Loop - El Grupo Informático",
+   "url": "https://www.elgrupoinformatico.com/reviews/moto-buds-loop-analisis-review-opinion/"
+  },
+  {
+   "titulo": "Motorola auriculares - PcComponentes",
+   "url": "https://www.pccomponentes.com/brands/motorola/auriculares"
+  }
+ ]
+}

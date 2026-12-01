@@ -1,0 +1,317 @@
+{
+  "sitio": {
+    "nombre": "Compra Lista",
+    "idioma": "es",
+    "moneda": "EUR",
+    "titular": "Reseñas claras para comprar bien a la primera",
+    "subtitulo": "Probamos, comparamos y te decimos para quién merece la pena cada producto y para quién no.",
+    "aviso_afiliado": "Este sitio contiene enlaces de afiliado. Si compras a través de ellos, podemos recibir una comisión sin coste adicional para ti. Esto no influye en nuestra valoración.",
+    "contacto": "hola@tudominio.com"
+  },
+  "productos": [
+    {
+      "ejemplo": true,
+      "slug": "auriculares-pulse-x1",
+      "nombre": "Auriculares Pulse X1",
+      "categoria": "Tecnología",
+      "marca": "Pulse",
+      "precio_anterior": 54.9,
+      "fecha_precio": "2026-10-18",
+      "nota": 8.2,
+      "gancho": "Cancelación de ruido y 30 horas de batería por menos de 40 €.",
+      "resumen": "Unos auriculares inalámbricos pensados para quien viaja en transporte público o trabaja con ruido alrededor, sin pagar precio de gama alta.",
+      "descripcion": "Los Pulse X1 combinan cancelación activa de ruido, conexión Bluetooth estable y una autonomía que cubre una semana de trayectos.\n\nSuenan equilibrados para música y llamadas, y el estuche pequeño cabe en cualquier bolsillo. No compiten con los modelos de más de 200 €, pero cubren muy bien el uso diario.",
+      "imagenes": [],
+      "beneficios": [
+        {
+          "titulo": "Menos ruido, más concentración",
+          "texto": "La cancelación activa baja el ruido constante del metro, el tren o la oficina."
+        },
+        {
+          "titulo": "Una semana sin cargar",
+          "texto": "Con el estuche, la autonomía total llega a unas 30 horas de uso."
+        },
+        {
+          "titulo": "Cómodos para todo el día",
+          "texto": "Peso ligero y almohadillas en tres tallas para ajustarlos a tu oído."
+        }
+      ],
+      "pros": [
+        "Buena relación calidad-precio",
+        "Batería de larga duración",
+        "Conexión estable con el móvil",
+        "Estuche compacto"
+      ],
+      "contras": [
+        "La cancelación no iguala a la gama alta",
+        "Sin carga inalámbrica",
+        "Los graves pueden resultar marcados"
+      ],
+      "ideal_para": [
+        "Quien viaja a diario en transporte público",
+        "Quien trabaja en espacios compartidos",
+        "Quien busca unos primeros auriculares con cancelación"
+      ],
+      "evitar_si": [
+        "Necesitas calidad de audio profesional",
+        "Quieres carga inalámbrica"
+      ],
+      "caracteristicas": [
+        [
+          "Conexión",
+          "Bluetooth 5.3"
+        ],
+        [
+          "Autonomía",
+          "8 h + 22 h con estuche"
+        ],
+        [
+          "Cancelación de ruido",
+          "Activa"
+        ],
+        [
+          "Resistencia",
+          "IPX4 (salpicaduras)"
+        ],
+        [
+          "Peso",
+          "5 g cada auricular"
+        ]
+      ],
+      "opiniones": [],
+      "faq": [
+        {
+          "q": "¿Sirven para llamadas?",
+          "a": "Sí. Incluyen micrófonos con reducción de ruido, aunque en lugares muy ruidosos la voz puede sonar algo más apagada."
+        },
+        {
+          "q": "¿Funcionan con iPhone y Android?",
+          "a": "Sí, con cualquier dispositivo con Bluetooth."
+        },
+        {
+          "q": "¿Cuánto tarda en llegar?",
+          "a": "Depende de la tienda. Consulta el plazo de entrega y la política de devolución en la página de compra."
+        }
+      ],
+      "alternativas": [
+        "cepillo-brisa-s",
+        "mochila-trail-12"
+      ],
+      "etiquetas": [
+        "auriculares",
+        "tecnologia",
+        "ofertas"
+      ],
+      "ofertas": [
+        {
+          "tienda": "Amazon",
+          "precio": 39.9,
+          "envio": "Envío gratis con Prime",
+          "enlace": "https://www.amazon.es/dp/TU-ASIN?tag=TU-ID-21"
+        },
+        {
+          "tienda": "MediaMarkt",
+          "precio": 42.99,
+          "envio": "Recogida en tienda en 2 h",
+          "enlace": "https://www.ejemplo.com/TU-ENLACE-AWIN-1"
+        },
+        {
+          "tienda": "AliExpress",
+          "precio": 34.5,
+          "envio": "Entrega en 10 a 15 días",
+          "enlace": "https://www.ejemplo.com/TU-ENLACE-ALIEXPRESS"
+        }
+      ]
+    },
+    {
+      "ejemplo": true,
+      "slug": "cepillo-brisa-s",
+      "nombre": "Cepillo eléctrico Brisa S",
+      "categoria": "Salud y hogar",
+      "marca": "Brisa",
+      "precio_anterior": null,
+      "fecha_precio": "2026-10-18",
+      "nota": 7.8,
+      "gancho": "Un cepillo eléctrico con temporizador y 3 modos, sin recambios caros.",
+      "resumen": "Una opción asequible para pasar del cepillo manual al eléctrico sin gastar en una marca premium.",
+      "descripcion": "El Brisa S ofrece tres modos de limpieza, temporizador de dos minutos con aviso por cuadrantes y una batería que dura unas dos semanas.\n\nEs una buena puerta de entrada al cepillado eléctrico. Los cabezales de recambio son baratos y fáciles de encontrar.",
+      "imagenes": [],
+      "beneficios": [
+        {
+          "titulo": "Cepillado más constante",
+          "texto": "El temporizador te ayuda a llegar a los dos minutos recomendados."
+        },
+        {
+          "titulo": "Recambios económicos",
+          "texto": "Los cabezales cuestan una fracción de los de las marcas grandes."
+        },
+        {
+          "titulo": "Dos semanas de batería",
+          "texto": "Una carga cubre varias semanas de uso normal."
+        }
+      ],
+      "pros": [
+        "Precio contenido",
+        "Temporizador por cuadrantes",
+        "Recambios baratos"
+      ],
+      "contras": [
+        "Menos modos que los modelos premium",
+        "Sin sensor de presión"
+      ],
+      "ideal_para": [
+        "Quien empieza con el cepillo eléctrico",
+        "Quien quiere un segundo cepillo para viajar"
+      ],
+      "evitar_si": [
+        "Buscas sensor de presión o app de seguimiento"
+      ],
+      "caracteristicas": [
+        [
+          "Modos",
+          "3 (limpieza, sensible, masaje)"
+        ],
+        [
+          "Autonomía",
+          "Hasta 14 días"
+        ],
+        [
+          "Temporizador",
+          "2 minutos, aviso cada 30 s"
+        ],
+        [
+          "Carga",
+          "USB"
+        ]
+      ],
+      "opiniones": [],
+      "faq": [
+        {
+          "q": "¿Cada cuánto hay que cambiar el cabezal?",
+          "a": "La recomendación general es cada tres meses o cuando las cerdas se vean desgastadas."
+        },
+        {
+          "q": "¿Se puede usar con ortodoncia?",
+          "a": "Consulta con tu dentista antes de elegir cabezal y modo."
+        }
+      ],
+      "alternativas": [
+        "auriculares-pulse-x1"
+      ],
+      "etiquetas": [
+        "salud",
+        "hogar",
+        "higiene"
+      ],
+      "ofertas": [
+        {
+          "tienda": "Amazon",
+          "precio": 29.0,
+          "envio": "Envío gratis a partir de 29 €",
+          "enlace": "https://www.amazon.es/dp/TU-ASIN?tag=TU-ID-21"
+        },
+        {
+          "tienda": "El Corte Inglés",
+          "precio": 32.5,
+          "envio": "Recogida gratuita en tienda",
+          "enlace": "https://www.ejemplo.com/TU-ENLACE-AWIN-2"
+        }
+      ]
+    },
+    {
+      "ejemplo": true,
+      "slug": "mochila-trail-12",
+      "nombre": "Mochila de running Trail 12L",
+      "categoria": "Deporte",
+      "marca": "Trail",
+      "precio_anterior": null,
+      "fecha_precio": "2026-10-18",
+      "nota": 8.5,
+      "gancho": "12 litros que no rebotan: pensada para correr con agua y chaqueta.",
+      "resumen": "Una mochila ligera con ajuste cerca del cuerpo para salidas largas por montaña o ciudad.",
+      "descripcion": "La Trail 12L reparte el peso entre pecho y espalda para que no rebote al correr. Incluye bolsillos frontales para geles y móvil y espacio para un depósito de hidratación.\n\nEs ligera, transpirable y cubre desde salidas de dos horas hasta jornadas largas de senderismo.",
+      "imagenes": [],
+      "beneficios": [
+        {
+          "titulo": "No rebota al correr",
+          "texto": "Dos correas en el pecho y ajuste lateral mantienen la carga pegada al cuerpo."
+        },
+        {
+          "titulo": "Todo al alcance",
+          "texto": "Bolsillos frontales para móvil, geles y llaves sin quitarte la mochila."
+        },
+        {
+          "titulo": "Admite depósito de agua",
+          "texto": "Compartimento específico para un depósito de hasta 2 litros."
+        }
+      ],
+      "pros": [
+        "Ajuste firme y cómodo",
+        "Muchos bolsillos accesibles",
+        "Ligera y transpirable"
+      ],
+      "contras": [
+        "El depósito se vende aparte",
+        "Talla única"
+      ],
+      "ideal_para": [
+        "Corredores de montaña",
+        "Senderistas de jornada"
+      ],
+      "evitar_si": [
+        "Necesitas llevar más de 12 litros de material"
+      ],
+      "caracteristicas": [
+        [
+          "Capacidad",
+          "12 litros"
+        ],
+        [
+          "Peso",
+          "280 g"
+        ],
+        [
+          "Compatible con depósito",
+          "Sí, hasta 2 L"
+        ],
+        [
+          "Tallas",
+          "Talla única, ajustable"
+        ]
+      ],
+      "opiniones": [],
+      "faq": [
+        {
+          "q": "¿Incluye el depósito de agua?",
+          "a": "No, se vende por separado."
+        },
+        {
+          "q": "¿Es impermeable?",
+          "a": "Resiste lluvia ligera. Para lluvia fuerte, protege lo importante con una bolsa estanca."
+        }
+      ],
+      "alternativas": [
+        "auriculares-pulse-x1"
+      ],
+      "etiquetas": [
+        "running",
+        "deporte",
+        "montana"
+      ],
+      "ofertas": [
+        {
+          "tienda": "Decathlon",
+          "precio": 34.95,
+          "envio": "Devolución en tienda 30 días",
+          "enlace": "https://www.ejemplo.com/TU-ENLACE-DECATHLON"
+        },
+        {
+          "tienda": "Amazon",
+          "precio": 37.9,
+          "envio": "Envío en 24 a 48 h",
+          "enlace": "https://www.amazon.es/dp/TU-ASIN?tag=TU-ID-21"
+        }
+      ]
+    }
+  ]
+}

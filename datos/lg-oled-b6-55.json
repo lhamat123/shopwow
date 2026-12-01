@@ -1,0 +1,159 @@
+{
+ "slug": "lg-oled-b6-55",
+ "nombre": "LG OLED B6 55″ (OLED55B6ELC)",
+ "marca": "LG",
+ "seccion": "Televisores",
+ "categoria": "OLED",
+ "gancho": "El OLED de entrada de LG 2026: 55″, cuatro HDMI 2.1, Dolby Vision y webOS, por menos de 900 euros.",
+ "resumen": "Es la opción OLED más económica de LG para ver cine y jugar con buena precisión de color. Su punto débil es un brillo claramente inferior al del C6, sobre todo en HDR.",
+ "descripcion": "El LG OLED55B6ELC es el B6 de 55 pulgadas, con procesador alfa 8 AI Gen3, 120 Hz, cuatro HDMI 2.1, Dolby Vision, HDR10 y HLG, sonido de 40 W con Dolby Atmos y revestimiento antirreflejos Pro según la ficha de PcComponentes.\n\nTom's Guide lo describe como un excelente OLED por su precio: iguala bastante al C6 en SDR y supera su precisión de color, pero es menos brillante (253 nits SDR y 695 nits HDR en la unidad de 65″ frente a 343 y 1.251 del C6). Frente al B5 mejora brillo, color y latencia (8,9 ms frente a 13,1 ms).",
+ "beneficios": [
+  {
+   "titulo": "Mejor latencia que el B5",
+   "texto": "8,9 ms de latencia de entrada con Game Optimizer según Tom's Guide, frente a 13,1 ms del B5."
+  },
+  {
+   "titulo": "Cuatro HDMI 2.1",
+   "texto": "Cuatro puertos HDMI 2.1, uno con eARC, y 4K a 120 Hz en consola."
+  },
+  {
+   "titulo": "Dolby Vision a precio contenido",
+   "texto": "Soporta Dolby Vision, HDR10 y HLG con un precio muy por debajo del C6."
+  }
+ ],
+ "pros": [
+  "Buena relación calidad-precio, según Tom's Guide",
+  "Precisión de color SDR mejor que la del C6 en las mediciones",
+  "Cuatro HDMI 2.1 y funciones de juego de primer nivel",
+  "Diseño delgado y ligero"
+ ],
+ "contras": [
+  "Menos brillante que el C6, sobre todo en HDR",
+  "Altavoces débiles",
+  "El soporte de dos patas se percibe algo endeble",
+  "Las funciones de IA aportan poco"
+ ],
+ "ideal_para": [
+  "Quien quiere OLED, Dolby Vision y juegos con presupuesto ajustado",
+  "Salones con luz controlada, donde pesa menos el brillo HDR"
+ ],
+ "evitar_si": [
+  "Quieres el máximo brillo HDR para habitaciones muy luminosas"
+ ],
+ "caracteristicas": [
+  [
+   "Tamaño",
+   "55 pulgadas"
+  ],
+  [
+   "Panel",
+   "OLED, 4K (3840 x 2160)"
+  ],
+  [
+   "Frecuencia",
+   "120 Hz"
+  ],
+  [
+   "HDR",
+   "Dolby Vision, HDR10, HLG"
+  ],
+  [
+   "HDMI 2.1",
+   "4 puertos"
+  ],
+  [
+   "Sistema",
+   "webOS"
+  ],
+  [
+   "Procesador",
+   "alfa 8 AI Processor 4K Gen3"
+  ],
+  [
+   "Peso",
+   "14,3 kg sin peana (14,5 kg con peana)"
+  ]
+ ],
+ "destacados": [
+  [
+   "8,9 ms",
+   "Latencia de entrada"
+  ],
+  [
+   "4",
+   "HDMI 2.1"
+  ],
+  [
+   "849 €",
+   "Precio PcComponentes"
+  ]
+ ],
+ "comparativa": {
+  "pulgadas": 55,
+  "panel": "OLED",
+  "resolucion": "4K",
+  "hz": 120,
+  "hdr": "Dolby Vision, HDR10, HLG",
+  "smart_tv": "webOS",
+  "hdmi_21": 4,
+  "peso_kg": 14.3
+ },
+ "faq": [
+  {
+   "q": "¿Qué diferencia hay con el LG C6?",
+   "a": "Según Tom's Guide, el C6 es más brillante (343 frente a 253 nits SDR y 1.251 frente a 695 nits HDR en 65″), mientras el B6 tiene algo mejor precisión de color SDR y cuesta bastante menos."
+  },
+  {
+   "q": "¿Mejora al B5?",
+   "a": "Sí: algo más de brillo, mejor precisión de color y latencia de 8,9 ms frente a 13,1 ms, según Tom's Guide."
+  }
+ ],
+ "etiquetas": [
+  "televisor",
+  "OLED",
+  "LG",
+  "55 pulgadas",
+  "120 Hz",
+  "Dolby Vision",
+  "webOS",
+  "calidad-precio"
+ ],
+ "ofertas": [
+  {
+   "tienda": "PcComponentes",
+   "precio": 849.0,
+   "envio": "Envío gratuito; entrega en 24 h; 55″",
+   "enlace": "https://www.pccomponentes.com/tv-lg-oled-oled55b6elc-55-4k-ultrahd-120hz-smart-tv-webos-dolby-vision-dolby-atmos",
+   "afiliado": false
+  },
+  {
+   "tienda": "PowerPlanet",
+   "precio": 909.0,
+   "envio": "Desde 13,95 €; 55″ (OLED55B6ELC)",
+   "enlace": "https://www.powerplanetonline.com/es/lg-oled55b6elc-smart-tv-oled-55-4k-8-ai-processor-negro",
+   "afiliado": false
+  }
+ ],
+ "fecha_precio": "2026-11-25",
+ "imagenes": [
+  "https://img.pccomponentes.com/articles/1107/11072105/1228-tv-lg-oled-oled55b6elc-55-4k-ultrahd-120hz-smart-tv-webos-dolby-vision-dolby-atmos-38025d5f-13ba-466e-9456-1b5dd4cf0462.jpg",
+  "https://thumb.pccomponentes.com/w-530-530/articles/1107/11072105/2569-tv-lg-oled-oled55b6elc-55-4k-ultrahd-120hz-smart-tv-webos-dolby-vision-dolby-atmos-cf89712a-a9fd-4fed-afc9-5cc9e44ede24.jpg",
+  "https://thumb.pccomponentes.com/w-530-530/articles/1107/11072105/3579-tv-lg-oled-oled55b6elc-55-4k-ultrahd-120hz-smart-tv-webos-dolby-vision-dolby-atmos-2b7d7cc0-32ea-4371-82fc-2b363ea25d84.jpg",
+  "https://thumb.pccomponentes.com/w-530-530/articles/1107/11072105/4779-tv-lg-oled-oled55b6elc-55-4k-ultrahd-120hz-smart-tv-webos-dolby-vision-dolby-atmos-cb2b9f9c-2abd-404b-8e93-0ac7c9350ae4.jpg"
+ ],
+ "credito_imagen": "PcComponentes",
+ "fuentes": [
+  {
+   "titulo": "Tom's Guide - LG B6 OLED review",
+   "url": "https://tomsguide.com/tvs/4k-tvs/lg-b6-oled-tv-review"
+  },
+  {
+   "titulo": "Tom's Guide - LG C6 OLED review",
+   "url": "https://www.tomsguide.com/tvs/oled-tvs/lg-c6-oled-review"
+  },
+  {
+   "titulo": "PcComponentes - ficha LG OLED55B6ELC",
+   "url": "https://www.pccomponentes.com/tv-lg-oled-oled55b6elc-55-4k-ultrahd-120hz-smart-tv-webos-dolby-vision-dolby-atmos"
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+  "slug": "nothing-phone-3a",
+  "nombre": "Nothing Phone (3a)",
+  "marca": "Nothing",
+  "categoria": "Calidad-precio",
+  "gancho": "AMOLED de 6,77\" a 120 Hz, Snapdragon 7s Gen 3, triple cámara con zoom 2x, 5.000 mAh y carga de 45 W.",
+  "resumen": "Para quien quiere un gama media con diseño diferente, software limpio y buena autonomía. Su punto débil es la protección IP54 y que el cargador no viene incluido.",
+  "descripcion": "El Nothing Phone (3a) incorpora una pantalla AMOLED de 6,77 pulgadas a 120 Hz con un pico declarado de 3.000 nits. Monta el chip Snapdragon 7s Gen 3 con 8 GB de RAM y 128 GB de almacenamiento (también hay versión de 12 GB y 256 GB) y una triple cámara trasera de 50 MP: principal, ultra gran angular y teleobjetivo con zoom óptico 2x. Funciona con Nothing OS 3.1 sobre Android 15 e incluye la interfaz Glyph y Essential Space.\n\nLa batería es de 5.000 mAh con carga por cable de 45 W, aunque en la caja solo viene el cable USB-C. Pesa 201 g, tiene certificación IP54 y admite 5G. GSMArena indica tres actualizaciones de Android y seis años de parches de seguridad. Según los análisis, destaca por su software, diseño y estabilidad bajo carga; entre sus puntos débiles están el almacenamiento no ampliable y que se calienta con cargas intensas.",
+  "beneficios": [
+    {"titulo": "Software personalizable", "texto": "Nothing OS ofrece widgets, packs de iconos y la interfaz Glyph, que GSMArena destaca como una de sus señas de identidad."},
+    {"titulo": "Rendimiento estable", "texto": "GSMArena destaca que mantiene el rendimiento bajo carga sostenida con poco estrangulamiento térmico."},
+    {"titulo": "Triple cámara", "texto": "Sensor principal de 50 MP, ultra gran angular de 50 MP y teleobjetivo con zoom óptico 2x, según Profesional Review."}
+  ],
+  "pros": [
+    "Diseño distintivo y software limpio y personalizable",
+    "Buena autonomía y carga rápida de 45 W",
+    "Rendimiento competitivo y estable para su gama",
+    "Triple cámara con teleobjetivo"
+  ],
+  "contras": [
+    "No incluye cargador, solo cable USB-C",
+    "Certificación IP54, inferior a la de otros móviles de su gama",
+    "Se calienta con cargas intensas, según GSMArena",
+    "Almacenamiento no ampliable"
+  ],
+  "ideal_para": [
+    "Quien busca un diseño y un software distintos a los de Samsung o Xiaomi",
+    "Usuarios que quieren zoom 2x y buena batería a precio contenido"
+  ],
+  "evitar_si": [
+    "Necesitas la máxima resistencia al agua (IP68)",
+    "Prefieres un soporte de actualizaciones de 5 años o más para el SO"
+  ],
+  "caracteristicas": [
+    ["Pantalla", "AMOLED 6,77\", 120 Hz, hasta 3.000 nits"],
+    ["Procesador", "Qualcomm Snapdragon 7s Gen 3"],
+    ["Memoria", "8 GB de RAM y 128 GB (también 12 GB y 256 GB), sin microSD"],
+    ["Cámaras traseras", "50 MP principal + 50 MP ultra gran angular + 50 MP teleobjetivo 2x"],
+    ["Batería", "5.000 mAh"],
+    ["Carga", "45 W por cable"],
+    ["Sistema", "Android 15 con Nothing OS 3.1, 3 actualizaciones de Android"],
+    ["Resistencia y peso", "IP54; 201 g"]
+  ],
+  "destacados": [
+    ["5.000 mAh", "Batería"],
+    ["45 W", "Carga por cable"],
+    ["120 Hz", "Pantalla AMOLED"]
+  ],
+  "comparativa": {
+    "pantalla_pulgadas": 6.77,
+    "panel": "AMOLED",
+    "hz": 120,
+    "procesador": "Snapdragon 7s Gen 3",
+    "ram_gb": 8,
+    "almacenamiento_gb": 128,
+    "bateria_mah": 5000,
+    "carga_w": 45,
+    "camara_mp": 50,
+    "sistema": "Android 15",
+    "actualizaciones_anos": 3,
+    "peso_g": 201,
+    "resistencia": "IP54",
+    "cinco_g": "Sí"
+  },
+  "faq": [
+    {"q": "¿Cuántas actualizaciones recibe el Nothing Phone (3a)?", "a": "Tres actualizaciones de Android y seis años de parches de seguridad, según GSMArena."},
+    {"q": "¿Incluye cargador?", "a": "No, solo viene el cable USB-C. Profesional Review indica que el cargador de 45 W de Nothing cuesta 35 euros aparte."},
+    {"q": "¿Qué versiones de memoria hay?", "a": "8 GB de RAM con 128 GB y 12 GB con 256 GB, sin ranura microSD."}
+  ],
+  "etiquetas": ["móvil", "Nothing", "Android", "calidad-precio", "Snapdragon 7s Gen 3", "Glyph"],
+  "ofertas": [
+    {"tienda": "Eroski", "precio": 246.15, "envio": "Versión 8/128 GB negro; vendedor del marketplace (Novonest), envío 4,99 €", "enlace": "https://supermercado.eroski.es/en/productdetail/mp54739-smartphone-nothing-phone-3a-172-cm-677--5g--128gb8gb-ram-negro-nothing/", "afiliado": false},
+    {"tienda": "Powerplanet", "precio": 294.74, "envio": "Versión 8/128 GB negro; envío gratuito", "enlace": "https://www.powerplanetonline.com/es/nothing-phone-3a-5g-8gb128gb-negro", "afiliado": false}
+  ],
+  "fecha_precio": "2026-10-25",
+  "imagenes": [
+    "https://www.powerplanetonline.com/cdnassets/Nothing-Phone-3a-negro-001_l_sf.webp",
+    "https://www.powerplanetonline.com/cdnassets/Nothing-Phone-3a-negro-002_ad_l.jpg",
+    "https://www.powerplanetonline.com/cdnassets/Nothing-Phone-3a-negro-003_ad_l.jpg",
+    "https://www.powerplanetonline.com/cdnassets/Nothing-Phone-3a-negro-004_ad_l.jpg"
+  ],
+  "credito_imagen": "Powerplanet",
+  "fuentes": [
+    {"titulo": "GSMArena: Nothing Phone (3a) review", "url": "https://m.gsmarena.com/nothing_phone_3a-review-2811p4.php"},
+    {"titulo": "Profesional Review: análisis de Nothing Phone (3a) y (3a) Pro", "url": "https://www.profesionalreview.com/2025/03/04/nothing-phone-3a-y-nothing-pro-3a-pro-review/amp/"},
+    {"titulo": "Powerplanet: Nothing Phone (3a) 8/128 GB", "url": "https://www.powerplanetonline.com/es/nothing-phone-3a-5g-8gb128gb-negro"}
+  ]
+}

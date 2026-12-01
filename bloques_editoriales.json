@@ -1,0 +1,340 @@
+{
+  "Ordenadores": {
+    "Portátiles gaming": {
+      "titulo": "Qué mirar en un portátil gaming",
+      "frases": [
+        {
+          "t": "En un portátil para jugar pesa más la gráfica que el procesador: es la pieza que decide con qué ajustes vas a poder jugar."
+        },
+        {
+          "t": "El {nombre} lleva {grafica}, así que está pensado para juegos y para programas que aprovechan la gráfica.",
+          "si": "gpu_dedicada=Sí"
+        },
+        {
+          "t": "Con {ram_gb} GB de RAM va sobrado para jugar y tener otros programas abiertos.",
+          "si": "ram_gb>=32"
+        },
+        {
+          "t": "Con {ram_gb} GB de RAM cumple para jugar hoy; si piensas ampliarla, comprueba antes que el modelo permita cambiar la memoria.",
+          "si": "ram_gb<=16"
+        },
+        {
+          "t": "La pantalla ({pantalla_pulgadas}″, {panel}) es lo que más se nota a diario: los paneles de 120 Hz o más se ven más fluidos en juegos.",
+          "si": "pantalla_pulgadas>0"
+        },
+        {
+          "t": "Pesa {peso_kg} kg, así que es un equipo de mesa más que de mochila diaria.",
+          "si": "peso_g>=2200"
+        },
+        {
+          "t": "Su precio ({precio}) está entre los más bajos de esta guía; mira qué se ha recortado en pantalla, batería o almacenamiento.",
+          "si": "nivel_precio=bajo"
+        },
+        {
+          "t": "Su precio ({precio}) está entre los más altos de esta guía; conviene comprobar que la diferencia se nota en gráfica y pantalla.",
+          "si": "nivel_precio=alto"
+        }
+      ]
+    },
+    "Portátiles trabajo": {
+      "titulo": "Qué mirar en un portátil de trabajo",
+      "frases": [
+        {
+          "t": "Para trabajar importan más el peso, la batería y la pantalla que la potencia gráfica."
+        },
+        {
+          "t": "Pesa {peso_kg} kg: se lleva bien a diario.",
+          "si": "peso_g<=1400"
+        },
+        {
+          "t": "Pesa {peso_kg} kg, algo más de lo habitual en un portátil pensado para moverse.",
+          "si": "peso_g>=1700"
+        },
+        {
+          "t": "Su batería es de {bateria_wh} Wh; la autonomía real depende del uso y del brillo, así que conviene leer pruebas de autonomía.",
+          "si": "bateria_wh>0"
+        },
+        {
+          "t": "Con {ram_gb} GB de RAM sobra para ofimática y muchas pestañas abiertas.",
+          "si": "ram_gb>=16"
+        },
+        {
+          "t": "Con {ram_gb} GB de RAM se queda justo si trabajas con muchas aplicaciones a la vez.",
+          "si": "ram_gb<=8"
+        },
+        {
+          "t": "Se vende sin sistema operativo: cuenta el coste de la licencia de Windows.",
+          "si": "sistema=Sin sistema"
+        },
+        {
+          "t": "Su precio ({precio}) está entre los más bajos de esta guía.",
+          "si": "nivel_precio=bajo"
+        }
+      ]
+    },
+    "Mini PC": {
+      "titulo": "Qué mirar en un mini PC",
+      "frases": [
+        {
+          "t": "Un mini PC ocupa poco y consume poco, pero no incluye pantalla, teclado ni ratón: cuéntalos en el presupuesto."
+        },
+        {
+          "t": "Con {ram_gb} GB de RAM y {almacenamiento_gb} GB de almacenamiento, comprueba si la memoria o el disco se pueden ampliar, porque en algunos modelos van soldados.",
+          "si": "ram_gb>0"
+        },
+        {
+          "t": "Pesa {peso_kg} kg: cabe detrás de un monitor o en un escritorio pequeño.",
+          "si": "peso_g>0"
+        },
+        {
+          "t": "Su precio ({precio}) está entre los más bajos de esta guía.",
+          "si": "nivel_precio=bajo"
+        }
+      ]
+    },
+    "Sobremesa": {
+      "titulo": "Qué mirar en un sobremesa",
+      "frases": [
+        {
+          "t": "En un sobremesa pagas por potencia y por poder ampliarlo: la caja, la fuente y la placa deciden cuánto podrás mejorarlo."
+        },
+        {
+          "t": "El {nombre} incluye {grafica}, por lo que se pensó para jugar o para programas que usan la gráfica.",
+          "si": "gpu_dedicada=Sí"
+        },
+        {
+          "t": "Con {ram_gb} GB de RAM va sobrado para la mayoría de usos.",
+          "si": "ram_gb>=32"
+        },
+        {
+          "t": "Su precio ({precio}) está entre los más bajos de esta guía; comprueba qué componentes se han recortado.",
+          "si": "nivel_precio=bajo"
+        }
+      ]
+    }
+  },
+  "Móviles": {
+    "_": {
+      "titulo": "Qué mirar al elegir un móvil",
+      "frases": [
+        {
+          "t": "Más que la ficha completa, fíjate en cuatro cosas: batería, pantalla, cámara y años de actualizaciones."
+        },
+        {
+          "t": "Tiene una batería de {bateria_mah} mAh; la autonomía real depende del uso, del procesador y de la pantalla.",
+          "si": "bateria_mah>0"
+        },
+        {
+          "t": "Su pantalla va a {hz} Hz, lo que se nota en el desplazamiento y en juegos.",
+          "si": "hz>=120"
+        },
+        {
+          "t": "Su pantalla es de {hz} Hz, la frecuencia estándar; los paneles de 120 Hz se ven más fluidos.",
+          "si": "hz<=60"
+        },
+        {
+          "t": "Carga a {carga_w} W: comprueba si el cargador viene en la caja.",
+          "si": "carga_w>=60"
+        },
+        {
+          "t": "El fabricante declara {actualizaciones_anos} años de actualizaciones; es un dato a favor si piensas conservarlo mucho tiempo.",
+          "si": "actualizaciones_anos>=6"
+        },
+        {
+          "t": "Resiste agua y polvo ({resistencia}), útil si lo usas en la calle o en la cocina.",
+          "si": "resistencia=IP68"
+        },
+        {
+          "t": "Su precio ({precio}) está entre los más bajos de su grupo.",
+          "si": "nivel_precio=bajo"
+        },
+        {
+          "t": "Su precio ({precio}) está entre los más altos de su grupo; conviene preguntarse qué prestación concreta lo justifica.",
+          "si": "nivel_precio=alto"
+        }
+      ]
+    }
+  },
+  "Auriculares": {
+    "_": {
+      "titulo": "Qué mirar al elegir auriculares inalámbricos",
+      "frases": [
+        {
+          "t": "Importan tres cosas: cómo se ajustan a tu oreja, cuánta autonomía tienen y si cancelan el ruido."
+        },
+        {
+          "t": "Incluyen cancelación de ruido, útil en transporte público, oficina o viajes.",
+          "si": "anc=Sí"
+        },
+        {
+          "t": "No incluyen cancelación de ruido; si vas a usarlos en la calle o en el metro, tenlo en cuenta.",
+          "si": "anc=No"
+        },
+        {
+          "t": "Dan {autonomia_total_h} horas de autonomía con el estuche, según el fabricante.",
+          "si": "autonomia_total_h>0"
+        },
+        {
+          "t": "Su resistencia es {resistencia}, suficiente para el sudor o la lluvia ligera.",
+          "si": "resistencia>0"
+        },
+        {
+          "t": "Su precio ({precio}) está entre los más bajos de su grupo.",
+          "si": "nivel_precio=bajo"
+        },
+        {
+          "t": "Su precio ({precio}) está entre los más altos de su grupo.",
+          "si": "nivel_precio=alto"
+        }
+      ]
+    }
+  },
+  "Audio": {
+    "Auriculares over-ear": {
+      "titulo": "Qué mirar en unos auriculares de diadema",
+      "frases": [
+        {
+          "t": "En unos auriculares de diadema pesan la comodidad en sesiones largas, la cancelación de ruido y la autonomía."
+        },
+        {
+          "t": "Incluyen cancelación de ruido.",
+          "si": "anc=Sí"
+        },
+        {
+          "t": "Dan {autonomia_h} horas de autonomía, según el fabricante.",
+          "si": "autonomia_h>0"
+        },
+        {
+          "t": "Pesan {peso_g} g, un dato a tener en cuenta si los vas a llevar horas puestos.",
+          "si": "peso_g>0"
+        },
+        {
+          "t": "Su precio ({precio}) está entre los más bajos de su grupo.",
+          "si": "nivel_precio=bajo"
+        }
+      ]
+    },
+    "Barras de sonido": {
+      "titulo": "Qué mirar en una barra de sonido",
+      "frases": [
+        {
+          "t": "En una barra de sonido importan los canales, las conexiones con tu tele (HDMI eARC) y si lleva subwoofer."
+        },
+        {
+          "t": "Ofrece {canales} canales, lo que indica cuánto sonido envolvente intenta recrear.",
+          "si": "canales>0"
+        },
+        {
+          "t": "Declara {potencia_w} W de potencia; es un dato del fabricante y no se puede comparar sin escuchar el equipo.",
+          "si": "potencia_w>0"
+        },
+        {
+          "t": "Su precio ({precio}) está entre los más bajos de su grupo.",
+          "si": "nivel_precio=bajo"
+        }
+      ]
+    },
+    "Altavoces": {
+      "titulo": "Qué mirar en un altavoz",
+      "frases": [
+        {
+          "t": "En un altavoz pesan el uso (casa o exterior), la autonomía y la resistencia al agua."
+        },
+        {
+          "t": "Dura {autonomia_h} horas con batería, según el fabricante.",
+          "si": "autonomia_h>0"
+        },
+        {
+          "t": "Su resistencia es {resistencia}.",
+          "si": "resistencia>0"
+        },
+        {
+          "t": "Su precio ({precio}) está entre los más bajos de su grupo.",
+          "si": "nivel_precio=bajo"
+        }
+      ]
+    }
+  },
+  "Televisores": {
+    "OLED": {
+      "titulo": "Qué mirar en un televisor OLED",
+      "frases": [
+        {
+          "t": "En un OLED cada píxel se enciende por separado: el negro es negro de verdad y el contraste es su mayor ventaja, sobre todo en una habitación a oscuras."
+        },
+        {
+          "t": "El {nombre} es un panel de {pulgadas}″ con {hz} Hz, una frecuencia útil si juegas con consola o PC.",
+          "si": "hz>=100"
+        },
+        {
+          "t": "Tiene {hdmi_21} puertos HDMI 2.1: comprueba que te bastan para consola, barra de sonido y otros aparatos.",
+          "si": "hdmi_21>0"
+        },
+        {
+          "t": "Su sistema es {smart_tv}; conviene mirar si tiene las aplicaciones de vídeo que usas.",
+          "si": "smart_tv>0"
+        },
+        {
+          "t": "Los OLED brillan menos que los Mini-LED: si tu salón recibe mucha luz de día, tenlo en cuenta.",
+          "si": "pulgadas>0"
+        },
+        {
+          "t": "Su precio ({precio}) está entre los más bajos de su grupo; mira qué se ha recortado, por ejemplo en brillo o en sonido.",
+          "si": "nivel_precio=bajo"
+        }
+      ]
+    },
+    "QLED y Mini-LED": {
+      "titulo": "Qué mirar en un QLED o Mini-LED",
+      "frases": [
+        {
+          "t": "Un QLED o Mini-LED es un televisor LCD con una capa que mejora color y brillo; suele destacar en salones luminosos y pantallas grandes."
+        },
+        {
+          "t": "Su panel es de {pulgadas}″ y {hz} Hz.",
+          "si": "hz>0"
+        },
+        {
+          "t": "Incluye {hdr}; no todos los formatos de HDR se ven igual, y el brillo del panel decide cuánto se nota.",
+          "si": "hdr>0"
+        },
+        {
+          "t": "Tiene {hdmi_21} puertos HDMI 2.1, importantes si juegas a 120 Hz.",
+          "si": "hdmi_21>0"
+        },
+        {
+          "t": "Su precio ({precio}) está entre los más bajos de su grupo.",
+          "si": "nivel_precio=bajo"
+        },
+        {
+          "t": "Su precio ({precio}) está entre los más altos de su grupo; conviene comprobar qué prestación concreta lo justifica.",
+          "si": "nivel_precio=alto"
+        }
+      ]
+    },
+    "LED": {
+      "titulo": "Qué mirar en un televisor LED",
+      "frases": [
+        {
+          "t": "Un LED básico cumple para ver televisión, series y plataformas; lo que más se nota al subir de gama es el contraste y el brillo."
+        },
+        {
+          "t": "El {nombre} tiene {pulgadas}″ y {resolucion}.",
+          "si": "pulgadas>0"
+        },
+        {
+          "t": "Su frecuencia es de {hz} Hz; para consola o juegos rápidos, los paneles de 120 Hz se ven más fluidos.",
+          "si": "hz<=60"
+        },
+        {
+          "t": "Su sistema es {smart_tv}; comprueba que tiene las aplicaciones que usas.",
+          "si": "smart_tv>0"
+        },
+        {
+          "t": "Su precio ({precio}) está entre los más bajos de su grupo; si ves la tele a diario, merece la pena comparar con el siguiente escalón.",
+          "si": "nivel_precio=bajo"
+        }
+      ]
+    }
+  }
+}

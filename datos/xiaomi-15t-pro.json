@@ -1,0 +1,89 @@
+{
+  "slug": "xiaomi-15t-pro",
+  "nombre": "Xiaomi 15T Pro",
+  "marca": "Xiaomi",
+  "categoria": "Gama alta",
+  "gancho": "AMOLED de 6,83\" a 144 Hz, Dimensity 9400+, 12 GB de RAM, batería de 5.500 mAh y carga de 90 W.",
+  "resumen": "Para quien busca un Android de gama alta equilibrado, con buen rendimiento, teleobjetivo 5x y carga rápida. Su punto débil es un software menos pulido que el de la competencia y un peso de 210 g.",
+  "descripcion": "El Xiaomi 15T Pro monta una pantalla AMOLED de 6,83 pulgadas con resolución 2772 x 1280, 144 Hz y un pico declarado de 3.200 nits. Lleva el chip MediaTek Dimensity 9400+, 12 GB de RAM y un conjunto de tres cámaras traseras: principal de 50 MP con OIS, ultra gran angular de 12 MP y teleobjetivo de 50 MP con zoom óptico 5x, con ajustes de color Leica. Funciona con Android 15 y HyperOS.\n\nLa batería es de 5.500 mAh, con carga por cable de 90 W y carga inalámbrica de 50 W. Tiene certificación IP68, pesa 210 g y admite 5G. Según los análisis, destaca por su equilibrio general, la autonomía y el zoom, mientras que los altavoces, el software y el peso son los aspectos más criticados.",
+  "beneficios": [
+    {"titulo": "Carga muy rápida", "texto": "90 W por cable y 50 W inalámbrica con una batería de 5.500 mAh; Hipertextual elogia la autonomía."},
+    {"titulo": "Teleobjetivo 5x", "texto": "Zoom óptico 5x con sensor de 50 MP, que Notebookcheck califica como líder de su clase."},
+    {"titulo": "Rendimiento sostenido", "texto": "El Dimensity 9400+ mantiene un rendimiento estable en juegos bajo carga térmica, según Notebookcheck."}
+  ],
+  "pros": [
+    "Pantalla AMOLED de 144 Hz, vistosa y luminosa",
+    "Rendimiento sólido y estable en juegos",
+    "Buena autonomía y carga de 90 W",
+    "Teleobjetivo 5x de buen nivel"
+  ],
+  "contras": [
+    "Altavoces poco destacables",
+    "Software menos pulido que el de la competencia",
+    "Peso de 210 g",
+    "El cargador no viene incluido, según Hipertextual"
+  ],
+  "ideal_para": [
+    "Quien quiere un Android de gama alta equilibrado a precio inferior a los buques insignia",
+    "Aficionados a los juegos y a la fotografía con zoom"
+  ],
+  "evitar_si": [
+    "Buscas un móvil ligero o compacto",
+    "Prefieres una capa de software muy depurada y con años de actualizaciones garantizados"
+  ],
+  "caracteristicas": [
+    ["Pantalla", "AMOLED 6,83\", 2772 x 1280, 144 Hz"],
+    ["Procesador", "MediaTek Dimensity 9400+"],
+    ["Memoria", "12 GB de RAM; 256 GB, 512 GB o 1 TB"],
+    ["Cámaras traseras", "50 MP principal + 12 MP ultra gran angular + 50 MP teleobjetivo 5x"],
+    ["Batería", "5.500 mAh"],
+    ["Carga", "90 W por cable; 50 W inalámbrica"],
+    ["Sistema", "Android 15 con HyperOS"],
+    ["Resistencia y peso", "IP68; 210 g"]
+  ],
+  "destacados": [
+    ["144 Hz", "Pantalla AMOLED"],
+    ["5.500 mAh", "Batería"],
+    ["90 W", "Carga por cable"]
+  ],
+  "comparativa": {
+    "pantalla_pulgadas": 6.83,
+    "panel": "AMOLED",
+    "hz": 144,
+    "procesador": "MediaTek Dimensity 9400+",
+    "ram_gb": 12,
+    "almacenamiento_gb": 512,
+    "bateria_mah": 5500,
+    "carga_w": 90,
+    "camara_mp": 50,
+    "sistema": "Android 15",
+    "actualizaciones_anos": null,
+    "peso_g": 210,
+    "resistencia": "IP68",
+    "cinco_g": "Sí"
+  },
+  "faq": [
+    {"q": "¿Qué carga admite el Xiaomi 15T Pro?", "a": "90 W por cable y 50 W inalámbrica, según Notebookcheck e Hipertextual. El cargador no viene incluido en la caja."},
+    {"q": "¿Cuánta RAM y almacenamiento tiene?", "a": "12 GB de RAM y versiones de 256 GB, 512 GB y 1 TB, según Hipertextual."},
+    {"q": "¿Cuántos años de actualizaciones tiene?", "a": "No hemos encontrado una cifra oficial en las fuentes consultadas; GSMArena solo indica Android 15 con salto a Android 16 y HyperOS 3."}
+  ],
+  "etiquetas": ["móvil", "Xiaomi", "Android", "gama alta", "Dimensity 9400+", "teleobjetivo"],
+  "ofertas": [
+    {"tienda": "Informaticabarata.com", "precio": 618.52, "envio": "Versión 12/512 GB gris; envío gratuito", "enlace": "https://www.geeknetic.es/comparador-precios/xiaomi-15t-pro-12gb-512gb-gris-5g-smartphone-6punto83-pulgadas/comprar/", "afiliado": false},
+    {"tienda": "Coolmod", "precio": 690.95, "envio": "Versión 12/512 GB gris; envío gratuito", "enlace": "https://www.geeknetic.es/comparador-precios/xiaomi-15t-pro-12gb-512gb-gris-5g-smartphone-6punto83-pulgadas/comprar/", "afiliado": false},
+    {"tienda": "PcComponentes", "precio": 698.59, "envio": "Versión 12/512 GB gris; envío gratuito", "enlace": "https://www.geeknetic.es/comparador-precios/xiaomi-15t-pro-12gb-512gb-gris-5g-smartphone-6punto83-pulgadas/comprar/", "afiliado": false}
+  ],
+  "fecha_precio": "2026-10-25",
+  "imagenes": [
+    "https://acf.geeknetic.es/cpi/imgp/products/50155/50155-xiaomi-15t-pro-12gb-512gb-gris-5g-smartphone-6punto83-pulgadas-1788037998.png",
+    "https://acf.geeknetic.es/cpi/imgp/products/50159/50159-xiaomi-15t-pro-12gb-512gb-negro-5g-smartphone-6punto83-pulgadas-1788038382.png",
+    "https://acf.geeknetic.es/cpi/imgp/products/50158/50158-xiaomi-15t-pro-12gb-512gb-mecha-gold-5g-smartphone-6punto83-pulgadas-1788038215.png"
+  ],
+  "credito_imagen": "Geeknetic (comparador de precios)",
+  "fuentes": [
+    {"titulo": "Notebookcheck: Xiaomi 15T Pro", "url": "https://www.notebookcheck.org/Xiaomi-15T-Pro.1141773.0.html"},
+    {"titulo": "Hipertextual: análisis del Xiaomi 15T Pro", "url": "https://hipertextual.com/analisis/xiaomi-15t-pro-analisis-opinion/"},
+    {"titulo": "GSMArena: Xiaomi 15T Pro", "url": "https://www.gsmarena.com/xiaomi_15t_pro_5g-price-14178.php"},
+    {"titulo": "Geeknetic: comparador de precios del Xiaomi 15T Pro", "url": "https://www.geeknetic.es/comparador-precios/xiaomi-15t-pro-12gb-512gb-gris-5g-smartphone-6punto83-pulgadas/comprar/"}
+  ]
+}

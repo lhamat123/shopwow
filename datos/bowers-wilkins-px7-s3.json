@@ -1,0 +1,84 @@
+{
+  "slug": "bowers-wilkins-px7-s3",
+  "nombre": "Bowers & Wilkins Px7 S3",
+  "marca": "Bowers & Wilkins",
+  "categoria": "Auriculares over-ear",
+  "gancho": "Over-ear con ANC de 8 micrófonos, aptX Lossless, Bluetooth 5.3 y 30 h de autonomía.",
+  "resumen": "Para quien prioriza la calidad de sonido y el acabado en unos auriculares inalámbricos premium. Su punto débil es una cancelación de ruido que, según Engadget, aún queda por detrás de Bose y Sony, y un precio elevado.",
+  "descripcion": "Los Bowers & Wilkins Px7 S3 son auriculares over-ear con drivers de biocelulosa de 40 mm, cancelación activa de ruido con ocho micrófonos y Bluetooth 5.3 con aptX Lossless, aptX Adaptive y multipunto. Se cargan por USB-C, que también admite audio por cable de 24 bits y 96 kHz, y pesan unos 300 g. Incluyen estuche y cables USB-C a jack de 3,5 mm y USB-C a USB-C.\n\nLa autonomía declarada es de 30 horas con ANC, y 15 minutos de carga dan unas 7 horas de reproducción. TechRadar los valora por un sonido equilibrado y detallado con gran escena sonora y por su construcción, y critica la sensibilidad al viento y los pocos controles físicos. Engadget los puntúa con 83/100 y señala que son caros, que los botones están mal ubicados y que la ANC mejora pero sigue por detrás de Bose y Sony.",
+  "beneficios": [
+    {"titulo": "Sonido detallado y equilibrado", "texto": "TechRadar destaca su sonido equilibrado, con buena dinámica y una escena sonora amplia."},
+    {"titulo": "Códecs de alta calidad", "texto": "Bluetooth 5.3 con aptX Lossless y aptX Adaptive, y audio por USB-C de 24 bits y 96 kHz."},
+    {"titulo": "Carga rápida", "texto": "Con 15 minutos de carga se obtienen unas 7 horas de reproducción, y la autonomía total es de 30 h."}
+  ],
+  "pros": [
+    "Sonido detallado, con buena dinámica y gran escena sonora",
+    "Construcción y acabados de alta calidad",
+    "Más delgados y cómodos que modelos anteriores del Px7",
+    "Compatible con aptX Lossless y multipunto"
+  ],
+  "contras": [
+    "ANC por detrás de Bose y Sony, según Engadget",
+    "Botones en una repisa estrecha, difíciles de localizar; sin botón de salto de pista",
+    "Más sensibles al ruido del viento y más caros que el modelo anterior"
+  ],
+  "ideal_para": [
+    "Quien prioriza el sonido y el diseño sobre la cancelación de ruido",
+    "Usuarios de móviles Android con aptX Lossless o Adaptive",
+    "Quien quiere un over-ear cómodo para sesiones largas"
+  ],
+  "evitar_si": [
+    "Buscas la mejor ANC del mercado",
+    "Quieres funciones avanzadas como pausa automática o audio espacial"
+  ],
+  "caracteristicas": [
+    ["Drivers", "Dinámicos de biocelulosa de 40 mm"],
+    ["Cancelación de ruido", "Activa, con 8 micrófonos"],
+    ["Bluetooth", "5.3, con multipunto"],
+    ["Códecs", "aptX Lossless, aptX Adaptive, aptX HD, AAC, SBC"],
+    ["Autonomía", "30 h con ANC; 15 min de carga = 7 h"],
+    ["Conexiones", "USB-C (audio 24 bits/96 kHz) y jack de 3,5 mm con cable"],
+    ["Peso", "300 g"],
+    ["Colores", "Negro antracita, blanco y azul"]
+  ],
+  "destacados": [
+    ["30 h", "Autonomía con ANC"],
+    ["aptX Lossless", "Códec"],
+    ["300 g", "Peso"]
+  ],
+  "comparativa": {
+    "conectividad": "Bluetooth 5.3 con multipunto, USB-C y jack de 3,5 mm (con cable)",
+    "autonomia_h": 30,
+    "anc": "Sí",
+    "potencia_w": null,
+    "canales": null,
+    "formatos": ["aptX Lossless", "aptX Adaptive", "aptX HD", "AAC", "SBC"],
+    "resistencia": null,
+    "peso_g": 300
+  },
+  "faq": [
+    {"q": "¿Cuánta batería tienen los Px7 S3?", "a": "Hasta 30 horas con la cancelación de ruido activada; 15 minutos de carga dan unas 7 horas, según TechRadar."},
+    {"q": "¿Qué códecs admiten?", "a": "aptX Lossless, aptX Adaptive, aptX HD, AAC y SBC, según la ficha de PcComponentes y TechRadar."},
+    {"q": "¿Qué incluye la caja?", "a": "Estuche y cables USB-C a USB-C y USB-C a jack de 3,5 mm de 1,2 m, según PcComponentes."}
+  ],
+  "etiquetas": ["audio", "auriculares", "over-ear", "Bowers & Wilkins", "ANC", "aptX Lossless"],
+  "ofertas": [
+    {"tienda": "MediaMarkt", "precio": 349.00, "envio": "Versión negro antracita; envío gratis", "enlace": "https://www.mediamarkt.es/es/product/_auriculares-inalambricos-bowers-and-wilkins-px7-s3-circumaurales-bluetooth-30h-autonomia-negro-antracita-1599877.html", "afiliado": false},
+    {"tienda": "Amazon.es", "precio": 349.00, "envio": "Envío por confirmar", "enlace": "https://www.amazon.es/dp/B0F45CTLMM", "afiliado": false},
+    {"tienda": "PcComponentes", "precio": 659.81, "envio": "Versión negra", "enlace": "https://www.pccomponentes.com/auriculares-bowers-wilkins-px7-s3-inalambricos-bluetooth-53-con-cancelacion-de-ruido-negros", "afiliado": false}
+  ],
+  "fecha_precio": "2026-11-03",
+  "imagenes": [
+    "https://pcbox.vtexassets.com/arquivos/ids/3630017/FP45330_IMG_DEF.jpg?v=639107542305300000",
+    "https://pcbox.vteximg.com.br/arquivos/ids/3630018-461-461/FP45330_GAL_1.jpg?v=639106037528000000",
+    "https://pcbox.vteximg.com.br/arquivos/ids/3630019-461-461/FP45330_GAL_2.jpg?v=639106037552170000",
+    "https://pcbox.vteximg.com.br/arquivos/ids/3630020-461-461/FP45330_GAL_3.jpg?v=639106037566570000"
+  ],
+  "credito_imagen": "PCBox",
+  "fuentes": [
+    {"titulo": "TechRadar: Bowers & Wilkins Px7 S3 review", "url": "https://www.techradar.com/audio/headphones/bowers-wilkins-px7-s3-review"},
+    {"titulo": "Engadget: Bowers & Wilkins Px7 S3 review", "url": "https://www.engadget.com/audio/headphones/bowers--wilkins-px7-s3-review-a-sonic-powerhouse-only-slightly-improved-130027301.html"},
+    {"titulo": "PcComponentes: Bowers & Wilkins Px7 S3", "url": "https://www.pccomponentes.com/auriculares-bowers-wilkins-px7-s3-inalambricos-bluetooth-53-con-cancelacion-de-ruido-negros"},
+    {"titulo": "Compra Smartphone: Px7 S3, precios en España", "url": "https://comprasmartphone.com/auriculares/bowers-and-wilkins-px7-s3"}
+  ]
+}

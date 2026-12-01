@@ -1,0 +1,87 @@
+{
+  "slug": "motorola-edge-60",
+  "nombre": "Motorola Edge 60",
+  "marca": "Motorola",
+  "categoria": "Calidad-precio",
+  "gancho": "P-OLED curvo de 6,67\" a 120 Hz, teleobjetivo 3x, batería de 5.200 mAh, carga de 68 W e IP68/IP69.",
+  "resumen": "Para quien busca un móvil Android ligero, de diseño cuidado y con teleobjetivo a precio contenido. Su punto débil es el software: incluye bastantes aplicaciones preinstaladas y solo promete tres años de actualizaciones de sistema.",
+  "descripcion": "El Motorola Edge 60 es un móvil de gama media-alta con pantalla P-OLED curva de 6,67 pulgadas, 120 Hz, HDR10+ y 4.500 nits de pico. Lleva el MediaTek Dimensity 7300 en la versión global, 8 o 12 GB de RAM, 256 o 512 GB de almacenamiento con ranura microSD y una batería de 5.200 mAh con carga de 68 W. Pesa unos 179-181 g y tiene certificación IP68/IP69.\n\nEl conjunto trasero combina una cámara principal de 50 MP, un teleobjetivo de 10 MP con zoom óptico 3x y un ultra gran angular de 50 MP. Sale con Android 15 en una interfaz cercana a la original, y Motorola promete hasta tres actualizaciones de sistema. TechRadar señala como inconvenientes el exceso de aplicaciones preinstaladas y algunos fallos en los modos Retrato y Noche, y los usuarios de PcComponentes echan en falta la carga inalámbrica.",
+  "beneficios": [
+    {"titulo": "Teleobjetivo 3x", "texto": "Incluye un teleobjetivo de 10 MP con zoom óptico 3x, algo poco habitual en este rango de precio según TechRadar."},
+    {"titulo": "Pantalla muy brillante", "texto": "P-OLED curvo de 6,67\" a 120 Hz con 4.500 nits de pico, que se ve bien a pleno sol."},
+    {"titulo": "Ligero y resistente", "texto": "179-181 g, IP68/IP69 y ranura microSD, una combinación poco habitual en su categoría."}
+  ],
+  "pros": [
+    "Buena relación calidad-precio, con 12 GB de RAM y hasta 512 GB",
+    "Diseño ligero y premium con pantalla curva",
+    "Teleobjetivo con zoom óptico 3x",
+    "Carga de 68 W y batería que aguanta un día completo"
+  ],
+  "contras": [
+    "Muchas aplicaciones preinstaladas",
+    "Algunos fallos en los modos Retrato y Noche y distorsión en el ultra gran angular",
+    "Solo tres actualizaciones de sistema y sin carga inalámbrica"
+  ],
+  "ideal_para": [
+    "Quien quiere un móvil ligero con teleobjetivo sin gastar en un gama alta",
+    "Usuarios que prefieren una interfaz Android cercana a la original"
+  ],
+  "evitar_si": [
+    "Quieres más de tres años de actualizaciones de sistema",
+    "Necesitas carga inalámbrica o autonomía de dos días"
+  ],
+  "caracteristicas": [
+    ["Pantalla", "6,67\" P-OLED curvo, 120 Hz, 1220 x 2712, 4.500 nits de pico"],
+    ["Procesador", "MediaTek Dimensity 7300 (versión global)"],
+    ["Memoria", "8 o 12 GB de RAM; 256 o 512 GB con microSD"],
+    ["Cámaras traseras", "50 MP principal, 10 MP teleobjetivo 3x, 50 MP ultra gran angular"],
+    ["Batería y carga", "5.200 mAh; 68 W por cable"],
+    ["Sistema", "Android 15, hasta 3 actualizaciones de sistema"],
+    ["Resistencia", "IP68/IP69"],
+    ["Peso", "179-181 g"]
+  ],
+  "destacados": [
+    ["3x", "Zoom óptico"],
+    ["68 W", "Carga rápida"],
+    ["IP68/IP69", "Resistencia"]
+  ],
+  "comparativa": {
+    "pantalla_pulgadas": 6.67,
+    "panel": "P-OLED",
+    "hz": 120,
+    "procesador": "MediaTek Dimensity 7300",
+    "ram_gb": 12,
+    "almacenamiento_gb": 512,
+    "bateria_mah": 5200,
+    "carga_w": 68,
+    "camara_mp": 50,
+    "sistema": "Android 15",
+    "actualizaciones_anos": 3,
+    "peso_g": 181,
+    "resistencia": "IP68/IP69",
+    "cinco_g": "Sí"
+  },
+  "faq": [
+    {"q": "¿Cuántas actualizaciones tiene el Motorola Edge 60?", "a": "GSMArena indica que sale con Android 15 y hasta tres actualizaciones de sistema. TechRadar considera que es menos que algunos rivales."},
+    {"q": "¿Tiene ranura microSD?", "a": "Sí, según GSMArena admite tarjetas microSDXC, con versiones de 256 y 512 GB."},
+    {"q": "¿Cuánto tarda en cargarse?", "a": "Con la carga de 68 W, TechRadar midió algo más de 45 minutos de 0 al 100 %."}
+  ],
+  "etiquetas": ["móvil", "Motorola", "Motorola Edge 60", "Android 15", "calidad-precio", "teleobjetivo"],
+  "ofertas": [
+    {"tienda": "PcComponentes", "precio": 392.57, "envio": "Versión 12/512 GB, azul Gibraltar Sea", "enlace": "https://www.pccomponentes.com/motorola-edge-60-5g-12gb-512gb-6-67-azul-gibraltar-sea", "afiliado": false},
+    {"tienda": "Electronix Store (Eroski)", "precio": 466.35, "envio": "Envío 3,99 €; versión 12/256 GB azul", "enlace": "https://supermercado.eroski.es/en/productdetail/mp122515-smartphone-edge-12--256gb-azul-edge-60-motorola/", "afiliado": false}
+  ],
+  "fecha_precio": "2026-10-25",
+  "imagenes": [
+    "https://img.pccomponentes.com/articles/1089/10896403/1563-motorola-edge-60-5g-12gb-512gb-667-azul-gibraltar-sea-359e04b6-28c0-4fda-9527-a71def7a642d.jpg",
+    "https://static01.galaxus.com/productimages/2/9/9/0/4/5/7/8/4/2/9/3/3/0/5/2/8/2/7/01968997-018d-77ed-a311-67a802e1a09d_720.jpeg",
+    "https://static01.galaxus.com/productimages/7/1/8/6/2/0/4/3/1/2/4/6/8/4/8/5/3/3/7/01966a66-ecad-7ded-b306-f7a131207fd6_720.jpeg",
+    "https://static01.galaxus.com/productimages/6/3/7/5/8/1/1/7/0/5/9/2/6/5/2/4/9/5/9/01968997-01d9-7f85-b2f1-b0121723dbba_720.jpeg"
+  ],
+  "credito_imagen": "PcComponentes y Galaxus",
+  "fuentes": [
+    {"titulo": "TechRadar: Motorola Edge 60 review", "url": "https://www.techradar.com/phones/motorola-phones/motorola-edge-60-review"},
+    {"titulo": "GSMArena: Motorola Edge 60 (ficha)", "url": "https://www.gsmarena.com/motorola_edge_60-13779.php"},
+    {"titulo": "PcComponentes: Motorola Edge 60 12/512 GB", "url": "https://www.pccomponentes.com/opiniones//motorola-edge-60-5g-12gb-512gb-6-67-azul-gibraltar-sea"}
+  ]
+}

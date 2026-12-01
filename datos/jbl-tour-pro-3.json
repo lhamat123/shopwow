@@ -1,0 +1,71 @@
+{
+ "slug": "jbl-tour-pro-3",
+ "nombre": "JBL Tour Pro 3",
+ "marca": "JBL",
+ "categoria": "Gama alta",
+ "gancho": "Intraurales con estuche táctil, ANC adaptativo, LDAC y hasta 44 h de autonomía total.",
+ "resumen": "Para quien quiere un modelo muy completo en funciones, con estuche con pantalla y retransmisión Bluetooth/Auracast. Su punto débil principal es el ajuste, que a algún analista le resultó difícil de sellar, y un precio alto.",
+ "descripcion": "Los JBL Tour Pro 3 son los auriculares true wireless de gama alta de JBL. Combinan un sistema híbrido de dos drivers (dinámico de 11 mm y armadura equilibrada para agudos), True Adaptive ANC 2.0, modo ambiente y seis tamaños de almohadilla, además de un estuche con pantalla táctil.\n\nSoportan LDAC y otros códecs (SBC, AAC, LC3), conexión multipunto y carga inalámbrica. Según JBL, ofrecen hasta 11 h por carga con ANC desactivado (8 h con ANC) y unas 44 h con el estuche. Los análisis valoran las funciones y el sonido, pero señalan que el ANC de Bose QC Ultra sigue por delante y que el sonido no iguala a los líderes de la categoría.",
+ "beneficios": [
+  {"titulo": "Estuche con pantalla táctil", "texto": "Permite controlar música, ANC y ajustes desde el propio estuche, con muchas opciones de personalización."},
+  {"titulo": "Retransmisión Bluetooth y Auracast", "texto": "El estuche puede retransmitir audio por Bluetooth y Auracast, útil por ejemplo para usarlos con una PlayStation Portal."},
+  {"titulo": "Sonido híbrido con LDAC", "texto": "Combina driver dinámico de 11 mm y armadura equilibrada, con LDAC y seis tamaños de almohadillas."}
+ ],
+ "pros": [
+  "Sonido sólido y preciso, con buena claridad a volumen alto",
+  "Estuche táctil con muchas funciones",
+  "Hasta 44 h con estuche (ANC desactivado) y carga rápida de 11 min para 3 h",
+  "Seis tamaños de almohadillas y carga inalámbrica"
+ ],
+ "contras": [
+  "El ajuste puede ser delicado y afectar al sellado y al ANC",
+  "En modo ambiente el sonido pierde cuerpo y graves",
+  "Algunos ajustes solo están en la app JBL Headphones"
+ ],
+ "ideal_para": [
+  "Quien valora las funciones extra, como el estuche con pantalla y Auracast",
+  "Usuarios de Android con LDAC que quieren ANC adaptativo"
+ ],
+ "evitar_si": [
+  "Priorizas el mejor ANC del mercado",
+  "Buscas el sonido más dinámico de la categoría"
+ ],
+ "caracteristicas": [
+  ["Tipo", "Intraurales true wireless con estuche táctil"],
+  ["Drivers", "Dinámico de 11 mm + armadura equilibrada"],
+  ["Códecs", "SBC, AAC, LC3, LDAC"],
+  ["Autonomía auricular", "11 h (ANC off) / 8 h (ANC on)"],
+  ["Autonomía con estuche", "44 h (ANC off) / 32 h (ANC on)"],
+  ["Bluetooth", "5.3"],
+  ["Resistencia", "IPX5"],
+  ["Peso", "5,6 g por auricular; estuche 71,8 g"]
+ ],
+ "destacados": [["44 h", "Con estuche (ANC off)"], ["LDAC", "Hi-Res inalámbrico"], ["Táctil", "Pantalla en el estuche"]],
+ "comparativa": {"tipo": "Intraurales", "anc": "Sí", "autonomia_auricular_h": 11, "autonomia_total_h": 44, "bluetooth": "5.3", "resistencia": "IPX5", "codecs": ["SBC", "AAC", "LC3", "LDAC"]},
+ "faq": [
+  {"q": "¿Cuánto dura la batería?", "a": "Según JBL, hasta 11 h por carga con ANC desactivado y 8 h con ANC; con el estuche, unas 44 h sin ANC."},
+  {"q": "¿Tiene carga inalámbrica?", "a": "Sí, el estuche admite carga inalámbrica, además de carga por cable."},
+  {"q": "¿Qué versión de Bluetooth usa?", "a": "Bluetooth 5.3; la ficha de JBL indica que Bluetooth LE Audio llega mediante actualización OTA."}
+ ],
+ "etiquetas": ["auriculares", "gama alta", "ANC", "LDAC", "estuche táctil", "JBL"],
+ "ofertas": [
+  {"tienda": "Fnac", "precio": 229.99, "envio": "2,99 €", "enlace": "https://www.geeknetic.es/comparador-precios/auriculares-jbl-tour-pro-3-inalambricos-bluetooth-para-llamadas-musica-y-deporte-con-control-tactil-negros/comprar/", "afiliado": false},
+  {"tienda": "MediaMarkt", "precio": 279.0, "envio": "Gratuito", "enlace": "https://www.geeknetic.es/comparador-precios/auriculares-jbl-tour-pro-3-inalambricos-bluetooth-para-llamadas-musica-y-deporte-con-control-tactil-negros/comprar/", "afiliado": false},
+  {"tienda": "El Corte Inglés", "precio": 299.99, "envio": "Gratuito", "enlace": "https://www.geeknetic.es/comparador-precios/auriculares-jbl-tour-pro-3-inalambricos-bluetooth-para-llamadas-musica-y-deporte-con-control-tactil-negros/comprar/", "afiliado": false}
+ ],
+ "fecha_precio": "2026-10-21",
+ "imagenes": [
+  "https://audio46.com/cdn/shop/files/jbl-tour-pro-3-black-case-earbud-front_740x.png?v=1762467869",
+  "https://audio46.com/cdn/shop/files/jbl-tour-pro-3-black-case-front-screen_740x.png?v=1731950958",
+  "https://audio46.com/cdn/shop/files/jbl-tour-pro-3-black-case-earbud-angled-screen_740x.png?v=1731950958",
+  "https://audio46.com/cdn/shop/files/jbl-tour-pro-3-black-earbud-front_740x.png?v=1731950958"
+ ],
+ "credito_imagen": "Audio46",
+ "fuentes": [
+  {"titulo": "JBL: hoja de especificaciones del Tour Pro 3 (ES)", "url": "https://support.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwf139e58c/pdfs/JBL_Tour_Pro_3_Specsheet_ES.pdf"},
+  {"titulo": "Expert Reviews: JBL Tour Pro 3 review", "url": "https://www.expertreviews.co.uk/technology/headphones-audio/jbl-tour-pro-3-review"},
+  {"titulo": "What Hi-Fi?: JBL Tour Pro 3 review", "url": "https://www.whathifi.com/reviews/jbl-tour-pro-3"},
+  {"titulo": "Audio46: JBL Tour Pro 3", "url": "https://audio46.com/es/products/jbl-tour-pro-3-true-wireless-noise-cancelling-earbuds-with-smart-charging-case"},
+  {"titulo": "Geeknetic: comparador de precios JBL Tour Pro 3", "url": "https://www.geeknetic.es/comparador-precios/auriculares-jbl-tour-pro-3-inalambricos-bluetooth-para-llamadas-musica-y-deporte-con-control-tactil-negros/comprar/"}
+ ]
+}

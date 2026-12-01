@@ -1,0 +1,82 @@
+{
+ "slug": "pccom-ready-ryzen-5-rtx-5060",
+ "nombre": "PcCom Lite Ryzen 5 5500 / RTX 5060 V2 (16 GB / 1 TB)",
+ "marca": "PcCom",
+ "categoria": "Sobremesa",
+ "gancho": "Sobremesa gaming de PcComponentes con Ryzen 5 5500, RTX 5060 de 8 GB, 16 GB DDR4 y SSD de 1 TB por 1.099 €.",
+ "resumen": "Torre ya montada para jugar a 1080p (y algunos juegos a 1440p) sin pagar más de 1.100 €, con fuente de 650 W y piezas fáciles de ampliar. Su punto débil es la plataforma antigua (AM4, DDR4, PCIe 3.0 en la CPU) y que se entrega sin sistema operativo.",
+ "descripcion": "Esta configuración de la gama PcCom Lite de PcComponentes (en el catálogo actual sustituye a la antigua línea PcCom Ready en este rango de precio) monta un Ryzen 5 5500, una Palit GeForce RTX 5060 Dual de 8 GB GDDR7, 16 GB de DDR4-3200 en dos módulos, un SSD Kioxia Exceria de 1 TB PCIe 4.0, placa MSI B550M PRO-VDH y fuente Tempest Pulse de 650 W. La caja es una M-ATX con cristal templado e iluminación ARGB (387 x 200 x 395 mm) y se vende sin sistema operativo; existe una variante con Windows 11 Home por 1.149 €.\n\nLa RTX 5060 es, según Profesional Review, una tarjeta orientada a 1080p y 1440p, aunque sus 8 GB de memoria ya son el límite principal. El Ryzen 5 5500 es una CPU de 6 núcleos y 12 hilos con PCIe 3.0 y sin Resizable BAR, que Profesional Review considera una compra razonable por precio pero floja para jugar a 1080p frente a otras opciones. Las opiniones de compradores en PcComponentes elogian el rendimiento, el silencio y la facilidad de ampliación, y señalan que 16 GB de RAM se quedan justos y que la refrigeración es básica.",
+ "beneficios": [
+  {"titulo": "GPU actual con DLSS 4", "texto": "La RTX 5060 da, según Profesional Review, un rendimiento sólido a 1080p y 1440p y admite DLSS 4 con Multi Frame Generation."},
+  {"titulo": "Fuente y placa ampliables", "texto": "Fuente de 650 W ATX 3.1, placa B550 y dos ranuras DDR4, con opiniones de compradores que destacan lo fácil que resulta ampliarlo."},
+  {"titulo": "Precio contenido", "texto": "1.099 € en PcComponentes con envío gratuito, por debajo de las configuraciones con CPU más reciente del mismo catálogo."}
+ ],
+ "pros": [
+  "RTX 5060 de 8 GB GDDR7 con DLSS 4",
+  "SSD de 1 TB PCIe 4.0 y fuente de 650 W",
+  "Compradores destacan funcionamiento silencioso y facilidad de ampliación",
+  "Precio por debajo de 1.100 € con envío gratuito"
+ ],
+ "contras": [
+  "Plataforma AM4 con DDR4 y Ryzen 5 5500 (PCIe 3.0, sin Resizable BAR)",
+  "16 GB de RAM justos y refrigeración básica según compradores",
+  "Sin sistema operativo incluido"
+ ],
+ "ideal_para": [
+  "Jugar a 1080p con un presupuesto ajustado",
+  "Quien quiere una torre montada y ampliable más adelante"
+ ],
+ "evitar_si": [
+  "Quieres una plataforma nueva (AM5, DDR5) pensando en actualizar la CPU durante años"
+ ],
+ "caracteristicas": [
+  ["Procesador", "AMD Ryzen 5 5500, 6 núcleos / 12 hilos, 3,6 GHz"],
+  ["Gráfica", "Palit GeForce RTX 5060 Dual, 8 GB GDDR7"],
+  ["Memoria", "16 GB (2 x 8 GB) DDR4-3200 CL16"],
+  ["Almacenamiento", "SSD Kioxia Exceria 1 TB NVMe PCIe 4.0"],
+  ["Placa base", "MSI B550M PRO-VDH"],
+  ["Fuente", "Tempest Pulse 650 W ATX 3.1"],
+  ["Caja y tamaño", "M-ATX con cristal templado ARGB, 387 x 200 x 395 mm"],
+  ["Sistema", "Sin sistema operativo (variante con Windows 11 Home a 1.149 €)"]
+ ],
+ "destacados": [
+  ["RTX 5060", "8 GB GDDR7"],
+  ["16 GB", "RAM DDR4"],
+  ["1 TB", "SSD PCIe 4.0"]
+ ],
+ "comparativa": {
+  "procesador": "Ryzen 5 5500",
+  "grafica": "RTX 5060 8 GB",
+  "gpu_dedicada": "Sí",
+  "ram_gb": 16,
+  "almacenamiento_gb": 1000,
+  "pantalla_pulgadas": null,
+  "panel": null,
+  "peso_g": null,
+  "bateria_wh": null,
+  "sistema": "Sin sistema"
+ },
+ "faq": [
+  {"q": "¿Incluye Windows?", "a": "Esta versión no incluye sistema operativo según PcComponentes. Hay una variante con Windows 11 Home por 1.149 €."},
+  {"q": "¿Tiene Wi-Fi?", "a": "La ficha lista una tarjeta PCIe TP-Link TL-WN881ND de 300 Mbps, aunque algunos compradores dicen que el equipo no trae Wi-Fi integrado; conviene confirmarlo con la tienda."},
+  {"q": "¿Se puede ampliar la RAM?", "a": "Sí. Lleva dos módulos de 8 GB DDR4 y los compradores citan la facilidad de ampliación; una reseña considera que 16 GB se quedan justos."}
+ ],
+ "etiquetas": ["ordenador", "sobremesa", "gaming", "RTX 5060", "Ryzen 5", "barato"],
+ "ofertas": [
+  {"tienda": "PcComponentes", "precio": 1099.00, "envio": "Envío gratuito; versión sin sistema operativo", "enlace": "https://www.pccomponentes.com/pccom-lite-amd-ryzen-5-5500-16gb-1tb-ssd-rtx-5060-v2", "afiliado": false}
+ ],
+ "fecha_precio": "2026-11-02",
+ "imagenes": [
+  "https://img.pccomponentes.com/articles/1103/11038019/1340-pccom-lite-amd-ryzen-5-5500-16gb-1tb-ssd-rtx-5060-v2-opiniones.jpg",
+  "https://thumb.pccomponentes.com/w-530-530/articles/1103/11038019/4359-pccom-lite-amd-ryzen-5-5500-16gb-1tb-ssd-rtx-5060-v2-especificaciones.jpg",
+  "https://thumb.pccomponentes.com/w-530-530/articles/1103/11038019/3733-pccom-lite-amd-ryzen-5-5500-16gb-1tb-ssd-rtx-5060-v2-review.jpg",
+  "https://thumb.pccomponentes.com/w-530-530/articles/1103/11038019/4628-pccom-lite-amd-ryzen-5-5500-16gb-1tb-ssd-rtx-5060-v2-foto.jpg"
+ ],
+ "credito_imagen": "PcComponentes",
+ "fuentes": [
+  {"titulo": "PcComponentes: ficha PcCom Lite Ryzen 5 5500 / RTX 5060 V2", "url": "https://www.pccomponentes.com/pccom-lite-amd-ryzen-5-5500-16gb-1tb-ssd-rtx-5060-v2"},
+  {"titulo": "PcComponentes: opiniones de compradores", "url": "https://www.pccomponentes.com/opiniones/pccom-lite-amd-ryzen-5-5500-16gb-1tb-ssd-rtx-5060-v2"},
+  {"titulo": "Profesional Review: análisis de la MSI RTX 5060 Gaming OC", "url": "https://www.profesionalreview.com/2025/05/21/msi-rtx-5060-gaming-oc-review/amp/"},
+  {"titulo": "Profesional Review: análisis del Ryzen 5 5500", "url": "https://www.profesionalreview.com/2022/05/11/amd-ryzen-5-5500-review/amp/"}
+ ]
+}

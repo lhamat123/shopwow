@@ -1,0 +1,158 @@
+{
+ "slug": "minisforum-um890-pro",
+ "nombre": "Minisforum EliteMini UM890 Pro (Ryzen 9 8945HS, 32 GB / 1 TB)",
+ "marca": "Minisforum",
+ "categoria": "Mini PC",
+ "gancho": "Mini PC con Ryzen 9 8945HS, 32 GB DDR5 ampliables, 1 TB, USB4, OCuLink y Wi-Fi 6E.",
+ "resumen": "Para quien quiere un mini PC potente, ampliable y silencioso para trabajo avanzado y juegos básicos. Su punto débil es un chasis más voluminoso que el de otras opciones y la falta de Wi-Fi 7.",
+ "descripcion": "El UM890 Pro monta un Ryzen 9 8945HS (8 núcleos, 16 hilos, hasta 5,2 GHz) con Radeon 780M, 32 GB de DDR5-5600 en doble canal ampliables hasta 96 GB y un SSD de 1 TB con una segunda ranura M.2. Incluye 2 x USB4, 4 x USB 3.2, HDMI 2.1, DisplayPort, 2 x LAN de 2,5 Gbps, Wi-Fi 6E, Bluetooth 5.3 y OCuLink (con adaptador M.2 incluido, según Profesional Review).\n\nProfesional Review le dio un 90 % y lo recomienda para usuarios avanzados, uso personal y juego básico; midió 30 dBA en reposo y 34 dBA a plena carga, con la CPU a unos 89 ºC tras una hora de FurMark. Esta versión se vende sin sistema operativo en PcComponentes; Powerplanet indica Windows 11.",
+ "beneficios": [
+  {
+   "titulo": "Refrigeración eficaz",
+   "texto": "Profesional Review puntúa la refrigeración con un 94 % y mide 34 dBA a plena carga."
+  },
+  {
+   "titulo": "Conectividad",
+   "texto": "2 x USB4, 2 x LAN 2,5 Gbps, HDMI 2.1, DisplayPort y OCuLink para una eGPU."
+  },
+  {
+   "titulo": "Ampliable",
+   "texto": "RAM hasta 96 GB, segundo SSD M.2 y acceso sencillo al interior."
+  }
+ ],
+ "pros": [
+  "TDP agresivo y rendimiento alto con el 8945HS",
+  "Refrigeración potente y silenciosa",
+  "Conectividad interna y externa muy completa",
+  "Acceso fácil al interior y OCuLink"
+ ],
+ "contras": [
+  "Sin Wi-Fi 7",
+  "Chasis más voluminoso que el de varios rivales",
+  "CPU cerca de 89-90 ºC bajo carga sostenida"
+ ],
+ "ideal_para": [
+  "Usuarios avanzados que quieren ampliar RAM y SSD",
+  "Juego básico con la Radeon 780M a 1080p con ajustes bajos",
+  "Quien planea conectar una eGPU por OCuLink"
+ ],
+ "evitar_si": [
+  "Buscas el equipo más pequeño posible",
+  "Quieres gráficos dedicados sin eGPU"
+ ],
+ "caracteristicas": [
+  [
+   "Procesador",
+   "Ryzen 9 8945HS, 8 núcleos / 16 hilos, hasta 5,2 GHz"
+  ],
+  [
+   "Gráfica",
+   "Radeon 780M integrada"
+  ],
+  [
+   "Memoria",
+   "32 GB DDR5-5600 en doble canal (hasta 96 GB)"
+  ],
+  [
+   "Almacenamiento",
+   "1 TB SSD M.2 PCIe 4.0, 2 ranuras"
+  ],
+  [
+   "Puertos",
+   "2 x USB4, 4 x USB 3.2, HDMI 2.1, DisplayPort, OCuLink, 2 x RJ45 2,5G"
+  ],
+  [
+   "Red",
+   "Wi-Fi 6E, Bluetooth 5.3"
+  ],
+  [
+   "Alimentación",
+   "19 V / 6,32 A, montaje VESA"
+  ],
+  [
+   "Sistema",
+   "Sin sistema en PcComponentes; Windows 11 según Powerplanet"
+  ]
+ ],
+ "destacados": [
+  [
+   "32 GB",
+   "DDR5"
+  ],
+  [
+   "8 núcleos",
+   "Ryzen 9 8945HS"
+  ],
+  [
+   "USB4",
+   "x2 + OCuLink"
+  ]
+ ],
+ "comparativa": {
+  "procesador": "Ryzen 9 8945HS",
+  "grafica": "Radeon 780M integrada",
+  "gpu_dedicada": "No",
+  "ram_gb": 32,
+  "almacenamiento_gb": 1000,
+  "pantalla_pulgadas": null,
+  "panel": null,
+  "peso_g": null,
+  "bateria_wh": null,
+  "sistema": "Sin sistema"
+ },
+ "faq": [
+  {
+   "q": "¿Cuánta RAM admite?",
+   "a": "Hasta 96 GB, según la ficha de PcComponentes."
+  },
+  {
+   "q": "¿Cómo se usa el OCuLink?",
+   "a": "Según Profesional Review, el puerto OCuLink es opcional y requiere el adaptador M.2 incluido."
+  }
+ ],
+ "etiquetas": [
+  "ordenador",
+  "mini pc",
+  "amd",
+  "oculink",
+  "ampliable"
+ ],
+ "ofertas": [
+  {
+   "tienda": "Powerplanet",
+   "precio": 848.98,
+   "envio": "Envío gratis; 3 años de garantía",
+   "enlace": "https://www.powerplanetonline.com/es/minisforum-elite-mini-um890-pro-amd-ryzen-9-8945hs-32gb-1tb",
+   "afiliado": false
+  },
+  {
+   "tienda": "PcComponentes",
+   "precio": 849.0,
+   "envio": "Sin fecha exacta de entrada",
+   "enlace": "https://www.pccomponentes.com/mini-pc-minis-forum-um890-pro-amd-ryzen-9-8945hs-32gb-1tb-ssd-radeon-780m-wifi-6e-vesa",
+   "afiliado": false
+  }
+ ],
+ "fecha_precio": "2026-11-02",
+ "imagenes": [
+  "https://www.powerplanetonline.com/cdnassets/MINISFORUM-Elite-Mini-UM890-Pro-001_l_sf.webp",
+  "https://www.powerplanetonline.com/cdnassets/MINISFORUM-Elite-Mini-UM890-Pro-002_ad_l.jpg",
+  "https://www.powerplanetonline.com/cdnassets/MINISFORUM-Elite-Mini-UM890-Pro-003_ad_l.jpg",
+  "https://www.powerplanetonline.com/cdnassets/MINISFORUM-Elite-Mini-UM890-Pro-004_ad_l.jpg"
+ ],
+ "credito_imagen": "Powerplanet",
+ "fuentes": [
+  {
+   "titulo": "Profesional Review: análisis del Minisforum UM890 Pro",
+   "url": "https://www.profesionalreview.com/2024/08/13/minisforum-um890-pro-review/amp/"
+  },
+  {
+   "titulo": "PcComponentes: ficha del UM890 Pro 32 GB / 1 TB",
+   "url": "https://www.pccomponentes.com/mini-pc-minis-forum-um890-pro-amd-ryzen-9-8945hs-32gb-1tb-ssd-radeon-780m-wifi-6e-vesa"
+  },
+  {
+   "titulo": "Powerplanet: ficha del UM890 Pro 32 GB / 1 TB",
+   "url": "https://www.powerplanetonline.com/es/minisforum-elite-mini-um890-pro-amd-ryzen-9-8945hs-32gb-1tb"
+  }
+ ]
+}

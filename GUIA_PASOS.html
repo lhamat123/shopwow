@@ -1,0 +1,129 @@
+<title>Guía shopwow: activar cobros</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap">
+<style>
+/* Layout: columna de lectura con índice lateral fijo en escritorio; una lista de pasos con casillas de progreso. */
+:root{--bg:#f4f5f8;--surface:#fff;--ink:#141a2b;--muted:#5a6479;--line:#dde1ea;--accent:#3b4a6b;--accent-ink:#fff;--soft:#e9ecf3;--ok:#2f6b4f;--code:#10172a;--code-ink:#e6ebf7;
+--font:'Inter',system-ui,sans-serif;--head:'Space Grotesk','Inter',system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1322;--surface:#151c30;--ink:#eaeefa;--muted:#9aa5bd;--line:#252e47;--accent:#aebbdc;--accent-ink:#0e1322;--soft:#1b2440;--ok:#7cc4a0;--code:#0a0f1d;--code-ink:#dfe6f6;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e1322;--surface:#151c30;--ink:#eaeefa;--muted:#9aa5bd;--line:#252e47;--accent:#aebbdc;--accent-ink:#0e1322;--soft:#1b2440;--ok:#7cc4a0;--code:#0a0f1d;--code-ink:#dfe6f6;color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--font);line-height:1.6;font-size:16px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:32px 64px}
+.wrap{max-width:1040px;margin:0 auto;display:grid;grid-template-columns:230px minmax(0,1fr);gap:40px}
+@media(max-width:860px){.wrap{grid-template-columns:minmax(0,1fr)}.side{position:static!important}}
+.side{position:sticky;top:24px;align-self:start;font-size:14px}
+.side h2{font:700 13px var(--head);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 12px}
+.side a{display:flex;gap:10px;align-items:center;color:var(--muted);text-decoration:none;padding:6px 0}
+.side a:hover{color:var(--ink)}
+.dot{width:16px;height:16px;border-radius:50%;border:1.5px solid var(--line);flex:none;display:grid;place-items:center;font-size:10px;color:var(--accent-ink)}
+.dot.on{background:var(--ok);border-color:var(--ok)}
+.prog{height:6px;background:var(--soft);border-radius:3px;margin:14px 0 4px;overflow:hidden}.prog i{display:block;height:100%;width:0;background:var(--ok);transition:width .3s}
+h1{font:700 clamp(28px,5vw,40px)/1.15 var(--head);margin:0 0 12px;text-wrap:balance}
+.lead{color:var(--muted);max-width:60ch;margin:0 0 28px}
+.step{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px;margin-bottom:18px;min-width:0}
+.step h2{font:700 21px var(--head);margin:0 0 4px;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.tag{font:600 12px var(--font);color:var(--muted);background:var(--soft);padding:2px 9px;border-radius:99px}
+.step p,.step li{max-width:68ch}
+.step ol,.step ul{padding-left:20px;margin:10px 0}.step li{margin:6px 0}
+.chk{display:flex;gap:10px;align-items:center;margin-top:16px;padding-top:14px;border-top:1px solid var(--line);font-size:14px;color:var(--muted);cursor:pointer}
+.chk input{width:18px;height:18px;accent-color:var(--ok)}
+.code{position:relative;margin:12px 0}
+.code pre{margin:0;background:var(--code);color:var(--code-ink);border-radius:10px;padding:14px 84px 14px 14px;overflow-x:auto;font:13px/1.55 ui-monospace,Consolas,monospace}
+.code button{position:absolute;top:8px;right:8px;font:600 12px var(--font);background:var(--soft);color:var(--ink);border:0;border-radius:7px;padding:5px 10px;cursor:pointer}
+.code button:focus-visible,.chk input:focus-visible,.side a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+table{border-collapse:collapse;width:100%;font-size:14px}th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--muted);font-weight:600}
+.tw{overflow-x:auto}
+.note{background:var(--soft);border-radius:10px;padding:12px 14px;font-size:14px;margin:12px 0;color:var(--ink)}
+.warn{border-left:3px solid var(--accent)}
+code.i{background:var(--soft);padding:1px 6px;border-radius:5px;font-size:.9em;overflow-wrap:anywhere}
+</style>
+<div class="wrap">
+<nav class="side" aria-label="Pasos"><h2>Progreso</h2><div class="prog"><i id="bar"></i></div><div id="cnt" class="fine" style="color:var(--muted);font-size:13px;margin-bottom:12px"></div><div id="idx"></div></nav>
+<main>
+<h1>Activar los cobros de shopwow</h1>
+<p class="lead">Seis pasos para que las ventas hechas desde tu web te generen comisión. Marca cada uno al terminarlo; tu progreso se guarda en este navegador.</p>
+
+<section class="step" id="s1" data-t="Dar de alta los programas"><h2>1. Date de alta en los programas <span class="tag">una vez por tienda</span></h2>
+<p>Sin alta no hay comisión. Empieza por las tiendas que más ofertas tienen en tu web.</p>
+<div class="tw"><table><tr><th>Tienda</th><th>Ofertas</th><th>Dónde buscar el programa</th></tr>
+<tr><td>PcComponentes</td><td>80</td><td>Su página de afiliados o una red como Awin</td></tr>
+<tr><td>PowerPlanet</td><td>32</td><td>Su página de afiliados o su red</td></tr>
+<tr><td>MediaMarkt</td><td>26</td><td>Programa de afiliados (suele ir por red)</td></tr>
+<tr><td>Fnac</td><td>20</td><td>Programa de afiliados (suele ir por red)</td></tr>
+<tr><td>Amazon</td><td>19</td><td>Amazon Afiliados España</td></tr>
+<tr><td>El Corte Inglés</td><td>15</td><td>Programa de afiliados (suele ir por red)</td></tr></table></div>
+<ol><li>Busca en Google "<code class="i">nombre de la tienda + programa de afiliados</code>".</li>
+<li>Muchas tiendas se gestionan desde redes como Awin: con una sola cuenta pides acceso a varias tiendas y cobras todo junto.</li>
+<li>Al registrarte te pedirán la URL de tu web: <code class="i">https://lhamat123.github.io/shopwow/</code> (o tu dominio si ya lo tienes) y una descripción: "comparador y guías de compra".</li>
+<li>La aprobación puede tardar días y cada programa decide si te acepta. Lee sus condiciones: duración de la cookie, mínimo de pago y frases obligatorias.</li></ol>
+<div class="note">Amazon suele exigir ventas en los primeros meses para mantener la cuenta. Compruébalo en sus condiciones actuales.</div>
+<label class="chk"><input type="checkbox" data-k="s1"> Ya solicité al menos 3 programas</label></section>
+
+<section class="step" id="s2" data-t="Conseguir tus enlaces"><h2>2. Consigue tu enlace de cada producto <span class="tag">cuando te aprueben</span></h2>
+<p>Necesitas un enlace por cada oferta de la web (producto + tienda). Cada panel lo ofrece de una forma:</p>
+<ul><li><b>Amazon:</b> con tu cuenta abierta, entra en la ficha del producto y usa la barra superior de afiliados (SiteStripe) para copiar el enlace corto.</li>
+<li><b>Redes como Awin:</b> en tu panel busca el generador de enlaces de la tienda, pega la URL del producto en la tienda y copia el enlace con seguimiento.</li>
+<li><b>Programa directo de una tienda:</b> su panel indica cómo añadir tu identificador a la URL.</li></ul>
+<p>Los nombres exactos de menús cambian con el tiempo; si no lo ves, busca "generar enlace" o "link builder".</p>
+<div class="note warn">Usa siempre la URL real del producto en la tienda, no la del comparador que hay ahora en la columna <code class="i">enlace_actual_provisional</code>. Compruébalo abriendo tu enlace: debe llevar al mismo producto.</div>
+<label class="chk"><input type="checkbox" data-k="s2"> Ya tengo mis primeros enlaces</label></section>
+
+<section class="step" id="s3" data-t="Rellenar el CSV"><h2>3. Pégalos en el archivo ENLACES_AFILIADO.csv</h2>
+<ol><li>Abre <code class="i">ENLACES_AFILIADO.csv</code> con Excel o LibreOffice. Si te pregunta el separador, elige <b>punto y coma</b>.</li>
+<li>Filtra por la columna <code class="i">tienda</code> y trabaja tienda por tienda.</li>
+<li>Pega tu enlace en <code class="i">tu_enlace_afiliado</code>, en la fila del producto correcto. Deben empezar por <code class="i">https://</code>.</li>
+<li>Puedes dejar filas vacías: se rellenan en otra tanda.</li>
+<li>Guarda como CSV (separador <code class="i">;</code>, UTF-8).</li></ol>
+<p>Ejemplo de una fila rellena:</p>
+<div class="code"><pre>Móviles;oneplus-nord-5;OnePlus Nord 5;Amazon;263.0;pendiente;https://comprasmartphone.com/...;https://amzn.to/XXXXXXX</pre><button type="button" data-copy>Copiar</button></div>
+<label class="chk"><input type="checkbox" data-k="s3"> Rellené una primera tanda</label></section>
+
+<section class="step" id="s4" data-t="Aplicar y regenerar"><h2>4. Aplícalos y regenera la web</h2>
+<p>En una terminal, dentro de la carpeta del proyecto:</p>
+<div class="code"><pre>python3 enlaces_afiliado.py aplicar
+python3 generar.py</pre><button type="button" data-copy>Copiar</button></div>
+<p>El primer comando informa de cuántas ofertas se actualizaron. Si ves "Ignorado", ese enlace no empieza por <code class="i">https://</code>. El segundo regenera <code class="i">sitio/</code>; los avisos de "todavía no tiene tu enlace de afiliado" disminuirán.</p>
+<p>Para ver cuántas faltan:</p>
+<div class="code"><pre>python3 enlaces_afiliado.py lista</pre><button type="button" data-copy>Copiar</button></div>
+<label class="chk"><input type="checkbox" data-k="s4"> Apliqué y regeneré sin errores</label></section>
+
+<section class="step" id="s5" data-t="Datos legales"><h2>5. Completa los datos legales <span class="tag">obligatorio para publicar</span></h2>
+<p>Abre <code class="i">productos.json</code>, busca <code class="i">"legal"</code> dentro de <code class="i">"sitio"</code> y rellena tus datos reales:</p>
+<div class="code"><pre>"legal": {
+  "titular": "Tu nombre o razón social",
+  "nif": "Tu NIF/DNI",
+  "domicilio": "Tu domicilio o dirección de contacto",
+  "email": "tu-correo@ejemplo.com",
+  "dominio": "lhamat123.github.io/shopwow"
+}</pre><button type="button" data-copy>Copiar</button></div>
+<ul><li>Estos datos aparecen en el aviso legal y la política de privacidad que genera la web.</li>
+<li>Si tienes Amazon, deja activa la frase de afiliado que ya incluye la web, y comprueba que coincide con la que pide su programa.</li>
+<li>Si cobras comisiones, consulta con un gestor el alta de actividad, IVA e IRPF.</li></ul>
+<label class="chk"><input type="checkbox" data-k="s5"> Datos legales completados</label></section>
+
+<section class="step" id="s6" data-t="Subir y publicar"><h2>6. Sube los cambios a GitHub</h2>
+<p>Si aún no creaste el repositorio, sigue <code class="i">SUBIR_A_GITHUB.md</code>. Para las siguientes veces:</p>
+<div class="code"><pre>git add .
+git commit -m "Enlaces de afiliado y datos legales"
+git push</pre><button type="button" data-copy>Copiar</button></div>
+<p>Al subir, el flujo "Publicar web" actualiza <code class="i">https://lhamat123.github.io/shopwow/</code>. Tarda un par de minutos.</p>
+<ol><li>Abre la web publicada y pulsa "Ver oferta" en un producto: tiene que llevar a tu enlace.</li>
+<li>Comprueba que el pie y la página de afiliación se ven.</li>
+<li>Cada semana mira los paneles de cada programa: clics, ventas pendientes y confirmadas.</li></ol>
+<div class="note warn">No compres tú con tus propios enlaces ni pidas a conocidos que lo hagan: es motivo habitual para cerrar la cuenta.</div>
+<label class="chk"><input type="checkbox" data-k="s6"> Publicado y probado</label></section>
+</main></div>
+<script>
+(function(){
+var steps=[].slice.call(document.querySelectorAll('.step')),idx=document.getElementById('idx'),KEY='shopwow_guia';
+var st={};try{st=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
+steps.forEach(function(s,i){var a=document.createElement('a');a.href='#'+s.id;a.innerHTML='<span class="dot" id="d_'+s.id+'"></span>'+(i+1)+'. '+s.dataset.t;idx.appendChild(a)});
+function paint(){var n=0;steps.forEach(function(s){var c=s.querySelector('input'),on=!!st[c.dataset.k];c.checked=on;var d=document.getElementById('d_'+s.id);d.classList.toggle('on',on);d.textContent=on?'✓':'';if(on)n++});
+document.getElementById('bar').style.width=(n/steps.length*100)+'%';document.getElementById('cnt').textContent=n+' de '+steps.length+' pasos hechos'}
+document.querySelectorAll('.chk input').forEach(function(c){c.addEventListener('change',function(){st[c.dataset.k]=c.checked;try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}paint()})});
+document.querySelectorAll('[data-copy]').forEach(function(b){b.addEventListener('click',function(){var t=b.parentNode.querySelector('pre').textContent;
+function ok(){b.textContent='Copiado';setTimeout(function(){b.textContent='Copiar'},1500)}
+function sel(){var r=document.createRange();r.selectNodeContents(b.parentNode.querySelector('pre'));var s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Selecciona y copia'}
+try{navigator.clipboard.writeText(t).then(ok,sel)}catch(e){sel()}})});
+paint()})();
+</script>

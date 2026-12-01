@@ -1,0 +1,81 @@
+{
+  "slug": "xiaomi-redmi-buds-6-pro",
+  "nombre": "Xiaomi Redmi Buds 6 Pro",
+  "marca": "Xiaomi",
+  "categoria": "Calidad-precio",
+  "gancho": "Intraurales con ANC de hasta 55 dB, soporte LDAC y 36 h de autonomía con estuche, por unos 45-65 euros.",
+  "resumen": "Una opción para quien quiere cancelación de ruido y buen sonido gastando poco, con puntas de silicona y varias tallas. Su punto débil es que los controles táctiles se activan sin querer y no se pueden desactivar.",
+  "descripcion": "Los Redmi Buds 6 Pro son auriculares true wireless intraurales con cancelación activa de ruido, drivers dinámicos de 11 mm y conexión multipunto. Según los datos consultados, ofrecen unas 9,5 horas de música por carga y 36 horas con el estuche, que se carga por USB-C y no admite carga inalámbrica. Tienen resistencia IP54 solo en los auriculares.\n\nEl análisis de El Grupo Informático valora la calidad de sonido, el soporte del códec LDAC y la cancelación de ruido dinámica, que considera de las mejores a este precio. Entre sus reparos citan los controles táctiles, que pueden activarse por accidente, y que no son los más indicados para hacer deporte.",
+  "beneficios": [
+    {"titulo": "Cancelación de ruido", "texto": "ANC dinámico que, según el fabricante, llega a 55 dB; el análisis de El Grupo Informático lo sitúa entre los mejores de su precio."},
+    {"titulo": "Autonomía con estuche", "texto": "Unas 9,5 h por carga según los datos de Compra Smartphone y hasta 36 h contando el estuche."},
+    {"titulo": "Códec LDAC", "texto": "Admite LDAC para audio inalámbrico de alta resolución en móviles compatibles."}
+  ],
+  "pros": [
+    "Buena calidad de sonido con soporte LDAC",
+    "ANC dinámico valorado entre los mejores de su gama de precio",
+    "Largo tiempo de uso con estuche (hasta 36 h)",
+    "Puntas de silicona en varias tallas y multipunto"
+  ],
+  "contras": [
+    "Los controles táctiles se activan por accidente y no se pueden desactivar",
+    "No son los más indicados para deporte",
+    "Sin carga inalámbrica y protección IP54 solo en los auriculares"
+  ],
+  "ideal_para": [
+    "Quien busca ANC y buen sonido con presupuesto ajustado",
+    "Uso diario en transporte público y oficina"
+  ],
+  "evitar_si": [
+    "Quieres controles que no se activen al ajustarlos",
+    "Los vas a usar sobre todo para entrenar"
+  ],
+  "caracteristicas": [
+    ["Tipo", "True wireless intraural"],
+    ["Cancelación de ruido", "Activa, hasta 55 dB según el fabricante"],
+    ["Driver", "Dinámico de 11 mm"],
+    ["Autonomía por carga", "9,5 h"],
+    ["Autonomía con estuche", "36 h"],
+    ["Resistencia", "IP54 (auriculares)"],
+    ["Carga", "USB-C, sin carga inalámbrica"],
+    ["Peso", "5,2 g cada auricular; 36,1 g el estuche"]
+  ],
+  "destacados": [
+    ["55 dB", "ANC según fabricante"],
+    ["36 h", "Con estuche"],
+    ["LDAC", "Códec de alta resolución"]
+  ],
+  "comparativa": {
+    "tipo": "Intraurales",
+    "anc": "Sí",
+    "autonomia_auricular_h": 9.5,
+    "autonomia_total_h": 36,
+    "bluetooth": null,
+    "resistencia": "IP54",
+    "codecs": ["LDAC"]
+  },
+  "faq": [
+    {"q": "¿Tienen cancelación de ruido?", "a": "Sí, ANC activo con modo ambiente. El análisis de El Grupo Informático lo considera de los mejores a este precio."},
+    {"q": "¿Admiten carga inalámbrica?", "a": "No, el estuche se carga solo por USB-C."},
+    {"q": "¿Se pueden usar con dos dispositivos a la vez?", "a": "Sí, tienen conexión multipunto con dos dispositivos."}
+  ],
+  "etiquetas": ["auriculares", "intraurales", "ANC", "calidad-precio", "LDAC", "multipunto"],
+  "ofertas": [
+    {"tienda": "Xiaomi Store", "precio": 45.00, "envio": "", "enlace": "https://comprasmartphone.com/auriculares/xiaomi-redmi-buds-6-pro", "afiliado": false},
+    {"tienda": "Powerplanet", "precio": 50.00, "envio": "53 € con envío", "enlace": "https://comprasmartphone.com/auriculares/xiaomi-redmi-buds-6-pro", "afiliado": false},
+    {"tienda": "Amazon", "precio": 60.00, "envio": "Vendido por un tercero (CACOEPY TRADING)", "enlace": "https://comprasmartphone.com/auriculares/xiaomi-redmi-buds-6-pro", "afiliado": false},
+    {"tienda": "Fnac", "precio": 64.00, "envio": "70 € con envío", "enlace": "https://comprasmartphone.com/auriculares/xiaomi-redmi-buds-6-pro", "afiliado": false}
+  ],
+  "fecha_precio": "2026-10-21",
+  "imagenes": [
+    "https://comprasmartphone.com/_next/image?url=https%3A%2F%2Fstorage.comprasmartphone.com%2Fheadphones%2Fxiaomi-redmi-buds-6-pro.png&w=3840&q=75",
+    "https://comprasmartphone.com/auriculares/xiaomi-redmi-buds-6-pro/opengraph-image-yhq7m8?55ba06a1a08876ce",
+    "https://storage.comprasmartphone.com/offers/xiaomi-redmi-buds-6-pro-compatibilidad.jpg"
+  ],
+  "credito_imagen": "Compra Smartphone (comparador de precios)",
+  "fuentes": [
+    {"titulo": "Compra Smartphone - Xiaomi Redmi Buds 6 Pro (precios y especificaciones, actualizado 20/10/2026)", "url": "https://comprasmartphone.com/auriculares/xiaomi-redmi-buds-6-pro"},
+    {"titulo": "Compra Smartphone - Redmi Buds 6 Pro oferta", "url": "https://comprasmartphone.com/blog/redmi-buds-6-pro-50-euros-cupon"},
+    {"titulo": "El Grupo Informático - Review Xiaomi Redmi Buds 6 Pro", "url": "https://www.elgrupoinformatico.com/auriculares/xiaomi-redmi-buds6-pro-analisis-review-opinion/"}
+  ]
+}

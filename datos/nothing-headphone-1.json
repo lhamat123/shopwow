@@ -1,0 +1,84 @@
+{
+  "slug": "nothing-headphone-1",
+  "nombre": "Nothing Headphone (1)",
+  "marca": "Nothing",
+  "categoria": "Auriculares over-ear",
+  "gancho": "Over-ear con ANC, LDAC, drivers de 40 mm, 35 h con ANC y hasta 80 h sin cancelación.",
+  "resumen": "Para quien busca un diseño distintivo, controles físicos y muchas funciones a un precio inferior al de Sony o Bose. Su punto débil es un sonido de fábrica demasiado oscuro que, según Tom's Guide, necesita ajustes de ecualizador.",
+  "descripcion": "Los Nothing Headphone (1) son los primeros auriculares over-ear de Nothing, con un diseño llamativo, controles físicos y sonido afinado junto a KEF. Llevan drivers de 40 mm, Bluetooth 5.3 con LDAC y otros códecs hi-res, cancelación de ruido con varios niveles y modo adaptativo, y una respuesta de frecuencia de 20 Hz a 40 kHz. Admiten conexión por cable mediante jack de 3,5 mm y USB-C, y pesan unos 329 g.\n\nDeclaran 35 h de autonomía con ANC y hasta 80 h sin él, con protección IP52 frente a polvo y salpicaduras. Tom's Guide destaca el diseño, la comodidad y la eficacia del ANC, pero señala un sonido de fábrica oscuro, un micrófono mediocre en llamadas y avisos sonoros de los controles que no se pueden desactivar.",
+  "beneficios": [
+    {"titulo": "Autonomía muy alta", "texto": "35 h con ANC activado y hasta 80 h con él desactivado, según Tom's Guide."},
+    {"titulo": "Controles físicos y app", "texto": "Tom's Guide valora los controles físicos intuitivos y una app con muchas funciones."},
+    {"titulo": "Cable y códecs hi-res", "texto": "LDAC por Bluetooth y conexión por cable mediante jack de 3,5 mm o USB-C."}
+  ],
+  "pros": [
+    "Diseño llamativo y de buena calidad de construcción",
+    "Cómodos en general, con controles físicos intuitivos",
+    "ANC muy eficaz, aunque sufre con el ruido del viento",
+    "Autonomía de 35 h con ANC y hasta 80 h sin él"
+  ],
+  "contras": [
+    "Sonido de fábrica demasiado oscuro; necesita ajustes de EQ",
+    "Micrófono mediocre en llamadas",
+    "Los sonidos de aviso de los controles no se pueden desactivar",
+    "Pueden presionar los lóbulos con pendientes o piercings"
+  ],
+  "ideal_para": [
+    "Quien busca un diseño distinto y controles físicos",
+    "Quien necesita mucha autonomía",
+    "Quien quiere LDAC y conexión por cable a un precio más contenido"
+  ],
+  "evitar_si": [
+    "Quieres un sonido equilibrado sin tocar el ecualizador",
+    "Haces muchas llamadas con los auriculares"
+  ],
+  "caracteristicas": [
+    ["Conectividad", "Bluetooth 5.3; jack de 3,5 mm y USB-C"],
+    ["Códecs", "LDAC y otros códecs hi-res"],
+    ["Cancelación de ruido", "Sí, con varios niveles y modo adaptativo"],
+    ["Drivers", "40 mm; respuesta de frecuencia 20 Hz - 40 kHz"],
+    ["Autonomía", "35 h con ANC; hasta 80 h sin ANC"],
+    ["Resistencia", "IP52 (polvo y salpicaduras)"],
+    ["Peso", "329 g"],
+    ["Colores", "Negro y blanco"]
+  ],
+  "destacados": [
+    ["35 h", "Autonomía con ANC"],
+    ["80 h", "Sin ANC"],
+    ["LDAC", "Códec hi-res"]
+  ],
+  "comparativa": {
+    "conectividad": "Bluetooth 5.3, jack 3,5 mm, USB-C",
+    "autonomia_h": 35,
+    "anc": "Sí",
+    "potencia_w": null,
+    "canales": null,
+    "formatos": ["LDAC"],
+    "resistencia": "IP52",
+    "peso_g": 329
+  },
+  "faq": [
+    {"q": "¿Cuánta autonomía tienen los Nothing Headphone (1)?", "a": "35 h con ANC activado y hasta 80 h con él desactivado, según Tom's Guide."},
+    {"q": "¿Admiten LDAC?", "a": "Sí, además de otros códecs hi-res, según Tom's Guide y la ficha de Geeknetic."},
+    {"q": "¿Se pueden usar con cable?", "a": "Sí, mediante jack de 3,5 mm o USB-C."}
+  ],
+  "etiquetas": ["audio", "auriculares", "over-ear", "Nothing", "cancelación de ruido", "LDAC", "Bluetooth"],
+  "ofertas": [
+    {"tienda": "MediaMarkt", "precio": 199.00, "envio": "Envío gratis; versión negra", "enlace": "https://www.geeknetic.es/comparador-precios/auricular-nothing-headphone-1-bluetooth-5punto3-anc-hi-res-audio-35-80h-autonomia-negro/comprar/", "afiliado": false},
+    {"tienda": "Beep", "precio": 221.64, "envio": "Envío gratis; versión negra", "enlace": "https://www.geeknetic.es/comparador-precios/auricular-nothing-headphone-1-bluetooth-5punto3-anc-hi-res-audio-35-80h-autonomia-negro/comprar/", "afiliado": false},
+    {"tienda": "PcComponentes", "precio": 231.54, "envio": "Envío gratis; versión negra", "enlace": "https://www.geeknetic.es/comparador-precios/auricular-nothing-headphone-1-bluetooth-5punto3-anc-hi-res-audio-35-80h-autonomia-negro/comprar/", "afiliado": false}
+  ],
+  "fecha_precio": "2026-10-28",
+  "imagenes": [
+    "https://us.kef.com/cdn/shop/files/nothing-headphone-1_ppsbknt01a_product__front-side.png?v=1786949960",
+    "https://us.kef.com/cdn/shop/files/nothing-headphone-1_ppsbknt01a_product__front.png?v=1786949960&width=3840",
+    "https://us.kef.com/cdn/shop/files/nothing-headphone-1_ppsbknt01a_product__side.png?v=1786949960&width=3840",
+    "https://media.ldlc.com/r1600/ld/products/00/06/25/78/LD0006257854.jpg"
+  ],
+  "credito_imagen": "KEF y LDLC",
+  "fuentes": [
+    {"titulo": "Tom's Guide: Nothing Headphone (1) review", "url": "https://www.tomsguide.com/audio/over-ear-headphones/nothing-headphone-1-review"},
+    {"titulo": "Geeknetic: comparador de precios Nothing Headphone (1)", "url": "https://www.geeknetic.es/comparador-precios/auricular-nothing-headphone-1-bluetooth-5punto3-anc-hi-res-audio-35-80h-autonomia-negro/comprar/"},
+    {"titulo": "Beep: Nothing Headphone (1) blanco", "url": "https://www2.beep.es/es/product/a11300006-nothing-headphone--1--white"}
+  ]
+}

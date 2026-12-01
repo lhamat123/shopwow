@@ -1,0 +1,162 @@
+{
+ "slug": "lg-oled-c6-55",
+ "nombre": "LG OLED C6 55″ (OLED55C64LA)",
+ "marca": "LG",
+ "seccion": "Televisores",
+ "categoria": "OLED",
+ "gancho": "OLED evo de 55″ con 120 Hz, cuatro HDMI 2.1, Dolby Vision y webOS 26; 1.355 nits HDR medidos por Tom's Guide.",
+ "resumen": "Es un OLED de gama media-alta para quien quiere buen brillo, Dolby Vision y funciones de juego completas sin llegar a la gama G. Su punto débil es que la mejora sobre el C5 es pequeña, según los análisis.",
+ "descripcion": "El LG OLED55C64LA es el C6 de 55 pulgadas con panel OLED evo, procesador alfa 11 Gen 3 AI y webOS 26. Ofrece 120 Hz nativos con VRR hasta 165 Hz, cuatro puertos HDMI 2.1, Dolby Vision, HDR10 y HLG, además de compatibilidad con FreeSync y G-Sync.\n\nTom's Guide midió 1.355 nits en HDR (ventana del 10 %) y 355 nits en SDR, y destaca su pantalla casi libre de reflejos y sus funciones para consola y PC. Señala también que el sonido es mejorable y que las funciones de IA aportan poco; su veredicto es que es excelente, pero que el C5 en oferta puede ser mejor compra por la pequeña diferencia.",
+ "beneficios": [
+  {
+   "titulo": "Pensado para juegos",
+   "texto": "Cuatro HDMI 2.1 con 4K a 120 Hz en consola y VRR hasta 165 Hz, con FreeSync y G-Sync; Tom's Guide mide una latencia de 9,1 ms en modo Boost."
+  },
+  {
+   "titulo": "Brillo y poco reflejo",
+   "texto": "1.355 nits HDR y 355 nits SDR medidos con ventana del 10 %, con una pantalla que el análisis describe como prácticamente sin reflejos."
+  },
+  {
+   "titulo": "Formatos HDR completos",
+   "texto": "Compatible con Dolby Vision, HDR10, HLG y Filmmaker Mode, algo que Samsung no ofrece en sus OLED equivalentes."
+  }
+ ],
+ "pros": [
+  "Brillo alto y buen color para su rango de precio, según Tom's Guide",
+  "Cuatro puertos HDMI 2.1 y funciones de juego completas",
+  "Dolby Vision, HDR10 y HLG",
+  "Pantalla casi sin reflejos y nuevo Magic Remote más cómodo"
+ ],
+ "contras": [
+  "Mejora solo marginal respecto al LG C5",
+  "Sonido integrado justo",
+  "Las funciones de IA resultan prescindibles"
+ ],
+ "ideal_para": [
+  "Jugadores de consola y PC que quieren 120 Hz y VRR",
+  "Ver cine con Dolby Vision en un salón con luz ambiente"
+ ],
+ "evitar_si": [
+  "Encuentras un C5 de 55″ en stock a bastante menos precio y no necesitas las novedades del C6"
+ ],
+ "caracteristicas": [
+  [
+   "Tamaño",
+   "55 pulgadas"
+  ],
+  [
+   "Panel",
+   "OLED evo, 4K (3840 x 2160)"
+  ],
+  [
+   "Frecuencia",
+   "120 Hz nativos, VRR hasta 165 Hz"
+  ],
+  [
+   "HDR",
+   "Dolby Vision, HDR10, HLG, Filmmaker Mode"
+  ],
+  [
+   "HDMI 2.1",
+   "4 puertos"
+  ],
+  [
+   "Sistema",
+   "webOS 26"
+  ],
+  [
+   "Procesador",
+   "alfa 11 Gen 3 AI Processor 4K"
+  ],
+  [
+   "Peso",
+   "14,1 kg sin peana (15,9 kg con peana)"
+  ]
+ ],
+ "destacados": [
+  [
+   "1.355 nits",
+   "Brillo HDR (10 %)"
+  ],
+  [
+   "4",
+   "HDMI 2.1"
+  ],
+  [
+   "120 Hz",
+   "Panel nativo"
+  ]
+ ],
+ "comparativa": {
+  "pulgadas": 55,
+  "panel": "OLED",
+  "resolucion": "4K",
+  "hz": 120,
+  "hdr": "Dolby Vision, HDR10, HLG",
+  "smart_tv": "webOS",
+  "hdmi_21": 4,
+  "peso_kg": 14.1
+ },
+ "faq": [
+  {
+   "q": "¿Tiene Dolby Vision?",
+   "a": "Sí. PcComponentes indica Dolby Vision, HDR10, HLG y Filmmaker Mode."
+  },
+  {
+   "q": "¿Cuántos puertos HDMI 2.1 tiene?",
+   "a": "Cuatro, con 4K a 120 Hz en consola y VRR hasta 165 Hz en PC, según Tom's Guide."
+  },
+  {
+   "q": "¿Merece la pena frente al LG C5?",
+   "a": "Tom's Guide lo considera una mejora marginal sobre el C5, por lo que recomienda valorar el C5 si está en oferta."
+  }
+ ],
+ "etiquetas": [
+  "televisor",
+  "OLED",
+  "LG",
+  "55 pulgadas",
+  "120 Hz",
+  "Dolby Vision",
+  "gaming",
+  "webOS"
+ ],
+ "ofertas": [
+  {
+   "tienda": "PcComponentes",
+   "precio": 999.0,
+   "envio": "Envío gratuito; entrega en 24 h; 55″ (OLED55C64LA.AEU)",
+   "enlace": "https://www.pccomponentes.com/tv-lg-oled-evo-ai-oled55c64la-55-4k-ultrahd-120hz-smart-tv-webos-hdr10-dolby-vision-atmos",
+   "afiliado": false
+  },
+  {
+   "tienda": "Qubbos",
+   "precio": 1026.0,
+   "envio": "IVA incluido; stock bajo; 55″; plazo según código postal",
+   "enlace": "https://qubbos.es/products/tv-lg-oled55c64la-aeu",
+   "afiliado": false
+  }
+ ],
+ "fecha_precio": "2026-11-25",
+ "imagenes": [
+  "https://img.pccomponentes.com/articles/1118/11180553/1383-tv-lg-oled-evo-ai-oled55c64la-55-4k-ultrahd-120hz-smart-tv-webos-hdr10-dolby-vision-atmos-5fe6d8c2-a1df-4105-803f-bf2657fc8a57.jpg",
+  "https://thumb.pccomponentes.com/w-530-530/articles/1118/11180553/2390-tv-lg-oled-evo-ai-oled55c64la-55-4k-ultrahd-120hz-smart-tv-webos-hdr10-dolby-vision-atmos-150c0188-6054-4802-8862-300ab8cdf383.jpg",
+  "https://thumb.pccomponentes.com/w-530-530/articles/1118/11180553/3472-tv-lg-oled-evo-ai-oled55c64la-55-4k-ultrahd-120hz-smart-tv-webos-hdr10-dolby-vision-atmos-e786b203-2b8a-43c6-b0e5-ddab4d4a8c6c.jpg",
+  "https://thumb.pccomponentes.com/w-530-530/articles/1118/11180553/4517-tv-lg-oled-evo-ai-oled55c64la-55-4k-ultrahd-120hz-smart-tv-webos-hdr10-dolby-vision-atmos-904cf6b0-9391-41b2-a536-f6dec25de432.jpg"
+ ],
+ "credito_imagen": "PcComponentes",
+ "fuentes": [
+  {
+   "titulo": "Tom's Guide - LG C6 OLED review",
+   "url": "https://www.tomsguide.com/tvs/oled-tvs/lg-c6-oled-review"
+  },
+  {
+   "titulo": "Tom's Guide - comparativa LG B6 (datos de brillo del C6)",
+   "url": "https://tomsguide.com/tvs/4k-tvs/lg-b6-oled-tv-review"
+  },
+  {
+   "titulo": "PcComponentes - ficha LG OLED55C64LA",
+   "url": "https://www.pccomponentes.com/tv-lg-oled-evo-ai-oled55c64la-55-4k-ultrahd-120hz-smart-tv-webos-hdr10-dolby-vision-atmos"
+  }
+ ]
+}

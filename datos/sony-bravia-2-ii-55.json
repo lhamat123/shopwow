@@ -1,0 +1,80 @@
+{
+ "slug": "sony-bravia-2-ii-55",
+ "nombre": "Sony BRAVIA 2 II 55″ (K55S25M2PB)",
+ "marca": "Sony",
+ "seccion": "Televisores",
+ "categoria": "LED",
+ "gancho": "LED 4K de 55″ con procesador X1, Google TV y buen escalado, de la gama de entrada de Sony.",
+ "resumen": "Es un televisor para quien prioriza una imagen natural y buen escalado de TDT y streaming por encima de funciones de juego. Su punto débil es la ausencia de 120 Hz y de local dimming, además de unos altavoces justos para salas grandes.",
+ "descripcion": "El Sony BRAVIA 2 II de 55 pulgadas (K55S25M2PB) es un televisor Direct LED 4K con procesador X1, Google TV, HDR10 y HLG, y altavoces de 2 x 10 W con Dolby Atmos y DTS:X según la ficha de LDLC. Pesa 13,2 kg sin pie y ofrece cuatro HDMI.\n\nMySmartPrice le da 8,3/10 y destaca la imagen nítida, el escalado de Full HD a 4K y la interfaz fluida de Google TV; como contras cita la falta de Dolby Vision y de 120 Hz y los altavoces cortos en salas grandes. Coolblue recoge una reseña experta que subraya el brillo y los pocos reflejos, pero advierte de que sin local dimming las escenas oscuras resultan menos realistas.",
+ "beneficios": [
+  {"titulo": "Escalado y color", "texto": "MySmartPrice destaca el buen escalado de contenido Full HD a 4K y una imagen nítida y viva."},
+  {"titulo": "Google TV fluido", "texto": "Interfaz de Google TV con Chromecast y AirPlay 2 según la ficha de la tienda, descrita como fluida y estable en la reseña."},
+  {"titulo": "Pocos reflejos", "texto": "Una reseña experta recogida en Coolblue señala el brillo y los pocos reflejos del panel."}
+ ],
+ "pros": [
+  "Buen escalado de contenido de baja resolución a 4K",
+  "Imagen nítida y construcción cuidada con marcos finos",
+  "Google TV fluido y configuración sencilla",
+  "Cuatro HDMI y Wi-Fi 6"
+ ],
+ "contras": [
+  "Sin local dimming: las escenas oscuras pierden realismo",
+  "Sin Dolby Vision ni 120 Hz para videojuegos",
+  "Altavoces justos para salones grandes; conviene una barra de sonido"
+ ],
+ "ideal_para": [
+  "Ver TDT, series y películas con buen escalado y color natural",
+  "Quien quiere un Sony de entrada sin pagar por funciones de gaming"
+ ],
+ "evitar_si": [
+  "Juegas con PS5 o Xbox a 4K/120 Hz o quieres Dolby Vision"
+ ],
+ "caracteristicas": [
+  ["Tamaño", "55 pulgadas"],
+  ["Panel", "Direct LED (LCD), 4K (3840 x 2160)"],
+  ["Frecuencia", "60 Hz (panel nativo de 50 Hz según LDLC)"],
+  ["HDR", "HDR10, HLG"],
+  ["Procesador", "X1 4K con Motionflow XR"],
+  ["Smart TV", "Google TV, Chromecast, AirPlay 2"],
+  ["Sonido", "2 x 10 W, Dolby Atmos y DTS:X"],
+  ["Peso", "13,2 kg sin pie"]
+ ],
+ "destacados": [
+  ["8,3/10", "Nota de MySmartPrice"],
+  ["X1", "Procesador 4K de Sony"],
+  ["4", "Puertos HDMI"]
+ ],
+ "comparativa": {
+  "pulgadas": 55,
+  "panel": "LED",
+  "resolucion": "4K",
+  "hz": 50,
+  "hdr": "HDR10, HLG",
+  "smart_tv": "Google TV",
+  "hdmi_21": null,
+  "peso_kg": 13.2
+ },
+ "faq": [
+  {"q": "¿Admite Dolby Vision?", "a": "No. Las fichas de LDLC y Coolblue indican HDR10 y HLG, y MySmartPrice señala la falta de Dolby Vision como contra."},
+  {"q": "¿Sirve para jugar?", "a": "Para juego casual sí, con modos para PS5, pero no ofrece 120 Hz, según MySmartPrice."},
+  {"q": "¿Cuántos puertos HDMI 2.1 tiene?", "a": "Las fichas consultadas son contradictorias (LDLC habla de 4 HDMI 2.1; Coolblue lo deja sin aclarar), así que no se indica el dato."}
+ ],
+ "etiquetas": ["televisor", "LED", "4K", "Google TV", "55 pulgadas", "Sony"],
+ "ofertas": [
+  {"tienda": "LDLC España", "precio": 699.95, "envio": "Entrega a domicilio en 3 a 5 días; modelo de 55″", "enlace": "https://www.ldlc.com/es-es/ficha/PB00747878.html", "afiliado": false},
+  {"tienda": "AunMasBarato (comparador)", "precio": 547.98, "envio": "Entrega estimada el 3 de diciembre; modelo de 55″", "enlace": "https://www.aunmasbarato.com/electrodomesticos/television/televisores/led-sony-k55s25m2pb", "afiliado": false}
+ ],
+ "fecha_precio": "2026-12-01",
+ "imagenes": [
+  "https://media.ldlc.com/r1600/ld/products/00/06/35/98/LD0006359884_0006359889.jpg",
+  "https://media.ldlc.com/r1600/ld/products/00/06/35/98/LD0006359885_0006359890.jpg",
+  "https://media.ldlc.com/r1600/ld/products/00/06/35/98/LD0006359886_0006359891.jpg"
+ ],
+ "credito_imagen": "LDLC",
+ "fuentes": [
+  {"titulo": "MySmartPrice: Sony Bravia 2 II Review", "url": "https://www.mysmartprice.com/gear/tv/tv-reviews/sony-bravia-2-ii-review-picture-first-everything-else-follows/"},
+  {"titulo": "Coolblue: Sony BRAVIA 2 II LED 55 (2026), reseñas", "url": "https://www.coolblue.nl/en/product/977089/sony-bravia-2-ii-led-55-inches-2026.html"},
+  {"titulo": "LDLC: ficha Sony 55 Bravia 2 II (K55S25M2PB)", "url": "https://www.ldlc.com/es-es/ficha/PB00747878.html"}
+ ]
+}

@@ -1,0 +1,85 @@
+{
+  "slug": "sonos-arc-ultra",
+  "nombre": "Sonos Arc Ultra",
+  "marca": "Sonos",
+  "categoria": "Barras de sonido",
+  "gancho": "Barra 9.1.4 con Dolby Atmos, 14 altavoces, Sound Motion y HDMI eARC, sin subwoofer incluido.",
+  "resumen": "Para quien quiere una barra todo en uno con Dolby Atmos y buen sonido en cine y música dentro del ecosistema Sonos. Su punto débil es que solo tiene una salida HDMI eARC, sin entradas HDMI ni DTS.",
+  "descripcion": "La Sonos Arc Ultra es una barra de sonido 9.1.4 con 15 amplificadores clase D y 14 altavoces: siete tweeters, seis medios y un woofer con tecnología Sound Motion. Según What Hi-Fi, tiene una salida HDMI eARC, Wi-Fi, Bluetooth 5.3, AirPlay 2, Spotify Connect y Tidal Connect, y admite Sonos Voice Control, Alexa y Google Assistant. Mide 1.178 x 110,6 x 75 mm y pesa unos 5,9 kg.\n\nNo incluye subwoofer ni altavoces traseros, que se venden aparte. Los análisis destacan el sonido limpio y espacioso, los graves mejorados respecto a la Arc original y los diálogos claros. Entre sus puntos débiles figuran la ausencia de HDMI de paso, la falta de soporte DTS y el precio.",
+  "beneficios": [
+    {"titulo": "Dolby Atmos 9.1.4", "texto": "TechRadar señala una anchura y altura convincentes con Atmos desde una sola caja."},
+    {"titulo": "Graves con Sound Motion", "texto": "Mejora de calidad de graves frente a la Arc original, según What Hi-Fi y TechRadar."},
+    {"titulo": "Ecosistema Sonos", "texto": "Multiroom, Trueplay, AirPlay 2 y ampliable con subwoofer y traseras."}
+  ],
+  "pros": [
+    "Sonido limpio, preciso y espacioso, según What Hi-Fi",
+    "Graves más controlados que en la Arc original",
+    "Diálogos claros que se integran con la banda sonora",
+    "Multiroom, Trueplay y AirPlay 2"
+  ],
+  "contras": [
+    "Sin HDMI de paso, solo una salida eARC",
+    "Sin soporte DTS:X ni DTS",
+    "Precio alto y sin subwoofer incluido"
+  ],
+  "ideal_para": [
+    "Quien quiere Dolby Atmos con una sola barra",
+    "Quien ya tiene o piensa ampliar con subwoofer y traseras Sonos",
+    "Quien ve cine y escucha música en la misma barra"
+  ],
+  "evitar_si": [
+    "Conectas varios dispositivos por HDMI a la barra",
+    "Necesitas decodificar DTS:X"
+  ],
+  "caracteristicas": [
+    ["Canales", "9.1.4"],
+    ["Altavoces", "14: 7 tweeters, 6 medios y 1 woofer Sound Motion"],
+    ["Amplificación", "15 amplificadores clase D"],
+    ["HDMI", "1 salida eARC, sin entradas"],
+    ["Formatos", "Dolby Atmos, Dolby Digital y Digital Plus; sin DTS"],
+    ["Conectividad", "Wi-Fi, Bluetooth 5.3, AirPlay 2, Ethernet"],
+    ["Dimensiones", "1.178 x 110,6 x 75 mm"],
+    ["Peso", "Unos 5,9 kg; negro o blanco"]
+  ],
+  "destacados": [
+    ["9.1.4", "Canales"],
+    ["14", "Altavoces"],
+    ["eARC", "HDMI"]
+  ],
+  "comparativa": {
+    "conectividad": "HDMI eARC, Wi-Fi, Bluetooth 5.3, AirPlay 2, Ethernet",
+    "autonomia_h": null,
+    "anc": "–",
+    "potencia_w": null,
+    "canales": "9.1.4",
+    "formatos": ["Dolby Atmos"],
+    "resistencia": null,
+    "peso_g": 5900
+  },
+  "faq": [
+    {"q": "¿La Sonos Arc Ultra incluye subwoofer?", "a": "No. Ni el subwoofer ni los altavoces traseros están incluidos, según TechRadar."},
+    {"q": "¿Admite DTS:X?", "a": "No. What Hi-Fi y TechRadar indican que no tiene soporte DTS; los equipos que convierten DTS a PCM evitan la mayoría de problemas."},
+    {"q": "¿Cuántas entradas HDMI tiene?", "a": "Ninguna: solo una salida HDMI con eARC hacia el televisor."}
+  ],
+  "etiquetas": ["audio", "barra de sonido", "Sonos", "Dolby Atmos", "eARC", "9.1.4"],
+  "ofertas": [
+    {"tienda": "Sonos", "precio": 1099.00, "envio": "Tienda oficial", "enlace": "https://www.sonos.com/es-es/shop/arc-ultra", "afiliado": false},
+    {"tienda": "Radio Colón", "precio": 1099.00, "envio": "Negro, pocas unidades", "enlace": "https://www.radiocolon.com/sonos-arc.html", "afiliado": false},
+    {"tienda": "Fnac", "precio": 1099.90, "envio": "Versión negra", "enlace": "https://www.fnac.es/Barra-con-sonido-Sonos-Arc-Ultra-Negro-Altavoces-Barra-de-sonido/a11336570", "afiliado": false},
+    {"tienda": "PcComponentes", "precio": 899.01, "envio": "Versión negra; sin stock en el momento de la consulta (botón Avísame)", "enlace": "https://www.pccomponentes.com/barra-de-sonido-sonos-arc-ultra-wi-fi-hdmi-914-alexa-airplay-2-negro", "afiliado": false}
+  ],
+  "fecha_precio": "2026-10-28",
+  "imagenes": [
+    "https://img.pccomponentes.com/articles/1095/10953647/1551-barra-de-sonido-sonos-arc-ultra-wi-fi-hdmi-914-alexa-airplay-2-negro.jpg",
+    "https://thumb.pccomponentes.com/w-530-530/articles/1095/10953647/2962-barra-de-sonido-sonos-arc-ultra-wi-fi-hdmi-914-alexa-airplay-2-negro-comprar.jpg",
+    "https://thumb.pccomponentes.com/w-530-530/articles/1095/10953647/3922-barra-de-sonido-sonos-arc-ultra-wi-fi-hdmi-914-alexa-airplay-2-negro-mejor-precio.jpg",
+    "https://thumb.pccomponentes.com/w-530-530/articles/1095/10953647/4637-barra-de-sonido-sonos-arc-ultra-wi-fi-hdmi-914-alexa-airplay-2-negro-especificaciones.jpg"
+  ],
+  "credito_imagen": "PcComponentes",
+  "fuentes": [
+    {"titulo": "What Hi-Fi: Sonos Arc Ultra review", "url": "https://www.whathifi.com/sonos/bu250/review"},
+    {"titulo": "TechRadar: Sonos Arc Ultra review", "url": "https://www.techradar.com/televisions/soundbars/sonos-arc-ultra-review"},
+    {"titulo": "Sonos: ficha de la Arc Ultra", "url": "https://www.sonos.com/es-es/shop/arc-ultra"},
+    {"titulo": "Compra Smartphone: dónde comprar la Arc Ultra", "url": "https://comprasmartphone.com/barras-de-sonido/sonos-arc-ultra-soundbar"}
+  ]
+}

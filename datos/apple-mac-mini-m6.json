@@ -1,0 +1,166 @@
+{
+ "slug": "apple-mac-mini-m6",
+ "nombre": "Apple Mac mini M6 (16 GB / 256 GB)",
+ "marca": "Apple",
+ "categoria": "Mini PC",
+ "gancho": "Mini PC con chip M6 de 2 nm, 12 núcleos de CPU y 12 de GPU, Wi-Fi 7 y tres puertos Thunderbolt 4.",
+ "resumen": "Equipo compacto y silencioso para trabajo diario, edición y desarrollo en macOS, con rendimiento por núcleo líder en las pruebas de Notebookcheck. Su punto débil es que RAM y SSD no se pueden ampliar y que Apple ha subido el precio de entrada respecto al M4.",
+ "descripcion": "El Mac mini con chip M6 mantiene el chasis de aluminio de 12,7 x 12,7 x 5 cm y unos 670 g. Incorpora el M6, el primer chip de Apple fabricado a 2 nm, con CPU de 12 núcleos, GPU de 12 núcleos y Neural Engine de 16 núcleos. Ofrece tres puertos USB-C con Thunderbolt 4, dos USB-C frontales, HDMI, Ethernet de 2,5 Gb/s, Wi-Fi 7 y Bluetooth 6.\n\nLa configuración de entrada lleva 16 GB de memoria unificada y 256 GB de SSD, y se puede configurar hasta 32 GB y 2 TB al comprarlo, ya que luego no se amplía. El análisis de Notebookcheck (unidad con 24 GB y 512 GB) lo sitúa por encima del M4 en torno a un 40-50 % en multinúcleo y lo describe como casi silencioso en tareas ligeras.",
+ "beneficios": [
+  {
+   "titulo": "Rendimiento y eficiencia",
+   "texto": "Notebookcheck mide un consumo multinúcleo en torno a 30 W y una mejora de aproximadamente el 25 % por núcleo y el 40-50 % en multinúcleo frente al Mac mini M4."
+  },
+  {
+   "titulo": "Conectividad actual",
+   "texto": "Wi-Fi 7, Bluetooth 6, tres Thunderbolt 4 y HDMI 2.1; admite hasta tres pantallas externas."
+  },
+  {
+   "titulo": "Tamaño y ruido",
+   "texto": "Cabe en un escritorio pequeño y, según el análisis, solo se oye con cargas intensas de CPU y GPU."
+  }
+ ],
+ "pros": [
+  "Chip M6 muy rápido y eficiente en las pruebas de Notebookcheck",
+  "Chasis muy compacto",
+  "Thunderbolt 4, Wi-Fi 7 y soporte para tres pantallas",
+  "Casi silencioso en tareas sencillas"
+ ],
+ "contras": [
+  "RAM y SSD soldados: no se pueden ampliar después",
+  "Sube de precio respecto al M4 (de 969 a 1.069 € según Applesfera)",
+  "Botón de encendido en la parte inferior y garantía base de 12 meses (Notebookcheck)"
+ ],
+ "ideal_para": [
+  "Quien trabaja o estudia en macOS y quiere un equipo pequeño y silencioso",
+  "Edición de foto o vídeo ligera y desarrollo de software",
+  "Quien ya tiene monitor, teclado y ratón"
+ ],
+ "evitar_si": [
+  "Necesitas ampliar RAM o SSD en el futuro",
+  "Dependes de Windows o de juegos que no funcionan en macOS"
+ ],
+ "caracteristicas": [
+  [
+   "Procesador",
+   "Apple M6, CPU de 12 núcleos"
+  ],
+  [
+   "Gráfica",
+   "GPU de 12 núcleos integrada"
+  ],
+  [
+   "Memoria",
+   "16 GB unificada (configurable a 32 GB)"
+  ],
+  [
+   "Almacenamiento",
+   "256 GB SSD (configurable hasta 2 TB)"
+  ],
+  [
+   "Puertos",
+   "3 x Thunderbolt 4, 2 x USB-C frontales, HDMI, jack 3,5 mm"
+  ],
+  [
+   "Red",
+   "Ethernet 2,5 Gb/s, Wi-Fi 7, Bluetooth 6.0"
+  ],
+  [
+   "Dimensiones y peso",
+   "12,7 x 12,7 x 5 cm, unos 670 g"
+  ],
+  [
+   "Sistema",
+   "macOS 27"
+  ]
+ ],
+ "destacados": [
+  [
+   "16 GB",
+   "Memoria unificada"
+  ],
+  [
+   "12 núcleos",
+   "CPU M6"
+  ],
+  [
+   "Wi-Fi 7",
+   "Conectividad"
+  ]
+ ],
+ "comparativa": {
+  "procesador": "Apple M6",
+  "grafica": "integrada (12 núcleos)",
+  "gpu_dedicada": "No",
+  "ram_gb": 16,
+  "almacenamiento_gb": 256,
+  "pantalla_pulgadas": null,
+  "panel": null,
+  "peso_g": 670,
+  "bateria_wh": null,
+  "sistema": "macOS"
+ },
+ "faq": [
+  {
+   "q": "¿Se puede ampliar la memoria o el SSD?",
+   "a": "No. Según Notebookcheck no hay opciones sencillas de ampliación; hay que elegir la configuración al comprarlo (hasta 32 GB de memoria y 2 TB de SSD)."
+  },
+  {
+   "q": "¿Qué diferencia hay con el Mac mini M4?",
+   "a": "Según Applesfera, el M6 pasa de 10 a 12 núcleos de CPU y GPU, sube el ancho de banda de memoria de 120 a 170 GB/s e incorpora Wi-Fi 7 y Bluetooth 6. El diseño no cambia."
+  },
+  {
+   "q": "¿Incluye teclado, ratón o monitor?",
+   "a": "No. Solo se entrega el equipo y el cable de alimentación."
+  }
+ ],
+ "etiquetas": [
+  "ordenador",
+  "mini pc",
+  "apple",
+  "macos",
+  "compacto"
+ ],
+ "ofertas": [
+  {
+   "tienda": "PcComponentes",
+   "precio": 979.9,
+   "envio": "",
+   "enlace": "https://www.pccomponentes.com/mini-pc-apple-mac-mini-m6-12-nucleos-16gb-256gb-ssd-gpu-12-nucleos",
+   "afiliado": false
+  },
+  {
+   "tienda": "Powerplanet",
+   "precio": 999.0,
+   "envio": "Envío gratis a la península",
+   "enlace": "https://www.powerplanetonline.com/es/apple-m6-16gb-16gb-plata",
+   "afiliado": false
+  }
+ ],
+ "fecha_precio": "2026-11-02",
+ "imagenes": [
+  "https://www.powerplanetonline.com/cdnassets/products/111741/apple-mac-mini-m6-16-plus-plata-principal_l.webp?w=1280&q=75&format=webp",
+  "https://www.powerplanetonline.com/cdnassets/products/111741/apple-mac-mini-m6-16-plus-plata-vista-1_ad_l.webp?w=1280&q=75&format=webp",
+  "https://www.powerplanetonline.com/cdnassets/products/111741/apple-mac-mini-m6-16-plus-plata-vista-2_ad_l.webp?w=1280&q=75&format=webp",
+  "https://www.powerplanetonline.com/cdnassets/products/111741/apple-mac-mini-m6-16-plus-plata-vista-3_ad_l.webp?w=1280&q=75&format=webp"
+ ],
+ "credito_imagen": "Powerplanet",
+ "fuentes": [
+  {
+   "titulo": "Notebookcheck: análisis del Apple Mac mini 2026 (M6)",
+   "url": "https://www.notebookcheck.net/Compact-powerhouse-with-the-2-nm-M6-SoC-Apple-Mac-mini-2026-Review.1401148.0.html"
+  },
+  {
+   "titulo": "Applesfera: Mac mini M6, características y precio",
+   "url": "https://www.applesfera.com/sobremesa/apple-mac-mini-m6-m5-pro-caracteristicas-precio-ficha-tecnica"
+  },
+  {
+   "titulo": "Applesfera: Mac mini 2024 vs 2026",
+   "url": "https://www.applesfera.com/sobremesa/comparativa-mac-mini-2024-vs-mac-mini-2026"
+  },
+  {
+   "titulo": "MacRumors: resumen de reseñas del Mac mini M6",
+   "url": "https://www.macrumors.com/2026/09/21/mac-mini-m6-m5-pro-reviews/"
+  }
+ ]
+}

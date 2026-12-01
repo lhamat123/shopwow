@@ -1,0 +1,155 @@
+{
+ "slug": "nothing-ear-3a",
+ "nombre": "Nothing Ear (3a)",
+ "marca": "Nothing",
+ "categoria": "Calidad-precio",
+ "gancho": "Intraurales con ANC de hasta 45 dB, LDAC y Bluetooth 6.0 por unos 99 euros.",
+ "resumen": "Para quien busca cancelación de ruido, LDAC y multipunto a un precio contenido. Su punto débil principal es un sonido con poca profundidad en graves, según Notebookcheck.",
+ "descripcion": "Los Nothing Ear (3a) son unos auriculares intraurales con driver dinámico de 12 mm, cancelación activa de ruido adaptativa de hasta 45 dB según la ficha de PcComponentes, Bluetooth 6.0 con multipunto y códecs SBC, AAC y LDAC. Tienen certificación IP54 en auriculares y estuche.\n\nSegún el fabricante, la autonomía es de hasta 10 horas por auricular sin ANC (6 h con ANC) y de hasta 42 horas con el estuche sin ANC (25 h con ANC). Con LDAC la cifra baja a 6 horas sin ANC y 4,5 horas con ANC. La app Nothing X permite grabar llamadas con transcripción.",
+ "beneficios": [
+  {
+   "titulo": "Cancelación de ruido",
+   "texto": "ANC adaptativa de hasta 45 dB; Notebookcheck la califica de efectiva, sobre todo frente a ruido grave constante como motores y autobuses."
+  },
+  {
+   "titulo": "Audio de alta resolución",
+   "texto": "Admiten LDAC con certificación Hi-Res Wireless y conexión multipunto por Bluetooth 6.0."
+  },
+  {
+   "titulo": "Resistencia al agua y polvo",
+   "texto": "Certificación IP54 en auriculares y estuche, apta para salpicaduras."
+  }
+ ],
+ "pros": [
+  "ANC efectiva frente a ruido grave constante",
+  "Sonido equilibrado",
+  "Soporte de LDAC y multipunto",
+  "Grabación y transcripción de llamadas"
+ ],
+ "contras": [
+  "Graves con poca profundidad y cuerpo",
+  "Autonomía media con LDAC y ANC",
+  "Modo transparencia mejorable en naturalidad"
+ ],
+ "ideal_para": [
+  "Usuarios que quieren ANC y LDAC por unos 100 euros",
+  "Quienes alternan entre dos dispositivos gracias al multipunto"
+ ],
+ "evitar_si": [
+  "Buscas graves potentes y con cuerpo"
+ ],
+ "caracteristicas": [
+  [
+   "Tipo",
+   "Intraurales"
+  ],
+  [
+   "Driver",
+   "Dinámico de 12 mm"
+  ],
+  [
+   "ANC",
+   "Adaptativa, hasta 45 dB"
+  ],
+  [
+   "Bluetooth",
+   "6.0 con multipunto"
+  ],
+  [
+   "Códecs",
+   "SBC, AAC, LDAC"
+  ],
+  [
+   "Autonomía",
+   "10 h por auricular, 42 h con estuche (sin ANC)"
+  ],
+  [
+   "Resistencia",
+   "IP54 (auriculares y estuche)"
+  ],
+  [
+   "Peso",
+   "4,53 g por auricular; 41 g el estuche"
+  ]
+ ],
+ "destacados": [
+  [
+   "45 dB",
+   "ANC máxima"
+  ],
+  [
+   "42 h",
+   "Con estuche, sin ANC"
+  ],
+  [
+   "IP54",
+   "Auriculares y estuche"
+  ]
+ ],
+ "comparativa": {
+  "tipo": "Intraurales",
+  "anc": "Sí",
+  "autonomia_auricular_h": 10,
+  "autonomia_total_h": 42,
+  "bluetooth": "6.0",
+  "resistencia": "IP54",
+  "codecs": [
+   "SBC",
+   "AAC",
+   "LDAC"
+  ]
+ },
+ "faq": [
+  {
+   "q": "¿Tienen cancelación de ruido?",
+   "a": "Sí, ANC adaptativa de hasta 45 dB según la ficha de PcComponentes y el fabricante."
+  },
+  {
+   "q": "¿Cuánto duran con la cancelación activada?",
+   "a": "Según Nothing, hasta 6 horas por auricular y 25 horas con el estuche. Con LDAC y ANC, unas 4,5 horas por auricular."
+  },
+  {
+   "q": "¿Admiten LDAC?",
+   "a": "Sí, además de SBC y AAC."
+  }
+ ],
+ "etiquetas": [
+  "auriculares",
+  "intraurales",
+  "ANC",
+  "LDAC",
+  "calidad-precio",
+  "Nothing"
+ ],
+ "ofertas": [
+  {
+   "tienda": "PcComponentes",
+   "precio": 99.0,
+   "envio": "Envío gratis; versión negra, otros colores al mismo precio",
+   "enlace": "https://www.pccomponentes.com/auriculares-nothing-ear-3a-bluetooth-con-cancelacion-activa-de-ruido-grabacion-integrada-y-diseno-transparente-negro",
+   "afiliado": false
+  }
+ ],
+ "fecha_precio": "2026-10-21",
+ "imagenes": [
+  "https://img.pccomponentes.com/articles/1112/11122267/2920-auriculares-nothing-ear-3a-bluetooth-con-cancelacion-activa-de-ruido-grabacion-integrada-y-diseno-transparente-negro-comprar.jpg",
+  "https://thumb.pccomponentes.com/w-530-530/articles/1112/11122267/1689-auriculares-nothing-ear-3a-bluetooth-con-cancelacion-activa-de-ruido-grabacion-integrada-y-diseno-transparente-negro.jpg",
+  "https://thumb.pccomponentes.com/w-530-530/articles/1112/11122267/3331-auriculares-nothing-ear-3a-bluetooth-con-cancelacion-activa-de-ruido-grabacion-integrada-y-diseno-transparente-negro-mejor-precio.jpg",
+  "https://thumb.pccomponentes.com/w-530-530/articles/1112/11122267/8807-auriculares-nothing-ear-3a-bluetooth-con-cancelacion-activa-de-ruido-grabacion-integrada-y-diseno-transparente-negro-foto.jpg"
+ ],
+ "credito_imagen": "PcComponentes",
+ "fuentes": [
+  {
+   "titulo": "Nothing Ear (3a) - ficha PcComponentes",
+   "url": "https://www.pccomponentes.com/auriculares-nothing-ear-3a-bluetooth-con-cancelacion-activa-de-ruido-grabacion-integrada-y-diseno-transparente-negro"
+  },
+  {
+   "titulo": "Análisis de Nothing Ear (3a) - Notebookcheck",
+   "url": "https://www.notebookcheck.org/Auriculares-intrauditivos-de-alta-calidad-a-un-precio-justo-analisis-de-Nothing-Ear-3a.1411207.0.html"
+  },
+  {
+   "titulo": "Nothing Ear (3a) - HeyUpNow",
+   "url": "https://heyupnow.com/es/products/nothing-ear-3a"
+  }
+ ]
+}

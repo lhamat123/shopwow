@@ -1,0 +1,89 @@
+{
+  "slug": "oneplus-nord-5",
+  "nombre": "OnePlus Nord 5",
+  "marca": "OnePlus",
+  "categoria": "Calidad-precio",
+  "gancho": "AMOLED de 6,83 pulgadas a 144 Hz, Snapdragon 8s Gen 3, carga de 80 W y cuatro años de actualizaciones de Android.",
+  "resumen": "Para quien prioriza pantalla fluida, buen rendimiento y un Android limpio a precio de gama media. Su punto débil son unas cámaras sin grandes mejoras y una batería menor en la versión europea que en el modelo anterior.",
+  "descripcion": "El OnePlus Nord 5 monta una pantalla AMOLED de 6,83 pulgadas con resolución 1272 x 2800, 144 Hz, HDR10+ y Gorilla Glass 7i. Lleva el Snapdragon 8s Gen 3 (4 nm), 8 GB de RAM y 256 GB de almacenamiento UFS 3.1 en la versión base, con variante de 12 GB y 512 GB. La cámara principal es de 50 MP con OIS, acompañada de un gran angular de 8 MP y una cámara frontal de 50 MP.\n\nLa batería de la versión europea es de 5.200 mAh, con carga por cable de 80 W. Tiene certificación IP65, pesa 211 g, admite 5G y sale con Android 15 y OxygenOS 15, con hasta 4 actualizaciones principales de Android. Según los análisis, destacan la pantalla, el rendimiento y el software; las cámaras, el diseño en plástico y la menor batería y carga frente al Nord 4 son los puntos más criticados.",
+  "beneficios": [
+    {"titulo": "Pantalla de 144 Hz", "texto": "Panel AMOLED de 6,83\" con 144 Hz, valorado con 4 sobre 5 por TechRadar; recupera la función Aqua Touch para usarla con los dedos mojados."},
+    {"titulo": "Rendimiento estable", "texto": "El Snapdragon 8s Gen 3 obtiene puntuaciones altas en Geekbench y las mantiene al calentarse, según TechRadar."},
+    {"titulo": "Software y actualizaciones", "texto": "OxygenOS 15 con cuatro años de actualizaciones de Android y la tecla Plus Key personalizable."}
+  ],
+  "pros": [
+    "Pantalla grande y fluida a 144 Hz",
+    "Procesador más potente que el del Nord 4",
+    "Software fluido, con la tecla Plus Key",
+    "Cámara frontal de 50 MP y carga de 80 W"
+  ],
+  "contras": [
+    "Cámaras sin grandes mejoras; el gran angular decepciona",
+    "Batería y carga más modestas que en el Nord 4 en la versión europea",
+    "Cuerpo en plástico, con un diseño más genérico, e IP65 sin carga inalámbrica"
+  ],
+  "ideal_para": [
+    "Quien prioriza pantalla fluida y rendimiento en juegos",
+    "Usuarios que quieren un Android limpio con varios años de actualizaciones"
+  ],
+  "evitar_si": [
+    "La fotografía es tu prioridad, sobre todo con poca luz",
+    "Buscas resistencia al agua superior a IP65 o carga inalámbrica"
+  ],
+  "caracteristicas": [
+    ["Pantalla", "AMOLED 6,83\", 1272 x 2800, 144 Hz, HDR10+"],
+    ["Procesador", "Qualcomm Snapdragon 8s Gen 3 (4 nm)"],
+    ["Memoria", "8 GB de RAM y 256 GB UFS 3.1 (también 12/512 GB); sin microSD"],
+    ["Cámara principal", "50 MP, f/1.8, con OIS; gran angular de 8 MP"],
+    ["Batería", "5.200 mAh (versión europea)"],
+    ["Carga", "80 W por cable; sin carga inalámbrica"],
+    ["Sistema", "Android 15 con OxygenOS 15, hasta 4 actualizaciones de Android"],
+    ["Resistencia y peso", "IP65; 211 g"]
+  ],
+  "destacados": [
+    ["144 Hz", "Pantalla AMOLED"],
+    ["80 W", "Carga por cable"],
+    ["5.200 mAh", "Batería"]
+  ],
+  "comparativa": {
+    "pantalla_pulgadas": 6.83,
+    "panel": "AMOLED",
+    "hz": 144,
+    "procesador": "Snapdragon 8s Gen 3",
+    "ram_gb": 8,
+    "almacenamiento_gb": 256,
+    "bateria_mah": 5200,
+    "carga_w": 80,
+    "camara_mp": 50,
+    "sistema": "Android 15",
+    "actualizaciones_anos": 4,
+    "peso_g": 211,
+    "resistencia": "IP65",
+    "cinco_g": "Sí"
+  },
+  "faq": [
+    {"q": "¿Qué batería tiene el OnePlus Nord 5 en España?", "a": "La versión europea tiene 5.200 mAh con carga de 80 W; GSMArena indica 6.800 mAh solo en la versión global."},
+    {"q": "¿Cuántas actualizaciones recibe?", "a": "TechRadar indica cuatro años de actualizaciones de Android, y GSMArena habla de hasta 4 actualizaciones principales."},
+    {"q": "¿Es resistente al agua?", "a": "Tiene certificación IP65, que protege del polvo y de chorros de agua a baja presión, pero no de la inmersión."}
+  ],
+  "etiquetas": ["móvil", "OnePlus", "Nord", "Android", "calidad-precio", "Snapdragon 8s Gen 3"],
+  "ofertas": [
+    {"tienda": "PcComponentes", "precio": 403.00, "envio": "Versión 8/256 GB, Phantom Grey; envío gratis", "enlace": "https://www.pccomponentes.com/oneplus-nord-5-5g-8gb-256gb-6-83-phantom-grey", "afiliado": false},
+    {"tienda": "AliExpress", "precio": 263.00, "envio": "Versión 8/256 GB; requiere cupón TDGES39, precio según Compra Smartphone", "enlace": "https://comprasmartphone.com/telefonos/oneplus-nord-5", "afiliado": false}
+  ],
+  "fecha_precio": "2026-10-25",
+  "imagenes": [
+    "https://img.pccomponentes.com/articles/1093/10937274/1226-oneplus-nord-5-5g-8gb-256gb-683-phantom-grey.jpg",
+    "https://thumb.pccomponentes.com/w-530-530/articles/1093/10937274/2242-oneplus-nord-5-5g-8gb-256gb-683-phantom-grey-comprar.jpg",
+    "https://thumb.pccomponentes.com/w-530-530/articles/1093/10937274/3538-oneplus-nord-5-5g-8gb-256gb-683-phantom-grey-mejor-precio.jpg",
+    "https://thumb.pccomponentes.com/w-530-530/articles/1093/10937274/4100-oneplus-nord-5-5g-8gb-256gb-683-phantom-grey-especificaciones.jpg"
+  ],
+  "credito_imagen": "PcComponentes",
+  "fuentes": [
+    {"titulo": "GSMArena: OnePlus Nord 5", "url": "https://gsmarenas.netlify.app/host-https-m.gsmarena.com/oneplus_nord_5_5g-13992.php"},
+    {"titulo": "TechRadar: OnePlus Nord 5 review", "url": "https://www.techradar.com/phones/oneplus-phones/oneplus-nord-5-review"},
+    {"titulo": "Notebookcheck: OnePlus Nord 5, resumen de análisis", "url": "https://www.notebookcheck.org/OnePlus-Nord-5.1079569.0.html"},
+    {"titulo": "Compra Smartphone: OnePlus Nord 5", "url": "https://comprasmartphone.com/telefonos/oneplus-nord-5"},
+    {"titulo": "PcComponentes: OnePlus Nord 5 8/256 GB", "url": "https://www.pccomponentes.com/oneplus-nord-5-5g-8gb-256gb-6-83-phantom-grey"}
+  ]
+}

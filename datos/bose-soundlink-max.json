@@ -1,0 +1,84 @@
+{
+  "slug": "bose-soundlink-max",
+  "nombre": "Bose SoundLink Max",
+  "marca": "Bose",
+  "categoria": "Altavoces",
+  "gancho": "Altavoz portátil grande con IP67, 20 h de batería, Bluetooth 5.3, aptX Adaptive y USB-C bidireccional.",
+  "resumen": "Para quien quiere un altavoz portátil grande, robusto y con graves potentes para exteriores o fiestas. Sus puntos débiles son el peso (2,13 kg), la carga lenta y un detalle sonoro mejorable.",
+  "descripcion": "El Bose SoundLink Max es un altavoz Bluetooth portátil de gran formato (265 x 120 x 105 mm y 2,13 kg) con dos transductores de 89 mm, un tweeter de 23 mm y dos radiadores pasivos, según TechRadar. Tiene certificación IP67, Bluetooth 5.3 con SBC, AAC y aptX Adaptive, entrada auxiliar de 3,5 mm y un puerto USB-C que también puede actuar como salida de energía. No tiene micrófono ni Wi-Fi, y Bose no declara su potencia.\n\nLa autonomía declarada es de 20 horas y la carga completa tarda unas 5 horas por USB-C. TechRadar lo describe como un altavoz de sonido grande, con pegada y bastante ágil, de construcción robusta, y critica que podría ser más detallado, la carga lenta y que el acabado acumula marcas, polvo y huellas. El cargador no se incluye, según El Corte Inglés.",
+  "beneficios": [
+    {"titulo": "Sonido grande y con pegada", "texto": "TechRadar lo califica de potente y bastante ágil, pensado para llenar espacios amplios."},
+    {"titulo": "Robusto y resistente", "texto": "Certificación IP67 contra polvo y agua y construcción sólida; incluye asa de cuerda."},
+    {"titulo": "USB-C bidireccional", "texto": "El puerto USB-C sirve para cargar el altavoz y como salida para cargar otros dispositivos."}
+  ],
+  "pros": [
+    "Sonido potente, con pegada y bastante ágil",
+    "Construcción robusta y IP67",
+    "Puerto USB-C utilizable también como salida de energía",
+    "Códec aptX Adaptive además de SBC y AAC"
+  ],
+  "contras": [
+    "Podría sonar más detallado, sobre todo con temas conocidos",
+    "Carga lenta, unas 5 horas",
+    "Pesado (2,13 kg) y con un acabado que se ensucia con facilidad"
+  ],
+  "ideal_para": [
+    "Quien busca graves potentes en un altavoz portátil",
+    "Reuniones al aire libre y exteriores",
+    "Quien quiere cargar el móvil desde el altavoz"
+  ],
+  "evitar_si": [
+    "Buscas un altavoz ligero para llevar en la mochila",
+    "Necesitas micrófono para llamadas o conexión Wi-Fi"
+  ],
+  "caracteristicas": [
+    ["Drivers", "2 x 89 mm, 1 x 23 mm y 2 radiadores pasivos"],
+    ["Autonomía", "Hasta 20 h"],
+    ["Carga", "USB-C, unas 5 h; cargador no incluido"],
+    ["Bluetooth", "5.3, con SBC, AAC y aptX Adaptive"],
+    ["Conexiones", "Entrada auxiliar de 3,5 mm y USB-C"],
+    ["Resistencia", "IP67"],
+    ["Peso y medidas", "2,13 kg; 265 x 120 x 105 mm"],
+    ["Colores", "Negro, azul y amarillo"]
+  ],
+  "destacados": [
+    ["20 h", "Autonomía"],
+    ["IP67", "Agua y polvo"],
+    ["2,13 kg", "Peso"]
+  ],
+  "comparativa": {
+    "conectividad": "Bluetooth 5.3, entrada auxiliar de 3,5 mm, USB-C",
+    "autonomia_h": 20,
+    "anc": "–",
+    "potencia_w": null,
+    "canales": "2.0",
+    "formatos": ["SBC", "AAC", "aptX Adaptive"],
+    "resistencia": "IP67",
+    "peso_g": 2130
+  },
+  "faq": [
+    {"q": "¿Cuánta potencia tiene el Bose SoundLink Max?", "a": "Bose no declara una cifra en vatios, según TechRadar; algunas tiendas indican 50 W, pero no es un dato del fabricante verificado."},
+    {"q": "¿Cuánto tarda en cargarse?", "a": "Unas 5 horas por USB-C, según TechRadar. El cargador no se incluye, según El Corte Inglés."},
+    {"q": "¿Es resistente al agua?", "a": "Sí, tiene certificación IP67 contra polvo y agua."}
+  ],
+  "etiquetas": ["audio", "altavoz", "Bluetooth", "Bose", "portátil", "IP67", "aptX Adaptive"],
+  "ofertas": [
+    {"tienda": "Amazon.es", "precio": 329.00, "envio": "", "enlace": "https://www.amazon.es/dp/B0D1CQGFDR", "afiliado": false},
+    {"tienda": "PcComponentes", "precio": 334.00, "envio": "Precio en el comparador", "enlace": "https://comprasmartphone.com/altavoces/bose-soundlink-max", "afiliado": false},
+    {"tienda": "MediaMarkt", "precio": 343.00, "envio": "Versión azul", "enlace": "https://www.mediamarkt.es/es/product/_altavoz-inalambrico-bose-soundlink-max-50-w-bluetooth-20-h-resistente-al-agua-azul-1575951.html", "afiliado": false},
+    {"tienda": "El Corte Inglés", "precio": 382.00, "envio": "Precio en el comparador", "enlace": "https://www.elcorteingles.es/electronica/A51821294-altavoz-portatil-bose-soundlink-max-bluetooth/", "afiliado": false}
+  ],
+  "fecha_precio": "2026-11-07",
+  "imagenes": [
+    "https://dam.elcorteingles.es/producto/www-001038545239766-00.jpg",
+    "https://dam.elcorteingles.es/producto/www-001038545239766-01.jpg",
+    "https://dam.elcorteingles.es/producto/www-001038545239766-02.jpg",
+    "https://dam.elcorteingles.es/producto/www-001038545239766-03.jpg"
+  ],
+  "credito_imagen": "El Corte Inglés",
+  "fuentes": [
+    {"titulo": "TechRadar: Bose SoundLink Max review", "url": "https://techradar.com/audio/wireless-bluetooth-speakers/bose-soundlink-max-review"},
+    {"titulo": "El Corte Inglés: Bose SoundLink Max", "url": "https://www.elcorteingles.es/electronica/A51821294-altavoz-portatil-bose-soundlink-max-bluetooth/"},
+    {"titulo": "Compra Smartphone: Bose SoundLink Max, especificaciones y precios", "url": "https://comprasmartphone.com/altavoces/bose-soundlink-max"}
+  ]
+}

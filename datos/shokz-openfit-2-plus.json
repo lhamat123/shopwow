@@ -1,0 +1,84 @@
+{
+  "slug": "shokz-openfit-2-plus",
+  "nombre": "Shokz OpenFit 2+",
+  "marca": "Shokz",
+  "categoria": "Open-ear",
+  "gancho": "Auriculares open-ear con 11 h de autonomía, Bluetooth 5.4, IP55 y carga inalámbrica en el estuche.",
+  "resumen": "Pensados para quien quiere oír el entorno mientras corre, anda en bici o trabaja, con ajuste cómodo y buen sonido para su formato. Su punto débil es el precio (más de 160 euros) y que los ganchos pueden molestar con gafas.",
+  "descripcion": "Los OpenFit 2+ son auriculares true wireless de diseño abierto: no se introducen en el canal auditivo, de modo que dejan pasar el sonido ambiente. Según la ficha del fabricante, ofrecen hasta 11 horas de reproducción continua y hasta 48 horas con el estuche, que admite carga inalámbrica además de USB-C. Incluyen Bluetooth 5.4, conexión multipunto con dos dispositivos y resistencia IP55.\n\nEn el apartado de audio incorporan Dolby Audio y un ecualizador en la app con modos predefinidos. Los análisis publicados destacan la comodidad y la estabilidad al correr, y señalan como limitaciones la pérdida de calidad en llamadas con viento y la incomodidad con gafas.",
+  "beneficios": [
+    {"titulo": "Escucha el entorno", "texto": "El diseño abierto deja pasar el sonido exterior, útil para correr o desplazarse por la ciudad."},
+    {"titulo": "Autonomía amplia", "texto": "Hasta 11 horas por carga y hasta 48 horas contando el estuche, con carga rápida de 10 minutos para unas 2 horas."},
+    {"titulo": "Conexión multipunto", "texto": "Permite emparejar dos dispositivos a la vez y cambiar entre ellos."}
+  ],
+  "pros": [
+    "Ajuste cómodo y estable al correr según TechRadar",
+    "Buena calidad de sonido para ser unos auriculares abiertos",
+    "Multipunto, carga inalámbrica y hasta 48 h con el estuche",
+    "Dolby Audio y ecualizador en la app"
+  ],
+  "contras": [
+    "Los ganchos de sujeción pueden molestar a quienes llevan gafas",
+    "Las llamadas pierden calidad con viento",
+    "Precio elevado frente a otros auriculares inalámbricos"
+  ],
+  "ideal_para": [
+    "Corredores y ciclistas que quieren oír el tráfico y el entorno",
+    "Quien pasa muchas horas con auriculares y busca comodidad",
+    "Usuarios que alternan entre móvil y ordenador (multipunto)"
+  ],
+  "evitar_si": [
+    "Necesitas aislarte del ruido exterior",
+    "Usas gafas a diario y te molestan los ganchos"
+  ],
+  "caracteristicas": [
+    ["Tipo", "Open-ear (oído abierto)"],
+    ["Autonomía por carga", "11 h"],
+    ["Autonomía con estuche", "48 h"],
+    ["Bluetooth", "5.4"],
+    ["Resistencia", "IP55"],
+    ["Carga", "USB-C e inalámbrica"],
+    ["Multipunto", "Sí, dos dispositivos"],
+    ["Peso", "9,4 g cada auricular; 56 g el estuche"]
+  ],
+  "destacados": [
+    ["11 h", "Por carga"],
+    ["48 h", "Con estuche"],
+    ["IP55", "Sudor y salpicaduras"]
+  ],
+  "comparativa": {
+    "tipo": "Open-ear",
+    "anc": "No",
+    "autonomia_auricular_h": 11,
+    "autonomia_total_h": 48,
+    "bluetooth": "5.4",
+    "resistencia": "IP55",
+    "codecs": ["SBC"]
+  },
+  "faq": [
+    {"q": "¿Tienen cancelación de ruido?", "a": "No. Al ser de diseño abierto dejan pasar el sonido del entorno; los análisis consultados mencionan algoritmos de reducción de ruido solo para las llamadas."},
+    {"q": "¿Qué diferencia hay entre el OpenFit 2 y el OpenFit 2+?", "a": "Según TechRadar, el 2+ añade Dolby Audio y carga inalámbrica en el estuche, mientras que el OpenFit 2 carga por USB."},
+    {"q": "¿Resisten el sudor?", "a": "Sí, tienen certificación IP55, que cubre sudor y salpicaduras, pero no inmersión."}
+  ],
+  "etiquetas": ["auriculares", "open-ear", "deporte", "bluetooth 5.4", "multipunto", "carga inalámbrica"],
+  "ofertas": [
+    {"tienda": "MediaMarkt", "precio": 169.00, "envio": "Envío gratuito. Versión negra", "enlace": "https://www.geeknetic.es/comparador-precios/shokz-openfit-2-plus-auriculares-open-ear-inalambricos-bluetooth-negros/comprar/", "afiliado": false},
+    {"tienda": "PcComponentes", "precio": 174.99, "envio": "Envío gratuito. Versión negra", "enlace": "https://www.geeknetic.es/comparador-precios/shokz-openfit-2-plus-auriculares-open-ear-inalambricos-bluetooth-negros/comprar/", "afiliado": false},
+    {"tienda": "Fnac", "precio": 178.00, "envio": "Envío 2,99 €. Versión negra", "enlace": "https://www.geeknetic.es/comparador-precios/shokz-openfit-2-plus-auriculares-open-ear-inalambricos-bluetooth-negros/comprar/", "afiliado": false},
+    {"tienda": "El Corte Inglés", "precio": 199.99, "envio": "Envío gratuito. Versión negra", "enlace": "https://www.geeknetic.es/comparador-precios/shokz-openfit-2-plus-auriculares-open-ear-inalambricos-bluetooth-negros/comprar/", "afiliado": false}
+  ],
+  "fecha_precio": "2026-10-21",
+  "imagenes": [
+    "https://acf.geeknetic.es/cpi/imgp/products/34066/34066-shokz-openfit-2-plus-auriculares-open-ear-inalambricos-bluetooth-negros-1763416604.png",
+    "https://cdn.mantel.com/images/product.php?image_id=231377",
+    "https://cdn.mantel.com/images/product.php?image_id=231375&w=172&h=130",
+    "https://cdn.mantel.com/images/product.php?image_id=231374&w=172&h=130"
+  ],
+  "credito_imagen": "Geeknetic (comparador de precios) y Mantel",
+  "fuentes": [
+    {"titulo": "Geeknetic - Comparador de precios Shokz OpenFit 2 Plus", "url": "https://www.geeknetic.es/comparador-precios/shokz-openfit-2-plus-auriculares-open-ear-inalambricos-bluetooth-negros/comprar/"},
+    {"titulo": "Mantel - Shokz OpenFit 2+", "url": "https://www.mantel.com/es/shokz-openfit-2-plus"},
+    {"titulo": "Shokz - OpenFit 2 vs OpenFit 2+", "url": "https://uk.shokz.com/blogs/guides/openfit2-vs-openfit2-plus-comparison"},
+    {"titulo": "TechRadar - Shokz OpenFit 2+ review", "url": "https://www.techradar.com/health-fitness/fitness-headphones/i-went-for-a-run-with-the-all-new-shokz-openfit-2-and-theyre-already-threatening-to-become-my-go-to-running-headphones"}
+  ]
+}

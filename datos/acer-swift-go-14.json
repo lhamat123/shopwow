@@ -1,0 +1,66 @@
+{
+ "slug": "acer-swift-go-14",
+ "nombre": "Acer Swift Go 14 SFG14-73-73EY (Core Ultra 7 155U, 16 GB / 512 GB)",
+ "marca": "Acer",
+ "categoria": "Portátiles trabajo",
+ "gancho": "Portátil de 14 pulgadas con OLED 2,8K a 90 Hz, Core Ultra 7 155U, 16 GB de RAM, 512 GB de SSD y 1,32 kg.",
+ "resumen": "Es un ultraportátil de 14 pulgadas para trabajo de oficina y movilidad, con pantalla OLED y buena selección de puertos. Su punto débil, según los análisis de la serie, es la autonomía, que queda por detrás de la de rivales con batería mayor.",
+ "descripcion": "La versión SFG14-73-73EY (NX.KWMEB.005) monta un Intel Core Ultra 7 155U con gráficos integrados, 16 GB de RAM LPDDR5X soldada y un SSD NVMe de 512 GB, con Windows 11 Home. La pantalla es un OLED de 14 pulgadas con resolución 2880 x 1800, formato 16:10, 90 Hz, 400 nits y 100 % DCI-P3 según la ficha de PcComponentes. Pesa 1,32 kg y mide 14,9 mm de grosor.\n\nLa batería es de 50 Wh según las fichas de PcComponentes y Geeknetic. Los puertos incluyen dos USB-C (USB4 / Thunderbolt 4), dos USB-A 3.2 Gen 1, HDMI, lector microSD y jack de audio, además de lector de huellas. Los análisis publicados corresponden a otras variantes de la serie (Core Ultra 7 155H en Xataka y Core Ultra 5 125U en Notebookcheck), por lo que las cifras de rendimiento y autonomía son orientativas para este modelo.",
+ "beneficios": [
+  {"titulo": "Pantalla OLED", "texto": "La ficha lista un panel OLED 2880 x 1800 a 90 Hz con 100 % DCI-P3. Xataka valora el brillo de la pantalla en la variante con Core Ultra 7 155H."},
+  {"titulo": "Portabilidad", "texto": "Con 1,32 kg y 14,9 mm de grosor, es un equipo de 14 pulgadas fácil de transportar. Notebookcheck describe el chasis como fino y de metal."},
+  {"titulo": "Conectividad completa", "texto": "Incluye dos USB-C con USB4, dos USB-A, HDMI y lector microSD, algo poco habitual en equipos tan finos. Xataka, aun así, considera la conectividad limitada en su unidad."}
+ ],
+ "pros": ["Pantalla OLED 2,8K a 90 Hz con 100 % DCI-P3", "Peso de 1,32 kg y chasis fino", "Dos USB-C, dos USB-A, HDMI y microSD", "Notebookcheck destaca que la CPU rinde con el chasis cómodo al tacto"],
+ "contras": ["Batería de 50 Wh; Xataka mide 6 a 7,5 h de uso mixto en la variante de 65 Wh", "RAM soldada y ampliabilidad limitada según Notebookcheck", "Gráficos integrados: no apto para juegos exigentes"],
+ "ideal_para": ["Trabajo de oficina y estudio en movilidad", "Quien quiere pantalla OLED en un equipo ligero de 14 pulgadas"],
+ "evitar_si": ["Necesitas autonomía de jornada completa con la pantalla al máximo", "Quieres jugar o editar vídeo con carga pesada"],
+ "caracteristicas": [
+  ["Procesador", "Intel Core Ultra 7 155U (12 núcleos)"],
+  ["Memoria", "16 GB LPDDR5X"],
+  ["Almacenamiento", "SSD NVMe 512 GB"],
+  ["Pantalla", "OLED 14\" 2880 x 1800, 16:10, 90 Hz"],
+  ["Batería", "50 Wh"],
+  ["Peso", "1,32 kg"],
+  ["Puertos", "2x USB4, 2x USB-A 3.2 Gen 1, HDMI, microSD, jack 3,5 mm"],
+  ["Sistema", "Windows 11 Home"]
+ ],
+ "destacados": [["OLED 90 Hz", "Pantalla"], ["16 GB", "RAM"], ["1,32 kg", "Peso"]],
+ "comparativa": {
+  "procesador": "Core Ultra 7 155U",
+  "grafica": "Intel Graphics integrada",
+  "gpu_dedicada": "No",
+  "ram_gb": 16,
+  "almacenamiento_gb": 512,
+  "pantalla_pulgadas": 14,
+  "panel": "OLED 90 Hz",
+  "peso_g": 1320,
+  "bateria_wh": 50,
+  "sistema": "Windows 11"
+ },
+ "faq": [
+  {"q": "¿Cuánta batería tiene?", "a": "La ficha de PcComponentes y Geeknetic indica 50 Wh, con una autonomía de hasta 10 horas según el fabricante. Xataka midió entre 6 y 7,5 horas de uso mixto en la variante de 65 Wh con Core Ultra 7 155H."},
+  {"q": "¿Se puede ampliar la memoria?", "a": "La RAM es LPDDR5X soldada, según Geeknetic, por lo que no se puede ampliar; Notebookcheck señala la ampliabilidad limitada en la serie."},
+  {"q": "¿Sirve para jugar?", "a": "Usa gráficos integrados. Notebookcheck indica que en la serie mueven la mayoría de juegos actuales solo con detalle medio-bajo y resolución baja."}
+ ],
+ "etiquetas": ["ordenador", "portátil", "trabajo", "ultraportátil", "OLED", "14 pulgadas"],
+ "ofertas": [
+  {"tienda": "Informaticabarata", "precio": 1027.91, "envio": "Envío gratuito", "enlace": "https://www.geeknetic.es/comparador-precios/acer-swift-go-14-sfg14-73-73ey-portatil-14-pulgadas-u7-155u-16gb-512gb-ssd-w11/comprar/", "afiliado": false},
+  {"tienda": "PcComponentes", "precio": 1100.00, "envio": "Envío gratuito", "enlace": "https://www.pccomponentes.com/portatil-acer-swift-go-14-sfg14-73-73ey-14-intel-core-ultra-7-155u-16gb-512gb-ssd-intel-graphics-windows-11-home", "afiliado": false},
+  {"tienda": "NeoByte", "precio": 1112.90, "envio": "5,90 € de envío", "enlace": "https://www.geeknetic.es/comparador-precios/acer-swift-go-14-sfg14-73-73ey-portatil-14-pulgadas-u7-155u-16gb-512gb-ssd-w11/comprar/", "afiliado": false}
+ ],
+ "fecha_precio": "2026-11-02",
+ "imagenes": [
+  "https://img.pccomponentes.com/articles/1105/11053619/1737-portatil-acer-swift-go-14-sfg14-73-73ey-14-intel-core-ultra-7-155u-16gb-512gb-ssd-intel-graphics-windows-11-home-foto.jpg",
+  "https://thumb.pccomponentes.com/w-530-530/articles/1105/11053619/2444-portatil-acer-swift-go-14-sfg14-73-73ey-14-intel-core-ultra-7-155u-16gb-512gb-ssd-intel-graphics-windows-11-home-9b264524-0e87-437c-b161-1108e43e28cf.jpg",
+  "https://thumb.pccomponentes.com/w-530-530/articles/1105/11053619/393-portatil-acer-swift-go-14-sfg14-73-73ey-14-intel-core-ultra-7-155u-16gb-512gb-ssd-intel-graphics-windows-11-home-a3234b60-fbcb-4a48-99ee-4a956fe79cb7.jpg",
+  "https://thumb.pccomponentes.com/w-530-530/articles/1105/11053619/4949-portatil-acer-swift-go-14-sfg14-73-73ey-14-intel-core-ultra-7-155u-16gb-512gb-ssd-intel-graphics-windows-11-home-50d16697-77ef-4709-aba2-816acbecdf4e.jpg"
+ ],
+ "credito_imagen": "PcComponentes",
+ "fuentes": [
+  {"titulo": "PcComponentes: ficha Acer Swift Go 14 SFG14-73-73EY", "url": "https://www.pccomponentes.com/portatil-acer-swift-go-14-sfg14-73-73ey-14-intel-core-ultra-7-155u-16gb-512gb-ssd-intel-graphics-windows-11-home"},
+  {"titulo": "Geeknetic: comparador de precios Acer Swift Go 14 SFG14-73-73EY", "url": "https://www.geeknetic.es/comparador-precios/acer-swift-go-14-sfg14-73-73ey-portatil-14-pulgadas-u7-155u-16gb-512gb-ssd-w11/comprar/"},
+  {"titulo": "Xataka: análisis del Acer Swift Go 14 (Core Ultra 7 155H)", "url": "https://www.xataka.com/analisis/acer-swift-go-14-caracteristicas-precio-especificaciones"},
+  {"titulo": "Notebookcheck: Acer Swift Go 14 OLED SFG14-73 (Ultra 5 125U)", "url": "https://www.notebookcheck.org/Acer-Swift-Go-14-OLED-SFG14-73-Ultra-5-125U.988189.0.html"}
+ ]
+}

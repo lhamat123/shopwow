@@ -1,0 +1,152 @@
+{
+ "slug": "hisense-e8s-65",
+ "nombre": "Hisense E8S 65″ MiniLED (65E8S)",
+ "marca": "Hisense",
+ "seccion": "Televisores",
+ "categoria": "QLED y Mini-LED",
+ "gancho": "Mini-LED con Quantum Dot de 65″, 144 Hz, Dolby Vision IQ y sonido 2.1 afinado por Devialet por 619 euros.",
+ "resumen": "Es un Mini-LED de precio ajustado con 144 Hz y un sonido más completo de lo habitual, pensado para jugar y ver cine. Su punto débil es el brillo (600 nits de pico) y que usa VIDAA en lugar de Google TV.",
+ "descripcion": "El Hisense 65E8S es un televisor Mini-LED con Quantum Dot de 65 pulgadas, 4K a 144 Hz nativos, 160 zonas de atenuación y 400 nits típicos (600 de pico) según la ficha de Hisense. Admite HDR10, HDR10+, Dolby Vision, Dolby Vision IQ y HLG, y suma sonido 2.1 de 40 W con subwoofer de 20 W afinado por Devialet. Lleva HomeOS U9 (VIDAA) y pesa 18,3 kg sin soporte.\n\nAVPasión destaca su buen precio para un Mini-LED de 144 Hz, el VRR, ALLM y FreeSync Premium y un sonido por encima de lo habitual en su gama. Como contras cita el brillo limitado en HDR, el posible blooming y que el 65″ usa un panel ADS (contraste nativo de 1.000:1, con mejores ángulos) frente al VA del 55″, además de que VIDAA no es Google TV.",
+ "beneficios": [
+  {
+   "titulo": "Pensado para jugar",
+   "texto": "144 Hz nativos, VRR, ALLM y FreeSync Premium; HDMI 3 y 4 llegan a 4K a 144 Hz según Hisense."
+  },
+  {
+   "titulo": "Sonido 2.1 con subwoofer",
+   "texto": "40 W con subwoofer de 20 W, Devialet, Dolby Atmos y DTS:X; AVPasión lo ve por encima de su gama."
+  },
+  {
+   "titulo": "Amplia compatibilidad HDR",
+   "texto": "HDR10, HDR10+, Dolby Vision, Dolby Vision IQ y HLG."
+  }
+ ],
+ "pros": [
+  "Buen precio para un Mini-LED de 144 Hz según AVPasión",
+  "Sonido 2.1 más completo de lo habitual",
+  "Compatible con todos los formatos HDR habituales",
+  "Panel ADS del 65″ con mejores ángulos de visión"
+ ],
+ "contras": [
+  "Brillo limitado en HDR (600 nits de pico declarados)",
+  "Posible blooming alrededor de objetos brillantes",
+  "Contraste nativo de 1.000:1 en el 65″",
+  "VIDAA en lugar de Google TV"
+ ],
+ "ideal_para": [
+  "Jugadores que quieren 144 Hz y VRR sin gastar mucho",
+  "Quien prioriza el sonido integrado y ver desde varios ángulos"
+ ],
+ "evitar_si": [
+  "Buscas mucho brillo HDR para una sala muy luminosa",
+  "Quieres Google TV y su catálogo de apps"
+ ],
+ "caracteristicas": [
+  [
+   "Tamaño",
+   "65 pulgadas"
+  ],
+  [
+   "Panel",
+   "Mini-LED con Quantum Dot, ADS, 4K, 160 zonas"
+  ],
+  [
+   "Frecuencia",
+   "144 Hz nativos"
+  ],
+  [
+   "HDR",
+   "HDR10, HDR10+, Dolby Vision, Dolby Vision IQ, HLG"
+  ],
+  [
+   "Brillo",
+   "400 nits típicos, 600 de pico"
+  ],
+  [
+   "Sistema",
+   "HomeOS U9 (VIDAA)"
+  ],
+  [
+   "HDMI",
+   "4 HDMI 2.1; HDMI 3 y 4 a 4K/144 Hz"
+  ],
+  [
+   "Sonido",
+   "2.1, 40 W, Devialet"
+  ]
+ ],
+ "destacados": [
+  [
+   "144 Hz",
+   "Frecuencia nativa"
+  ],
+  [
+   "160",
+   "Zonas de atenuación"
+  ],
+  [
+   "40 W",
+   "Sonido 2.1 con subwoofer"
+  ]
+ ],
+ "comparativa": {
+  "pulgadas": 65,
+  "panel": "Mini-LED",
+  "resolucion": "4K",
+  "hz": 144,
+  "hdr": "HDR10+, Dolby Vision IQ",
+  "smart_tv": "VIDAA (HomeOS U9)",
+  "hdmi_21": 2,
+  "peso_kg": 18.3
+ },
+ "faq": [
+  {
+   "q": "¿Cuántos HDMI admiten 4K a 144 Hz?",
+   "a": "Dos: HDMI 3 y HDMI 4, según Hisense. HDMI 1 y 2 funcionan a 4K 60 Hz."
+  },
+  {
+   "q": "¿Es igual el 55″ que el 65″?",
+   "a": "No: según AVPasión, el 55″ usa panel VA con más contraste y el 65″ un ADS con mejores ángulos."
+  }
+ ],
+ "etiquetas": [
+  "televisor",
+  "Mini-LED",
+  "Hisense",
+  "144 Hz",
+  "VIDAA",
+  "65 pulgadas"
+ ],
+ "ofertas": [
+  {
+   "tienda": "PcComponentes",
+   "precio": 619.0,
+   "envio": "Versión de 65″. Vendido y enviado por PcComponentes; envío desde 22,99 €",
+   "enlace": "https://www.pccomponentes.com/tv-hisense-qled-65e8s-65-4k-ultrahd-144hz-smart-tv-homeos-hdr10-dolby-vision-subwoofer",
+   "afiliado": false
+  }
+ ],
+ "fecha_precio": "2026-11-25",
+ "imagenes": [
+  "https://img.pccomponentes.com/articles/1105/11052803/1155-tv-hisense-qled-65e8s-65-4k-ultrahd-144hz-smart-tv-homeos-hdr10-dolby-vision-subwoofer.jpg",
+  "https://thumb.pccomponentes.com/w-530-530/articles/1105/11052803/2324-tv-hisense-qled-65e8s-65-4k-ultrahd-144hz-smart-tv-homeos-hdr10-dolby-vision-subwoofer-comprar.jpg",
+  "https://thumb.pccomponentes.com/w-530-530/articles/1105/11052803/3425-tv-hisense-qled-65e8s-65-4k-ultrahd-144hz-smart-tv-homeos-hdr10-dolby-vision-subwoofer-mejor-precio.jpg",
+  "https://thumb.pccomponentes.com/w-530-530/articles/1105/11052803/4772-tv-hisense-qled-65e8s-65-4k-ultrahd-144hz-smart-tv-homeos-hdr10-dolby-vision-subwoofer-especificaciones.jpg",
+  "https://thumb.pccomponentes.com/w-530-530/articles/1105/11052803/5864-tv-hisense-qled-65e8s-65-4k-ultrahd-144hz-smart-tv-homeos-hdr10-dolby-vision-subwoofer-caracteristicas.jpg"
+ ],
+ "credito_imagen": "PcComponentes",
+ "fuentes": [
+  {
+   "titulo": "AVPasión: Hisense E8S en Black Friday",
+   "url": "https://www.avpasion.com/hisense-e8s-pone-tiro-black-friday-mini-led-55-65/"
+  },
+  {
+   "titulo": "Hisense España: ficha del 65E8S",
+   "url": "https://www.hisense.es/televisores/miniled/serie-e8-miniled-tv-hisense-65e8s/"
+  },
+  {
+   "titulo": "PcComponentes: ficha del Hisense 65E8S",
+   "url": "https://www.pccomponentes.com/tv-hisense-qled-65e8s-65-4k-ultrahd-144hz-smart-tv-homeos-hdr10-dolby-vision-subwoofer"
+  }
+ ]
+}
