@@ -13,7 +13,7 @@ Over-ear con ANC de 12 micrófonos, LDAC, hasta 30 h con cancelación y 254 g de
 ✔ Voces muy nítidas
 ✔ Autonomía sólida, unas 30 h con ANC
 
-Compara 3 tiendas, desde 379,00 €. Enlace en la bio.
+Compara 3 tiendas, desde 250,00 €. Enlace en la bio.
 Incluye enlace de afiliado.
 
 #audio #auriculares #overear #Sony #cancelaciónderuido #LDAC #Bluetooth
@@ -23,7 +23,7 @@ Incluye enlace de afiliado.
 - 3-10 s · Problema: qué le pasa a quien prioriza la cancelación de ruido y la claridad de las voces sin este producto.
 - 10-24 s · Demostración: enseña en uso estas tres ventajas: Comodidad alta en sesiones largas gracias a la diadema más ancha; Voces muy nítidas; Autonomía sólida, unas 30 h con ANC.
 - 24-28 s · Honestidad: "Ojo, bisagras de plástico que se sienten frágiles".
-- 28-30 s · Cierre: "Lo encuentras desde 379,00 € aproximadamente, enlace en mi perfil. Es un enlace de afiliado."
+- 28-30 s · Cierre: "Lo encuentras desde 250,00 € aproximadamente, enlace en mi perfil. Es un enlace de afiliado."
 
 ## Consejos
 - Muestra el producto real o fotos propias; los vídeos con uso real convierten mejor.

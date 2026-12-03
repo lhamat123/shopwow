@@ -13,7 +13,7 @@ Altavoz portátil de 45 W con IP68, hasta 28 h de batería, USB-C con función p
 ✔ Potente para su tamaño, con graves más marcados que su antecesor
 ✔ Batería de hasta 28 h y función powerbank
 
-Compara 3 tiendas, desde 134,00 €. Enlace en la bio.
+Compara 3 tiendas, desde 138,00 €. Enlace en la bio.
 Incluye enlace de afiliado.
 
 #audio #altavoz #Bluetooth #JBL #portátil #IP68 #Auracast
@@ -23,7 +23,7 @@ Incluye enlace de afiliado.
 - 3-10 s · Problema: qué le pasa a playa, piscina y actividades al aire libre sin este producto.
 - 10-24 s · Demostración: enseña en uso estas tres ventajas: Robusto, resistente al agua y al polvo (IP68); Potente para su tamaño, con graves más marcados que su antecesor; Batería de hasta 28 h y función powerbank.
 - 24-28 s · Honestidad: "Ojo, sin micrófono para llamadas ni entrada auxiliar".
-- 28-30 s · Cierre: "Lo encuentras desde 134,00 € aproximadamente, enlace en mi perfil. Es un enlace de afiliado."
+- 28-30 s · Cierre: "Lo encuentras desde 138,00 € aproximadamente, enlace en mi perfil. Es un enlace de afiliado."
 
 ## Consejos
 - Muestra el producto real o fotos propias; los vídeos con uso real convierten mejor.

@@ -13,7 +13,7 @@ Barra compacta 5.1.2 con Dolby Atmos, 9 altavoces, eARC, AirPlay 2 y Chromecast.
 ✔ Construcción sólida y bien acabada
 ✔ App intuitiva con ajustes útiles
 
-Compara 3 tiendas, desde 549,00 €. Enlace en la bio.
+Compara 3 tiendas, desde 531,20 €. Enlace en la bio.
 Incluye enlace de afiliado.
 
 #audio #barradesonido #Bose #DolbyAtmos #512 #AirPlay2 #Chromecast
@@ -23,7 +23,7 @@ Incluye enlace de afiliado.
 - 3-10 s · Problema: qué le pasa a quien quiere una barra de una pieza con buen acabado y app sencilla sin este producto.
 - 10-24 s · Demostración: enseña en uso estas tres ventajas: Gran sensación de anchura y altura; Construcción sólida y bien acabada; App intuitiva con ajustes útiles.
 - 24-28 s · Honestidad: "Ojo, medios congestionados y agudos algo duros en ocasiones".
-- 28-30 s · Cierre: "Lo encuentras desde 549,00 € aproximadamente, enlace en mi perfil. Es un enlace de afiliado."
+- 28-30 s · Cierre: "Lo encuentras desde 531,20 € aproximadamente, enlace en mi perfil. Es un enlace de afiliado."
 
 ## Consejos
 - Muestra el producto real o fotos propias; los vídeos con uso real convierten mejor.

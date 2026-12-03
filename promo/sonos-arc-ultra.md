@@ -13,7 +13,7 @@ Barra 9.1.4 con Dolby Atmos, 14 altavoces, Sound Motion y HDMI eARC, sin subwoof
 ✔ Graves más controlados que en la Arc original
 ✔ Diálogos claros que se integran con la banda sonora
 
-Compara 4 tiendas, desde 899,01 €. Enlace en la bio.
+Compara 4 tiendas, desde 849,00 €. Enlace en la bio.
 Incluye enlace de afiliado.
 
 #audio #barradesonido #Sonos #DolbyAtmos #eARC #914
@@ -23,7 +23,7 @@ Incluye enlace de afiliado.
 - 3-10 s · Problema: qué le pasa a quien quiere dolby atmos con una sola barra sin este producto.
 - 10-24 s · Demostración: enseña en uso estas tres ventajas: Sonido limpio, preciso y espacioso, según What Hi-Fi; Graves más controlados que en la Arc original; Diálogos claros que se integran con la banda sonora.
 - 24-28 s · Honestidad: "Ojo, sin hdmi de paso, solo una salida earc".
-- 28-30 s · Cierre: "Lo encuentras desde 899,01 € aproximadamente, enlace en mi perfil. Es un enlace de afiliado."
+- 28-30 s · Cierre: "Lo encuentras desde 849,00 € aproximadamente, enlace en mi perfil. Es un enlace de afiliado."
 
 ## Consejos
 - Muestra el producto real o fotos propias; los vídeos con uso real convierten mejor.

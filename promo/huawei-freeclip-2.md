@@ -13,7 +13,7 @@ Open-ear de clip con Bluetooth 6.0, IP57, 5,1 g por auricular y hasta 38 h con e
 ✔ Buen sonido para ser un open-ear
 ✔ 9 h por carga y 38 h con estuche, con carga inalámbrica
 
-Compara 3 tiendas, desde 169,00 €. Enlace en la bio.
+Compara 3 tiendas, desde 179,00 €. Enlace en la bio.
 Incluye enlace de afiliado.
 
 #auriculares #openear #clip #deporte #Bluetooth60 #Huawei
@@ -23,7 +23,7 @@ Incluye enlace de afiliado.
 - 3-10 s · Problema: qué le pasa a entrenar o caminar sin aislarse del entorno sin este producto.
 - 10-24 s · Demostración: enseña en uso estas tres ventajas: Muy cómodos y con ajuste seguro; Buen sonido para ser un open-ear; 9 h por carga y 38 h con estuche, con carga inalámbrica.
 - 24-28 s · Honestidad: "Ojo, graves ligeros y sonido que no iguala al de los intraurales cerrados".
-- 28-30 s · Cierre: "Lo encuentras desde 169,00 € aproximadamente, enlace en mi perfil. Es un enlace de afiliado."
+- 28-30 s · Cierre: "Lo encuentras desde 179,00 € aproximadamente, enlace en mi perfil. Es un enlace de afiliado."
 
 ## Consejos
 - Muestra el producto real o fotos propias; los vídeos con uso real convierten mejor.

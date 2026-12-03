@@ -13,7 +13,7 @@ Intraurales con estuche táctil, ANC adaptativo, LDAC y hasta 44 h de autonomía
 ✔ Estuche táctil con muchas funciones
 ✔ Hasta 44 h con estuche (ANC desactivado) y carga rápida de 11 min para 3 h
 
-Compara 3 tiendas, desde 229,99 €. Enlace en la bio.
+Compara 3 tiendas, desde 199,00 €. Enlace en la bio.
 Incluye enlace de afiliado.
 
 #auriculares #gamaalta #ANC #LDAC #estuchetáctil #JBL
@@ -23,7 +23,7 @@ Incluye enlace de afiliado.
 - 3-10 s · Problema: qué le pasa a quien valora las funciones extra, como el estuche con pantalla y auracast sin este producto.
 - 10-24 s · Demostración: enseña en uso estas tres ventajas: Sonido sólido y preciso, con buena claridad a volumen alto; Estuche táctil con muchas funciones; Hasta 44 h con estuche (ANC desactivado) y carga rápida de 11 min para 3 h.
 - 24-28 s · Honestidad: "Ojo, el ajuste puede ser delicado y afectar al sellado y al anc".
-- 28-30 s · Cierre: "Lo encuentras desde 229,99 € aproximadamente, enlace en mi perfil. Es un enlace de afiliado."
+- 28-30 s · Cierre: "Lo encuentras desde 199,00 € aproximadamente, enlace en mi perfil. Es un enlace de afiliado."
 
 ## Consejos
 - Muestra el producto real o fotos propias; los vídeos con uso real convierten mejor.

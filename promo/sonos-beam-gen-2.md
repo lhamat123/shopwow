@@ -13,7 +13,7 @@ Barra compacta de 65 cm con Dolby Atmos virtual, HDMI eARC, Wi-Fi, AirPlay 2 y A
 ✔ Configuración sencilla; Trueplay mejora notablemente el sonido
 ✔ Escena amplia y profunda para su tamaño
 
-Compara 3 tiendas, desde 411,00 €. Enlace en la bio.
+Compara 3 tiendas, desde 349,00 €. Enlace en la bio.
 Incluye enlace de afiliado.
 
 #audio #barradesonido #Sonos #DolbyAtmos #compacta #AirPlay2 #WiFi
@@ -23,7 +23,7 @@ Incluye enlace de afiliado.
 - 3-10 s · Problema: qué le pasa a televisores pequeños o medianos sin este producto.
 - 10-24 s · Demostración: enseña en uso estas tres ventajas: Compacta y con muy buena construcción; Configuración sencilla; Trueplay mejora notablemente el sonido; Escena amplia y profunda para su tamaño.
 - 24-28 s · Honestidad: "Ojo, grave modesto".
-- 28-30 s · Cierre: "Lo encuentras desde 411,00 € aproximadamente, enlace en mi perfil. Es un enlace de afiliado."
+- 28-30 s · Cierre: "Lo encuentras desde 349,00 € aproximadamente, enlace en mi perfil. Es un enlace de afiliado."
 
 ## Consejos
 - Muestra el producto real o fotos propias; los vídeos con uso real convierten mejor.

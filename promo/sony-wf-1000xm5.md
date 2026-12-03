@@ -13,7 +13,7 @@ Intraurales con ANC adaptativo, LDAC y 8 h de autonomía por auricular con cance
 ✔ Sonido detallado y equilibrado, con LDAC en Android
 ✔ Calidad de llamada destacada en los análisis
 
-Compara 3 tiendas, desde 179,00 €. Enlace en la bio.
+Compara 3 tiendas, desde 162,00 €. Enlace en la bio.
 Incluye enlace de afiliado.
 
 #auriculares #truewireless #cancelaciónderuido #Sony #LDAC #gamaalta
@@ -23,7 +23,7 @@ Incluye enlace de afiliado.
 - 3-10 s · Problema: qué le pasa a quien busca cancelación de ruido y sonido de gama alta en formato intraural sin este producto.
 - 10-24 s · Demostración: enseña en uso estas tres ventajas: Cancelación de ruido muy buena, mejor que la de los WF-1000XM4; Sonido detallado y equilibrado, con LDAC en Android; Calidad de llamada destacada en los análisis.
 - 24-28 s · Honestidad: "Ojo, el ajuste en el oído no es firme y exige elegir bien las puntas".
-- 28-30 s · Cierre: "Lo encuentras desde 179,00 € aproximadamente, enlace en mi perfil. Es un enlace de afiliado."
+- 28-30 s · Cierre: "Lo encuentras desde 162,00 € aproximadamente, enlace en mi perfil. Es un enlace de afiliado."
 
 ## Consejos
 - Muestra el producto real o fotos propias; los vídeos con uso real convierten mejor.

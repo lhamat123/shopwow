@@ -13,7 +13,7 @@ Cancelación adaptativa, LDAC, carga inalámbrica y hasta 48 horas con estuche.
 ✔ Gran autonomía
 ✔ App completa
 
-Compara 2 tiendas, desde 95,07 €. Enlace en la bio.
+Compara 2 tiendas, desde 79,99 €. Enlace en la bio.
 Incluye enlace de afiliado.
 
 #auriculares #soundcore #anker
@@ -23,7 +23,7 @@ Incluye enlace de afiliado.
 - 3-10 s · Problema: qué le pasa a quien busca autonomía y sonido potente sin este producto.
 - 10-24 s · Demostración: enseña en uso estas tres ventajas: Cancelación de ruido y Dolby a buen precio; Gran autonomía; App completa.
 - 24-28 s · Honestidad: "Ojo, sin detección automática de uso".
-- 28-30 s · Cierre: "Lo encuentras desde 95,07 € aproximadamente, enlace en mi perfil. Es un enlace de afiliado."
+- 28-30 s · Cierre: "Lo encuentras desde 79,99 € aproximadamente, enlace en mi perfil. Es un enlace de afiliado."
 
 ## Consejos
 - Muestra el producto real o fotos propias; los vídeos con uso real convierten mejor.

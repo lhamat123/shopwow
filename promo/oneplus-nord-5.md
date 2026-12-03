@@ -13,7 +13,7 @@ AMOLED de 6,83 pulgadas a 144 Hz, Snapdragon 8s Gen 3, carga de 80 W y cuatro a�
 ✔ Procesador más potente que el del Nord 4
 ✔ Software fluido, con la tecla Plus Key
 
-Compara 2 tiendas, desde 263,00 €. Enlace en la bio.
+Compara 2 tiendas, desde 321,35 €. Enlace en la bio.
 Incluye enlace de afiliado.
 
 #móvil #OnePlus #Nord #Android #calidadprecio #Snapdragon8sGen3
@@ -23,7 +23,7 @@ Incluye enlace de afiliado.
 - 3-10 s · Problema: qué le pasa a quien prioriza pantalla fluida y rendimiento en juegos sin este producto.
 - 10-24 s · Demostración: enseña en uso estas tres ventajas: Pantalla grande y fluida a 144 Hz; Procesador más potente que el del Nord 4; Software fluido, con la tecla Plus Key.
 - 24-28 s · Honestidad: "Ojo, cámaras sin grandes mejoras; el gran angular decepciona".
-- 28-30 s · Cierre: "Lo encuentras desde 263,00 € aproximadamente, enlace en mi perfil. Es un enlace de afiliado."
+- 28-30 s · Cierre: "Lo encuentras desde 321,35 € aproximadamente, enlace en mi perfil. Es un enlace de afiliado."
 
 ## Consejos
 - Muestra el producto real o fotos propias; los vídeos con uso real convierten mejor.
