@@ -24,6 +24,6 @@ jobs:
         run: |
           git config user.name "bot-precios"
           git config user.email "bot-precios@users.noreply.github.com"
-          git add productos.json sitio promo revisar.txt
+          git add -A
           git diff --staged --quiet || git commit -m "Actualización diaria de precios"
           git push
