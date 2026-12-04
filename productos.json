@@ -40,7 +40,7 @@
           "enlace": "https://www.geeknetic.es/comparador-precios/auriculares-xiaomi-redmi-buds-8-pro-inalambricos-bluetooth-con-cancelacion-de-ruido-triple-microfono-y-dolby-audio-color-azul/comprar/",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         },
         {
           "tienda": "Fnac",
@@ -49,7 +49,7 @@
           "enlace": "https://www.geeknetic.es/comparador-precios/auriculares-xiaomi-redmi-buds-8-pro-inalambricos-bluetooth-con-cancelacion-de-ruido-triple-microfono-y-dolby-audio-color-azul/comprar/",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         },
         {
           "tienda": "Coolmod",
@@ -58,7 +58,7 @@
           "enlace": "https://www.geeknetic.es/comparador-precios/auriculares-xiaomi-redmi-buds-8-pro-inalambricos-bluetooth-con-cancelacion-de-ruido-triple-microfono-y-dolby-audio-color-azul/comprar/",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         },
         {
           "tienda": "Beep",
@@ -67,7 +67,7 @@
           "enlace": "https://www.geeknetic.es/comparador-precios/auriculares-xiaomi-redmi-buds-8-pro-inalambricos-bluetooth-con-cancelacion-de-ruido-triple-microfono-y-dolby-audio-color-azul/comprar/",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         },
         {
           "tienda": "PcComponentes",
@@ -78,7 +78,7 @@
         }
       ],
       "precio_anterior": null,
-      "fecha_precio": "2026-12-03",
+      "fecha_precio": "2026-12-04",
       "gancho": "Cancelación de ruido de hasta 55 dB y 35 horas de autonomía total, sin pagar gama alta.",
       "resumen": "Unos auriculares con cancelación de ruido muy potente para su rango de precio, sonido equilibrado y buen ajuste. Su punto débil es la autonomía con la cancelación activada.",
       "descripcion": "Los Redmi Buds 8 Pro son la evolución de los Buds 6 Pro. Montan un driver dinámico de titanio de 11 mm y dos cerámicos piezoeléctricos de 6,7 mm, con audio Hi-Res, Dolby Audio y códec LDAC.\n\nSu cancelación de ruido híbrida llega a 55 dB y tiene 20 niveles de ajuste. Según el análisis de Mundo Xiaomi, el sonido es equilibrado sin necesidad de ecualizar y los micrófonos de llamada están por encima de lo habitual en su segmento.",
@@ -230,6 +230,10 @@
         {
           "fecha": "2026-12-03",
           "precio": 54.99
+        },
+        {
+          "fecha": "2026-12-04",
+          "precio": 54.99
         }
       ]
     },
@@ -246,7 +250,7 @@
           "enlace": "https://www.geeknetic.es/comparador-precios/auriculares-soundcore-liberty-5-inalambricos-bluetooth-con-cancelacion-adaptativa-de-ruido-microfono-y-proteccion-ip55-negros/comprar/",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         },
         {
           "tienda": "Soundcore (tienda oficial)",
@@ -255,11 +259,11 @@
           "enlace": "https://www.soundcore.com/es/products/a3957-liberty-5-tws-earbuds",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         }
       ],
       "precio_anterior": null,
-      "fecha_precio": "2026-12-03",
+      "fecha_precio": "2026-12-04",
       "gancho": "Cancelación adaptativa, LDAC, carga inalámbrica y hasta 48 horas con estuche.",
       "resumen": "Una opción completa para quien quiere sonido potente, buena app de personalización y carga inalámbrica. El precio varía mucho de una tienda a otra, así que conviene comparar.",
       "descripcion": "Los Soundcore Liberty 5 combinan cancelación de ruido adaptativa, Dolby, seis micrófonos y el códec LDAC. Ofrecen hasta 12 horas por carga y unas 48 con el estuche, que además admite carga inalámbrica.\n\nSu sonido es potente y con graves marcados, y la app de Soundcore permite ecualizar a mano y elegir presets que reducen el bajo.",
@@ -466,6 +470,10 @@
         {
           "fecha": "2026-12-03",
           "precio": 79.99
+        },
+        {
+          "fecha": "2026-12-04",
+          "precio": 79.99
         }
       ],
       "historial_fuente": {
@@ -611,28 +619,30 @@
       "ofertas": [
         {
           "tienda": "El Corte Inglés",
-          "precio": 199.0,
+          "precio": 215.0,
           "envio": "",
           "enlace": "https://comprasmartphone.com/auriculares/apple-airpods-pro-3",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         },
         {
           "tienda": "Amazon.es",
           "precio": 215.0,
           "envio": "",
           "enlace": "https://comprasmartphone.com/auriculares/apple-airpods-pro-3",
-          "afiliado": false
+          "afiliado": false,
+          "stock": true,
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         },
         {
           "tienda": "MediaMarkt",
-          "precio": 199.0,
+          "precio": 215.0,
           "envio": "",
           "enlace": "https://comprasmartphone.com/auriculares/apple-airpods-pro-3",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         },
         {
           "tienda": "PcComponentes",
@@ -642,7 +652,7 @@
           "afiliado": false
         }
       ],
-      "fecha_precio": "2026-12-03",
+      "fecha_precio": "2026-12-04",
       "imagenes": [
         "https://dam.elcorteingles.es/producto/www-001038545742751-00.jpg",
         "https://dam.elcorteingles.es/producto/www-001038545742751-01.jpg",
@@ -674,6 +684,10 @@
         {
           "fecha": "2026-12-03",
           "precio": 199.0
+        },
+        {
+          "fecha": "2026-12-04",
+          "precio": 215.0
         }
       ]
     },
@@ -810,7 +824,7 @@
           "enlace": "https://comprasmartphone.com/auriculares/bose-quietcomfort-ultra-earbuds-gen-2",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         },
         {
           "tienda": "PcComponentes",
@@ -826,7 +840,7 @@
           "enlace": "https://comprasmartphone.com/auriculares/bose-quietcomfort-ultra-earbuds-gen-2",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         },
         {
           "tienda": "iElectro",
@@ -835,10 +849,10 @@
           "enlace": "https://www.ielectro.es/product/bose-quietcomfort-ultra-earbuds-2a-generacion-blancos-auriculares-inear-true-wireless",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         }
       ],
-      "fecha_precio": "2026-12-03",
+      "fecha_precio": "2026-12-04",
       "imagenes": [
         "https://img.pccomponentes.com/articles/1095/10955983/1980-auriculares-bose-quiet-comfort-ultra-inalambricos-bluetooth-tws-con-cancelacion-de-ruido-blancos.jpg",
         "https://img.pccomponentes.com/articles/1101/11015320/1435-auriculares-bose-quietcomfort-ultra-inalambricos-bluetooth-con-cancelacion-de-ruido-microfono-y-proteccion-ipx4-color-violeta.jpg",
@@ -867,6 +881,10 @@
       "historial": [
         {
           "fecha": "2026-12-03",
+          "precio": 199.95
+        },
+        {
+          "fecha": "2026-12-04",
           "precio": 199.95
         }
       ]
@@ -1003,7 +1021,7 @@
           "enlace": "https://comprasmartphone.com/auriculares/google-pixel-buds-pro-2",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         },
         {
           "tienda": "Powerplanet",
@@ -1012,7 +1030,7 @@
           "enlace": "https://comprasmartphone.com/auriculares/google-pixel-buds-pro-2",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         },
         {
           "tienda": "MediaMarkt",
@@ -1029,7 +1047,7 @@
           "afiliado": false
         }
       ],
-      "fecha_precio": "2026-12-03",
+      "fecha_precio": "2026-12-04",
       "imagenes": [
         "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_143194139/fee_786_587_png",
         "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_143194132?x=697&y=523&format=webp&quality=60&sp=yes&strip=yes&trim=yes&ex=697&ey=523&align=center&resizesource&unsharp=0.5x0.5",
@@ -1060,6 +1078,10 @@
       "historial": [
         {
           "fecha": "2026-12-03",
+          "precio": 199.0
+        },
+        {
+          "fecha": "2026-12-04",
           "precio": 199.0
         }
       ]
@@ -1192,7 +1214,7 @@
           "enlace": "https://www.geeknetic.es/comparador-precios/auriculares-huawei-freeclip-2-inalambricos-bluetooth-6punto0-open-ear-ip57-microfono-morado/comprar/",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         },
         {
           "tienda": "Fnac",
@@ -1201,7 +1223,7 @@
           "enlace": "https://www.geeknetic.es/comparador-precios/auriculares-huawei-freeclip-2-inalambricos-bluetooth-true-wireless-para-musica-con-control-tactil-y-proteccion-ip57-color-blanco/comprar/",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         },
         {
           "tienda": "PcComponentes",
@@ -1210,10 +1232,10 @@
           "enlace": "https://www.geeknetic.es/comparador-precios/auriculares-huawei-freeclip-2-inalambricos-bluetooth-6punto0-open-ear-ip57-microfono-morado/comprar/",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         }
       ],
-      "fecha_precio": "2026-12-03",
+      "fecha_precio": "2026-12-04",
       "imagenes": [
         "https://www.vodafone.es/c/tienda/tol/img/1500392854340/frontal-huawei-buds-freeclip-2-azul/",
         "https://www.vodafone.es/c/tienda/tol/img/1500392854692/trasera-huawei-buds-freeclip-2-azul/",
@@ -1243,6 +1265,10 @@
       "historial": [
         {
           "fecha": "2026-12-03",
+          "precio": 179.0
+        },
+        {
+          "fecha": "2026-12-04",
           "precio": 179.0
         }
       ]
@@ -1380,7 +1406,7 @@
           "enlace": "https://www.geeknetic.es/comparador-precios/auriculares-jbl-tour-pro-3-inalambricos-bluetooth-para-llamadas-musica-y-deporte-con-control-tactil-negros/comprar/",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         },
         {
           "tienda": "MediaMarkt",
@@ -1389,7 +1415,7 @@
           "enlace": "https://www.geeknetic.es/comparador-precios/auriculares-jbl-tour-pro-3-inalambricos-bluetooth-para-llamadas-musica-y-deporte-con-control-tactil-negros/comprar/",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         },
         {
           "tienda": "El Corte Inglés",
@@ -1398,10 +1424,10 @@
           "enlace": "https://www.geeknetic.es/comparador-precios/auriculares-jbl-tour-pro-3-inalambricos-bluetooth-para-llamadas-musica-y-deporte-con-control-tactil-negros/comprar/",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         }
       ],
-      "fecha_precio": "2026-12-03",
+      "fecha_precio": "2026-12-04",
       "imagenes": [
         "https://audio46.com/cdn/shop/files/jbl-tour-pro-3-black-case-earbud-front_740x.png?v=1762467869",
         "https://audio46.com/cdn/shop/files/jbl-tour-pro-3-black-case-front-screen_740x.png?v=1731950958",
@@ -1435,6 +1461,10 @@
       "historial": [
         {
           "fecha": "2026-12-03",
+          "precio": 199.0
+        },
+        {
+          "fecha": "2026-12-04",
           "precio": 199.0
         }
       ]
@@ -1570,7 +1600,7 @@
           "enlace": "https://www.geeknetic.es/comparador-precios/auriculares-jbl-tune-beam-2-inalambricos-bluetooth-5punto3-con-cancelacion-de-ruido-resistentes-ip54-uso-llamadas-y-musica-color-negro/comprar/",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         },
         {
           "tienda": "MediaMarkt",
@@ -1579,7 +1609,7 @@
           "enlace": "https://www.geeknetic.es/comparador-precios/auriculares-jbl-tune-beam-2-inalambricos-bluetooth-5punto3-con-cancelacion-de-ruido-resistentes-ip54-uso-llamadas-y-musica-color-negro/comprar/",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         },
         {
           "tienda": "Fnac",
@@ -1588,10 +1618,10 @@
           "enlace": "https://www.geeknetic.es/comparador-precios/auriculares-jbl-tune-beam-2-inalambricos-bluetooth-5punto3-con-cancelacion-de-ruido-resistentes-ip54-uso-llamadas-y-musica-color-negro/comprar/",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         }
       ],
-      "fecha_precio": "2026-12-03",
+      "fecha_precio": "2026-12-04",
       "imagenes": [
         "https://img.pccomponentes.com/articles/1089/10899144/1822-auriculares-jbl-tune-beam-2-inalambricos-bluetooth-53-con-cancelacion-de-ruido-resistentes-ip54-uso-llamadas-y-musica-color-negro.jpg",
         "https://acf.geeknetic.es/cpi/imgp/products/34314/34314-auriculares-jbl-tune-beam-2-inalambricos-bluetooth-5punto3-con-cancelacion-de-ruido-resistentes-ip54-uso-llamadas-y-musica-color-negro-1763828808.png"
@@ -1619,6 +1649,10 @@
       "historial": [
         {
           "fecha": "2026-12-03",
+          "precio": 69.99
+        },
+        {
+          "fecha": "2026-12-04",
           "precio": 69.99
         }
       ]
@@ -1906,12 +1940,12 @@
       "ofertas": [
         {
           "tienda": "El Corte Inglés",
-          "precio": 139.0,
+          "precio": 125.0,
           "envio": "Envío gratuito; versión negra",
           "enlace": "https://www.geeknetic.es/comparador-precios/auriculares-nothing-ear-3-inalambricos-bluetooth-con-cancelacion-de-ruido-y-super-mic-in-ear/comprar/",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         },
         {
           "tienda": "PcComponentes",
@@ -1920,7 +1954,7 @@
           "enlace": "https://www.geeknetic.es/comparador-precios/nothing-ear-3-auriculares-bluetooth-con-cancelacion-activa-de-ruido-blancos/comprar/",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         },
         {
           "tienda": "Fnac",
@@ -1929,10 +1963,10 @@
           "enlace": "https://www.geeknetic.es/comparador-precios/nothing-ear-3-auriculares-bluetooth-con-cancelacion-activa-de-ruido-blancos/comprar/",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         }
       ],
-      "fecha_precio": "2026-12-03",
+      "fecha_precio": "2026-12-04",
       "imagenes": [
         "https://acf.geeknetic.es/cpi/imgp/products/30829/30829-nothing-ear-3-auriculares-bluetooth-con-cancelacion-activa-de-ruido-blancos-1758363960.png",
         "https://acf.geeknetic.es/cpi/imgp/products/30827/30827-auriculares-nothing-ear-3-inalambricos-bluetooth-con-cancelacion-de-ruido-y-super-mic-in-ear-1758363513.png",
@@ -1959,6 +1993,10 @@
         {
           "fecha": "2026-12-03",
           "precio": 139.0
+        },
+        {
+          "fecha": "2026-12-04",
+          "precio": 125.0
         }
       ]
     },
@@ -2417,7 +2455,7 @@
           "enlace": "https://comprasmartphone.com/auriculares/samsung-galaxy-buds3-fe",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         },
         {
           "tienda": "Fnac",
@@ -2426,7 +2464,7 @@
           "enlace": "https://comprasmartphone.com/auriculares/samsung-galaxy-buds3-fe",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         },
         {
           "tienda": "PcComponentes",
@@ -2436,7 +2474,7 @@
           "afiliado": false
         }
       ],
-      "fecha_precio": "2026-12-03",
+      "fecha_precio": "2026-12-04",
       "imagenes": [
         "https://img.pccomponentes.com/articles/1095/10950174/1921-samsung-galaxy-buds3-fe-auriculares-bluetooth-ergonomicos-con-cancelacion-activa-de-ruido-gris.jpg",
         "https://thumb.pccomponentes.com/w-530-530/articles/1095/10950174/2156-samsung-galaxy-buds3-fe-auriculares-bluetooth-ergonomicos-con-cancelacion-activa-de-ruido-gris-comprar.jpg",
@@ -2466,6 +2504,10 @@
       "historial": [
         {
           "fecha": "2026-12-03",
+          "precio": 88.76
+        },
+        {
+          "fecha": "2026-12-04",
           "precio": 88.76
         }
       ]
@@ -2770,7 +2812,7 @@
           "enlace": "https://www.geeknetic.es/comparador-precios/shokz-openfit-2-plus-auriculares-open-ear-inalambricos-bluetooth-negros/comprar/",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         },
         {
           "tienda": "PcComponentes",
@@ -2779,7 +2821,7 @@
           "enlace": "https://www.geeknetic.es/comparador-precios/shokz-openfit-2-plus-auriculares-open-ear-inalambricos-bluetooth-negros/comprar/",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         },
         {
           "tienda": "Fnac",
@@ -2788,7 +2830,7 @@
           "enlace": "https://www.geeknetic.es/comparador-precios/shokz-openfit-2-plus-auriculares-open-ear-inalambricos-bluetooth-negros/comprar/",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         },
         {
           "tienda": "El Corte Inglés",
@@ -2797,10 +2839,10 @@
           "enlace": "https://www.geeknetic.es/comparador-precios/shokz-openfit-2-plus-auriculares-open-ear-inalambricos-bluetooth-negros/comprar/",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         }
       ],
-      "fecha_precio": "2026-12-03",
+      "fecha_precio": "2026-12-04",
       "imagenes": [
         "https://acf.geeknetic.es/cpi/imgp/products/34066/34066-shokz-openfit-2-plus-auriculares-open-ear-inalambricos-bluetooth-negros-1763416604.png",
         "https://cdn.mantel.com/images/product.php?image_id=231377",
@@ -2830,6 +2872,10 @@
       "historial": [
         {
           "fecha": "2026-12-03",
+          "precio": 139.0
+        },
+        {
+          "fecha": "2026-12-04",
           "precio": 139.0
         }
       ]
@@ -2973,7 +3019,7 @@
           "enlace": "https://comprasmartphone.com/auriculares/sony-wf-1000xm5",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         },
         {
           "tienda": "Fnac",
@@ -2982,10 +3028,10 @@
           "enlace": "https://comprasmartphone.com/auriculares/sony-wf-1000xm5",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         }
       ],
-      "fecha_precio": "2026-12-03",
+      "fecha_precio": "2026-12-04",
       "imagenes": [
         "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_146546751/fee_786_587_png",
         "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_146546754?x=697&y=523&format=webp&quality=60&sp=yes&strip=yes&trim=yes&ex=697&ey=523&align=center&resizesource&unsharp=0.5x0.5",
@@ -3015,6 +3061,10 @@
       "historial": [
         {
           "fecha": "2026-12-03",
+          "precio": 162.0
+        },
+        {
+          "fecha": "2026-12-04",
           "precio": 162.0
         }
       ]
@@ -3146,7 +3196,7 @@
           "enlace": "https://comprasmartphone.com/auriculares/sony-wf-c510",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         },
         {
           "tienda": "Amazon",
@@ -3155,7 +3205,7 @@
           "enlace": "https://comprasmartphone.com/auriculares/sony-wf-c510",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         },
         {
           "tienda": "Fnac",
@@ -3164,7 +3214,7 @@
           "enlace": "https://comprasmartphone.com/auriculares/sony-wf-c510",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         },
         {
           "tienda": "PcComponentes",
@@ -3173,10 +3223,10 @@
           "enlace": "https://comprasmartphone.com/auriculares/sony-wf-c510",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         }
       ],
-      "fecha_precio": "2026-12-03",
+      "fecha_precio": "2026-12-04",
       "imagenes": [
         "https://d2e6ccujb3mkqf.cloudfront.net/5a47204a-2e04-49f9-a459-db218a61dc60-1_b89b4b2e-7ef5-48ae-928b-b07e9d8751b4.jpg",
         "https://heyupnow.com/cdn/shop/files/Frame5_21.png?v=1725250463",
@@ -3198,6 +3248,10 @@
       "historial": [
         {
           "fecha": "2026-12-03",
+          "precio": 35.9
+        },
+        {
+          "fecha": "2026-12-04",
           "precio": 35.9
         }
       ]
@@ -3329,24 +3383,24 @@
       "ofertas": [
         {
           "tienda": "Amazon.es",
-          "precio": 249.0,
+          "precio": 248.51,
           "envio": "Versión Midnight Blue",
           "enlace": "https://www.globerada.com/precios/technics-eah-az100.html",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         },
         {
           "tienda": "Pixmania",
-          "precio": 249.0,
+          "precio": 248.51,
           "envio": "Versión negra",
           "enlace": "https://www.globerada.com/precios/technics-eah-az100.html",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         }
       ],
-      "fecha_precio": "2026-12-03",
+      "fecha_precio": "2026-12-04",
       "imagenes": [
         "https://panasonic.com/content/dam/technics/uk/en/pim/dam/EA/EAH-AZ/EAH-AZ100E/ast-3312303.jpg",
         "https://panasonic.scene7.com/is/image/Panasonic/ast-2601217-31?fmt=png-alpha&wid=644&hei=644",
@@ -3381,6 +3435,10 @@
         {
           "fecha": "2026-12-03",
           "precio": 249.0
+        },
+        {
+          "fecha": "2026-12-04",
+          "precio": 248.51
         }
       ]
     },
@@ -3514,7 +3572,7 @@
           "enlace": "https://comprasmartphone.com/auriculares/xiaomi-redmi-buds-6-pro",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         },
         {
           "tienda": "Powerplanet",
@@ -3523,7 +3581,7 @@
           "enlace": "https://comprasmartphone.com/auriculares/xiaomi-redmi-buds-6-pro",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         },
         {
           "tienda": "Amazon",
@@ -3532,7 +3590,7 @@
           "enlace": "https://comprasmartphone.com/auriculares/xiaomi-redmi-buds-6-pro",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         },
         {
           "tienda": "Fnac",
@@ -3541,10 +3599,10 @@
           "enlace": "https://comprasmartphone.com/auriculares/xiaomi-redmi-buds-6-pro",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         }
       ],
-      "fecha_precio": "2026-12-03",
+      "fecha_precio": "2026-12-04",
       "imagenes": [
         "https://comprasmartphone.com/_next/image?url=https%3A%2F%2Fstorage.comprasmartphone.com%2Fheadphones%2Fxiaomi-redmi-buds-6-pro.png&w=3840&q=75",
         "https://comprasmartphone.com/auriculares/xiaomi-redmi-buds-6-pro/opengraph-image-yhq7m8?55ba06a1a08876ce",
@@ -3569,6 +3627,10 @@
       "historial": [
         {
           "fecha": "2026-12-03",
+          "precio": 44.99
+        },
+        {
+          "fecha": "2026-12-04",
           "precio": 44.99
         }
       ]
@@ -3878,7 +3940,7 @@
           "enlace": "https://www.geeknetic.es/comparador-precios/apple-iphone-17-256gb-blanco/comprar/",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         },
         {
           "tienda": "MediaMarkt",
@@ -3887,7 +3949,7 @@
           "enlace": "https://www.geeknetic.es/comparador-precios/apple-iphone-17-256gb-blanco/comprar/",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         },
         {
           "tienda": "PcComponentes",
@@ -3896,10 +3958,10 @@
           "enlace": "https://www.geeknetic.es/comparador-precios/apple-iphone-17-256gb-lavanda/comprar/",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         }
       ],
-      "fecha_precio": "2026-12-03",
+      "fecha_precio": "2026-12-04",
       "imagenes": [
         "https://acf.geeknetic.es/cpi/imgp/products/44230/44230-apple-iphone-17-256gb-blanco-1782351427.png",
         "https://acf.geeknetic.es/cpi/imgp/products/44229/44229-apple-iphone-17-256gb-lavanda-1782351241.png",
@@ -3924,6 +3986,10 @@
       "historial": [
         {
           "fecha": "2026-12-03",
+          "precio": 959.0
+        },
+        {
+          "fecha": "2026-12-04",
           "precio": 959.0
         }
       ]
@@ -4405,21 +4471,21 @@
       "ofertas": [
         {
           "tienda": "Fnac",
-          "precio": 266.71,
+          "precio": 299.95,
           "envio": "Versión 8/256 GB, precio según el comparador m8d",
           "enlace": "https://m8d.io/moviles/honor-400-lite/",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         },
         {
           "tienda": "Amazon.es",
-          "precio": 266.71,
+          "precio": 299.95,
           "envio": "Versión 8/256 GB, precio según el comparador m8d",
           "enlace": "https://m8d.io/moviles/honor-400-lite/",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         },
         {
           "tienda": "PcComponentes",
@@ -4429,7 +4495,7 @@
           "afiliado": false
         }
       ],
-      "fecha_precio": "2026-12-03",
+      "fecha_precio": "2026-12-04",
       "imagenes": [
         "https://img.pccomponentes.com/articles/1088/10883709/1851-honor-400-lite-5g-8gb-256gb-67-negro-foto.jpg",
         "https://thumb.pccomponentes.com/w-530-530/articles/1088/10883709/2370-honor-400-lite-5g-8gb-256gb-67-negro-48eb28fc-c809-4974-a818-3474c2cf12f7.jpg",
@@ -4464,6 +4530,10 @@
         {
           "fecha": "2026-12-03",
           "precio": 266.71
+        },
+        {
+          "fecha": "2026-12-04",
+          "precio": 299.95
         }
       ]
     },
@@ -4771,7 +4841,7 @@
           "enlace": "https://comprasmartphone.com/telefonos/motorola-moto-g86-5g",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         },
         {
           "tienda": "Amazon.es",
@@ -4780,7 +4850,7 @@
           "enlace": "https://comprasmartphone.com/telefonos/motorola-moto-g86-5g",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         },
         {
           "tienda": "PcComponentes",
@@ -4790,7 +4860,7 @@
           "afiliado": false
         }
       ],
-      "fecha_precio": "2026-12-03",
+      "fecha_precio": "2026-12-04",
       "imagenes": [
         "https://img.pccomponentes.com/articles/1091/10918364/1769-motorola-moto-g86-5g-8gb-256gb-667-golden-cypress.jpg",
         "https://thumb.pccomponentes.com/w-530-530/articles/1091/10918364/2999-motorola-moto-g86-5g-8gb-256gb-667-golden-cypress-comprar.jpg",
@@ -4821,6 +4891,10 @@
       "historial": [
         {
           "fecha": "2026-12-03",
+          "precio": 259.0
+        },
+        {
+          "fecha": "2026-12-04",
           "precio": 259.0
         }
       ]
@@ -4968,10 +5042,10 @@
           "enlace": "https://comprasmartphone.com/telefonos/nothing-phone-3",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         }
       ],
-      "fecha_precio": "2026-12-03",
+      "fecha_precio": "2026-12-04",
       "imagenes": [
         "https://img.pccomponentes.com/articles/1092/10928850/1535-nothing-phone-3-5g-12gb-256gb-667-negro.jpg",
         "https://thumb.pccomponentes.com/w-530-530/articles/1092/10928850/355-nothing-phone-3-5g-12gb-256gb-667-negro-foto.jpg",
@@ -5005,6 +5079,10 @@
       "historial": [
         {
           "fecha": "2026-12-03",
+          "precio": 479.0
+        },
+        {
+          "fecha": "2026-12-04",
           "precio": 479.0
         }
       ]
@@ -5494,10 +5572,10 @@
           "enlace": "https://comprasmartphone.com/telefonos/oneplus-nord-5",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         }
       ],
-      "fecha_precio": "2026-12-03",
+      "fecha_precio": "2026-12-04",
       "imagenes": [
         "https://img.pccomponentes.com/articles/1093/10937274/1226-oneplus-nord-5-5g-8gb-256gb-683-phantom-grey.jpg",
         "https://thumb.pccomponentes.com/w-530-530/articles/1093/10937274/2242-oneplus-nord-5-5g-8gb-256gb-683-phantom-grey-comprar.jpg",
@@ -5531,6 +5609,10 @@
       "historial": [
         {
           "fecha": "2026-12-03",
+          "precio": 321.35
+        },
+        {
+          "fecha": "2026-12-04",
           "precio": 321.35
         }
       ]
@@ -7253,7 +7335,7 @@
           "enlace": "https://www.geeknetic.es/comparador-precios/apple-airpods-max-medianoche/comprar/",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         },
         {
           "tienda": "Powerplanet",
@@ -7263,7 +7345,7 @@
           "afiliado": false
         }
       ],
-      "fecha_precio": "2026-12-03",
+      "fecha_precio": "2026-12-04",
       "imagenes": [
         "https://img.pccomponentes.com/articles/1085/10854905/1559-apple-airpods-max-medianoche.jpg",
         "https://acf.geeknetic.es/cpi/imgp/products/18924/18924-apple-airpods-max-medianoche-1733783580.png",
@@ -7292,6 +7374,10 @@
       "historial": [
         {
           "fecha": "2026-12-03",
+          "precio": 579.0
+        },
+        {
+          "fecha": "2026-12-04",
           "precio": 579.0
         }
       ]
@@ -7433,15 +7519,15 @@
         },
         {
           "tienda": "PcComponentes",
-          "precio": 319.99,
+          "precio": 318.96,
           "envio": "Envío gratis",
           "enlace": "https://comprasmartphone.com/auriculares/bose-quietcomfort-ultra",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         }
       ],
-      "fecha_precio": "2026-12-03",
+      "fecha_precio": "2026-12-04",
       "imagenes": [
         "https://www.powerplanetonline.com/cdnassets/products/101047/bose-quietcomfort-ultra-2-gen-headphones-blanco-1_l_sf.webp?w=1280&q=75&format=webp",
         "https://www.powerplanetonline.com/cdnassets/products/101047/bose-quietcomfort-ultra-2-gen-headphones-blanco-5_ad_l.jpg?w=1280&q=75&format=webp",
@@ -7468,6 +7554,10 @@
         {
           "fecha": "2026-12-03",
           "precio": 319.99
+        },
+        {
+          "fecha": "2026-12-04",
+          "precio": 318.96
         }
       ]
     },
@@ -7607,7 +7697,7 @@
           "enlace": "https://comprasmartphone.com/barras-de-sonido/bose-smart-ultra-soundbar",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         },
         {
           "tienda": "Amazon.es",
@@ -7616,7 +7706,7 @@
           "enlace": "https://comprasmartphone.com/barras-de-sonido/bose-smart-ultra-soundbar",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         },
         {
           "tienda": "El Corte Inglés",
@@ -7625,10 +7715,10 @@
           "enlace": "https://comprasmartphone.com/barras-de-sonido/bose-smart-ultra-soundbar",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         }
       ],
-      "fecha_precio": "2026-12-03",
+      "fecha_precio": "2026-12-04",
       "imagenes": [
         "https://assets.bosecreative.com/transform/1735f33c-b1a1-4cc7-af91-cb59ac2a83ba/SB900_Black_12_RGB?io=width:816,height:667,transform:fit",
         "https://assets.bosecreative.com/transform/cb19d056-6c27-40c1-9884-a091a8e9ceb1/SF_SUSB_Design_456x456_x2?quality=95",
@@ -7658,6 +7748,10 @@
       "historial": [
         {
           "fecha": "2026-12-03",
+          "precio": 531.2
+        },
+        {
+          "fecha": "2026-12-04",
           "precio": 531.2
         }
       ]
@@ -7804,7 +7898,7 @@
           "enlace": "https://comprasmartphone.com/altavoces/bose-soundlink-max",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         },
         {
           "tienda": "MediaMarkt",
@@ -7821,7 +7915,7 @@
           "afiliado": false
         }
       ],
-      "fecha_precio": "2026-12-03",
+      "fecha_precio": "2026-12-04",
       "imagenes": [
         "https://dam.elcorteingles.es/producto/www-001038545239766-00.jpg",
         "https://dam.elcorteingles.es/producto/www-001038545239766-01.jpg",
@@ -7847,6 +7941,10 @@
       "historial": [
         {
           "fecha": "2026-12-03",
+          "precio": 280.64
+        },
+        {
+          "fecha": "2026-12-04",
           "precio": 280.64
         }
       ]
@@ -8178,10 +8276,10 @@
           "enlace": "https://comprasmartphone.com/altavoces/jbl-charge-6",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         }
       ],
-      "fecha_precio": "2026-12-03",
+      "fecha_precio": "2026-12-04",
       "imagenes": [
         "https://img.pccomponentes.com/articles/1091/10912918/1135-altavoces-jbl-de-2-vias-inalambricos-45w-bluetooth-cilindricos-azul-usb-c.jpg",
         "https://thumb.pccomponentes.com/w-530-530/articles/1091/10912918/262-altavoces-jbl-de-2-vias-inalambricos-45w-bluetooth-cilindricos-azul-usb-c-comprar.jpg",
@@ -8211,6 +8309,10 @@
       "historial": [
         {
           "fecha": "2026-12-03",
+          "precio": 139.0
+        },
+        {
+          "fecha": "2026-12-04",
           "precio": 139.0
         }
       ]
@@ -8349,7 +8451,7 @@
           "enlace": "https://comprasmartphone.com/altavoces/jbl-flip-7",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         },
         {
           "tienda": "Fnac",
@@ -8358,7 +8460,7 @@
           "enlace": "https://comprasmartphone.com/altavoces/jbl-flip-7",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         },
         {
           "tienda": "Amazon.es",
@@ -8375,7 +8477,7 @@
           "afiliado": false
         }
       ],
-      "fecha_precio": "2026-12-03",
+      "fecha_precio": "2026-12-04",
       "imagenes": [
         "https://img.pccomponentes.com/articles/1088/10886684/1665-altavoces-jbl-flip-7-portatiles-bluetooth-35w-ip68-16h-autonomia-auracast-rojo.jpg",
         "https://thumb.pccomponentes.com/w-530-530/articles/1088/10886684/2283-altavoces-jbl-flip-7-portatiles-bluetooth-35w-ip68-16h-autonomia-auracast-rojo-comprar.jpg",
@@ -8401,6 +8503,10 @@
       "historial": [
         {
           "fecha": "2026-12-03",
+          "precio": 89.9
+        },
+        {
+          "fecha": "2026-12-04",
           "precio": 89.9
         }
       ]
@@ -8536,30 +8642,30 @@
       "ofertas": [
         {
           "tienda": "Powerplanet",
-          "precio": 668.89,
+          "precio": 652.0,
           "envio": "14 € de envío; versión negra",
           "enlace": "https://comprasmartphone.com/barras-de-sonido/lg-s95tr",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         },
         {
           "tienda": "El Corte Inglés",
-          "precio": 668.89,
+          "precio": 652.0,
           "envio": "Envío gratis; disponible en 10 días laborables",
           "enlace": "https://comprasmartphone.com/barras-de-sonido/lg-s95tr",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         },
         {
           "tienda": "Fnac",
-          "precio": 668.89,
+          "precio": 652.0,
           "envio": "Envío gratis; vendido por Digital Bay Srl",
           "enlace": "https://comprasmartphone.com/barras-de-sonido/lg-s95tr",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         },
         {
           "tienda": "PcComponentes",
@@ -8569,7 +8675,7 @@
           "afiliado": false
         }
       ],
-      "fecha_precio": "2026-12-03",
+      "fecha_precio": "2026-12-04",
       "imagenes": [
         "https://img.pccomponentes.com/articles/1084/10847149/134-lg-s95tr-barra-de-sonido-915-810w-negro-b3c3ff44-cedf-46ff-9471-09faa1aa25c3.jpg",
         "https://thumb.pccomponentes.com/w-530-530/articles/1084/10847149/2118-lg-s95tr-barra-de-sonido-915-810w-negro-fdf557d8-c868-44e2-8954-ab4db705b9d1.jpg",
@@ -8596,6 +8702,10 @@
         {
           "fecha": "2026-12-03",
           "precio": 668.89
+        },
+        {
+          "fecha": "2026-12-04",
+          "precio": 652.0
         }
       ]
     },
@@ -8729,7 +8839,7 @@
           "enlace": "https://comprasmartphone.com/altavoces/marshall-emberton-iii",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         },
         {
           "tienda": "El Corte Inglés",
@@ -8738,7 +8848,7 @@
           "enlace": "https://comprasmartphone.com/altavoces/marshall-emberton-iii",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         },
         {
           "tienda": "Powerplanet",
@@ -8754,10 +8864,10 @@
           "enlace": "https://comprasmartphone.com/altavoces/marshall-emberton-iii",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         }
       ],
-      "fecha_precio": "2026-12-03",
+      "fecha_precio": "2026-12-04",
       "imagenes": [
         "https://www.powerplanetonline.com/cdnassets/products/95256/1_l_sf.webp?w=1280&q=75&format=webp",
         "https://www.powerplanetonline.com/cdnassets/products/95256/3_ad_l.jpg?w=1280&q=75&format=webp",
@@ -8787,6 +8897,10 @@
       "historial": [
         {
           "fecha": "2026-12-03",
+          "precio": 119.0
+        },
+        {
+          "fecha": "2026-12-04",
           "precio": 119.0
         }
       ]
@@ -8920,33 +9034,33 @@
       "ofertas": [
         {
           "tienda": "MediaMarkt",
-          "precio": 239.47,
+          "precio": 238.94,
           "envio": "Envío gratis; versión negra",
           "enlace": "https://www.geeknetic.es/comparador-precios/auricular-nothing-headphone-1-bluetooth-5punto3-anc-hi-res-audio-35-80h-autonomia-negro/comprar/",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         },
         {
           "tienda": "Beep",
-          "precio": 239.47,
+          "precio": 238.94,
           "envio": "Envío gratis; versión negra",
           "enlace": "https://www.geeknetic.es/comparador-precios/auricular-nothing-headphone-1-bluetooth-5punto3-anc-hi-res-audio-35-80h-autonomia-negro/comprar/",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         },
         {
           "tienda": "PcComponentes",
-          "precio": 239.47,
+          "precio": 238.94,
           "envio": "Envío gratis; versión negra",
           "enlace": "https://www.geeknetic.es/comparador-precios/auricular-nothing-headphone-1-bluetooth-5punto3-anc-hi-res-audio-35-80h-autonomia-negro/comprar/",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         }
       ],
-      "fecha_precio": "2026-12-03",
+      "fecha_precio": "2026-12-04",
       "imagenes": [
         "https://us.kef.com/cdn/shop/files/nothing-headphone-1_ppsbknt01a_product__front-side.png?v=1786949960",
         "https://us.kef.com/cdn/shop/files/nothing-headphone-1_ppsbknt01a_product__front.png?v=1786949960&width=3840",
@@ -8973,6 +9087,10 @@
         {
           "fecha": "2026-12-03",
           "precio": 239.47
+        },
+        {
+          "fecha": "2026-12-04",
+          "precio": 238.94
         }
       ]
     },
@@ -9108,12 +9226,12 @@
       "ofertas": [
         {
           "tienda": "Amazon.es",
-          "precio": 990.0,
+          "precio": 957.0,
           "envio": "Versión negra; bajo pedido",
           "enlace": "https://comprasmartphone.com/barras-de-sonido/samsung-barra-de-sonido-hw-q990f",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         },
         {
           "tienda": "Eroski",
@@ -9124,15 +9242,15 @@
         },
         {
           "tienda": "Carrefour",
-          "precio": 990.0,
+          "precio": 957.0,
           "envio": "Marketplace; envío estándar 3-5 días laborables",
           "enlace": "https://comprasmartphone.com/barras-de-sonido/samsung-barra-de-sonido-hw-q990f",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         }
       ],
-      "fecha_precio": "2026-12-03",
+      "fecha_precio": "2026-12-04",
       "imagenes": [
         "https://thumb.pccomponentes.com/w-530-530/articles/1088/10888805/1927-barra-de-sonido-samsung-hw-q990f-zf-inalambrica-756w-dolby-atmos-q-symphony-subwoofer-300w-opiniones.jpg",
         "https://thumb.pccomponentes.com/w-530-530/articles/1088/10888805/2486-barra-de-sonido-samsung-hw-q990f-zf-inalambrica-756w-dolby-atmos-q-symphony-subwoofer-300w-review.jpg",
@@ -9163,6 +9281,10 @@
         {
           "fecha": "2026-12-03",
           "precio": 990.0
+        },
+        {
+          "fecha": "2026-12-04",
+          "precio": 957.0
         }
       ]
     },
@@ -9471,7 +9593,7 @@
           "enlace": "https://www.sonos.com/es-es/shop/arc-ultra",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         },
         {
           "tienda": "Radio Colón",
@@ -9480,7 +9602,7 @@
           "enlace": "https://www.radiocolon.com/sonos-arc.html",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         },
         {
           "tienda": "Fnac",
@@ -9497,7 +9619,7 @@
           "afiliado": false
         }
       ],
-      "fecha_precio": "2026-12-03",
+      "fecha_precio": "2026-12-04",
       "imagenes": [
         "https://img.pccomponentes.com/articles/1095/10953647/1551-barra-de-sonido-sonos-arc-ultra-wi-fi-hdmi-914-alexa-airplay-2-negro.jpg",
         "https://thumb.pccomponentes.com/w-530-530/articles/1095/10953647/2962-barra-de-sonido-sonos-arc-ultra-wi-fi-hdmi-914-alexa-airplay-2-negro-comprar.jpg",
@@ -9527,6 +9649,10 @@
       "historial": [
         {
           "fecha": "2026-12-03",
+          "precio": 849.0
+        },
+        {
+          "fecha": "2026-12-04",
           "precio": 849.0
         }
       ]
@@ -9667,7 +9793,7 @@
           "enlace": "https://comprasmartphone.com/altavoces/sonos-beam-gen-2",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         },
         {
           "tienda": "Amazon.es",
@@ -9676,7 +9802,7 @@
           "enlace": "https://comprasmartphone.com/altavoces/sonos-beam-gen-2",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         },
         {
           "tienda": "MediaMarkt",
@@ -9685,10 +9811,10 @@
           "enlace": "https://comprasmartphone.com/altavoces/sonos-beam-gen-2",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         }
       ],
-      "fecha_precio": "2026-12-03",
+      "fecha_precio": "2026-12-04",
       "imagenes": [
         "https://www.powerplanetonline.com/cdnassets/products/107270/sonos-barra-de-sonido-beam-gen-2-negro-principal_l.webp?w=1280&q=75&format=webp",
         "https://www.powerplanetonline.com/cdnassets/products/107270/sonos-barra-de-sonido-beam-gen-2-negro-vista-1_ad_l.webp?w=1280&q=75&format=webp",
@@ -9718,6 +9844,10 @@
       "historial": [
         {
           "fecha": "2026-12-03",
+          "precio": 349.0
+        },
+        {
+          "fecha": "2026-12-04",
           "precio": 349.0
         }
       ]
@@ -9852,7 +9982,7 @@
           "enlace": "https://www.sonos.com/es-es/shop/era-100",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         },
         {
           "tienda": "El Corte Inglés",
@@ -9861,7 +9991,7 @@
           "enlace": "https://comprasmartphone.com/altavoces/sonos-era-100",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         },
         {
           "tienda": "MediaMarkt",
@@ -9870,7 +10000,7 @@
           "enlace": "https://comprasmartphone.com/altavoces/sonos-era-100",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         },
         {
           "tienda": "PcComponentes",
@@ -9880,7 +10010,7 @@
           "afiliado": false
         }
       ],
-      "fecha_precio": "2026-12-03",
+      "fecha_precio": "2026-12-04",
       "imagenes": [
         "https://img.pccomponentes.com/articles/1067/10674202/1343-sonos-era-100-altavoz-bluetooth-negro.jpg",
         "https://thumb.pccomponentes.com/w-530-530/articles/1067/10674202/2427-sonos-era-100-altavoz-bluetooth-negro-comprar.jpg",
@@ -9910,6 +10040,10 @@
       "historial": [
         {
           "fecha": "2026-12-03",
+          "precio": 189.0
+        },
+        {
+          "fecha": "2026-12-04",
           "precio": 189.0
         }
       ]
@@ -10046,7 +10180,7 @@
           "enlace": "https://comprasmartphone.com/altavoces/sonos-era-300",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         },
         {
           "tienda": "PcComponentes",
@@ -10062,10 +10196,10 @@
           "enlace": "https://www.sonos.com/es-es/shop/era-300",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         }
       ],
-      "fecha_precio": "2026-12-03",
+      "fecha_precio": "2026-12-04",
       "imagenes": [
         "https://img.pccomponentes.com/articles/1067/10674210/1754-sonos-era-300-altavoz-bluetooth-negro-619bcb7e-245e-47fa-a926-8ca6cfc524dc.jpg",
         "https://thumb.pccomponentes.com/w-530-530/articles/1067/10674210/2522-sonos-era-300-altavoz-bluetooth-negro-dc19fa70-ba99-4792-a73c-f23b4e60349e.jpg",
@@ -10095,6 +10229,10 @@
       "historial": [
         {
           "fecha": "2026-12-03",
+          "precio": 368.8
+        },
+        {
+          "fecha": "2026-12-04",
           "precio": 368.8
         }
       ]
@@ -10230,33 +10368,33 @@
       "ofertas": [
         {
           "tienda": "MediaMarkt",
-          "precio": 703.48,
+          "precio": 689.98,
           "envio": "Envío gratis; versión negra",
           "enlace": "https://comprasmartphone.com/altavoces/sony-bravia-theatre-bar-8",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         },
         {
           "tienda": "Amazon.es",
-          "precio": 703.48,
+          "precio": 689.98,
           "envio": "Vendido por Amazon; versión negra",
           "enlace": "https://comprasmartphone.com/altavoces/sony-bravia-theatre-bar-8",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         },
         {
           "tienda": "Fnac",
-          "precio": 703.48,
+          "precio": 689.98,
           "envio": "Envío gratis; versión negra",
           "enlace": "https://comprasmartphone.com/altavoces/sony-bravia-theatre-bar-8",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         }
       ],
-      "fecha_precio": "2026-12-03",
+      "fecha_precio": "2026-12-04",
       "imagenes": [
         "https://www.center.lv/cms/core_files2/thmb/1000-1000/0002/8000.THEATREBAR8_1_2400x2400-jpg.jpeg",
         "https://www.center.lv/cms/core_files2/thmb/1000-1000/0002/8001.THEATREBAR8_2_2400x2400-jpg.jpeg",
@@ -10283,6 +10421,10 @@
         {
           "fecha": "2026-12-03",
           "precio": 703.48
+        },
+        {
+          "fecha": "2026-12-04",
+          "precio": 689.98
         }
       ]
     },
@@ -10421,7 +10563,7 @@
           "enlace": "https://comprasmartphone.com/altavoces/sony-ult-field-7",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         },
         {
           "tienda": "Sony Store",
@@ -10430,7 +10572,7 @@
           "enlace": "https://comprasmartphone.com/altavoces/sony-ult-field-7",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         },
         {
           "tienda": "Fnac",
@@ -10439,7 +10581,7 @@
           "enlace": "https://comprasmartphone.com/altavoces/sony-ult-field-7",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         },
         {
           "tienda": "PcComponentes",
@@ -10448,10 +10590,10 @@
           "enlace": "https://comprasmartphone.com/altavoces/sony-ult-field-7",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         }
       ],
-      "fecha_precio": "2026-12-03",
+      "fecha_precio": "2026-12-04",
       "imagenes": [
         "https://www.powerplanetonline.com/cdnassets/products/110332/sony-altavoz-bluetooth-ult-field-7-principal_l.webp?w=1280&q=75&format=webp",
         "https://www.powerplanetonline.com/cdnassets/products/110332/sony-altavoz-bluetooth-ult-field-7-vista-1_ad_l.webp?w=1280&q=75&format=webp",
@@ -10481,6 +10623,10 @@
       "historial": [
         {
           "fecha": "2026-12-03",
+          "precio": 279.0
+        },
+        {
+          "fecha": "2026-12-04",
           "precio": 279.0
         }
       ]
@@ -10623,12 +10769,12 @@
         },
         {
           "tienda": "Sony Store",
-          "precio": 250.0,
+          "precio": 159.89,
           "envio": "Envío gratis, 1-5 días",
           "enlace": "https://comprasmartphone.com/auriculares/sony-wh-1000xm6",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         },
         {
           "tienda": "MediaMarkt",
@@ -10638,7 +10784,7 @@
           "afiliado": false
         }
       ],
-      "fecha_precio": "2026-12-03",
+      "fecha_precio": "2026-12-04",
       "imagenes": [
         "https://img.pccomponentes.com/articles/1088/10888795/15-sony-wh-1000xm6-auriculares-bluetooth-con-cancelacion-de-ruido-y-estuche-resistente-plata-mejor-precio.jpg",
         "https://cdn.manomano.com/pim-media/images/medium/af248870505a09077bd33859a19f5fe89ab5c091.jpg",
@@ -10664,6 +10810,10 @@
         {
           "fecha": "2026-12-03",
           "precio": 250.0
+        },
+        {
+          "fecha": "2026-12-04",
+          "precio": 159.89
         }
       ]
     },
@@ -10797,33 +10947,33 @@
       "ofertas": [
         {
           "tienda": "Powerplanet",
-          "precio": 111.95,
+          "precio": 119.95,
           "envio": "Envío gratis; precio en el comparador",
           "enlace": "https://comprasmartphone.com/auriculares/soundcore-space-one-pro",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         },
         {
           "tienda": "Carrefour",
-          "precio": 111.95,
+          "precio": 119.95,
           "envio": "Vendido por un vendedor externo; envío por confirmar",
           "enlace": "https://comprasmartphone.com/auriculares/soundcore-space-one-pro",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         },
         {
           "tienda": "PcComponentes",
-          "precio": 111.95,
+          "precio": 119.95,
           "envio": "Envío gratis",
           "enlace": "https://comprasmartphone.com/auriculares/soundcore-space-one-pro",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         }
       ],
-      "fecha_precio": "2026-12-03",
+      "fecha_precio": "2026-12-04",
       "imagenes": [
         "https://static01.galaxus.com/productimages/1/5/4/7/4/5/4/3/7/6/0/5/4/8/3/5/9/9/01a0d4e3-da55-782c-a4c6-8bd22311fd13_720.jpeg",
         "https://static01.galaxus.com/productimages/8/3/1/3/2/5/7/9/0/1/1/8/1/5/0/4/9/3/7/01a0c3ca-c5ec-79bc-8453-b3dbb8a35c28_720.jpeg",
@@ -10854,6 +11004,10 @@
         {
           "fecha": "2026-12-03",
           "precio": 111.95
+        },
+        {
+          "fecha": "2026-12-04",
+          "precio": 119.95
         }
       ]
     },
@@ -12453,10 +12607,10 @@
           "enlace": "https://www.geeknetic.es/comparador-precios/portatil-lenovo-ideapad-slim-5-16imh9-16-pulgadas-intel-core-ultra-5-125h-32gb-1tb-ssd-ips-gris/comprar/",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         }
       ],
-      "fecha_precio": "2026-12-03",
+      "fecha_precio": "2026-12-04",
       "imagenes": [
         "https://acf.geeknetic.es/cpi/imgp/products/31474/31474-portatil-lenovo-ideapad-slim-5-16imh9-16-pulgadas-intel-core-ultra-5-125h-32gb-1tb-ssd-ips-gris-1759125322.png"
       ],
@@ -12479,6 +12633,10 @@
       "historial": [
         {
           "fecha": "2026-12-03",
+          "precio": 829.0
+        },
+        {
+          "fecha": "2026-12-04",
           "precio": 829.0
         }
       ]
@@ -13884,10 +14042,10 @@
           "enlace": "https://es-store.msi.com/products/cyborg-15-b13wekg-815xes-portatiles",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         }
       ],
-      "fecha_precio": "2026-12-03",
+      "fecha_precio": "2026-12-04",
       "imagenes": [
         "https://es-store.msi.com/cdn/shop/files/portatil-gaming-msi-cyborg-15-b13wekg-815xes.png?crop=center&height=1500&v=1763456952&width=1500",
         "https://es-store.msi.com/cdn/shop/files/portatil-gaming-msi-cyborg-15-b13wekg-815xes-1.png?crop=center&height=1500&v=1763456960&width=1500",
@@ -13914,6 +14072,10 @@
       "historial": [
         {
           "fecha": "2026-12-03",
+          "precio": 1199.0
+        },
+        {
+          "fecha": "2026-12-04",
           "precio": 1199.0
         }
       ]
@@ -14831,10 +14993,10 @@
           "enlace": "https://qubbos.es/products/tv-lg-oled55c64la-aeu",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         }
       ],
-      "fecha_precio": "2026-12-03",
+      "fecha_precio": "2026-12-04",
       "imagenes": [
         "https://img.pccomponentes.com/articles/1118/11180553/1383-tv-lg-oled-evo-ai-oled55c64la-55-4k-ultrahd-120hz-smart-tv-webos-hdr10-dolby-vision-atmos-5fe6d8c2-a1df-4105-803f-bf2657fc8a57.jpg",
         "https://thumb.pccomponentes.com/w-530-530/articles/1118/11180553/2390-tv-lg-oled-evo-ai-oled55c64la-55-4k-ultrahd-120hz-smart-tv-webos-hdr10-dolby-vision-atmos-150c0188-6054-4802-8862-300ab8cdf383.jpg",
@@ -14859,6 +15021,10 @@
       "historial": [
         {
           "fecha": "2026-12-03",
+          "precio": 1042.0
+        },
+        {
+          "fecha": "2026-12-04",
           "precio": 1042.0
         }
       ]
@@ -15150,7 +15316,7 @@
           "enlace": "https://qubbos.es/products/tv-lg-50ua75006laaeu-led-4k-50",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         },
         {
           "tienda": "Eroski (Megaprecios)",
@@ -15160,7 +15326,7 @@
           "afiliado": false
         }
       ],
-      "fecha_precio": "2026-12-03",
+      "fecha_precio": "2026-12-04",
       "imagenes": [
         "https://supermercado.eroski.es/imagesMarket/26927848_1_l.webp",
         "https://supermercado.eroski.es/imagesMarket/26927848_2_l.webp",
@@ -15186,6 +15352,10 @@
       "historial": [
         {
           "fecha": "2026-12-03",
+          "precio": 351.0
+        },
+        {
+          "fecha": "2026-12-04",
           "precio": 351.0
         }
       ]
@@ -15638,10 +15808,10 @@
           "enlace": "https://www.ldlc.com/es-es/ficha/PB00747503.html",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         }
       ],
-      "fecha_precio": "2026-12-03",
+      "fecha_precio": "2026-12-04",
       "imagenes": [
         "https://media.ldlc.com/r1600/ld/products/00/06/35/84/LD0006358401.jpg",
         "https://media.ldlc.com/r1600/ld/products/00/06/35/84/LD0006358402.jpg",
@@ -15670,6 +15840,10 @@
       "historial": [
         {
           "fecha": "2026-12-03",
+          "precio": 1189.95
+        },
+        {
+          "fecha": "2026-12-04",
           "precio": 1189.95
         }
       ]
@@ -16582,7 +16756,7 @@
           "enlace": "https://www.ldlc.com/es-es/ficha/PB00747878.html",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         },
         {
           "tienda": "AunMasBarato (comparador)",
@@ -16592,7 +16766,7 @@
           "afiliado": false
         }
       ],
-      "fecha_precio": "2026-12-03",
+      "fecha_precio": "2026-12-04",
       "imagenes": [
         "https://media.ldlc.com/r1600/ld/products/00/06/35/98/LD0006359884_0006359889.jpg",
         "https://media.ldlc.com/r1600/ld/products/00/06/35/98/LD0006359885_0006359890.jpg",
@@ -16616,6 +16790,10 @@
       "historial": [
         {
           "fecha": "2026-12-03",
+          "precio": 699.95
+        },
+        {
+          "fecha": "2026-12-04",
           "precio": 699.95
         }
       ]
@@ -16910,10 +17088,10 @@
           "enlace": "https://www.ldlc.com/es-es/ficha/PB00747940.html",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-03T04:36+00:00"
+          "ultima_comprobacion": "2026-12-04T06:12+00:00"
         }
       ],
-      "fecha_precio": "2026-12-03",
+      "fecha_precio": "2026-12-04",
       "imagenes": [
         "https://media.ldlc.com/r1600/ld/products/00/06/36/05/LD0006360559.jpg",
         "https://media.ldlc.com/r1600/ld/products/00/06/36/05/LD0006360537_0006360548.jpg",
@@ -16938,6 +17116,10 @@
       "historial": [
         {
           "fecha": "2026-12-03",
+          "precio": 789.95
+        },
+        {
+          "fecha": "2026-12-04",
           "precio": 789.95
         }
       ]

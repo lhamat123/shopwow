@@ -1,5 +1,4 @@
 xiaomi-redmi-buds-8-pro | PcComponentes | robots.txt no lo permite: comprobar a mano | https://www.pccomponentes.com/auriculares-xiaomi-redmi-buds-8-pro-inalambricos-bluetooth-blanco
-apple-airpods-pro-3 | Amazon.es | error de descarga (The read operation timed out) | https://comprasmartphone.com/auriculares/apple-airpods-pro-3
 apple-airpods-pro-3 | PcComponentes | robots.txt no lo permite: comprobar a mano | https://www.pccomponentes.com/opiniones/apple-airpods-pro-3-auriculares-bluetooth-con-cancelacion-activa-de-ruido-usb-c-blancos
 bose-quietcomfort-ultra-earbuds-2 | PcComponentes | robots.txt no lo permite: comprobar a mano | https://www.pccomponentes.com/opiniones/auriculares-bose-quiet-comfort-ultra-2a-generacion-bluetooth-tws-con-cancelacion-de-ruido-violeta
 google-pixel-buds-pro-2 | MediaMarkt | robots.txt no lo permite: comprobar a mano | https://www.mediamarkt.es/es/product/_auriculares-true-wireless-google-pixel-buds-pro-2-autonomia-48-h-chip-tensor-a1-cancelacion-de-ruido-activa-porcelana-1579458.html

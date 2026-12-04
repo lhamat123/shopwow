@@ -13,7 +13,7 @@ Barra 5.0.2 de 11 altavoces con Dolby Atmos, DTS:X, HDMI 2.1 de paso, Wi-Fi y Ai
 ✔ Paso HDMI con soporte de 4K/120 Hz
 ✔ App de acompañamiento muy completa
 
-Compara 3 tiendas, desde 703,48 €. Enlace en la bio.
+Compara 3 tiendas, desde 689,98 €. Enlace en la bio.
 Incluye enlace de afiliado.
 
 #audio #barradesonido #Sony #DolbyAtmos #DTSX #HTA8000 #HDMI21
@@ -23,7 +23,7 @@ Incluye enlace de afiliado.
 - 3-10 s · Problema: qué le pasa a quien quiere atmos en una sola barra con paso hdmi 2.1 sin este producto.
 - 10-24 s · Demostración: enseña en uso estas tres ventajas: Mucho detalle sonoro, según What Hi-Fi?; Paso HDMI con soporte de 4K/120 Hz; App de acompañamiento muy completa.
 - 24-28 s · Honestidad: "Ojo, poca dinámica tanto a gran como a pequeña escala".
-- 28-30 s · Cierre: "Lo encuentras desde 703,48 € aproximadamente, enlace en mi perfil. Es un enlace de afiliado."
+- 28-30 s · Cierre: "Lo encuentras desde 689,98 € aproximadamente, enlace en mi perfil. Es un enlace de afiliado."
 
 ## Consejos
 - Muestra el producto real o fotos propias; los vídeos con uso real convierten mejor.
