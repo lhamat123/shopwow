@@ -116,6 +116,17 @@ def descargar(url):
         return r.read(3_000_000).decode(r.headers.get_content_charset() or "utf-8", "replace")
 
 
+# Páginas de comparadores: listan varias tiendas y un precio "desde". Leer ahí un precio y
+# asignarlo a una tienda concreta es incorrecto, así que se dejan para comprobar a mano.
+COMPARADORES = ("geeknetic.", "comprasmartphone.", "idealo.", "kelkoo.", "pricerunner.",
+                "trovaprezzi.", "ledenicheur.", "m8d.io", "globerada.")
+
+
+def es_comparador(url):
+    host = urlparse(url).netloc.lower()
+    return any(x in host for x in COMPARADORES)
+
+
 def main():
     seco = "--seco" in sys.argv
     solo = sys.argv[sys.argv.index("--solo") + 1] if "--solo" in sys.argv else None
@@ -127,10 +138,15 @@ def main():
         if solo and solo not in p["slug"]:
             continue
         mejores = []
+        repetidas = {u for u in [o.get("enlace") for o in p.get("ofertas", [])]
+                     if u and [x.get("enlace") for x in p.get("ofertas", [])].count(u) > 1}
         for o in p.get("ofertas", []):
             url = o.get("enlace") or ""
             host = urlparse(url).netloc.lower()
             if not url or any(x in host or x in url for x in SALTAR):
+                continue
+            if es_comparador(url) or url in repetidas:
+                revisar.append(f'{p["slug"]} | {o["tienda"]} | enlace de comparador o compartido por varias tiendas: no se lee precio, comprobar a mano | {url}')
                 continue
             if any(x in host for x in BLOQUEAN):
                 revisar.append(f'{p["slug"]} | {o["tienda"]} | tienda que bloquea lectura automática: comprobar a mano | {url}')
