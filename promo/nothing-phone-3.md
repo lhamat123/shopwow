@@ -13,7 +13,7 @@ AMOLED de 6,67 pulgadas a 120 Hz, Snapdragon 8s Gen 4, triple cámara de 50 MP, 
 ✔ Pantalla grande y brillante a 120 Hz
 ✔ Teleobjetivo 3x útil y buen modo macro
 
-Compara 2 tiendas, desde 479,00 €. Enlace en la bio.
+Compara 2 tiendas, desde 489,00 €. Enlace en la bio.
 Incluye enlace de afiliado.
 
 #móvil #Nothing #Android #gamaalta #Snapdragon8sGen4 #GlyphMatrix
@@ -23,7 +23,7 @@ Incluye enlace de afiliado.
 - 3-10 s · Problema: qué le pasa a quien quiere un móvil distinto y un android limpio sin este producto.
 - 10-24 s · Demostración: enseña en uso estas tres ventajas: Diseño y software con personalidad propia; Pantalla grande y brillante a 120 Hz; Teleobjetivo 3x útil y buen modo macro.
 - 24-28 s · Honestidad: "Ojo, resultados de cámara irregulares, con diferencias de color entre lentes".
-- 28-30 s · Cierre: "Lo encuentras desde 479,00 € aproximadamente, enlace en mi perfil. Es un enlace de afiliado."
+- 28-30 s · Cierre: "Lo encuentras desde 489,00 € aproximadamente, enlace en mi perfil. Es un enlace de afiliado."
 
 ## Consejos
 - Muestra el producto real o fotos propias; los vídeos con uso real convierten mejor.

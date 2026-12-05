@@ -13,7 +13,7 @@ Auriculares open-ear con 11 h de autonomía, Bluetooth 5.4, IP55 y carga inalám
 ✔ Buena calidad de sonido para ser unos auriculares abiertos
 ✔ Multipunto, carga inalámbrica y hasta 48 h con el estuche
 
-Compara 4 tiendas, desde 139,00 €. Enlace en la bio.
+Compara 4 tiendas, desde 169,00 €. Enlace en la bio.
 Incluye enlace de afiliado.
 
 #auriculares #openear #deporte #bluetooth54 #multipunto #cargainalámbrica
@@ -23,7 +23,7 @@ Incluye enlace de afiliado.
 - 3-10 s · Problema: qué le pasa a corredores y ciclistas que quieren oír el tráfico y el entorno sin este producto.
 - 10-24 s · Demostración: enseña en uso estas tres ventajas: Ajuste cómodo y estable al correr según TechRadar; Buena calidad de sonido para ser unos auriculares abiertos; Multipunto, carga inalámbrica y hasta 48 h con el estuche.
 - 24-28 s · Honestidad: "Ojo, los ganchos de sujeción pueden molestar a quienes llevan gafas".
-- 28-30 s · Cierre: "Lo encuentras desde 139,00 € aproximadamente, enlace en mi perfil. Es un enlace de afiliado."
+- 28-30 s · Cierre: "Lo encuentras desde 169,00 € aproximadamente, enlace en mi perfil. Es un enlace de afiliado."
 
 ## Consejos
 - Muestra el producto real o fotos propias; los vídeos con uso real convierten mejor.

@@ -13,7 +13,7 @@ Intraurales con ANC, LDAC, Bluetooth 5.4, IP54 y estuche con Super Mic para llam
 ✔ Compatibles con LDAC
 ✔ ANC sólido con varios perfiles
 
-Compara 3 tiendas, desde 125,00 €. Enlace en la bio.
+Compara 3 tiendas, desde 139,00 €. Enlace en la bio.
 Incluye enlace de afiliado.
 
 #auriculares #truewireless #cancelaciónderuido #Nothing #LDAC #gamaalta
@@ -23,7 +23,7 @@ Incluye enlace de afiliado.
 - 3-10 s · Problema: qué le pasa a usuarios de android que quieren ldac y mucha personalización del sonido sin este producto.
 - 10-24 s · Demostración: enseña en uso estas tres ventajas: Sonido con mucho impacto y ecualizador de 8 bandas; Compatibles con LDAC; ANC sólido con varios perfiles.
 - 24-28 s · Honestidad: "Ojo, autonomía limitada con anc: 5,5 h por carga".
-- 28-30 s · Cierre: "Lo encuentras desde 125,00 € aproximadamente, enlace en mi perfil. Es un enlace de afiliado."
+- 28-30 s · Cierre: "Lo encuentras desde 139,00 € aproximadamente, enlace en mi perfil. Es un enlace de afiliado."
 
 ## Consejos
 - Muestra el producto real o fotos propias; los vídeos con uso real convierten mejor.

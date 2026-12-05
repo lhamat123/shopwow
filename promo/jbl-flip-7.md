@@ -13,7 +13,7 @@ Altavoz compacto de 35 W con IP68, hasta 16 h de batería, Bluetooth 5.4 y Aurac
 ✔ Batería de larga duración
 ✔ Robusto, con IP68
 
-Compara 4 tiendas, desde 89,90 €. Enlace en la bio.
+Compara 4 tiendas, desde 95,00 €. Enlace en la bio.
 Incluye enlace de afiliado.
 
 #audio #altavoz #Bluetooth #JBL #portátil #IP68 #Auracast
@@ -23,7 +23,7 @@ Incluye enlace de afiliado.
 - 3-10 s · Problema: qué le pasa a quien busca un altavoz compacto para llevar a todas partes sin este producto.
 - 10-24 s · Demostración: enseña en uso estas tres ventajas: Sonido potente y detallado para su tamaño; Batería de larga duración; Robusto, con IP68.
 - 24-28 s · Honestidad: "Ojo, carga relativamente lenta, unas 2,5 h".
-- 28-30 s · Cierre: "Lo encuentras desde 89,90 € aproximadamente, enlace en mi perfil. Es un enlace de afiliado."
+- 28-30 s · Cierre: "Lo encuentras desde 95,00 € aproximadamente, enlace en mi perfil. Es un enlace de afiliado."
 
 ## Consejos
 - Muestra el producto real o fotos propias; los vídeos con uso real convierten mejor.

@@ -13,7 +13,7 @@ Intraurales ligeros de 4,6 g por auricular con 11 h de autonomía, IPX4 y multip
 ✔ Cómodos y ligeros
 ✔ Multipunto y códec AAC
 
-Compara 4 tiendas, desde 35,90 €. Enlace en la bio.
+Compara 4 tiendas, desde 32,00 €. Enlace en la bio.
 Incluye enlace de afiliado.
 
 #auriculares #intraurales #básicos #baratos #multipunto #Sony
@@ -23,7 +23,7 @@ Incluye enlace de afiliado.
 - 3-10 s · Problema: qué le pasa a quien busca unos auriculares básicos y baratos de una marca reconocida sin este producto.
 - 10-24 s · Demostración: enseña en uso estas tres ventajas: Unas 11 h de autonomía por carga; Cómodos y ligeros; Multipunto y códec AAC.
 - 24-28 s · Honestidad: "Ojo, sin cancelación de ruido".
-- 28-30 s · Cierre: "Lo encuentras desde 35,90 € aproximadamente, enlace en mi perfil. Es un enlace de afiliado."
+- 28-30 s · Cierre: "Lo encuentras desde 32,00 € aproximadamente, enlace en mi perfil. Es un enlace de afiliado."
 
 ## Consejos
 - Muestra el producto real o fotos propias; los vídeos con uso real convierten mejor.

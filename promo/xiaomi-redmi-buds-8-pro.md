@@ -13,7 +13,7 @@ Cancelación de ruido de hasta 55 dB y 35 horas de autonomía total, sin pagar g
 ✔ Sonido equilibrado, con buenos medios y bajos
 ✔ Cómodos y estables en el oído
 
-Compara 5 tiendas, desde 54,99 €. Enlace en la bio.
+Compara 5 tiendas, desde 54,00 €. Enlace en la bio.
 Incluye enlace de afiliado.
 
 #auriculares #cancelacionderuido #xiaomi
@@ -23,7 +23,7 @@ Incluye enlace de afiliado.
 - 3-10 s · Problema: qué le pasa a quien viaja o trabaja con ruido alrededor sin este producto.
 - 10-24 s · Demostración: enseña en uso estas tres ventajas: Cancelación de ruido muy potente para su precio; Sonido equilibrado, con buenos medios y bajos; Cómodos y estables en el oído.
 - 24-28 s · Honestidad: "Ojo, autonomía mejorable con cancelación activada".
-- 28-30 s · Cierre: "Lo encuentras desde 54,99 € aproximadamente, enlace en mi perfil. Es un enlace de afiliado."
+- 28-30 s · Cierre: "Lo encuentras desde 54,00 € aproximadamente, enlace en mi perfil. Es un enlace de afiliado."
 
 ## Consejos
 - Muestra el producto real o fotos propias; los vídeos con uso real convierten mejor.

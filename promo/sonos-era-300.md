@@ -13,7 +13,7 @@ Altavoz Wi-Fi 6 con Dolby Atmos, seis amplificadores clase D y AirPlay 2.
 ✔ Wi-Fi 6, Bluetooth y AirPlay 2
 ✔ Puede usarse como trasera en un sistema Sonos
 
-Compara 3 tiendas, desde 368,80 €. Enlace en la bio.
+Compara 3 tiendas, desde 439,00 €. Enlace en la bio.
 Incluye enlace de afiliado.
 
 #audio #altavoz #Sonos #DolbyAtmos #WiFi #AirPlay2
@@ -23,7 +23,7 @@ Incluye enlace de afiliado.
 - 3-10 s · Problema: qué le pasa a quien escucha música en streaming con atmos sin este producto.
 - 10-24 s · Demostración: enseña en uso estas tres ventajas: Campo sonoro amplio y detallado para un solo altavoz, según TechRadar; Wi-Fi 6, Bluetooth y AirPlay 2; Puede usarse como trasera en un sistema Sonos.
 - 24-28 s · Honestidad: "Ojo, el adaptador de entrada de línea se vende aparte".
-- 28-30 s · Cierre: "Lo encuentras desde 368,80 € aproximadamente, enlace en mi perfil. Es un enlace de afiliado."
+- 28-30 s · Cierre: "Lo encuentras desde 439,00 € aproximadamente, enlace en mi perfil. Es un enlace de afiliado."
 
 ## Consejos
 - Muestra el producto real o fotos propias; los vídeos con uso real convierten mejor.
