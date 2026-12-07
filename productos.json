@@ -234,16 +234,16 @@
         },
         {
           "tienda": "Soundcore (tienda oficial)",
-          "precio": 79.99,
+          "precio": 59.99,
           "envio": "Precio oficial; a veces con código de descuento",
           "enlace": "https://www.soundcore.com/es/products/a3957-liberty-5-tws-earbuds",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-06T14:36+00:00"
+          "ultima_comprobacion": "2026-12-07T17:25+00:00"
         }
       ],
       "precio_anterior": null,
-      "fecha_precio": "2026-12-06",
+      "fecha_precio": "2026-12-07",
       "gancho": "Cancelación adaptativa, LDAC, carga inalámbrica y hasta 48 horas con estuche.",
       "resumen": "Una opción completa para quien quiere sonido potente, buena app de personalización y carga inalámbrica. El precio varía mucho de una tienda a otra, así que conviene comparar.",
       "descripcion": "Los Soundcore Liberty 5 combinan cancelación de ruido adaptativa, Dolby, seis micrófonos y el códec LDAC. Ofrecen hasta 12 horas por carga y unas 48 con el estuche, que además admite carga inalámbrica.\n\nSu sonido es potente y con graves marcados, y la app de Soundcore permite ecualizar a mano y elegir presets que reducen el bajo.",
@@ -454,6 +454,10 @@
         {
           "fecha": "2026-12-06",
           "precio": 79.99
+        },
+        {
+          "fecha": "2026-12-07",
+          "precio": 59.99
         }
       ],
       "historial_fuente": {
@@ -809,10 +813,10 @@
           "enlace": "https://www.ielectro.es/product/bose-quietcomfort-ultra-earbuds-2a-generacion-blancos-auriculares-inear-true-wireless",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-06T14:36+00:00"
+          "ultima_comprobacion": "2026-12-07T17:25+00:00"
         }
       ],
-      "fecha_precio": "2026-12-06",
+      "fecha_precio": "2026-12-07",
       "imagenes": [
         "https://img.pccomponentes.com/articles/1095/10955983/1980-auriculares-bose-quiet-comfort-ultra-inalambricos-bluetooth-tws-con-cancelacion-de-ruido-blancos.jpg",
         "https://img.pccomponentes.com/articles/1101/11015320/1435-auriculares-bose-quietcomfort-ultra-inalambricos-bluetooth-con-cancelacion-de-ruido-microfono-y-proteccion-ipx4-color-violeta.jpg",
@@ -845,6 +849,10 @@
         },
         {
           "fecha": "2026-12-06",
+          "precio": 255.0
+        },
+        {
+          "fecha": "2026-12-07",
           "precio": 255.0
         }
       ]
@@ -9171,7 +9179,7 @@
           "enlace": "https://www.sonos.com/es-es/shop/arc-ultra",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-06T14:36+00:00"
+          "ultima_comprobacion": "2026-12-07T17:25+00:00"
         },
         {
           "tienda": "Radio Colón",
@@ -9180,7 +9188,7 @@
           "enlace": "https://www.radiocolon.com/sonos-arc.html",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-06T14:36+00:00"
+          "ultima_comprobacion": "2026-12-07T17:25+00:00"
         },
         {
           "tienda": "Fnac",
@@ -9197,7 +9205,7 @@
           "afiliado": false
         }
       ],
-      "fecha_precio": "2026-12-06",
+      "fecha_precio": "2026-12-07",
       "imagenes": [
         "https://img.pccomponentes.com/articles/1095/10953647/1551-barra-de-sonido-sonos-arc-ultra-wi-fi-hdmi-914-alexa-airplay-2-negro.jpg",
         "https://thumb.pccomponentes.com/w-530-530/articles/1095/10953647/2962-barra-de-sonido-sonos-arc-ultra-wi-fi-hdmi-914-alexa-airplay-2-negro-comprar.jpg",
@@ -9239,6 +9247,10 @@
         },
         {
           "fecha": "2026-12-06",
+          "precio": 849.0
+        },
+        {
+          "fecha": "2026-12-07",
           "precio": 849.0
         }
       ]
@@ -9552,7 +9564,7 @@
           "enlace": "https://www.sonos.com/es-es/shop/era-100",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-06T14:36+00:00"
+          "ultima_comprobacion": "2026-12-07T17:25+00:00"
         },
         {
           "tienda": "El Corte Inglés",
@@ -9576,7 +9588,7 @@
           "afiliado": false
         }
       ],
-      "fecha_precio": "2026-12-06",
+      "fecha_precio": "2026-12-07",
       "imagenes": [
         "https://img.pccomponentes.com/articles/1067/10674202/1343-sonos-era-100-altavoz-bluetooth-negro.jpg",
         "https://thumb.pccomponentes.com/w-530-530/articles/1067/10674202/2427-sonos-era-100-altavoz-bluetooth-negro-comprar.jpg",
@@ -9610,6 +9622,10 @@
         },
         {
           "fecha": "2026-12-06",
+          "precio": 189.0
+        },
+        {
+          "fecha": "2026-12-07",
           "precio": 189.0
         }
       ]
@@ -9760,10 +9776,10 @@
           "enlace": "https://www.sonos.com/es-es/shop/era-300",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-06T14:36+00:00"
+          "ultima_comprobacion": "2026-12-07T17:25+00:00"
         }
       ],
-      "fecha_precio": "2026-12-06",
+      "fecha_precio": "2026-12-07",
       "imagenes": [
         "https://img.pccomponentes.com/articles/1067/10674210/1754-sonos-era-300-altavoz-bluetooth-negro-619bcb7e-245e-47fa-a926-8ca6cfc524dc.jpg",
         "https://thumb.pccomponentes.com/w-530-530/articles/1067/10674210/2522-sonos-era-300-altavoz-bluetooth-negro-dc19fa70-ba99-4792-a73c-f23b4e60349e.jpg",
@@ -9797,6 +9813,10 @@
         },
         {
           "fecha": "2026-12-06",
+          "precio": 439.0
+        },
+        {
+          "fecha": "2026-12-07",
           "precio": 439.0
         }
       ]
@@ -13532,10 +13552,10 @@
           "enlace": "https://es-store.msi.com/products/cyborg-15-b13wekg-815xes-portatiles",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-06T14:36+00:00"
+          "ultima_comprobacion": "2026-12-07T17:25+00:00"
         }
       ],
-      "fecha_precio": "2026-12-06",
+      "fecha_precio": "2026-12-07",
       "imagenes": [
         "https://es-store.msi.com/cdn/shop/files/portatil-gaming-msi-cyborg-15-b13wekg-815xes.png?crop=center&height=1500&v=1763456952&width=1500",
         "https://es-store.msi.com/cdn/shop/files/portatil-gaming-msi-cyborg-15-b13wekg-815xes-1.png?crop=center&height=1500&v=1763456960&width=1500",
@@ -13574,6 +13594,10 @@
         },
         {
           "fecha": "2026-12-06",
+          "precio": 1199.0
+        },
+        {
+          "fecha": "2026-12-07",
           "precio": 1199.0
         }
       ]
@@ -14491,10 +14515,10 @@
           "enlace": "https://qubbos.es/products/tv-lg-oled55c64la-aeu",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-06T14:36+00:00"
+          "ultima_comprobacion": "2026-12-07T17:25+00:00"
         }
       ],
-      "fecha_precio": "2026-12-06",
+      "fecha_precio": "2026-12-07",
       "imagenes": [
         "https://img.pccomponentes.com/articles/1118/11180553/1383-tv-lg-oled-evo-ai-oled55c64la-55-4k-ultrahd-120hz-smart-tv-webos-hdr10-dolby-vision-atmos-5fe6d8c2-a1df-4105-803f-bf2657fc8a57.jpg",
         "https://thumb.pccomponentes.com/w-530-530/articles/1118/11180553/2390-tv-lg-oled-evo-ai-oled55c64la-55-4k-ultrahd-120hz-smart-tv-webos-hdr10-dolby-vision-atmos-150c0188-6054-4802-8862-300ab8cdf383.jpg",
@@ -14531,6 +14555,10 @@
         },
         {
           "fecha": "2026-12-06",
+          "precio": 1042.0
+        },
+        {
+          "fecha": "2026-12-07",
           "precio": 1042.0
         }
       ]
@@ -14822,7 +14850,7 @@
           "enlace": "https://qubbos.es/products/tv-lg-50ua75006laaeu-led-4k-50",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-06T14:36+00:00"
+          "ultima_comprobacion": "2026-12-07T17:25+00:00"
         },
         {
           "tienda": "Eroski (Megaprecios)",
@@ -14832,7 +14860,7 @@
           "afiliado": false
         }
       ],
-      "fecha_precio": "2026-12-06",
+      "fecha_precio": "2026-12-07",
       "imagenes": [
         "https://supermercado.eroski.es/imagesMarket/26927848_1_l.webp",
         "https://supermercado.eroski.es/imagesMarket/26927848_2_l.webp",
@@ -14870,6 +14898,10 @@
         },
         {
           "fecha": "2026-12-06",
+          "precio": 351.0
+        },
+        {
+          "fecha": "2026-12-07",
           "precio": 351.0
         }
       ]
@@ -15322,10 +15354,10 @@
           "enlace": "https://www.ldlc.com/es-es/ficha/PB00747503.html",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-06T14:36+00:00"
+          "ultima_comprobacion": "2026-12-07T17:25+00:00"
         }
       ],
-      "fecha_precio": "2026-12-06",
+      "fecha_precio": "2026-12-07",
       "imagenes": [
         "https://media.ldlc.com/r1600/ld/products/00/06/35/84/LD0006358401.jpg",
         "https://media.ldlc.com/r1600/ld/products/00/06/35/84/LD0006358402.jpg",
@@ -15366,6 +15398,10 @@
         },
         {
           "fecha": "2026-12-06",
+          "precio": 1189.95
+        },
+        {
+          "fecha": "2026-12-07",
           "precio": 1189.95
         }
       ]
@@ -16278,7 +16314,7 @@
           "enlace": "https://www.ldlc.com/es-es/ficha/PB00747878.html",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-06T14:36+00:00"
+          "ultima_comprobacion": "2026-12-07T17:25+00:00"
         },
         {
           "tienda": "AunMasBarato (comparador)",
@@ -16288,7 +16324,7 @@
           "afiliado": false
         }
       ],
-      "fecha_precio": "2026-12-06",
+      "fecha_precio": "2026-12-07",
       "imagenes": [
         "https://media.ldlc.com/r1600/ld/products/00/06/35/98/LD0006359884_0006359889.jpg",
         "https://media.ldlc.com/r1600/ld/products/00/06/35/98/LD0006359885_0006359890.jpg",
@@ -16324,6 +16360,10 @@
         },
         {
           "fecha": "2026-12-06",
+          "precio": 699.95
+        },
+        {
+          "fecha": "2026-12-07",
           "precio": 699.95
         }
       ]
@@ -16618,10 +16658,10 @@
           "enlace": "https://www.ldlc.com/es-es/ficha/PB00747940.html",
           "afiliado": false,
           "stock": true,
-          "ultima_comprobacion": "2026-12-06T14:36+00:00"
+          "ultima_comprobacion": "2026-12-07T17:25+00:00"
         }
       ],
-      "fecha_precio": "2026-12-06",
+      "fecha_precio": "2026-12-07",
       "imagenes": [
         "https://media.ldlc.com/r1600/ld/products/00/06/36/05/LD0006360559.jpg",
         "https://media.ldlc.com/r1600/ld/products/00/06/36/05/LD0006360537_0006360548.jpg",
@@ -16658,6 +16698,10 @@
         },
         {
           "fecha": "2026-12-06",
+          "precio": 789.95
+        },
+        {
+          "fecha": "2026-12-07",
           "precio": 789.95
         }
       ]
