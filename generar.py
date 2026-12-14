@@ -19,6 +19,7 @@ from datetime import datetime
 from pathlib import Path
 
 import editorial
+import extras_web
 import legal_ads
 import otros_proyectos
 import textos_auto
@@ -664,8 +665,30 @@ def offers(p):
     return sorted(out, key=lambda o: (o.get("precio") is None, o.get("precio") or 0))
 
 
+CTX = {"slug": "web"}
+SUBID_REGLAS = [("amazon.", "ascsubtag"), ("awin1.com", "clickref"), ("tradedoubler.com", "epi")]
+
+
+def con_subid(o, site=None):
+    """Añade a los enlaces de afiliado una marca con la página de origen (Amazon: ascsubtag; Awin: clickref; Tradedoubler: epi),
+    para que el panel de la red diga qué página vendió. Reglas extra en sitio.subid = {"trozo-del-dominio": "parametro"}; sitio.subid=false lo apaga."""
+    url = o.get("enlace") or "#"
+    cfg = (site if site is not None else SITE_CFG).get("subid", {})
+    if cfg is False or not o.get("afiliado") or url == "#" or "TU-" in url:
+        return url
+    reglas = SUBID_REGLAS + list((cfg or {}).items())
+    base, _, frag = url.partition("#")
+    host = re.sub(r"^https?://", "", base).split("/")[0].lower()
+    val = re.sub(r"[^a-z0-9-]", "", str(CTX["slug"]).lower())[:40]
+    for trozo, par in reglas:
+        if trozo in host and (par + "=") not in base and val:
+            base += ("&" if "?" in base else "?") + f"{par}={val}"
+            break
+    return base + ("#" + frag if frag else "")
+
+
 def link_attrs(o):
-    return f'href="{esc(o.get("enlace") or "#")}" target="_blank" rel="sponsored nofollow noopener"'
+    return f'href="{esc(con_subid(o))}" target="_blank" rel="sponsored nofollow noopener"'
 
 
 def price_label(p, cur, lang):
@@ -692,7 +715,7 @@ def top(site, ejemplo):
 def footer(site):
     return ('<footer class="site"><div class="wrap"><div class="cols"><a href="auriculares.html">Auriculares</a>'
             '<a href="moviles.html">Móviles</a><a href="audio.html">Audio</a><a href="ordenadores.html">Ordenadores</a><a href="televisores.html">Televisores</a><a href="comparativa-auriculares.html">Comparativa de auriculares</a>'
-            '<a href="comparativa-moviles.html">Comparativa de móviles</a><a href="comparativa-audio.html">Comparativa de audio</a><a href="comparativa-ordenadores.html">Comparativa de ordenadores</a><a href="comparativa-televisores.html">Comparativa de televisores</a><a href="metodologia.html">Cómo elaboramos estas guías</a></div>'
+            '<a href="comparativa-moviles.html">Comparativa de móviles</a><a href="comparativa-audio.html">Comparativa de audio</a><a href="comparativa-ordenadores.html">Comparativa de ordenadores</a><a href="comparativa-televisores.html">Comparativa de televisores</a><a href="metodologia.html">Cómo elaboramos estas guías</a><a href="mapa-del-sitio.html">Mapa del sitio</a><a href="guias.html">Guías por presupuesto</a><a href="bajadas-de-precio.html">Bajadas de precio</a><a href="mi-comparador.html">Mi comparador</a></div>'
             f'<p>{esc(site["aviso_afiliado"])} Los precios son orientativos '
             'y pueden cambiar; confirma siempre el precio final en la tienda.</p>'
             '<p class="legal-links" style="margin-top:8px"><a href="aviso-legal.html">Aviso legal</a> · <a href="privacidad.html">Privacidad</a> · '
@@ -1019,7 +1042,17 @@ if(window.ResizeObserver){var w=box.clientWidth;new ResizeObserver(function(){if
 """
 
 
+def titulo_corto(name, tope=48):
+    """Para <title>: sin la parte entre paréntesis y, si aún es largo, cortado en una palabra (Google corta a ~60 caracteres)."""
+    m = re.search(r"\s*\(([^)]*)\)?", name)
+    n = name[:m.start()].strip() if m and (len(m.group(1)) > 12 or "," in m.group(1) or "/" in m.group(1)) else name
+    if len(n) > tope:
+        n = n[:tope].rsplit(" ", 1)[0]
+    return n
+
+
 def product_page(p, site, by_slug):
+    CTX["slug"] = p["slug"]
     lang, cur = site.get("idioma", "es"), site.get("moneda", "EUR")
     imgs, real = images(p)
     offs = offers(p)
@@ -1065,7 +1098,7 @@ def product_page(p, site, by_slug):
            f'<p class="fine">{"Comparamos " + str(len(offs)) + " tiendas. " if multi else ""}Precio orientativo a {esc(fecha)}. '
            'Confirma el precio final, el envío y la devolución en la tienda.</p></div>')
     hero = (f'<section class="hero"><div class="wrap hero-grid">{gallery}<div class="buybox">'
-            f'<p class="kicker">{esc(kicker)} {score}</p><h1>{esc(name)}</h1><p class="lead">{esc(p.get("gancho", ""))}</p>'
+            f'<p class="kicker">{esc(kicker)} {score}</p><h1>{esc(name)}</h1><p class="lead">{esc(p.get("gancho", ""))}</p><button type="button" class="favb" data-slug="{esc(p["slug"])}" aria-pressed="false">♡ Guardar</button>'
             f'{facts}{buy}</div></div></section>')
 
     verdict = (f'<section class="verdict" id="veredicto"><div class="wrap"><div><h2>Nuestra sugerencia</h2>'
@@ -1183,7 +1216,7 @@ def product_page(p, site, by_slug):
     sticky_btn = ('<a class="btn" href="#donde">Ver tiendas</a>' if multi
                   else f'<a class="btn" {link_attrs(best)}>{esc(cta)}</a>')
 
-    h = head(f"{name}: opinión y precio | {site['nombre']}", desc, site, schema)
+    h = head(f"{titulo_corto(name)}: opinión y precio | {site['nombre']}", desc, site, schema)
     h += top(site, p.get("ejemplo"))
     h += site_header(site, sec_cfg(p)["slug"], nav, f'<a class="btn sm" {link_attrs(best)}>{"Ver precio" if not price_val else "Comprar"}</a>', sec=sec_of(p))
     h += (f'<div class="wrap crumbs"><a href="{sec_cfg(p)["slug"]}.html">{esc(sec_of(p))}</a> / {esc(p.get("categoria", ""))} / {esc(name)}</div>')
@@ -1504,7 +1537,7 @@ def index_page(site, prods, sec="Auriculares"):
               '<div><h3>Enlaces de afiliado</h3><p>Si compras desde un enlace de esta web podemos recibir una comisión, sin coste extra para ti. '
               'No cambia el orden ni lo que contamos.</p></div></div></div></section>')
     titular = cfg["titular"].format(n=n)
-    h = head(f"{titular} | {site['nombre']}", cfg["subtitulo"], site)
+    h = head(f"{titular} | {site['nombre']}", (f'{sec}: ' + cfg["subtitulo"]) if not cfg["subtitulo"].startswith(sec) else cfg["subtitulo"], site)
     h += top(site, any(p.get("ejemplo") for p in prods)) + site_header(site, cfg["slug"], sec=sec)
     h += (f'<main><section class="band"><div class="wrap"><div class="hero-home"><div><h1>{esc(titular)}</h1>'
           f'<p class="sub">{esc(cfg["subtitulo"])}</p>'
@@ -1650,7 +1683,26 @@ def themed(html, slug):
     extra = legal_ads.banner_html(SITE_CFG)
     if legal_ads.banner_on(SITE_CFG) or legal_ads.ads_on(SITE_CFG):
         extra += f"<script>{legal_ads.script(SITE_CFG)}</script>"
+    extra += estadisticas_html(SITE_CFG)
+    if "</header>" in html:
+        html = html.replace("</header>", "</header>" + extras_web.barra_html(), 1)
+        html = html.replace("</head>", extras_web.CSS + "</head>", 1)
+        extra += extras_web.labels_html() + extras_web.JS
+    html = html.replace(' loading="lazy"', ' loading="lazy" decoding="async"').replace('<img id="main"', '<img id="main" fetchpriority="high"')
     return html.replace("</body>", f"{extra}<script>{SCRIPT_MOTION}</script></body>", 1)
+
+
+def estadisticas_html(site):
+    """Visitas y clics hacia tiendas con GoatCounter (gratis, sin cookies). Solo si sitio.goatcounter tiene el código."""
+    cod = (site.get("goatcounter") or "").strip()
+    if not cod and (BASE / "goatcounter.txt").exists():
+        cod = (BASE / "goatcounter.txt").read_text(encoding="utf-8").strip()
+    if not cod or "TU-" in cod:
+        return ""
+    return ('<script data-goatcounter="https://%s.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>'
+            '<script>document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[rel~=sponsored]");'
+            'if(!a||!window.goatcounter||!goatcounter.count)return;var h="";try{h=new URL(a.href).hostname.replace(/^www\\./,"")}catch(x){}'
+            'goatcounter.count({path:"ir/"+h,title:"Clic a "+h+" desde "+location.pathname,event:true})},true)</script>' % cod)
 
 
 def pagina_simple(site, titulo, desc, cuerpo):
@@ -1678,6 +1730,229 @@ def seo_final(site):
     (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {base}/sitemap.xml\n", encoding="utf-8")
 
 
+def actualizar_historial(todos_cfg, publicados):
+    """registro/historial.json: fecha de alta y de baja de cada ficha. La primera vez, las existentes quedan como base (sin fecha de alta)."""
+    f = BASE / "registro" / "historial.json"
+    try:
+        h = json.loads(f.read_text(encoding="utf-8"))
+    except Exception:
+        h = None
+    hoy = datetime.now().date().isoformat()
+    base = h is None
+    h = h or {}
+    pub = {p["slug"]: p for p in publicados}
+    for slug, p in pub.items():
+        e = h.setdefault(slug, {"alta": None if base else hoy})
+        e.update(nombre=p["nombre"], seccion=sec_of(p), baja=None)
+    for slug, e in h.items():
+        if slug not in pub and not e.get("baja"):
+            e["baja"] = hoy
+    f.parent.mkdir(exist_ok=True)
+    f.write_text(json.dumps(h, ensure_ascii=False, indent=0), encoding="utf-8")
+    return h
+
+
+def mapa_page(site, prods, hist=None):
+    """Mapa del sitio: secciones -> tipos -> productos con su imagen. Se regenera con cada ejecución de los robots."""
+    hoy = datetime.now().strftime("%d/%m/%Y")
+    cuerpo, items, pos = "", [], 0
+    for n, c in SECCIONES.items():
+        ps = [p for p in prods if sec_of(p) == n]
+        if not ps:
+            continue
+        orden = c.get("orden", [])
+        tipos = {}
+        for p in ps:
+            tipos.setdefault(p.get("categoria") or "Otros", []).append(p)
+        claves = [t for t in orden if t in tipos] + [t for t in tipos if t not in orden]
+        cuerpo += (f'<section class="mp-sec" id="{c["slug"]}"><div class="mp-head"><h2><a href="{c["slug"]}.html">{esc(n)}</a></h2>'
+                   f'<p>{len(ps)} productos en {len(claves)} líneas · <a href="comparativa-{c["slug"]}.html">Comparativa</a></p></div>')
+        for t in claves:
+            cuerpo += f'<h3>{esc(t)} <small>{len(tipos[t])}</small></h3><div class="mp-grid">'
+            for p in sorted(tipos[t], key=lambda x: x["nombre"]):
+                imgs = [i for i in (p.get("imagenes") or []) if isinstance(i, str) and i.startswith("http")]
+                pr = [o["precio"] for o in offers(p) if isinstance(o.get("precio"), (int, float))]
+                precio = f'<em>desde {min(pr):,.0f} €</em>'.replace(",", ".") if pr else ""
+                img = (f'<img alt="{esc(p["nombre"])}" loading="lazy" referrerpolicy="no-referrer" src="{esc(imgs[0])}">' if imgs else '<span class="mp-noimg"></span>')
+                cuerpo += f'<a class="mp-card" data-p="{min(pr) if pr else 0}" href="{esc(p["slug"])}.html" data-q="{esc((p["nombre"] + " " + (p.get("marca") or "")).lower())}">{img}<span>{esc(p["nombre"])}</span>{precio}</a>'
+                pos += 1
+                items.append({"@type": "ListItem", "position": pos, "url": f'{(site.get("url_base") or "").rstrip("/")}/{p["slug"]}.html', "name": p["nombre"]})
+            cuerpo += "</div>"
+        cuerpo += "</section>"
+
+    hist = hist or {}
+    def fdate(d):
+        return datetime.fromisoformat(d).strftime("%d/%m/%Y")
+    altas = sorted([(e["alta"], sl, e) for sl, e in hist.items() if e.get("alta") and not e.get("baja")], reverse=True)[:8]
+    bajas = sorted([(e["baja"], sl, e) for sl, e in hist.items() if e.get("baja")], reverse=True)[:8]
+    pubs = {p["slug"]: p for p in prods}
+    try:
+        tr = json.loads((BASE / "registro" / "trafico.json").read_text(encoding="utf-8"))
+    except Exception:
+        tr = None
+    pop = []
+    if tr:
+        cuenta = {}
+        for x in tr.get("hits", []):
+            m = re.search(r"([^/]+)\.html$", str(x.get("path") or ""))
+            if m and not x.get("event") and m.group(1) in pubs:
+                cuenta[m.group(1)] = cuenta.get(m.group(1), 0) + (x.get("count") or 0)
+        pop = sorted(cuenta.items(), key=lambda kv: -kv[1])[:8]
+    def lista(filas, vacio):
+        return "<ol>" + "".join(filas) + "</ol>" if filas else f'<p class="mp-vacio">{vacio}</p>'
+    f_altas = [f'<li><a href="{esc(sl)}.html">{esc(e["nombre"])}</a> <small>{esc(e["seccion"])} · {fdate(d)}</small></li>' for d, sl, e in altas if sl in pubs]
+    f_bajas = [f'<li>{esc(e["nombre"])} <small>{esc(e["seccion"])} · retirado el {fdate(d)}</small></li>' for d, sl, e in bajas]
+    f_pop = [f'<li><a href="{esc(sl)}.html">{esc(pubs[sl]["nombre"])}</a> <small>{n} visitas</small></li>' for sl, n in pop]
+    novedades = ('<div class="mp-nov">'
+                 '<div><h2>Últimos añadidos</h2>' + lista(f_altas, "Aún no se ha añadido ninguno desde que empezó el registro.") + '</div>'
+                 '<div><h2>Retirados</h2>' + lista(f_bajas, "No se ha retirado ninguno.") + '</div>'
+                 '<div><h2>Más populares</h2>' + lista(f_pop, "Aparecerá cuando haya datos de visitas.") + '</div></div>')
+    orden_sel = ('<label class="mp-ord">Ordenar por precio <select id="mp-o"><option value="">Por defecto</option>'
+                 '<option value="desc">De más caro a más barato</option><option value="asc">De más barato a más caro</option></select></label>')
+    css = ("<style>.mp-nov{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))}.mp-nov>div{border:1px solid var(--line,#ccd3da);border-radius:10px;padding:14px;background:var(--card,#fff);min-width:0}"
+           ".mp-nov h2{font-size:1.05rem;margin:0 0 8px}.mp-nov ol{margin:0;padding-left:1.2em;display:grid;gap:4px}.mp-nov small,.mp-vacio{opacity:.7}.mp-vacio{margin:0}.mp-ord{display:flex;gap:8px;align-items:center}"
+           ".mp-ord select{padding:8px;border:1px solid var(--line,#ccd3da);border-radius:8px;font:inherit;background:var(--card,#fff);color:inherit}.mp-wrap{display:grid;gap:26px}.mp-top{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;justify-content:space-between}"
+           ".mp-top input{flex:1 1 240px;min-width:0;padding:10px 12px;border:1px solid var(--line,#ccd3da);border-radius:8px;font:inherit;background:var(--card,#fff);color:inherit}"
+           ".mp-head{display:flex;flex-wrap:wrap;gap:4px 16px;align-items:baseline;border-bottom:2px solid var(--line,#ccd3da);padding-bottom:6px}.mp-head h2{margin:0;font-size:1.5rem}.mp-head p{margin:0;opacity:.75}"
+           ".mp-sec h3{margin:18px 0 8px;font-size:1rem}.mp-sec h3 small{opacity:.6;font-weight:400}"
+           ".mp-grid{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}"
+           ".mp-card{display:grid;gap:6px;grid-template-rows:auto 1fr auto;padding:10px;border:1px solid var(--line,#ccd3da);border-radius:10px;text-decoration:none;color:inherit;background:var(--card,#fff);min-width:0}"
+           ".mp-card img,.mp-noimg{width:100%;aspect-ratio:1/1;object-fit:contain;background:#fff;border-radius:6px;display:block}.mp-noimg{background:var(--line,#e5e9ed)}"
+           ".mp-card span{font-size:.86rem;line-height:1.3;overflow-wrap:anywhere}.mp-card em{font-style:normal;font-size:.8rem;opacity:.75}.mp-card:hover{border-color:currentColor}"
+           ".mp-card[hidden]{display:none}</style>")
+    js = ("<script>(function(){var i=document.getElementById('mp-q');if(!i)return;i.addEventListener('input',function(){var q=i.value.toLowerCase().trim();"
+          "document.querySelectorAll('.mp-card').forEach(function(c){c.hidden=q&&c.dataset.q.indexOf(q)<0})});"
+          "var o=document.getElementById('mp-o'),orig=[];document.querySelectorAll('.mp-grid').forEach(function(g){orig.push([g,[].slice.call(g.children)])});"
+          "o.addEventListener('change',function(){orig.forEach(function(x){var a=x[1].slice();if(o.value)a.sort(function(p,q){return (o.value=='asc'?1:-1)*(p.dataset.p-q.dataset.p)});a.forEach(function(c){x[0].appendChild(c)})})})})()</script>")
+    ld = json.dumps({"@context": "https://schema.org", "@type": "CollectionPage", "name": "Mapa del sitio",
+                     "mainEntity": {"@type": "ItemList", "numberOfItems": len(items), "itemListElement": items}}, ensure_ascii=False).replace("</", "<\\/")
+    top_ = (f'<div class="mp-top"><p style="margin:0">{pos} productos · actualizado el {hoy} con cada ejecución de los robots</p>'
+            f'<input id="mp-q" type="search" placeholder="Buscar un producto o marca" aria-label="Buscar un producto o marca">{orden_sel}</div>')
+    return (head(f"Mapa del sitio · {site.get('nombre', '')}", f"Todas las secciones y los {pos} productos de {site.get('nombre', '')}, ordenados por tipo y con su imagen.", site)
+            + f'<script type="application/ld+json">{ld}</script>' + top(site, False) + site_header(site)
+            + f'<main><section class="sec"><div class="wrap">{css}<h1>Mapa del sitio</h1><div class="mp-wrap">{novedades}{top_}{cuerpo}</div></div></section></main>'
+            + footer(site) + js + "</body></html>")
+
+
+def bajadas_page(site, prods, hp):
+    bs = extras_web.bajadas(prods, hp, pmin, offers)
+    dias = max((len(v) for v in hp.values()), default=0)
+    filas = ""
+    for p, antes, ahora, pct, motivo in bs[:60]:
+        imgs = [i for i in (p.get("imagenes") or []) if isinstance(i, str) and i.startswith("http")]
+        img = f'<img alt="{esc(p["nombre"])}" loading="lazy" referrerpolicy="no-referrer" src="{esc(imgs[0])}">' if imgs else '<span class="mp-noimg"></span>'
+        filas += (f'<a class="mp-card" href="{esc(p["slug"])}.html">{img}<span>{esc(p["nombre"])}</span>'
+                  f'<em>{money(antes, "EUR", "es")} → <b>{money(ahora, "EUR", "es")}</b> (−{pct:.0f} %)<br>{esc(motivo)}</em></a>')
+    cuerpo = (f'<div class="mp-grid">{filas}</div>' if filas else
+              '<p class="mp-vacio">Hoy no hay bajadas que contar. Cada día los robots comparan el precio más bajo de cada producto con el de la comprobación anterior; cuando uno baja, aparece aquí.</p>')
+    nota = (f'<p>Se compara el precio más bajo de cada producto con el de la comprobación anterior (historial de {dias} días registrados), '
+            'o con el precio anterior que indica la tienda. Los precios cambian: confirma siempre el final en la tienda.</p>')
+    css = ("<style>.mp-grid{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(190px,1fr))}.mp-card{display:grid;gap:6px;grid-template-rows:auto 1fr auto;padding:10px;border:1px solid rgba(128,138,150,.4);border-radius:10px;text-decoration:none;color:inherit;min-width:0}"
+           ".mp-card img,.mp-noimg{width:100%;aspect-ratio:1/1;object-fit:contain;background:#fff;border-radius:6px;display:block}.mp-card em{font-style:normal;font-size:.85rem}.mp-vacio{opacity:.8}</style>")
+    return (head(f"Bajadas de precio · {site.get('nombre', '')}", "Productos cuyo precio más bajo ha bajado desde la última comprobación.", site)
+            + top(site, False) + site_header(site)
+            + f'<main><section class="sec"><div class="wrap">{css}<h1>Bajadas de precio</h1>{nota}{cuerpo}</div></section></main>' + footer(site) + "</body></html>")
+
+
+def comparador_page(site):
+    return (head(f"Mi comparador · {site.get('nombre', '')}", "Compara lado a lado los productos que has guardado.", site, '<meta name="robots" content="noindex,follow">')
+            + top(site, False) + site_header(site)
+            + '<main><section class="sec"><div class="wrap"><h1>Mi comparador</h1><p>Los productos que guardas se quedan solo en tu navegador; no enviamos nada a ningún servidor.</p><div id="cmp"></div></div></section></main>'
+            + footer(site) + "</body></html>")
+
+
+METRICAS = {  # criterio de orden por sección: (campo de comparativa, texto del criterio, formato del dato)
+    "Auriculares": ("autonomia_total_h", "mayor autonomía con estuche", "{:g} h con estuche"),
+    "Móviles": ("bateria_mah", "mayor batería", "{:,.0f} mAh"),
+    "Audio": ("potencia_w", "mayor potencia", "{:g} W"),
+    "Ordenadores": ("ram_gb", "más memoria RAM", "{:g} GB de RAM"),
+    "Televisores": ("pulgadas", "más pulgadas", "{:g} pulgadas"),
+}
+UMBRALES = [50, 75, 100, 150, 200, 250, 300, 400, 500, 600, 700, 800, 1000, 1200, 1500, 2000, 2500]
+
+
+def _num(x):
+    try:
+        return float(x)
+    except Exception:
+        return None
+
+
+def _slugify(t):
+    import unicodedata
+    t = unicodedata.normalize("NFKD", t).encode("ascii", "ignore").decode().lower()
+    return re.sub(r"[^a-z0-9]+", "-", t).strip("-")
+
+
+def definir_guias(prods):
+    """Guías generadas solo con los datos: tope de precio (con umbrales que dejan entre 4 y n-3 productos) y una por tipo con 4+ productos."""
+    guias = []
+    for n, c in SECCIONES.items():
+        ps = [p for p in prods if sec_of(p) == n and pmin(p)]
+        if len(ps) < 8:
+            continue
+        precios = sorted(pmin(p) for p in ps)
+        ok = [t for t in UMBRALES if 4 <= sum(1 for x in precios if x <= t) <= len(ps) - 3]
+        if len(ok) > 3:
+            ok = [ok[0], ok[len(ok) // 2], ok[-1]]
+        for t in ok:
+            sel = [p for p in ps if pmin(p) <= t]
+            guias.append({"archivo": f"mejores-{c['slug']}-menos-de-{t}-euros.html", "sec": n, "titulo": f"Mejores {c['plural']} por menos de {t} €",
+                          "que": f"{c['plural']} con un precio mínimo de {t} € o menos", "prods": sel})
+        tipos = {}
+        for p in ps:
+            tipos.setdefault(p.get("categoria") or "Otros", []).append(p)
+        for t, sel in tipos.items():
+            if len(sel) >= 4 and len(sel) < len(ps):
+                guias.append({"archivo": f"mejores-{c['slug']}-{_slugify(t)}.html", "sec": n, "titulo": f"Mejores {c['plural']}: {t}",
+                              "que": f"{c['plural']} de la línea «{t}»", "prods": sel})
+    return guias
+
+
+def guia_page(site, g, todas):
+    n = g["sec"]
+    campo, crit, fmt = METRICAS.get(n, (None, "menor precio", ""))
+    def valor(p):
+        return _num(comp(p).get(campo)) if campo else None
+    orden = sorted(g["prods"], key=lambda p: (valor(p) is None, -(valor(p) or 0), pmin(p)))
+    items, cards = [], ""
+    for i, p in enumerate(orden, 1):
+        imgs = [x for x in (p.get("imagenes") or []) if isinstance(x, str) and x.startswith("http")]
+        img = f'<img alt="{esc(p["nombre"])}" loading="lazy" referrerpolicy="no-referrer" src="{esc(imgs[0])}">' if imgs else '<span class="mp-noimg"></span>'
+        v = valor(p)
+        dato = (fmt.format(v).replace(",", ".") if v is not None and fmt else "")
+        cards += (f'<a class="mp-card" href="{esc(p["slug"])}.html"><b class="gn">{i}</b>{img}<span>{esc(p["nombre"])}</span>'
+                  f'<em>desde {money(pmin(p), "EUR", "es")}{" · " + esc(dato) if dato else ""}</em></a>')
+        items.append({"@type": "ListItem", "position": i, "url": f'{(site.get("url_base") or "").rstrip("/")}/{p["slug"]}.html', "name": p["nombre"]})
+    otras = "".join(f'<li><a href="{esc(x["archivo"])}">{esc(x["titulo"])}</a></li>' for x in todas if x["sec"] == n and x is not g)
+    intro = (f'<p>{len(orden)} {esc(g["que"])}, ordenados por <b>{esc(crit)}</b> (y, a igualdad, por precio). '
+             'No hemos probado estos productos: el orden sale de los datos de las fichas técnicas, no de una nota nuestra, y los precios cambian, '
+             'así que confírmalos en la tienda. Cada ficha enlaza sus fuentes.</p>')
+    css = ("<style>.mp-grid{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));margin:16px 0}.mp-card{position:relative;display:grid;gap:6px;grid-template-rows:auto 1fr auto;padding:10px;border:1px solid rgba(128,138,150,.4);border-radius:10px;text-decoration:none;color:inherit;min-width:0}"
+           ".mp-card img,.mp-noimg{width:100%;aspect-ratio:1/1;object-fit:contain;background:#fff;border-radius:6px;display:block}.mp-card em{font-style:normal;font-size:.85rem;opacity:.8}"
+           ".gn{position:absolute;top:8px;left:8px;background:#0e1b2e;color:#fff;border-radius:99px;min-width:24px;height:24px;display:grid;place-items:center;font-size:.8rem}.otras{display:grid;gap:6px;padding-left:1.2em}</style>")
+    ld = json.dumps({"@context": "https://schema.org", "@type": "ItemList", "name": g["titulo"], "numberOfItems": len(items), "itemListElement": items},
+                    ensure_ascii=False).replace("</", "<\\/")
+    desc = f'{len(orden)} {g["que"]}, ordenados por {crit}. Con precio, ficha y fuentes de cada uno.'
+    return (head(f"{g['titulo']} | {site['nombre']}", desc, site, f'<script type="application/ld+json">{ld}</script>') + top(site, False) + site_header(site)
+            + f'<main><section class="sec"><div class="wrap">{css}<h1>{esc(g["titulo"])}</h1>{intro}<div class="mp-grid">{cards}</div>'
+            + (f'<h2>Otras guías de {esc(n.lower())}</h2><ul class="otras">{otras}</ul>' if otras else "")
+            + f'<p><a href="guias.html">Todas las guías</a></p></div></section></main>' + footer(site) + "</body></html>")
+
+
+def guias_indice(site, todas):
+    cuerpo = ""
+    for n in SECCIONES:
+        gs = [g for g in todas if g["sec"] == n]
+        if gs:
+            cuerpo += f'<h2>{esc(n)}</h2><ul class="otras">' + "".join(f'<li><a href="{esc(g["archivo"])}">{esc(g["titulo"])}</a> <small>({len(g["prods"])})</small></li>' for g in gs) + "</ul>"
+    return (head(f"Guías por presupuesto y tipo | {site['nombre']}", "Guías de compra por tope de precio y por tipo de producto, generadas con los datos de las fichas.", site)
+            + top(site, False) + site_header(site)
+            + f'<main><section class="sec"><div class="wrap"><style>.otras{{display:grid;gap:6px;padding-left:1.2em}}</style><h1>Guías por presupuesto y tipo</h1>'
+              f'<p>Listas de productos ordenadas con un criterio que se explica en cada una. No hemos probado los productos.</p>{cuerpo}</div></section></main>'
+            + footer(site) + "</body></html>")
+
+
 def main():
     cfg = json.loads(DATA.read_text(encoding="utf-8"))
     global SITE_CFG, TODOS
@@ -1695,6 +1970,8 @@ def main():
     by_sec = {n: {p["slug"]: p for p in prods if sec_of(p) == n} for n in SECCIONES}
     OUT.mkdir(exist_ok=True)
     PROMO.mkdir(exist_ok=True)
+    hp = extras_web.registrar(prods, pmin)
+    extras_web.aplicar_a_fichas(prods, hp)
     for p in prods:
         for o in offers(p):
             if not o.get("afiliado") or not o.get("enlace") or "TU-" in o.get("enlace", ""):
@@ -1707,12 +1984,39 @@ def main():
     for archivo, (tit, desc, cuerpo) in legal_ads.paginas(site).items():
         (OUT / archivo).write_text(themed(pagina_simple(site, tit, desc, cuerpo), "hub"), encoding="utf-8")
     (OUT / "index.html").write_text(themed(hub_page(site, prods), "hub"), encoding="utf-8")
+    hist = actualizar_historial(cfg["productos"], todos)
+    (OUT / "buscar.json").write_text(json.dumps(extras_web.indice(prods, pmin, offers, sec_of), ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    (OUT / "bajadas-de-precio.html").write_text(themed(bajadas_page(site, prods, hp), "hub"), encoding="utf-8")
+    (OUT / "mi-comparador.html").write_text(themed(comparador_page(site), "hub"), encoding="utf-8")
+    for vf in list(BASE.glob("google*.html")) + [BASE / "BingSiteAuth.xml"]:   # ficheros de verificación de Search Console / Bing
+        if vf.exists():
+            (OUT / vf.name).write_bytes(vf.read_bytes())
+    todas_guias = definir_guias(prods)
+    for f in OUT.glob("mejores-*.html"):
+        f.unlink()
+    for gd in todas_guias:
+        (OUT / gd["archivo"]).write_text(themed(guia_page(site, gd, todas_guias), "hub"), encoding="utf-8")
+    (OUT / "guias.html").write_text(themed(guias_indice(site, todas_guias), "hub"), encoding="utf-8")
+    (OUT / "mapa-del-sitio.html").write_text(themed(mapa_page(site, prods, hist), "hub"), encoding="utf-8")
+    (BASE / "registro").mkdir(exist_ok=True)
+    (BASE / "registro" / "imagenes_sitemap.json").write_text(json.dumps(
+        {f'{p["slug"]}.html': [i for i in (p.get("imagenes") or []) if isinstance(i, str) and i.startswith("http")][:3] for p in prods}, ensure_ascii=False), encoding="utf-8")
     for n, c in SECCIONES.items():
         ps = [p for p in prods if sec_of(p) == n]
         if ps:
             (OUT / f"{c['slug']}.html").write_text(themed(index_page(site, ps, n), c["slug"]), encoding="utf-8")
             (OUT / f"comparativa-{c['slug']}.html").write_text(themed(comparativa_page(site, ps, n), c["slug"]), encoding="utf-8")
     seo_final(cfg["sitio"])
+    try:
+        import estadisticas
+        estadisticas.pagina(cfg)
+    except Exception as e:
+        print("Aviso: no se pudo crear el panel de estadísticas:", e)
+    try:
+        import i18n
+        i18n.construir(cfg["sitio"])
+    except Exception as e:  # los idiomas nunca deben impedir publicar la web en español
+        print("Aviso: no se pudieron generar los idiomas:", e)
     print(f"Listo: {len(prods)} productos -> {OUT}/ y {PROMO}/")
 
 

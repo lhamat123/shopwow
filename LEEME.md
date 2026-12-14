@@ -147,3 +147,35 @@ igual que en pdf2docx-app: tarjetas de 2 en 2, rotación cada 3 s y puntos de na
 ## Lista de enlaces de afiliado
 `python3 enlaces_afiliado.py lista` crea `ENLACES_AFILIADO.csv` (una fila por oferta) y `ENLACES_AFILIADO.md` (resumen por tienda).
 Rellena `tu_enlace_afiliado` en el CSV, ejecuta `python3 enlaces_afiliado.py aplicar` y después `python3 generar.py`.
+
+## Idiomas
+La web se publica en español y, además, en los idiomas que tengan catálogo en `i18n/<idioma>.json` (ahora: inglés, en `/en/`).
+- `i18n.py` traduce las páginas ya generadas con un catálogo (texto en español, con los números sustituidos por `#` → traducción). Los números se escriben con el formato del idioma.
+- Una página solo se publica en un idioma si TODOS sus textos están traducidos; si falta alguno, esa página queda solo en español (sin error) y los textos que faltan se guardan en `i18n/pendientes_<idioma>.json`.
+- Añade `hreflang`, canonical por idioma, selector ES/EN en la barra superior, aviso discreto según el idioma del navegador y las alternativas en `sitemap.xml`.
+- Las páginas legales (aviso legal, privacidad, cookies) solo existen en español.
+- Los robots (diario y semanal) regeneran las páginas en inglés solos. Las fichas nuevas que cree el robot semanal salen primero solo en español hasta que se traduzcan sus textos.
+- Para traducir textos nuevos: `python3 i18n.py pendientes en` y rellena `i18n/pendientes_en.json`; copia las traducciones a `i18n/en.json` (se comprueba que conserven los `#`). Otros idiomas: crear `i18n/<pt|fr|it|de>.json` con el mismo formato.
+- Para desactivar un idioma, pon `"idiomas": []` dentro de `"sitio"` en `productos.json`.
+
+
+## Estadísticas, mapa, guías y salud (diciembre 2026)
+- **`estadisticas.py`**: panel privado `sitio/estadisticas.html` (catálogo + tráfico + salud de robots). Para ver visitas: cuenta en goatcounter.com,
+  el código dentro de `goatcounter.txt`, y un token de API (GoatCounter → Settings → API) guardado en GitHub como secreto `GOATCOUNTER_TOKEN`.
+- **`extras_web.py`**: historial de precios propio (`registro/precios_historial.json`), página de bajadas, buscador global, favoritos y «Mi comparador».
+- **Guías** (`mejores-*.html`, `guias.html`): se generan solas con los datos; el criterio de orden se explica en cada una.
+- **Mapa del sitio** (`mapa-del-sitio.html`) con imagen de cada producto, y `sitemap.xml` con imágenes. Registro de altas y bajas en `registro/historial.json`.
+- **`auditoria.py`**: informe técnico/SEO diario en `registro/auditoria.md`.
+- **`salud.py`**: informe en `registro/salud.md`; si algo empeora mucho el robot diario falla y GitHub te envía un correo.
+- **Marca de origen en enlaces de afiliado** (`ascsubtag`, `clickref`, `epi`): automática; reglas extra en `sitio.subid` de `productos.json`. `"subid": false` la apaga.
+
+## Control: Search Console, enlaces, velocidad e ingresos
+Workflow `control.yml` (diario 07:30 UTC; enlaces y Lighthouse los miércoles o al lanzarlo a mano). Todo se ve en `estadisticas.html`.
+- **Search Console (gratis).** 1) search.google.com/search-console → añadir propiedad «Prefijo de URL» con `https://lhamat123.github.io/shopwow/`;
+  verifica con «Archivo HTML»: descarga `googleXXXX.html` y súbelo a la raíz del repo (generar.py lo copia a `sitio/`). 2) Envía `sitemap.xml`.
+  3) console.cloud.google.com → proyecto nuevo → activa «Google Search Console API» → Credenciales → cuenta de servicio → clave JSON.
+  4) En Search Console → Ajustes → Usuarios y permisos: añade el correo de la cuenta de servicio (permiso restringido).
+  5) GitHub → Settings → Secrets → `GSC_CREDENCIALES` = contenido completo del JSON. Si tu propiedad es otra, escríbela en `gsc_propiedad.txt`.
+- **Ingresos.** Copia las filas del informe de tu red a `INGRESOS.csv` (fecha, red, subid, tienda, pedidos, comision_eur). El *subid* es el slug de la página que ya añaden los enlaces.
+- **Enlaces e imágenes** (`comprobar_enlaces.py`) y **velocidad** (`rendimiento.py`, Lighthouse): automáticos, sin configurar nada.
+- **Cobertura, páginas sin clics y precios a revisar primero**: se calculan solos en el panel.

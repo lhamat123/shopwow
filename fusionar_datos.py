@@ -9,6 +9,8 @@ for f in sorted(glob.glob('datos/*.json')):
     if f.endswith('_3_originales.json'):
         continue
     j = json.load(open(f))
+    if not isinstance(j, dict) or 'slug' not in j or 'nombre' not in j:
+        continue   # no es una ficha de producto
     if j['slug'] in slugs:
         continue
     c = j.get('comparativa', {})
