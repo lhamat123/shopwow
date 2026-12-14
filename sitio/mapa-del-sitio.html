@@ -1,0 +1,633 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Mapa del sitio · Compra Lista</title><meta name="description" content="Todas las secciones y los 99 productos de Compra Lista, ordenados por tipo y con su imagen."><meta property="og:title" content="Mapa del sitio · Compra Lista"><meta property="og:description" content="Todas las secciones y los 99 productos de Compra Lista, ordenados por tipo y con su imagen."><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%277%27 fill=%27%230f1b33%27/%3E%3Cpath d=%27M8 18v-3a8 8 0 0 1 16 0v3%27 fill=%27none%27 stroke=%27white%27 stroke-width=%272.6%27 stroke-linecap=%27round%27/%3E%3Crect x=%277%27 y=%2717%27 width=%275%27 height=%278%27 rx=%272%27 fill=%27%232b3a4a%27/%3E%3Crect x=%2720%27 y=%2717%27 width=%275%27 height=%278%27 rx=%272%27 fill=%27%232b3a4a%27/%3E%3C/svg%3E"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap"><style>
+:root{--bg:#f3f5f8;--surface:#fff;--stage:#fff;--ink:#0f1b33;--muted:#566377;--line:#dbe1ea;--accent:#2b3a4a;--accent-ink:#fff;
+--band:#0f1b33;--band-ink:#eef2f9;--band-muted:#a9b6cc;--ok:#137a4f;--bad:#b3412b;--soft:#e9edf4;--chart:#3d5a80;
+--font:"Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+@media (prefers-color-scheme:dark){:root{--bg:#0b1220;--surface:#121b2d;--ink:#eef2f9;--muted:#9aa7bb;--line:#25314a;--accent:#cfd8e3;--accent-ink:#10161d;
+--band:#16233d;--band-ink:#eef2f9;--band-muted:#9fb0cb;--ok:#4cc88a;--bad:#f0907a;--soft:#1a2539;--chart:#8fa8c8;color-scheme:dark}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:16px;line-height:1.6;padding-bottom:84px;-webkit-font-smoothing:antialiased}
+h1,h2,h3{margin:0;line-height:1.12;letter-spacing:-.02em;text-wrap:balance}
+p{margin:0}a{color:inherit}img{max-width:100%}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:100%;max-width:1120px;margin-inline:auto;padding-inline:20px}
+.muted{color:var(--muted)}.fine{font-size:13px;color:var(--muted);line-height:1.45}
+.ribbon{background:#fff3c4;color:#5a4500;font-size:13px;text-align:center;padding:8px 16px;font-weight:600}
+.disclose{background:var(--soft);color:var(--muted);font-size:13px;text-align:center;padding:8px 16px}
+/* cabecera */
+.bar{position:sticky;top:0;z-index:30;background:var(--surface);border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;align-items:center;gap:20px;height:60px}
+.brand{white-space:nowrap;font-weight:800;font-size:19px;letter-spacing:-.03em;text-decoration:none;margin-right:auto}
+.bar nav{display:flex;align-items:center;gap:20px;font-size:14px;font-weight:500}
+.bar nav a{text-decoration:none;color:var(--muted);padding-block:6px;border-bottom:2px solid transparent}
+@media (max-width:520px){.bar nav{gap:12px;font-size:13px}.brand{font-size:16px}.bar .wrap{gap:10px}}
+.bar nav a:hover{color:var(--ink)}.bar nav a[aria-current=page]{color:var(--ink);border-bottom-color:var(--accent)}
+.bar nav .sep{width:1px;height:20px;background:var(--line)}
+.bar nav .anc,.bar nav .sep{display:none}
+@media (min-width:980px){.bar nav .anc,.bar nav .sep{display:inline-block}}
+@media (max-width:899px){.bar .btn{display:none}}
+[hidden]{display:none!important}
+.crumbs{padding-block:16px 4px;font-size:13px;color:var(--muted)}.crumbs a{text-decoration:none}.crumbs a:hover{text-decoration:underline}
+/* botones */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--accent);color:var(--accent-ink);text-decoration:none;font-weight:700;font-size:16px;padding:13px 22px;border-radius:10px;border:0;cursor:pointer;transition:filter .15s ease,transform .15s ease;text-align:center}
+.btn:hover{filter:brightness(1.07)}.btn:active{transform:translateY(1px)}
+.btn.sm{padding:9px 16px;font-size:14px}.btn.block{width:100%;padding-block:16px;font-size:17px}
+.btn.line{background:transparent;color:var(--ink);border:1.5px solid var(--line)}.btn.line:hover{border-color:var(--ink);filter:none}
+/* hero */
+.hero{padding-block:12px 40px}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:28px}
+@media (min-width:900px){.hero-grid{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:56px;align-items:start}}
+.gallery{display:grid;gap:12px;min-width:0}
+.stage{position:relative;aspect-ratio:1/1;background:var(--stage);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:grid;place-items:center}
+.stage img#main{width:100%;height:100%;object-fit:contain;display:block;padding:4%;cursor:zoom-in}
+.stage .nav{position:absolute;top:50%;translate:0 -50%;width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:#fff;color:#0f1b33;font-size:22px;line-height:1;cursor:pointer;display:grid;place-items:center;box-shadow:0 1px 3px rgba(15,27,51,.15)}
+.stage .nav:hover{border-color:#0f1b33}
+.stage .prev{left:12px}.stage .next{right:12px}
+.stage .count{position:absolute;right:12px;bottom:12px;background:rgba(15,27,51,.78);color:#fff;font-size:12px;font-weight:600;padding:3px 10px;border-radius:999px;font-variant-numeric:tabular-nums}
+.thumbs{display:flex;gap:10px;overflow-x:auto;padding-bottom:4px;scrollbar-width:thin}
+.thumbs button{flex:0 0 76px;height:76px;padding:0;border:1.5px solid var(--line);border-radius:10px;overflow:hidden;background:#fff;cursor:pointer}
+.thumbs button[aria-current=true]{border-color:var(--ink);box-shadow:0 0 0 1px var(--ink)}
+.thumbs img{width:100%;height:100%;object-fit:contain;display:block;padding:4px}
+.buybox{display:grid;gap:18px;min-width:0;align-content:start}
+.kicker{font-size:14px;color:var(--muted);font-weight:500}
+.buybox h1{font-size:clamp(30px,4.6vw,46px);font-weight:800}
+.lead{font-size:18px;color:var(--muted);max-width:46ch}
+.facts{display:flex;flex-wrap:wrap;gap:10px 10px;margin:0;padding:0;list-style:none}
+.facts li{display:grid;gap:0;padding:8px 14px;background:var(--soft);border-radius:10px;min-width:88px}
+.facts b{font-size:18px;font-weight:700;font-variant-numeric:tabular-nums;line-height:1.2}
+.facts span{font-size:12px;color:var(--muted)}
+.buy{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px;display:grid;gap:14px}
+.price-row{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 12px}
+.price{font-size:38px;font-weight:800;letter-spacing:-.03em;font-variant-numeric:tabular-nums;line-height:1.1}
+.from{font-size:14px;color:var(--muted);font-weight:500}
+.old{color:var(--muted);text-decoration:line-through;font-variant-numeric:tabular-nums}
+.pill{background:rgba(19,122,79,.14);color:var(--ok);font-weight:700;font-size:12px;padding:2px 9px;border-radius:999px;white-space:nowrap}
+.score{display:inline-flex;align-items:baseline;gap:3px;background:var(--band);color:var(--band-ink);border-radius:8px;padding:2px 9px;font-weight:800;font-variant-numeric:tabular-nums}
+.score small{font-size:11px;font-weight:500;opacity:.8}
+/* secciones */
+.sec{padding-block:52px;border-top:1px solid var(--line)}
+.split{display:grid;gap:22px}
+@media (min-width:900px){.split{grid-template-columns:240px minmax(0,1fr);gap:56px}.split>h2{position:sticky;top:84px;align-self:start}}
+.sec h2{font-size:clamp(22px,3vw,28px);font-weight:700}
+.body{display:grid;gap:18px;min-width:0}
+.prose{display:grid;gap:14px;max-width:66ch}
+/* veredicto */
+.verdict{background:var(--band);color:var(--band-ink);padding-block:52px}
+.verdict .wrap{display:grid;gap:32px}
+@media (min-width:900px){.verdict .wrap{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:64px;align-items:start}}
+.verdict h2{font-size:clamp(22px,3vw,28px);font-weight:700;margin-bottom:14px}
+.verdict .big{font-size:clamp(20px,2.6vw,26px);line-height:1.4;font-weight:500;letter-spacing:-.01em;max-width:34ch}
+.fit{display:grid;gap:22px}
+.fit h3{font-size:15px;font-weight:700;margin-bottom:8px}
+.fit ul,.pc ul{margin:0;padding:0;list-style:none;display:grid;gap:8px}
+.fit li{display:flex;gap:10px;color:var(--band-muted)}
+.fit .yes li::before,.pc .good li::before{content:"✓";color:var(--ok);font-weight:800;flex:none}
+.fit .yes li::before{color:#58d79b}
+.fit .no li::before,.pc .bad li::before{content:"✕";font-weight:800;flex:none}
+.fit .no li::before{color:#ff9a82}
+.pc .bad li::before{color:var(--bad)}
+/* ofertas */
+.deals{display:grid;border:1px solid var(--line);border-radius:14px;background:var(--surface);overflow:hidden}
+.deal{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:10px 20px;align-items:center;padding:16px 20px;border-top:1px solid var(--line)}
+.deal:first-child{border-top:0}
+.deal.best{background:var(--tint)}
+.deal .st{display:grid;gap:2px;justify-items:start;min-width:0}
+.deal .st strong{font-size:17px}
+.deal .pr{font-size:22px;font-weight:800;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+@media (max-width:560px){.deal{grid-template-columns:minmax(0,1fr) auto}.deal .btn{grid-column:1/-1}}
+/* pros y contras */
+.pc{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:32px}
+.pc h3{font-size:16px;font-weight:700;padding-bottom:10px;margin-bottom:12px;border-bottom:2px solid var(--ok)}
+.pc .bad h3{border-color:var(--bad)}
+.pc li{display:flex;gap:10px}
+/* beneficios */
+.points{display:grid;gap:0;margin:0;padding:0;list-style:none}
+.points li{padding-block:16px;border-top:1px solid var(--line);display:grid;gap:4px}
+.points li:first-child{border-top:0;padding-top:0}
+.points b{font-size:18px;font-weight:700;letter-spacing:-.01em}
+.points span{color:var(--muted);max-width:60ch}
+/* tabla */
+.tbl{width:100%;border-collapse:collapse}
+.tbl th,.tbl td{text-align:left;padding:12px 0;border-top:1px solid var(--line);vertical-align:top}
+.tbl tr:first-child th,.tbl tr:first-child td{border-top:0}
+.tbl th{width:36%;font-weight:500;color:var(--muted);padding-right:20px}
+.tbl td{font-weight:500}
+.scroll{overflow-x:auto}
+/* opiniones */
+.reviews{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.review{border:1px solid var(--line);border-radius:12px;padding:18px;display:grid;gap:8px;align-content:start;background:var(--surface)}
+.stars{color:var(--accent);letter-spacing:2px}
+.note{border:1.5px dashed var(--line);border-radius:12px;padding:20px;color:var(--muted);max-width:60ch}
+/* alternativas */
+.alts{display:grid;gap:0;border:1px solid var(--line);border-radius:14px;background:var(--surface);overflow:hidden}
+.alt{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:16px;align-items:center;padding:12px 16px;border-top:1px solid var(--line);text-decoration:none}
+.alt:first-child{border-top:0}.alt:hover{background:var(--soft)}
+.alt img{width:64px;height:64px;object-fit:contain;background:#fff;border-radius:8px;padding:4px}
+.alt strong{display:block;font-size:16px}
+.alt .pr{font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+/* faq */
+.faq{display:grid;gap:0;max-width:720px}
+.faq details{border-top:1px solid var(--line)}.faq details:last-child{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;font-weight:600;padding-block:16px;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:20px;line-height:1;color:var(--muted)}
+.faq details[open] summary::after{content:"–"}
+.faq details p{color:var(--muted);padding-bottom:16px;max-width:62ch}
+.src{margin:0;padding-left:18px;display:grid;gap:8px;color:var(--muted)}.src a{color:var(--ink);text-underline-offset:3px}
+/* cierre */
+.final{padding-block:48px}
+.final .box{background:var(--band);color:var(--band-ink);border-radius:16px;padding:clamp(24px,5vw,44px);display:grid;gap:16px;justify-items:start}
+.final h2{font-size:clamp(24px,4vw,34px);font-weight:800;max-width:22ch}
+.final p{color:var(--band-muted);max-width:52ch}
+footer.site{padding-block:32px 28px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+footer.site p{max-width:72ch}
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--surface);border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));display:flex;align-items:center;justify-content:space-between;gap:12px}
+.sticky b{font-size:21px;font-weight:800;font-variant-numeric:tabular-nums;display:block;line-height:1.1}
+.sticky span{font-size:12px;color:var(--muted)}
+@media (min-width:900px){.sticky{display:none}body{padding-bottom:0}}
+/* historial de precios */
+.hstats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px 28px}
+.hstats div{display:grid;gap:2px;padding-left:14px;border-left:3px solid var(--line)}
+.hstats .now{border-color:var(--chart)}.hstats .lo{border-color:var(--ok)}
+.hstats b{font-size:26px;font-weight:800;letter-spacing:-.02em;font-variant-numeric:tabular-nums;line-height:1.15}
+.hstats span{font-size:13px;color:var(--muted)}
+.hnote{font-size:17px;max-width:60ch}
+.rng{display:flex;flex-wrap:wrap;gap:6px}
+.rng button{border:1.5px solid var(--line);background:var(--surface);border-radius:8px;padding:5px 12px;font-size:13px;font-weight:600;cursor:pointer}
+.rng button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chart{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 8px 6px}
+.chart svg{display:block;width:100%;touch-action:pan-y;outline-offset:2px}
+.chart .tip{position:absolute;top:10px;left:0;pointer-events:none;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:6px 10px;font-size:12px;line-height:1.3;white-space:nowrap;box-shadow:0 2px 8px rgba(15,27,51,.12)}
+.chart .tip[hidden]{display:none}
+.chart .tip b{display:block;font-size:17px;font-variant-numeric:tabular-nums}
+.chart .tip span{color:var(--muted)}
+.hd summary{cursor:pointer;font-weight:600;font-size:14px}
+.hd .scroll{margin-top:10px;max-height:320px}
+.hd table{font-variant-numeric:tabular-nums;font-size:14px}
+/* zoom */
+.lb{position:fixed;inset:0;z-index:100;background:rgba(8,14,26,.92);display:grid;place-items:center;padding:24px}
+.lb[hidden]{display:none}
+.lb img{max-width:min(96vw,1100px);max-height:88vh;object-fit:contain;background:#fff;border-radius:10px}
+.lb button{position:absolute;top:16px;right:16px;background:#fff;color:#0f1b33;border:0;border-radius:8px;padding:9px 16px;font-weight:700;cursor:pointer}
+/* portada */
+.mast{padding-block:48px 12px;display:grid;gap:14px;max-width:820px}
+.mast h1{font-size:clamp(34px,6.4vw,64px);font-weight:800;letter-spacing:-.035em}
+.mast p{font-size:19px;color:var(--muted);max-width:56ch}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-block:26px 22px}
+.chip{border:1.5px solid var(--line);background:var(--surface);border-radius:999px;padding:7px 16px;font-size:14px;font-weight:600;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:28px 22px;padding-bottom:56px}
+.tile{display:grid;gap:12px;text-decoration:none;align-content:start;min-width:0}
+.tile .ph{aspect-ratio:1/1;background:var(--stage);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:grid;place-items:center}
+.tile img{width:100%;height:100%;object-fit:contain;padding:6%;display:block;transition:transform .25s ease}
+.tile:hover img{transform:scale(1.03)}
+.tile h3{font-size:20px;font-weight:700}.tile:hover h3{text-decoration:underline;text-underline-offset:4px}
+.tile p{color:var(--muted);font-size:15px}
+.tile .meta{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.tile .tp{font-weight:800;font-size:18px;font-variant-numeric:tabular-nums}
+/* portada v2 */
+.hero-home{padding-block:44px 28px;display:grid;gap:36px}
+@media (min-width:980px){.hero-home{grid-template-columns:minmax(0,1.25fr) minmax(0,.9fr);gap:64px;align-items:end}}
+.hero-home h1{font-size:clamp(34px,5.6vw,60px);font-weight:800;letter-spacing:-.035em;line-height:1.04;max-width:16ch}
+.hero-home .sub{font-size:19px;color:var(--muted);max-width:50ch;margin-top:16px}
+.hero-home .meta{font-size:14px;color:var(--muted);margin-top:18px}
+.hero-hub{padding-block:48px 24px}.hero-hub h1{font-size:clamp(32px,5.2vw,56px);font-weight:800;letter-spacing:-.035em;line-height:1.05;max-width:20ch}
+.hero-hub .sub{font-size:19px;color:var(--muted);max-width:56ch;margin-top:16px}
+.secs{display:grid;gap:20px;padding-bottom:40px}@media (min-width:760px){.secs{grid-template-columns:1fr 1fr}}
+.seccard{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:20px;display:flex;flex-direction:column;gap:10px}
+.seccard h2{font-size:28px;letter-spacing:-.02em}.seccard ul{list-style:none;padding:0;display:grid;gap:8px;margin-top:4px}
+.seccard li{display:grid;font-size:14px}.seccard li span{color:var(--muted);font-size:12px}
+.thumbs4{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.thumbs4 img{width:100%;aspect-ratio:1;object-fit:contain;background:#fff;border-radius:12px;border:1px solid var(--line)}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.picks{background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.picks h2{font-size:15px;font-weight:700;padding:16px 20px 12px}
+.pick{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 16px;padding:12px 20px;border-top:1px solid var(--line);text-decoration:none}
+.pick:hover{background:var(--soft)}
+.pick .pl{grid-column:1/-1;font-size:12px;color:var(--muted)}
+.pick strong{font-size:16px;font-weight:700;min-width:0;overflow-wrap:anywhere}
+.pick .pv{font-weight:800;font-variant-numeric:tabular-nums;white-space:nowrap}
+.picks .fine{padding:10px 20px 14px;border-top:1px solid var(--line)}
+.tools{display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px;padding-block:20px 18px;border-top:1px solid var(--line)}
+.tools .filters{margin:0}
+.field{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--muted)}
+.field input[type=search],.field select{font:inherit;color:var(--ink);background:var(--surface);border:1.5px solid var(--line);border-radius:10px;padding:8px 12px;min-width:0}
+.field input[type=search]{width:min(260px,100%)}
+.field input:focus-visible,.field select:focus-visible{outline:3px solid var(--accent);outline-offset:1px}
+.tools .count{margin-left:auto;font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums}
+.tile .tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-size:12px;font-weight:600;background:var(--soft);color:var(--ink);padding:2px 9px;border-radius:999px}
+.tile .gancho{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.tile .kick{font-size:13px;color:var(--muted)}
+.empty{padding:40px 0;color:var(--muted);text-align:center}
+.method{background:var(--surface);border-top:1px solid var(--line);padding-block:52px}
+.method .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:28px 36px;margin-top:22px}
+.method h2{font-size:clamp(22px,3vw,28px);font-weight:700}
+.method h3{font-size:16px;font-weight:700;margin-bottom:6px}
+.method p{color:var(--muted);font-size:15px}
+/* comparativa */
+.chead{padding-block:40px 10px;display:grid;gap:12px;max-width:760px}
+.chead h1{font-size:clamp(30px,5vw,48px);font-weight:800;letter-spacing:-.03em}
+.chead p{color:var(--muted);font-size:17px}
+.tog{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;cursor:pointer}
+.tog input{width:18px;height:18px;accent-color:var(--accent)}
+.tw{overflow:auto;max-height:76vh;border:1px solid var(--line);border-radius:14px;background:var(--surface);margin-bottom:12px}
+.ct{border-collapse:separate;border-spacing:0;width:100%;min-width:860px;font-size:14px}
+.ct th,.ct td{padding:11px 14px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap;font-variant-numeric:tabular-nums}
+.ct thead th{position:sticky;top:0;background:var(--surface);z-index:2;font-weight:600;color:var(--muted);font-size:13px;padding-block:0}
+.ct thead button{all:unset;cursor:pointer;display:flex;align-items:center;gap:6px;padding-block:12px;width:100%}
+.ct thead button:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+.ct thead th[aria-sort=ascending] button::after{content:"↑"}.ct thead th[aria-sort=descending] button::after{content:"↓"}
+.ct thead th[aria-sort]:not([aria-sort=none]){color:var(--ink)}
+.ct .c1{position:sticky;left:0;z-index:1;background:var(--surface);min-width:240px}
+.ct thead .c1{z-index:3}
+.ct tbody tr:hover td,.ct tbody tr:hover th{background:var(--soft)}
+.ct .m{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:600;white-space:normal}
+.ct .m img{width:44px;height:44px;object-fit:contain;background:#fff;border-radius:8px;border:1px solid var(--line);padding:2px;flex:none}
+.ct .m span{display:grid}.ct .m small{font-weight:400;color:var(--muted);font-size:12px}
+.ct td.best{font-weight:800;color:var(--ok)}
+.ct td.best::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--ok);margin-right:7px}
+.ct td.na{color:var(--muted)}
+.ct tbody tr:last-child td,.ct tbody tr:last-child th{border-bottom:0}
+/* navegación entre fichas */
+.pager{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;padding-block:8px 40px}
+.pager a{display:grid;gap:2px;padding:16px 20px;border:1px solid var(--line);border-radius:14px;background:var(--surface);text-decoration:none}
+.pager a:hover{border-color:var(--ink)}.pager .l{font-size:13px;color:var(--muted)}.pager strong{font-size:17px}
+.pager .nx{text-align:right}
+footer.site .cols{display:flex;flex-wrap:wrap;gap:8px 24px;margin-bottom:14px}
+footer.site .cols a{color:var(--ink);text-underline-offset:3px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+.apps-band{border-top:1px solid var(--line);padding:40px 0 48px;margin-top:24px}
+.apps-band h2{margin:0 0 4px;font-size:20px}.apps-band .fine{margin:0 0 20px}
+.apps-band .banners-stage{position:relative;overflow:hidden;border-radius:14px;max-width:900px}
+.banner-pair{display:none;gap:12px;width:100%}.banner-pair.visible{display:flex}
+.banner-card{flex:1;min-width:0;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;text-decoration:none;color:inherit;display:flex;flex-direction:column}
+.banner-card:hover{border-color:var(--muted)}
+.banner-img{width:100%;height:60px;background:var(--bg);display:flex;align-items:center;justify-content:center;font-size:2rem}
+.banner-img img{width:100%;height:100%;object-fit:contain;object-position:center}
+.banner-info{padding:12px 16px;flex:1}.banner-name{font-weight:600;font-size:15px;margin-bottom:2px}
+.banner-desc{font-size:13px;color:var(--muted);line-height:1.4}
+.banner-cta{margin:4px 16px 14px;font-size:13px;font-weight:600;color:var(--ink)}
+.banner-dots{display:flex;gap:8px;justify-content:center;margin-top:14px;max-width:900px}
+.banner-dot{width:8px;height:8px;border-radius:50%;background:var(--line);border:0;padding:0;cursor:pointer}
+.banner-dot.active{background:var(--accent)}
+.banner-pair.flash-in{animation:bpIn .4s ease-out forwards}.banner-pair.flash-out{animation:bpOut .3s ease-in forwards}
+@keyframes bpIn{0%{opacity:0;transform:scale(1.02)}100%{opacity:1;transform:none}}
+@keyframes bpOut{0%{opacity:1}100%{opacity:0}}
+@media (max-width:600px){.banner-pair{flex-direction:column}.banner-card{flex:none;width:100%}}
+@media (prefers-reduced-motion:reduce){.banner-pair.flash-in,.banner-pair.flash-out{animation:none}}
+
+.fill{background:#fff3b0;color:#3a2f00;padding:0 4px;border-radius:4px}
+.adslot{display:none;margin:28px auto;max-width:1120px;padding-inline:20px;text-align:center}
+.adslot.on{display:block;min-height:120px}
+.adslot .adl{display:block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;opacity:.6;margin-bottom:6px}
+.cb{position:fixed;left:12px;right:12px;bottom:12px;z-index:90;max-width:720px;margin-inline:auto;background:#1c1f24;color:#f2f2ef;border-radius:16px;padding:16px 18px;box-shadow:0 10px 40px rgba(0,0,0,.35);font-size:14px;line-height:1.5}
+.cb[hidden]{display:none}
+.cb a{color:#cfe3ff;text-decoration:underline}
+.cb .bt{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.cb button{font:inherit;font-weight:600;border:0;border-radius:999px;padding:9px 16px;cursor:pointer;background:#f2f2ef;color:#1c1f24}
+.cb button.sec{background:transparent;color:#f2f2ef;box-shadow:inset 0 0 0 1px #8b929c}
+.cb label{display:flex;gap:8px;align-items:center;margin-top:8px}
+.cb .cfg{display:none}.cb.open .cfg{display:block}
+
+.crit{max-width:760px}.crit h2{margin:0 0 10px}.crit h3{margin:22px 0 8px;font-size:1.05rem}.crit p{line-height:1.65;margin:0 0 12px}
+.autonote{margin:18px 0 0;padding:12px 16px;border-radius:12px;background:var(--tint);font-size:.92rem;line-height:1.5}
+/* ===== v3: un color de campo por sección, escala grande, superficies planas ===== */
+:root{--field:#d6d2c8;--field-ink:#1c1a16;--r:24px;--tint:#e9edf4;--tag:#d3dbe8}
+body[data-sec=auriculares],.panel[data-sec=auriculares]{--tint:#edf3ee;--tag:#d3e1d7;--field:#b9cdbf;--field-ink:#12231a;--accent:#2d5a46;--accent-ink:#fff}
+body[data-sec=moviles],.panel[data-sec=moviles]{--tint:#f1efea;--tag:#e0dccf;--field:#d9d3c7;--field-ink:#1f1d19;--accent:#3f3a30;--accent-ink:#fff}
+body[data-sec=audio],.panel[data-sec=audio]{--tint:#ebf1f5;--tag:#cddbe5;--field:#b3c6d3;--field-ink:#0f2230;--accent:#2c5873;--accent-ink:#fff}
+body[data-sec=ordenadores],.panel[data-sec=ordenadores]{--tint:#f3ecee;--tag:#e4d4d8;--field:#d5c2c6;--field-ink:#2a1b1f;--accent:#5d3d45;--accent-ink:#fff}
+body[data-sec=televisores],.panel[data-sec=televisores]{--tint:#eef0f4;--tag:#d9dde6;--field:#c9cfdc;--field-ink:#171c2b;--accent:#2f3a5c;--accent-ink:#fff}
+body[data-sec=hub]{--accent:#2b3a4a}
+@media (prefers-color-scheme:dark){:root{--tint:#1a2539;--tag:#2b3b59}
+body[data-sec=auriculares],.panel[data-sec=auriculares]{--tint:#1b2622;--tag:#2f4339}
+body[data-sec=moviles],.panel[data-sec=moviles]{--tint:#252320;--tag:#413d35}
+body[data-sec=audio],.panel[data-sec=audio]{--tint:#18232c;--tag:#2c4254}
+body[data-sec=ordenadores],.panel[data-sec=ordenadores]{--tint:#261e21;--tag:#45353a}
+body[data-sec=televisores],.panel[data-sec=televisores]{--tint:#1d212c;--tag:#363d52}
+body[data-sec],.panel[data-sec]{--accent:var(--field);--accent-ink:var(--field-ink)}
+.pill{background:rgba(76,200,138,.18)}}
+.hero .fine{color:inherit;opacity:.78}
+.deal.best .pill{background:rgba(255,255,255,.6);color:var(--field-ink)}
+body{background:var(--bg)}
+html.js .rv{opacity:0;transform:translateY(20px);transition:opacity .55s cubic-bezier(.2,.7,.2,1),transform .55s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0ms)}
+html.js .rv.in{opacity:1;transform:none}
+.disclose{background:var(--ink);color:var(--bg);font-size:12.5px}
+/* cabecera */
+.bar{background:var(--bg);backdrop-filter:none;border-bottom:0}
+.bar .wrap{height:68px}
+.brand{font-size:22px;letter-spacing:-.045em;display:inline-flex;align-items:center;gap:9px}
+.brand::before{content:"";width:.7em;height:.7em;border-radius:50%;background:var(--field);flex:none;box-shadow:inset 0 0 0 .2em var(--bg),0 0 0 .13em var(--field)}
+.bar nav{gap:4px}
+.bar nav a{padding:8px 14px;border-radius:14px;border-bottom:0;color:var(--ink);font-weight:600;transition:background .15s}
+.bar nav a:hover{background:var(--tint);color:var(--ink)}
+.bar nav a[aria-current=page]{background:var(--field);color:var(--field-ink)}
+.bar nav .sep{background:transparent;width:12px}
+@media (min-width:980px) and (max-width:1499px){.bar nav .anc,.bar nav .sep{display:none}}
+@media (max-width:1180px){.bar nav a{padding:8px 10px}}
+@media (max-width:620px){.bar .wrap{flex-wrap:wrap;height:auto;padding-block:10px 6px;row-gap:4px}.bar nav{width:100%;order:3;overflow-x:auto;gap:2px;font-size:14px;scrollbar-width:none}.bar nav a{padding:7px 12px;white-space:nowrap}.bar .btn{display:none}}
+.btn{border-radius:16px;padding:15px 26px;transition:transform .18s cubic-bezier(.2,.7,.2,1),filter .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.line{border:2px solid currentColor;color:inherit}.btn.line:hover{border-color:currentColor;background:rgba(128,128,128,.14)}
+/* banda de color */
+.band{background:var(--field);color:var(--field-ink)}
+.band .btn{background:var(--field-ink);color:var(--field)}
+.band .btn.line{background:transparent;color:var(--field-ink)}
+.hero-home{padding-block:clamp(40px,7vw,96px) clamp(40px,6vw,80px);gap:clamp(28px,5vw,64px)}
+@media (min-width:980px){.hero-home{grid-template-columns:minmax(0,1.5fr) minmax(0,.9fr);align-items:center}}
+.hero-home h1{font-size:clamp(42px,8vw,112px);line-height:.94;letter-spacing:-.05em;max-width:11ch;text-wrap:balance}
+.hero-home .sub{color:inherit;opacity:.85;font-size:clamp(17px,1.6vw,21px);max-width:46ch;margin-top:22px}
+.hero-home .meta{color:inherit;opacity:.86;margin-top:14px}
+.picks{background:rgba(255,255,255,.6);color:var(--field-ink);border:0;border-radius:28px;padding:10px}
+.picks h2{padding:14px 16px 6px;font-size:14px}
+.pick{border-top:0;border-radius:16px;padding:12px 16px;transition:background .15s,transform .2s}
+.pick:hover{background:rgba(255,255,255,.75);transform:translateX(4px)}
+.pick .pl{color:inherit;opacity:.65}.pick .pv{font-size:17px}
+.picks .fine{border-top:0;color:inherit;opacity:.65;padding:8px 16px 12px}
+/* filtros y rejilla */
+.tools{border-top:0;padding-block:36px 22px}
+.chip{border:0;background:var(--tint);padding:9px 18px;font-weight:700;transition:background .15s,transform .15s}
+.chip:hover{transform:translateY(-1px)}
+.chip[aria-pressed=true]{background:var(--field);color:var(--field-ink)}
+.field input[type=search],.field select{border:0;background:var(--tint);border-radius:14px;padding:10px 14px}
+.grid{gap:16px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));padding-bottom:88px}
+.tile{position:relative;background:var(--tint);border-radius:var(--r);padding:12px 12px 20px;gap:14px;transition:transform .3s cubic-bezier(.2,.7,.2,1)}
+.tile:hover{transform:translateY(-4px)}
+.tile::after{content:"";position:absolute;top:24px;right:24px;width:13px;height:13px;border-radius:50%;background:var(--tint);box-shadow:inset 0 1px 2px rgba(0,0,0,.18)}
+.tile .ph{border:0;border-radius:18px;background:#fff}
+.tile>div:nth-child(2),.tile .tags,.tile .meta{padding-inline:8px}
+.tile h3{font-size:22px;letter-spacing:-.03em;line-height:1.1}
+.tile:hover h3{text-decoration:none}
+.tile .kick{font-weight:600;color:var(--ink);opacity:.78}
+.tile .tp{font-size:28px;font-weight:800;letter-spacing:-.04em}
+.tag{background:var(--tag);color:var(--ink);font-weight:600}
+@media (min-width:760px){
+ .tile:nth-child(9n+1){grid-column:span 2;grid-template-columns:1fr 1fr;grid-template-rows:auto auto 1fr;align-content:stretch;column-gap:18px}
+ .tile:nth-child(9n+1) .ph{grid-row:1/span 4;aspect-ratio:auto;min-height:300px}
+ .tile:nth-child(9n+1) h3{font-size:clamp(28px,3vw,40px)}
+ .tile:nth-child(9n+1) .meta{align-self:end}
+}
+.method{background:var(--tint);border-top:0;padding-block:96px}
+.method h2{font-size:clamp(30px,4.4vw,56px);font-weight:800;letter-spacing:-.04em}
+.method .cols{gap:36px 48px;margin-top:36px}
+.method h3{font-size:19px}
+/* ficha de producto */
+.crumbs{padding-block:18px 14px}
+.hero{background:var(--field);color:var(--field-ink);padding-block:8px 56px}
+.hero .kicker,.hero .lead{color:inherit;opacity:.78}
+.hero .btn{background:var(--accent);color:var(--accent-ink)}
+.stage{border:0;border-radius:32px;background:#fff}
+.stage .nav{box-shadow:none;border:0}
+.thumbs button{border:0;border-radius:14px;box-shadow:0 0 0 0 transparent;transition:box-shadow .15s,transform .15s}
+.thumbs button[aria-current=true]{box-shadow:0 0 0 3px var(--field-ink)}
+.buybox h1{font-size:clamp(36px,5.6vw,72px);line-height:.98;letter-spacing:-.045em}
+.facts li{background:rgba(255,255,255,.58);color:var(--field-ink);border-radius:16px;padding:10px 16px}
+.facts span{color:inherit;opacity:.7}
+.buy{background:var(--bg);color:var(--ink);border:0;border-radius:var(--r);padding:24px}
+.price{font-size:clamp(44px,6vw,64px);letter-spacing:-.05em}
+.sec{border-top:0;padding-block:clamp(56px,8vw,104px)}
+main>.sec:nth-of-type(even){background:var(--tint)}
+.sec h2{font-size:clamp(28px,3.6vw,44px);font-weight:800;letter-spacing:-.04em;line-height:1}
+@media (min-width:900px){.split{grid-template-columns:300px minmax(0,1fr)}}
+.points li{border-top:0;padding-block:18px}.points b{font-size:20px}
+.tbl th,.tbl td{border-top:0;padding:13px 16px}.tbl tr:nth-child(odd) th,.tbl tr:nth-child(odd) td{background:rgba(128,128,128,.1)}
+.tbl th{border-radius:12px 0 0 12px}.tbl td{border-radius:0 12px 12px 0}
+.verdict .big{font-size:clamp(24px,3.2vw,40px);line-height:1.2;letter-spacing:-.03em;max-width:28ch}
+.verdict h2{font-size:clamp(28px,3.6vw,44px);font-weight:800;letter-spacing:-.04em}
+.deals{border:0;background:transparent;gap:10px;overflow:visible}
+.deal{border-top:0;background:var(--surface);border-radius:20px;padding:18px 22px;transition:transform .2s}
+.deal:hover{transform:translateX(4px)}
+.deal.best{background:var(--field);color:var(--field-ink)}
+.deal.best .fine{color:inherit;opacity:.72}
+.deal.best .btn{background:var(--field-ink);color:var(--field)}
+.deal .pr{font-size:28px;letter-spacing:-.04em}
+.alts{border:0;background:transparent;gap:10px;overflow:visible}
+.alt{border-top:0;background:var(--surface);border-radius:20px;padding:12px 18px;transition:transform .2s}
+.alt:hover{background:var(--surface);transform:translateX(4px)}
+.alt img{border-radius:12px}
+.faq{max-width:760px;gap:10px}
+.faq details{border:0;background:var(--surface);border-radius:20px;padding-inline:22px}
+.faq details:last-child{border:0}
+.faq summary{padding-block:20px;font-size:18px;font-weight:700;letter-spacing:-.02em}
+.faq summary::after{content:"+";width:32px;height:32px;border-radius:50%;background:var(--field);color:var(--field-ink);display:grid;place-items:center;flex:none}
+.faq details[open] summary::after{content:"–"}
+.final{padding-block:24px 72px}
+.final .box{background:var(--field);color:var(--field-ink);border-radius:36px;padding:clamp(32px,7vw,88px)}
+.final h2{font-size:clamp(34px,6.4vw,84px);line-height:.95;letter-spacing:-.05em;max-width:14ch}
+.final p{color:inherit;opacity:.8;font-size:18px}
+.final .btn{background:var(--field-ink);color:var(--field)}
+.chart,.rng button{border:0}.chart{background:var(--tint);border-radius:var(--r)}
+.rng button{background:var(--tint)}.rng button[aria-pressed=true]{background:var(--field);color:var(--field-ink)}
+.pager a{border:0;background:var(--tint);border-radius:20px;padding:22px 26px;transition:transform .2s}
+.pager a:hover{transform:translateY(-3px)}.pager strong{font-size:22px;letter-spacing:-.03em}
+.sticky{border-top:0;background:var(--bg);box-shadow:0 -10px 30px rgba(0,0,0,.08)}
+footer.site{border-top:0;background:var(--ink);color:var(--bg);padding-block:56px 48px}
+footer.site p{opacity:.8}
+footer.site .cols a{color:var(--bg)}
+/* comparativa */
+.chead{padding-block:clamp(36px,6vw,80px) clamp(28px,4vw,56px);max-width:none}
+.chead h1{font-size:clamp(40px,7vw,96px);line-height:.95;letter-spacing:-.05em;max-width:14ch}
+.chead p{color:inherit;opacity:.82;max-width:60ch;font-size:18px}
+.tw{border:0;background:var(--tint);border-radius:var(--r);padding:8px}
+.ct thead th{background:var(--field);color:var(--field-ink);border-bottom:0}
+.ct thead th:first-child{border-radius:16px 0 0 16px}.ct thead th:last-child{border-radius:0 16px 16px 0}
+.ct thead th[aria-sort]:not([aria-sort=none]){color:var(--field-ink)}
+.ct th,.ct td{border-bottom:0}
+.ct .c1{background:var(--tint)}.ct tbody tr:nth-child(even) td,.ct tbody tr:nth-child(even) th{background:rgba(128,128,128,.07)}
+.ct thead .c1{background:var(--field)}
+.ct .m img{border:0;border-radius:12px}
+/* portada del sitio */
+.hub-hero{background:var(--ink);color:var(--bg);overflow:hidden}
+.hub-hero .wrap{display:grid;gap:40px;padding-block:clamp(40px,7vw,96px)}
+@media (min-width:980px){.hub-hero .wrap{grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);align-items:center;gap:64px}}
+.hub-hero h1{font-size:clamp(46px,9.6vw,150px);line-height:.88;letter-spacing:-.06em;max-width:9ch}
+.hub-hero .sub{font-size:clamp(17px,1.7vw,22px);opacity:.8;max-width:40ch;margin-top:26px}
+.finder{background:var(--bg);color:var(--ink);border-radius:32px;padding:clamp(20px,3vw,32px);display:grid;gap:16px;min-width:0}
+.finder h2{font-size:26px;font-weight:800;letter-spacing:-.04em;line-height:1}
+.finder .seg{display:flex;flex-wrap:wrap;gap:6px}
+.finder .seg button{border:0;background:var(--soft);border-radius:12px;padding:8px 14px;font-weight:700;font-size:14px;cursor:pointer}
+.finder .seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.finder .amt{display:flex;align-items:baseline;gap:10px;font-weight:800;letter-spacing:-.05em}
+.finder .amt output{font-size:clamp(44px,6vw,64px);line-height:1;font-variant-numeric:tabular-nums}
+.finder .amt span{font-size:15px;font-weight:600;letter-spacing:0;color:var(--muted)}
+.finder input[type=range]{width:100%;accent-color:var(--accent);height:34px}
+.finder ol{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.finder li a{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:12px;align-items:center;text-decoration:none;background:var(--soft);border-radius:16px;padding:8px 14px 8px 8px;transition:transform .15s}
+.finder li a:hover{transform:translateX(4px)}
+.finder li img{width:44px;height:44px;object-fit:contain;background:#fff;border-radius:10px}
+.finder li b{display:block;font-size:15px;letter-spacing:-.01em;line-height:1.2}.finder li small{font-size:12px;color:var(--muted)}
+.finder li .pr{font-weight:800;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.finder .foot{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:14px;color:var(--muted)}
+.finder .foot select{font:inherit;color:var(--ink);background:var(--soft);border:0;border-radius:10px;padding:6px 10px}
+.ticker{background:var(--field);color:var(--field-ink);overflow:hidden;white-space:nowrap;padding-block:16px;font-size:clamp(22px,3.4vw,40px);font-weight:800;letter-spacing:-.04em}
+body[data-sec=hub] .ticker{background:#d6d2c8;color:#1c1a16}
+.ticker div{display:inline-flex;animation:tick 60s linear infinite}
+.ticker span{padding-inline:.5em}.ticker span::after{content:"✦";margin-left:1em;opacity:.5;font-size:.7em}
+@keyframes tick{to{transform:translateX(-50%)}}
+.panel{background:var(--field);color:var(--field-ink);padding-block:clamp(48px,8vw,112px);overflow:hidden}
+.panel-in{display:grid;gap:36px;align-items:center}
+@media (min-width:900px){.panel-in{grid-template-columns:minmax(0,1.2fr) minmax(0,.9fr);gap:48px}.panel:nth-of-type(even) .collage{order:-1}}
+.panel h2{font-size:clamp(44px,8.2vw,124px);line-height:.88;letter-spacing:-.06em;font-weight:800}
+.panel .pmeta{font-size:20px;font-weight:600;margin-top:18px;opacity:.8}
+.panel ul{list-style:none;margin:26px 0 0;padding:0;display:grid;gap:8px;max-width:520px}
+.panel li{display:grid;gap:0;background:rgba(255,255,255,.45);border-radius:16px;padding:10px 16px}
+.panel li span{font-size:12.5px;opacity:.7}.panel li b{font-size:17px;letter-spacing:-.02em}
+.panel .btn{background:var(--field-ink);color:var(--field)}.panel .btn.line{background:transparent;color:var(--field-ink)}
+.collage{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;height:clamp(360px,46vw,580px);overflow:hidden;width:100%;max-width:640px;justify-self:center;-webkit-mask-image:linear-gradient(transparent,#000 14%,#000 86%,transparent);mask-image:linear-gradient(transparent,#000 14%,#000 86%,transparent)}
+.collage .col{display:block;animation:colup 36s linear infinite;will-change:transform}
+.collage .col:nth-child(2){animation-direction:reverse;animation-duration:44s}
+.collage .col:nth-child(3){animation-duration:52s}
+.collage .set{display:grid;gap:14px;padding-bottom:14px}
+.collage figure{margin:0;background:#fff;border-radius:24px;aspect-ratio:1;overflow:hidden;display:grid;place-items:center}
+.collage img{width:100%;height:100%;object-fit:contain;padding:9%;display:block}
+.panel:hover .collage .col{animation-play-state:paused}
+@keyframes colup{to{transform:translateY(-50%)}}
+.verdict{background:var(--tint);color:var(--ink)}
+.verdict .fit li{color:var(--muted)}.verdict .fit h3{color:var(--ink)}
+.verdict .fit .yes li::before{color:var(--ok)}.verdict .fit .no li::before{color:var(--bad)}
+/* ===== v3.1: movimiento sutil ===== */
+@keyframes rise{from{opacity:0;transform:translateY(16px)}}
+@keyframes wrise{from{transform:translateY(108%)}}
+@keyframes zin{from{transform:scale(1.07)}}
+.w{display:inline-block;overflow:hidden;vertical-align:top;padding:.04em .02em .1em;margin:-.04em -.02em -.1em}
+.w>span{display:inline-block;animation:wrise .85s cubic-bezier(.2,.75,.15,1) backwards;animation-delay:calc(var(--i,0)*55ms + 80ms)}
+.prog{position:fixed;left:0;top:0;height:3px;width:100%;background:var(--accent);transform:scaleX(0);transform-origin:0 50%;z-index:60;pointer-events:none}
+.stage img#main{animation:zin 1.3s cubic-bezier(.2,.7,.2,1) backwards}
+.facts li,.pick,.picks h2,.hero .kicker,.hero .lead,.hero .buy{animation:rise .7s cubic-bezier(.2,.7,.2,1) backwards;animation-delay:calc(var(--k,0)*70ms + 380ms)}
+.facts li:nth-child(2),.pick:nth-of-type(2){--k:1}.facts li:nth-child(3),.pick:nth-of-type(3){--k:2}.pick:nth-of-type(4){--k:3}.pick:nth-of-type(5){--k:4}
+.hero .lead{--k:1}.hero .buy{--k:3}
+.btn{position:relative;overflow:hidden;isolation:isolate}
+.btn::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(100deg,transparent 35%,rgba(255,255,255,.32) 50%,transparent 65%);transform:translateX(-130%)}
+.btn:hover::before{transform:translateX(130%);transition:transform .75s cubic-bezier(.3,.6,.2,1)}
+.btn:active{transform:scale(.97)}
+.tile .ph img{transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.tile:hover .ph img{transform:scale(1.07)}
+.tile::after{transition:transform .4s cubic-bezier(.3,1.6,.4,1)}.tile:hover::after{transform:scale(1.35)}
+.tag{transition:transform .2s}.tile:hover .tag{transform:translateY(-2px)}
+.shuf .tile:not([hidden]){animation:rise .5s cubic-bezier(.2,.7,.2,1) backwards;animation-delay:calc(var(--k,0)*28ms)}
+.shuf tr:not([hidden]){animation:rise .4s cubic-bezier(.2,.7,.2,1) backwards;animation-delay:calc(var(--k,0)*18ms)}
+.ct tbody tr td,.ct tbody tr th{transition:background .2s}
+.finder li{animation:rise .4s cubic-bezier(.2,.7,.2,1) backwards}.finder li:nth-child(2){animation-delay:50ms}.finder li:nth-child(3){animation-delay:100ms}.finder li:nth-child(4){animation-delay:150ms}.finder li:nth-child(5){animation-delay:200ms}
+.finder output{display:inline-block;transition:transform .2s cubic-bezier(.3,1.6,.4,1)}.finder output.bump{transform:scale(1.07)}
+.faq details{transition:background .2s}.faq details[open]{background:var(--tint)}
+.faq summary::after{transition:transform .3s cubic-bezier(.3,1.4,.4,1)}.faq details[open] summary::after{transform:rotate(180deg)}
+.deal.best .btn{animation:nudge 3.2s ease-in-out 1.5s infinite}
+@keyframes nudge{0%,88%,100%{transform:none}92%{transform:translateX(5px)}96%{transform:translateX(-2px)}}
+.pager a strong{transition:letter-spacing .3s}.pager a:hover strong{letter-spacing:-.01em}
+.collage figure{transition:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important}.prog{display:none}}
+img{transition:opacity .45s ease}
+img.ldg{opacity:0}
+.tile .ph,.stage,.thumbs button,.alt img,.ct .m img,.collage figure,.finder li img{background-color:#fff;background-image:linear-gradient(100deg,transparent 30%,rgba(120,130,150,.14) 50%,transparent 70%);background-size:220% 100%;animation:shim 1.4s ease-in-out infinite}
+.tile img,.stage img,.thumbs img,.alt img,.ct .m img,.collage img,.finder li img{backface-visibility:hidden}
+@keyframes shim{from{background-position:120% 0}to{background-position:-120% 0}}
+@media (prefers-reduced-motion:reduce){.tile .ph,.stage,.thumbs button,.alt img,.ct .m img,.collage figure,.finder li img{animation:none}img{transition:none}}
+@media (prefers-reduced-motion:reduce){html.js .rv{opacity:1;transform:none}.ticker div{animation:none}.collage .col{animation:none}}
+</style><style>.gs{border-bottom:1px solid rgba(128,138,150,.25)}.gs .wrap{padding-block:8px}.gsf{position:relative;display:flex;gap:12px;align-items:center}
+.gsf input{flex:1;min-width:0;padding:9px 12px;border:1px solid rgba(128,138,150,.45);border-radius:8px;font:inherit;background:transparent;color:inherit}
+.gs-mine{white-space:nowrap;font-size:.88rem;color:inherit}.gs-mine b{background:currentColor;border-radius:99px;padding:0 7px;font-weight:600}.gs-mine b:empty{display:none}.gs-mine b{color:Canvas;font-size:.8rem}
+.gs-res{position:absolute;left:0;right:0;top:100%;z-index:50;background:Canvas;color:CanvasText;border:1px solid rgba(128,138,150,.45);border-radius:10px;max-height:60vh;overflow:auto;box-shadow:0 8px 24px rgba(0,0,0,.18)}
+.gs-res a{display:grid;grid-template-columns:44px 1fr auto;gap:10px;align-items:center;padding:8px 10px;text-decoration:none;color:inherit}.gs-res a:hover,.gs-res a:focus{background:rgba(128,138,150,.16)}
+.gs-res img{width:44px;height:44px;object-fit:contain;background:#fff;border-radius:6px}.gs-res small{opacity:.7;display:block}.gs-res p{margin:0;padding:12px}
+.favb{margin:10px 0;padding:8px 14px;border:1px solid currentColor;border-radius:8px;background:transparent;color:inherit;font:inherit;cursor:pointer}
+.cmp-t{width:100%;border-collapse:collapse;font-size:.9rem}.cmp-t td,.cmp-t th{padding:8px;border-bottom:1px solid rgba(128,138,150,.3);vertical-align:top;text-align:left;min-width:130px}.cmp-t img{width:90px;height:90px;object-fit:contain;background:#fff;border-radius:8px}
+.cmp-w{overflow-x:auto}.cmp-t button{font:inherit;cursor:pointer}</style><link rel="alternate" hreflang="es" href="https://lhamat123.github.io/shopwow/mapa-del-sitio.html"><link rel="alternate" hreflang="x-default" href="https://lhamat123.github.io/shopwow/mapa-del-sitio.html"><link rel="canonical" href="https://lhamat123.github.io/shopwow/mapa-del-sitio.html"><meta property="og:url" content="https://lhamat123.github.io/shopwow/mapa-del-sitio.html"></head><body data-sec="hub"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Mapa del sitio", "mainEntity": {"@type": "ItemList", "numberOfItems": 99, "itemListElement": [{"@type": "ListItem", "position": 1, "url": "https://lhamat123.github.io/shopwow/apple-airpods-pro-3.html", "name": "Apple AirPods Pro 3"}, {"@type": "ListItem", "position": 2, "url": "https://lhamat123.github.io/shopwow/bose-quietcomfort-ultra-earbuds-2.html", "name": "Bose QuietComfort Ultra Earbuds (2.ª generación)"}, {"@type": "ListItem", "position": 3, "url": "https://lhamat123.github.io/shopwow/google-pixel-buds-pro-2.html", "name": "Google Pixel Buds Pro 2"}, {"@type": "ListItem", "position": 4, "url": "https://lhamat123.github.io/shopwow/jbl-tour-pro-3.html", "name": "JBL Tour Pro 3"}, {"@type": "ListItem", "position": 5, "url": "https://lhamat123.github.io/shopwow/motorola-moto-buds-loop.html", "name": "Motorola Moto Buds Loop"}, {"@type": "ListItem", "position": 6, "url": "https://lhamat123.github.io/shopwow/nothing-ear-3.html", "name": "Nothing Ear (3)"}, {"@type": "ListItem", "position": 7, "url": "https://lhamat123.github.io/shopwow/samsung-galaxy-buds3-pro.html", "name": "Samsung Galaxy Buds3 Pro"}, {"@type": "ListItem", "position": 8, "url": "https://lhamat123.github.io/shopwow/sony-wf-1000xm5.html", "name": "Sony WF-1000XM5"}, {"@type": "ListItem", "position": 9, "url": "https://lhamat123.github.io/shopwow/technics-eah-az100.html", "name": "Technics EAH-AZ100"}, {"@type": "ListItem", "position": 10, "url": "https://lhamat123.github.io/shopwow/jbl-tune-beam-2.html", "name": "JBL Tune Beam 2"}, {"@type": "ListItem", "position": 11, "url": "https://lhamat123.github.io/shopwow/nothing-ear-3a.html", "name": "Nothing Ear (3a)"}, {"@type": "ListItem", "position": 12, "url": "https://lhamat123.github.io/shopwow/realme-buds-air-8-pro.html", "name": "Realme Buds Air 8 Pro"}, {"@type": "ListItem", "position": 13, "url": "https://lhamat123.github.io/shopwow/samsung-galaxy-buds3-fe.html", "name": "Samsung Galaxy Buds3 FE"}, {"@type": "ListItem", "position": 14, "url": "https://lhamat123.github.io/shopwow/soundcore-liberty-5.html", "name": "Soundcore Liberty 5"}, {"@type": "ListItem", "position": 15, "url": "https://lhamat123.github.io/shopwow/soundcore-p41i.html", "name": "Soundcore P41i"}, {"@type": "ListItem", "position": 16, "url": "https://lhamat123.github.io/shopwow/xiaomi-redmi-buds-6-pro.html", "name": "Xiaomi Redmi Buds 6 Pro"}, {"@type": "ListItem", "position": 17, "url": "https://lhamat123.github.io/shopwow/xiaomi-redmi-buds-8-pro.html", "name": "Xiaomi Redmi Buds 8 Pro"}, {"@type": "ListItem", "position": 18, "url": "https://lhamat123.github.io/shopwow/huawei-freeclip-2.html", "name": "Huawei FreeClip 2"}, {"@type": "ListItem", "position": 19, "url": "https://lhamat123.github.io/shopwow/shokz-openfit-2-plus.html", "name": "Shokz OpenFit 2+"}, {"@type": "ListItem", "position": 20, "url": "https://lhamat123.github.io/shopwow/sony-wf-c510.html", "name": "Sony WF-C510"}, {"@type": "ListItem", "position": 21, "url": "https://lhamat123.github.io/shopwow/apple-iphone-17.html", "name": "Apple iPhone 17"}, {"@type": "ListItem", "position": 22, "url": "https://lhamat123.github.io/shopwow/apple-iphone-17-pro.html", "name": "Apple iPhone 17 Pro"}, {"@type": "ListItem", "position": 23, "url": "https://lhamat123.github.io/shopwow/google-pixel-10-pro.html", "name": "Google Pixel 10 Pro"}, {"@type": "ListItem", "position": 24, "url": "https://lhamat123.github.io/shopwow/nothing-phone-3.html", "name": "Nothing Phone (3)"}, {"@type": "ListItem", "position": 25, "url": "https://lhamat123.github.io/shopwow/oneplus-15.html", "name": "OnePlus 15"}, {"@type": "ListItem", "position": 26, "url": "https://lhamat123.github.io/shopwow/samsung-galaxy-s26-ultra.html", "name": "Samsung Galaxy S26 Ultra"}, {"@type": "ListItem", "position": 27, "url": "https://lhamat123.github.io/shopwow/xiaomi-15t-pro.html", "name": "Xiaomi 15T Pro"}, {"@type": "ListItem", "position": 28, "url": "https://lhamat123.github.io/shopwow/google-pixel-10a.html", "name": "Google Pixel 10a"}, {"@type": "ListItem", "position": 29, "url": "https://lhamat123.github.io/shopwow/motorola-edge-60.html", "name": "Motorola Edge 60"}, {"@type": "ListItem", "position": 30, "url": "https://lhamat123.github.io/shopwow/nothing-phone-3a.html", "name": "Nothing Phone (3a)"}, {"@type": "ListItem", "position": 31, "url": "https://lhamat123.github.io/shopwow/oneplus-nord-5.html", "name": "OnePlus Nord 5"}, {"@type": "ListItem", "position": 32, "url": "https://lhamat123.github.io/shopwow/poco-f7.html", "name": "POCO F7"}, {"@type": "ListItem", "position": 33, "url": "https://lhamat123.github.io/shopwow/samsung-galaxy-a56.html", "name": "Samsung Galaxy A56"}, {"@type": "ListItem", "position": 34, "url": "https://lhamat123.github.io/shopwow/samsung-galaxy-s25-fe.html", "name": "Samsung Galaxy S25 FE"}, {"@type": "ListItem", "position": 35, "url": "https://lhamat123.github.io/shopwow/xiaomi-15t.html", "name": "Xiaomi 15T"}, {"@type": "ListItem", "position": 36, "url": "https://lhamat123.github.io/shopwow/honor-400-lite.html", "name": "Honor 400 Lite"}, {"@type": "ListItem", "position": 37, "url": "https://lhamat123.github.io/shopwow/motorola-moto-g86.html", "name": "Motorola Moto G86"}, {"@type": "ListItem", "position": 38, "url": "https://lhamat123.github.io/shopwow/samsung-galaxy-a17.html", "name": "Samsung Galaxy A17"}, {"@type": "ListItem", "position": 39, "url": "https://lhamat123.github.io/shopwow/samsung-galaxy-a36.html", "name": "Samsung Galaxy A36"}, {"@type": "ListItem", "position": 40, "url": "https://lhamat123.github.io/shopwow/xiaomi-redmi-note-15-pro.html", "name": "Xiaomi Redmi Note 15 Pro"}, {"@type": "ListItem", "position": 41, "url": "https://lhamat123.github.io/shopwow/apple-airpods-max-usbc.html", "name": "Apple AirPods Max (USB-C)"}, {"@type": "ListItem", "position": 42, "url": "https://lhamat123.github.io/shopwow/bose-quietcomfort-ultra-headphones-2.html", "name": "Bose QuietComfort Ultra Headphones (2.ª generación)"}, {"@type": "ListItem", "position": 43, "url": "https://lhamat123.github.io/shopwow/bowers-wilkins-px7-s3.html", "name": "Bowers & Wilkins Px7 S3"}, {"@type": "ListItem", "position": 44, "url": "https://lhamat123.github.io/shopwow/nothing-headphone-1.html", "name": "Nothing Headphone (1)"}, {"@type": "ListItem", "position": 45, "url": "https://lhamat123.github.io/shopwow/sonos-ace.html", "name": "Sonos Ace"}, {"@type": "ListItem", "position": 46, "url": "https://lhamat123.github.io/shopwow/sony-wh-1000xm6.html", "name": "Sony WH-1000XM6"}, {"@type": "ListItem", "position": 47, "url": "https://lhamat123.github.io/shopwow/soundcore-space-one-pro.html", "name": "Soundcore Space One Pro"}, {"@type": "ListItem", "position": 48, "url": "https://lhamat123.github.io/shopwow/bose-soundlink-max.html", "name": "Bose SoundLink Max"}, {"@type": "ListItem", "position": 49, "url": "https://lhamat123.github.io/shopwow/jbl-charge-6.html", "name": "JBL Charge 6"}, {"@type": "ListItem", "position": 50, "url": "https://lhamat123.github.io/shopwow/jbl-flip-7.html", "name": "JBL Flip 7"}, {"@type": "ListItem", "position": 51, "url": "https://lhamat123.github.io/shopwow/marshall-emberton-iii.html", "name": "Marshall Emberton III"}, {"@type": "ListItem", "position": 52, "url": "https://lhamat123.github.io/shopwow/sonos-era-100.html", "name": "Sonos Era 100"}, {"@type": "ListItem", "position": 53, "url": "https://lhamat123.github.io/shopwow/sonos-era-300.html", "name": "Sonos Era 300"}, {"@type": "ListItem", "position": 54, "url": "https://lhamat123.github.io/shopwow/sony-ult-field-7.html", "name": "Sony ULT Field 7"}, {"@type": "ListItem", "position": 55, "url": "https://lhamat123.github.io/shopwow/bose-smart-ultra-soundbar.html", "name": "Bose Smart Ultra Soundbar"}, {"@type": "ListItem", "position": 56, "url": "https://lhamat123.github.io/shopwow/lg-s95tr.html", "name": "LG S95TR"}, {"@type": "ListItem", "position": 57, "url": "https://lhamat123.github.io/shopwow/samsung-hw-q990f.html", "name": "Samsung HW-Q990F"}, {"@type": "ListItem", "position": 58, "url": "https://lhamat123.github.io/shopwow/sonos-arc-ultra.html", "name": "Sonos Arc Ultra"}, {"@type": "ListItem", "position": 59, "url": "https://lhamat123.github.io/shopwow/sonos-beam-gen-2.html", "name": "Sonos Beam (2.ª generación)"}, {"@type": "ListItem", "position": 60, "url": "https://lhamat123.github.io/shopwow/sony-bravia-theatre-bar-8.html", "name": "Sony BRAVIA Theatre Bar 8"}, {"@type": "ListItem", "position": 61, "url": "https://lhamat123.github.io/shopwow/asus-tuf-gaming-a15.html", "name": "ASUS TUF Gaming A16 TUF608UMI-TU296 (Ryzen 7 260, RTX 5060, 16 GB, 512 GB)"}, {"@type": "ListItem", "position": 62, "url": "https://lhamat123.github.io/shopwow/acer-nitro-v-15.html", "name": "Acer Nitro V 15 ANV15-52 (Core i7-13620H, RTX 5050, 16 GB, 1 TB)"}, {"@type": "ListItem", "position": 63, "url": "https://lhamat123.github.io/shopwow/hp-victus-15.html", "name": "HP Victus 15-fa2006ns (Core 7 240H, RTX 5050, 16 GB, 1 TB)"}, {"@type": "ListItem", "position": 64, "url": "https://lhamat123.github.io/shopwow/lenovo-loq-15.html", "name": "Lenovo LOQ 15AHP10 (Ryzen 7 250, RTX 5050, 16 GB, 512 GB)"}, {"@type": "ListItem", "position": 65, "url": "https://lhamat123.github.io/shopwow/msi-cyborg-15-b13wekg.html", "name": "MSI Cyborg 15 B13WEKG-815XES (Core i7-13620H, RTX 5050, 16 GB, 1 TB)"}, {"@type": "ListItem", "position": 66, "url": "https://lhamat123.github.io/shopwow/asus-vivobook-s14.html", "name": "ASUS Vivobook S 14 OLED S5406MA-QD162W (Core Ultra 5 125H, 16 GB / 512 GB)"}, {"@type": "ListItem", "position": 67, "url": "https://lhamat123.github.io/shopwow/acer-swift-go-14.html", "name": "Acer Swift Go 14 SFG14-73-73EY (Core Ultra 7 155U, 16 GB / 512 GB)"}, {"@type": "ListItem", "position": 68, "url": "https://lhamat123.github.io/shopwow/apple-macbook-air-m4.html", "name": "Apple MacBook Air 13\" M4 (16 GB / 256 GB)"}, {"@type": "ListItem", "position": 69, "url": "https://lhamat123.github.io/shopwow/hp-omnibook-5.html", "name": "HP OmniBook 5 14-he0001nsx (Snapdragon X X1-26-100, 16 GB / 512 GB)"}, {"@type": "ListItem", "position": 70, "url": "https://lhamat123.github.io/shopwow/lenovo-ideapad-slim-5.html", "name": "Lenovo IdeaPad Slim 5 16IMH9 (Core Ultra 5 125H, 32 GB / 1 TB)"}, {"@type": "ListItem", "position": 71, "url": "https://lhamat123.github.io/shopwow/lenovo-thinkbook-14-g8.html", "name": "Lenovo ThinkBook 14 G8 IAL (Core Ultra 5 135H, 16 GB / 512 GB)"}, {"@type": "ListItem", "position": 72, "url": "https://lhamat123.github.io/shopwow/lenovo-thinkpad-e14.html", "name": "Lenovo ThinkPad E14 Gen 8 (Core Ultra 5 325, 16 GB / 512 GB)"}, {"@type": "ListItem", "position": 73, "url": "https://lhamat123.github.io/shopwow/apple-mac-mini-m6.html", "name": "Apple Mac mini M6 (16 GB / 256 GB)"}, {"@type": "ListItem", "position": 74, "url": "https://lhamat123.github.io/shopwow/beelink-ser8-8745hs.html", "name": "Beelink SER8 (Ryzen 7 8745HS, 32 GB, 1 TB)"}, {"@type": "ListItem", "position": 75, "url": "https://lhamat123.github.io/shopwow/gmktec-nucbox-k11.html", "name": "GMKtec NucBox K11 (Ryzen 9 8945HS, 32 GB / 1 TB)"}, {"@type": "ListItem", "position": 76, "url": "https://lhamat123.github.io/shopwow/minisforum-um890-pro.html", "name": "Minisforum EliteMini UM890 Pro (Ryzen 9 8945HS, 32 GB / 1 TB)"}, {"@type": "ListItem", "position": 77, "url": "https://lhamat123.github.io/shopwow/lenovo-legion-tower-5.html", "name": "Lenovo Legion Tower 5 30IAX10 (Core Ultra 7 255HX, RTX 5060 Ti, 32 GB / 2 TB)"}, {"@type": "ListItem", "position": 78, "url": "https://lhamat123.github.io/shopwow/msi-mag-infinite-s3.html", "name": "MSI MAG Infinite S3 14NVM5-3212EU (Core i5-14400F, RTX 5060 Ti 8 GB, 16 GB / 1 TB)"}, {"@type": "ListItem", "position": 79, "url": "https://lhamat123.github.io/shopwow/pccom-lite-ryzen-5-8400f-rtx-5060.html", "name": "PcCom Lite (Ryzen 5 8400F, RTX 5060 8 GB, 16 GB, 1 TB)"}, {"@type": "ListItem", "position": 80, "url": "https://lhamat123.github.io/shopwow/pccom-ready-ryzen-5-rtx-5060.html", "name": "PcCom Lite Ryzen 5 5500 / RTX 5060 V2 (16 GB / 1 TB)"}, {"@type": "ListItem", "position": 81, "url": "https://lhamat123.github.io/shopwow/lg-oled-b6-55.html", "name": "LG OLED B6 55″ (OLED55B6ELC)"}, {"@type": "ListItem", "position": 82, "url": "https://lhamat123.github.io/shopwow/lg-oled-c6-55.html", "name": "LG OLED C6 55″ (OLED55C64LA)"}, {"@type": "ListItem", "position": 83, "url": "https://lhamat123.github.io/shopwow/philips-oled801-55.html", "name": "Philips OLED801 55″ (55OLED801/12)"}, {"@type": "ListItem", "position": 84, "url": "https://lhamat123.github.io/shopwow/samsung-oled-s85h-55.html", "name": "Samsung OLED S85H 55″ (TQ55S85HAEXXC)"}, {"@type": "ListItem", "position": 85, "url": "https://lhamat123.github.io/shopwow/samsung-oled-s90h-55.html", "name": "Samsung OLED S90H 55″ (TQ55S90HAEXXC)"}, {"@type": "ListItem", "position": 86, "url": "https://lhamat123.github.io/shopwow/hisense-e8s-65.html", "name": "Hisense E8S 65″ MiniLED (65E8S)"}, {"@type": "ListItem", "position": 87, "url": "https://lhamat123.github.io/shopwow/hisense-u7s-pro-55.html", "name": "Hisense U7S Pro 55″ (55U7S PRO)"}, {"@type": "ListItem", "position": 88, "url": "https://lhamat123.github.io/shopwow/lg-qned86-65.html", "name": "LG QNED evo MiniLED AI 65″ (65QNED86B6B)"}, {"@type": "ListItem", "position": 89, "url": "https://lhamat123.github.io/shopwow/philips-mled920-65.html", "name": "Philips Ambilight QD-MiniLED 65″ (65MLED920/12)"}, {"@type": "ListItem", "position": 90, "url": "https://lhamat123.github.io/shopwow/tcl-c7l-55.html", "name": "TCL C7L 55″ (55C7L)"}, {"@type": "ListItem", "position": 91, "url": "https://lhamat123.github.io/shopwow/tcl-p8l-65.html", "name": "TCL QD-Mini LED P8L 65″ (65P8L)"}, {"@type": "ListItem", "position": 92, "url": "https://lhamat123.github.io/shopwow/xiaomi-tv-s-mini-led-55.html", "name": "Xiaomi TV S Mini LED 55″ 2025 (ELA5666EU)"}, {"@type": "ListItem", "position": 93, "url": "https://lhamat123.github.io/shopwow/lg-ua75-50.html", "name": "LG UHD AI UA75 50″ (50UA75006LA)"}, {"@type": "ListItem", "position": 94, "url": "https://lhamat123.github.io/shopwow/metz-50muf7000z-50.html", "name": "Metz 50MUF7000Z 50″"}, {"@type": "ListItem", "position": 95, "url": "https://lhamat123.github.io/shopwow/philips-pus7000-65.html", "name": "Philips PUS7000 65″ (65PUS7000/12)"}, {"@type": "ListItem", "position": 96, "url": "https://lhamat123.github.io/shopwow/philips-pus8001-50.html", "name": "Philips PUS8001 Ambilight 50″ (50PUS8001/12)"}, {"@type": "ListItem", "position": 97, "url": "https://lhamat123.github.io/shopwow/samsung-crystal-u8000h-50.html", "name": "Samsung Crystal UHD U8000H 50″ (UE50U8092HUXXH)"}, {"@type": "ListItem", "position": 98, "url": "https://lhamat123.github.io/shopwow/sony-bravia-2-ii-55.html", "name": "Sony BRAVIA 2 II 55″ (K55S25M2PB)"}, {"@type": "ListItem", "position": 99, "url": "https://lhamat123.github.io/shopwow/xiaomi-tv-a-pro-55.html", "name": "Xiaomi TV A Pro 2026 55″ (ELA5974EU)"}]}}</script><div class="disclose">Este sitio contiene enlaces de afiliado. Si compras a través de ellos, podemos recibir una comisión sin coste adicional para ti. El orden de las tiendas depende solo del precio.</div><header class="bar"><div class="wrap"><a class="brand" href="index.html">Compra Lista</a><nav aria-label="Principal"><a href="auriculares.html">Auriculares</a><a href="moviles.html">Móviles</a><a href="audio.html">Audio</a><a href="ordenadores.html">Ordenadores</a><a href="televisores.html">Televisores</a></nav></div></header><div class="gs"><div class="wrap"><form class="gsf" role="search" onsubmit="return false"><input id="gs-q" type="search" placeholder="Buscar productos" aria-label="Buscar productos" autocomplete="off"><a class="gs-mine" href="mi-comparador.html"><span data-k="mine">Mi comparador</span> <b id="gs-n"></b></a><div class="gs-res" id="gs-res" hidden></div></form></div></div><main><section class="sec"><div class="wrap"><style>.mp-nov{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))}.mp-nov>div{border:1px solid var(--line,#ccd3da);border-radius:10px;padding:14px;background:var(--card,#fff);min-width:0}.mp-nov h2{font-size:1.05rem;margin:0 0 8px}.mp-nov ol{margin:0;padding-left:1.2em;display:grid;gap:4px}.mp-nov small,.mp-vacio{opacity:.7}.mp-vacio{margin:0}.mp-ord{display:flex;gap:8px;align-items:center}.mp-ord select{padding:8px;border:1px solid var(--line,#ccd3da);border-radius:8px;font:inherit;background:var(--card,#fff);color:inherit}.mp-wrap{display:grid;gap:26px}.mp-top{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;justify-content:space-between}.mp-top input{flex:1 1 240px;min-width:0;padding:10px 12px;border:1px solid var(--line,#ccd3da);border-radius:8px;font:inherit;background:var(--card,#fff);color:inherit}.mp-head{display:flex;flex-wrap:wrap;gap:4px 16px;align-items:baseline;border-bottom:2px solid var(--line,#ccd3da);padding-bottom:6px}.mp-head h2{margin:0;font-size:1.5rem}.mp-head p{margin:0;opacity:.75}.mp-sec h3{margin:18px 0 8px;font-size:1rem}.mp-sec h3 small{opacity:.6;font-weight:400}.mp-grid{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}.mp-card{display:grid;gap:6px;grid-template-rows:auto 1fr auto;padding:10px;border:1px solid var(--line,#ccd3da);border-radius:10px;text-decoration:none;color:inherit;background:var(--card,#fff);min-width:0}.mp-card img,.mp-noimg{width:100%;aspect-ratio:1/1;object-fit:contain;background:#fff;border-radius:6px;display:block}.mp-noimg{background:var(--line,#e5e9ed)}.mp-card span{font-size:.86rem;line-height:1.3;overflow-wrap:anywhere}.mp-card em{font-style:normal;font-size:.8rem;opacity:.75}.mp-card:hover{border-color:currentColor}.mp-card[hidden]{display:none}</style><h1>Mapa del sitio</h1><div class="mp-wrap"><div class="mp-nov"><div><h2>Últimos añadidos</h2><p class="mp-vacio">Aún no se ha añadido ninguno desde que empezó el registro.</p></div><div><h2>Retirados</h2><p class="mp-vacio">No se ha retirado ninguno.</p></div><div><h2>Más populares</h2><p class="mp-vacio">Aparecerá cuando haya datos de visitas.</p></div></div><div class="mp-top"><p style="margin:0">99 productos · actualizado el 14/12/2026 con cada ejecución de los robots</p><input id="mp-q" type="search" placeholder="Buscar un producto o marca" aria-label="Buscar un producto o marca"><label class="mp-ord">Ordenar por precio <select id="mp-o"><option value="">Por defecto</option><option value="desc">De más caro a más barato</option><option value="asc">De más barato a más caro</option></select></label></div><section class="mp-sec" id="auriculares"><div class="mp-head"><h2><a href="auriculares.html">Auriculares</a></h2><p>20 productos en 4 líneas · <a href="comparativa-auriculares.html">Comparativa</a></p></div><h3>Gama alta <small>9</small></h3><div class="mp-grid"><a class="mp-card" data-p="215.0" href="apple-airpods-pro-3.html" data-q="apple airpods pro 3 apple"><img alt="Apple AirPods Pro 3" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://dam.elcorteingles.es/producto/www-001038545742751-00.jpg"><span>Apple AirPods Pro 3</span><em>desde 215 €</em></a><a class="mp-card" data-p="238.0" href="bose-quietcomfort-ultra-earbuds-2.html" data-q="bose quietcomfort ultra earbuds (2.ª generación) bose"><img alt="Bose QuietComfort Ultra Earbuds (2.ª generación)" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://img.pccomponentes.com/articles/1095/10955983/1980-auriculares-bose-quiet-comfort-ultra-inalambricos-bluetooth-tws-con-cancelacion-de-ruido-blancos.jpg"><span>Bose QuietComfort Ultra Earbuds (2.ª generación)</span><em>desde 238 €</em></a><a class="mp-card" data-p="199.0" href="google-pixel-buds-pro-2.html" data-q="google pixel buds pro 2 google"><img alt="Google Pixel Buds Pro 2" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_143194139/fee_786_587_png"><span>Google Pixel Buds Pro 2</span><em>desde 199 €</em></a><a class="mp-card" data-p="229.99" href="jbl-tour-pro-3.html" data-q="jbl tour pro 3 jbl"><img alt="JBL Tour Pro 3" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://audio46.com/cdn/shop/files/jbl-tour-pro-3-black-case-earbud-front_740x.png?v=1762467869"><span>JBL Tour Pro 3</span><em>desde 230 €</em></a><a class="mp-card" data-p="259.0" href="motorola-moto-buds-loop.html" data-q="motorola moto buds loop motorola"><img alt="Motorola Moto Buds Loop" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://img.pccomponentes.com/articles/1096/10965371/1420-auriculares-motorola-moto-buds-loop-inalambricos-bluetooth-con-cancelacion-de-ruido-microfono-y-proteccion-repelente-al-agua-color-beige.jpg"><span>Motorola Moto Buds Loop</span><em>desde 259 €</em></a><a class="mp-card" data-p="139.0" href="nothing-ear-3.html" data-q="nothing ear (3) nothing"><img alt="Nothing Ear (3)" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://acf.geeknetic.es/cpi/imgp/products/30829/30829-nothing-ear-3-auriculares-bluetooth-con-cancelacion-activa-de-ruido-blancos-1758363960.png"><span>Nothing Ear (3)</span><em>desde 139 €</em></a><a class="mp-card" data-p="179.3" href="samsung-galaxy-buds3-pro.html" data-q="samsung galaxy buds3 pro samsung"><img alt="Samsung Galaxy Buds3 Pro" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://img.pccomponentes.com/articles/1084/10843976/146-samsung-galaxy-buds3-pro-auriculares-inalambricos-bluetooth-grises.jpg"><span>Samsung Galaxy Buds3 Pro</span><em>desde 179 €</em></a><a class="mp-card" data-p="179.0" href="sony-wf-1000xm5.html" data-q="sony wf-1000xm5 sony"><img alt="Sony WF-1000XM5" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_146546751/fee_786_587_png"><span>Sony WF-1000XM5</span><em>desde 179 €</em></a><a class="mp-card" data-p="256.52" href="technics-eah-az100.html" data-q="technics eah-az100 technics"><img alt="Technics EAH-AZ100" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://panasonic.com/content/dam/technics/uk/en/pim/dam/EA/EAH-AZ/EAH-AZ100E/ast-3312303.jpg"><span>Technics EAH-AZ100</span><em>desde 257 €</em></a></div><h3>Calidad-precio <small>8</small></h3><div class="mp-grid"><a class="mp-card" data-p="73.99" href="jbl-tune-beam-2.html" data-q="jbl tune beam 2 jbl"><img alt="JBL Tune Beam 2" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://img.pccomponentes.com/articles/1089/10899144/1822-auriculares-jbl-tune-beam-2-inalambricos-bluetooth-53-con-cancelacion-de-ruido-resistentes-ip54-uso-llamadas-y-musica-color-negro.jpg"><span>JBL Tune Beam 2</span><em>desde 74 €</em></a><a class="mp-card" data-p="98.95" href="nothing-ear-3a.html" data-q="nothing ear (3a) nothing"><img alt="Nothing Ear (3a)" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://img.pccomponentes.com/articles/1112/11122267/2920-auriculares-nothing-ear-3a-bluetooth-con-cancelacion-activa-de-ruido-grabacion-integrada-y-diseno-transparente-negro-comprar.jpg"><span>Nothing Ear (3a)</span><em>desde 99 €</em></a><a class="mp-card" data-p="73.67" href="realme-buds-air-8-pro.html" data-q="realme buds air 8 pro realme"><img alt="Realme Buds Air 8 Pro" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://acf.geeknetic.es/cpi/imgp/products/43441/43441-auriculares-realme-buds-air-8-pro-inalambricos-bluetooth-6punto1-con-cancelacion-activa-de-ruido-y-resistencia-ip55-blancos-1781127011.png"><span>Realme Buds Air 8 Pro</span><em>desde 74 €</em></a><a class="mp-card" data-p="84.0" href="samsung-galaxy-buds3-fe.html" data-q="samsung galaxy buds3 fe samsung"><img alt="Samsung Galaxy Buds3 FE" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://img.pccomponentes.com/articles/1095/10950174/1921-samsung-galaxy-buds3-fe-auriculares-bluetooth-ergonomicos-con-cancelacion-activa-de-ruido-gris.jpg"><span>Samsung Galaxy Buds3 FE</span><em>desde 84 €</em></a><a class="mp-card" data-p="95.07" href="soundcore-liberty-5.html" data-q="soundcore liberty 5 soundcore (anker)"><img alt="Soundcore Liberty 5" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://cdn.shopify.com/s/files/1/0516/3761/6830/files/A3957Z11_DTC_listing_image_TD01_US_V1_1200x.jpg?v=1746620470"><span>Soundcore Liberty 5</span><em>desde 95 €</em></a><a class="mp-card" data-p="48.94" href="soundcore-p41i.html" data-q="soundcore p41i soundcore"><img alt="Soundcore P41i" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://www.powerplanetonline.com/cdnassets/products/108596/anker-auriculares-soundcore-p41i-negro-principal_l.webp?w=1280&amp;q=75&amp;format=webp"><span>Soundcore P41i</span><em>desde 49 €</em></a><a class="mp-card" data-p="45.0" href="xiaomi-redmi-buds-6-pro.html" data-q="xiaomi redmi buds 6 pro xiaomi"><img alt="Xiaomi Redmi Buds 6 Pro" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://comprasmartphone.com/_next/image?url=https%3A%2F%2Fstorage.comprasmartphone.com%2Fheadphones%2Fxiaomi-redmi-buds-6-pro.png&amp;w=3840&amp;q=75"><span>Xiaomi Redmi Buds 6 Pro</span><em>desde 45 €</em></a><a class="mp-card" data-p="54.0" href="xiaomi-redmi-buds-8-pro.html" data-q="xiaomi redmi buds 8 pro xiaomi"><img alt="Xiaomi Redmi Buds 8 Pro" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://img.pccomponentes.com/articles/1102/11021968/1673-auriculares-xiaomi-redmi-buds-8-pro-inalambricos-bluetooth-con-cancelacion-de-ruido-triple-microfono-y-dolby-audio-blancos.jpg"><span>Xiaomi Redmi Buds 8 Pro</span><em>desde 54 €</em></a></div><h3>Open-ear <small>2</small></h3><div class="mp-grid"><a class="mp-card" data-p="169.0" href="huawei-freeclip-2.html" data-q="huawei freeclip 2 huawei"><img alt="Huawei FreeClip 2" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://www.vodafone.es/c/tienda/tol/img/1500392854340/frontal-huawei-buds-freeclip-2-azul/"><span>Huawei FreeClip 2</span><em>desde 169 €</em></a><a class="mp-card" data-p="169.0" href="shokz-openfit-2-plus.html" data-q="shokz openfit 2+ shokz"><img alt="Shokz OpenFit 2+" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://acf.geeknetic.es/cpi/imgp/products/34066/34066-shokz-openfit-2-plus-auriculares-open-ear-inalambricos-bluetooth-negros-1763416604.png"><span>Shokz OpenFit 2+</span><em>desde 169 €</em></a></div><h3>Básicos <small>1</small></h3><div class="mp-grid"><a class="mp-card" data-p="32.0" href="sony-wf-c510.html" data-q="sony wf-c510 sony"><img alt="Sony WF-C510" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://d2e6ccujb3mkqf.cloudfront.net/5a47204a-2e04-49f9-a459-db218a61dc60-1_b89b4b2e-7ef5-48ae-928b-b07e9d8751b4.jpg"><span>Sony WF-C510</span><em>desde 32 €</em></a></div></section><section class="mp-sec" id="moviles"><div class="mp-head"><h2><a href="moviles.html">Móviles</a></h2><p>20 productos en 3 líneas · <a href="comparativa-moviles.html">Comparativa</a></p></div><h3>Gama alta <small>7</small></h3><div class="mp-grid"><a class="mp-card" data-p="959.0" href="apple-iphone-17.html" data-q="apple iphone 17 apple"><img alt="Apple iPhone 17" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://acf.geeknetic.es/cpi/imgp/products/44230/44230-apple-iphone-17-256gb-blanco-1782351427.png"><span>Apple iPhone 17</span><em>desde 959 €</em></a><a class="mp-card" data-p="1199.0" href="apple-iphone-17-pro.html" data-q="apple iphone 17 pro apple"><img alt="Apple iPhone 17 Pro" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://assets.mmsrg.com/ada/166325/c1/-/-/ASSET_MMS_161494661/?direct"><span>Apple iPhone 17 Pro</span><em>desde 1.199 €</em></a><a class="mp-card" data-p="749.0" href="google-pixel-10-pro.html" data-q="google pixel 10 pro google"><img alt="Google Pixel 10 Pro" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://comprasmartphone.com/_next/image?url=https%3A%2F%2Fstorage.comprasmartphone.com%2Fsmartphones%2Fgoogle-pixel-10-pro.png&amp;w=3840&amp;q=75"><span>Google Pixel 10 Pro</span><em>desde 749 €</em></a><a class="mp-card" data-p="489.0" href="nothing-phone-3.html" data-q="nothing phone (3) nothing"><img alt="Nothing Phone (3)" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://img.pccomponentes.com/articles/1092/10928850/1535-nothing-phone-3-5g-12gb-256gb-667-negro.jpg"><span>Nothing Phone (3)</span><em>desde 489 €</em></a><a class="mp-card" data-p="717.29" href="oneplus-15.html" data-q="oneplus 15 oneplus"><img alt="OnePlus 15" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://img.pccomponentes.com/articles/1097/10978354/1914-oneplus-15-5g-12gb-256gb-678-negro.jpg"><span>OnePlus 15</span><em>desde 717 €</em></a><a class="mp-card" data-p="957.99" href="samsung-galaxy-s26-ultra.html" data-q="samsung galaxy s26 ultra samsung"><img alt="Samsung Galaxy S26 Ultra" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://acf.geeknetic.es/cpi/imgp/products/49551/49551-samsung-galaxy-s26-ultra-12gb-256gb-5g-smartphone-6punto9-pulgadas-1787701836.png"><span>Samsung Galaxy S26 Ultra</span><em>desde 958 €</em></a><a class="mp-card" data-p="618.52" href="xiaomi-15t-pro.html" data-q="xiaomi 15t pro xiaomi"><img alt="Xiaomi 15T Pro" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://acf.geeknetic.es/cpi/imgp/products/50155/50155-xiaomi-15t-pro-12gb-512gb-gris-5g-smartphone-6punto83-pulgadas-1788037998.png"><span>Xiaomi 15T Pro</span><em>desde 619 €</em></a></div><h3>Calidad-precio <small>8</small></h3><div class="mp-grid"><a class="mp-card" data-p="420.0" href="google-pixel-10a.html" data-q="google pixel 10a google"><img alt="Google Pixel 10a" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://img.pccomponentes.com/articles/1105/11050124/1544-google-pixel-10a-5g-8gb-128gb-63-lavanda-foto.jpg"><span>Google Pixel 10a</span><em>desde 420 €</em></a><a class="mp-card" data-p="392.57" href="motorola-edge-60.html" data-q="motorola edge 60 motorola"><img alt="Motorola Edge 60" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://img.pccomponentes.com/articles/1089/10896403/1563-motorola-edge-60-5g-12gb-512gb-667-azul-gibraltar-sea-359e04b6-28c0-4fda-9527-a71def7a642d.jpg"><span>Motorola Edge 60</span><em>desde 393 €</em></a><a class="mp-card" data-p="246.15" href="nothing-phone-3a.html" data-q="nothing phone (3a) nothing"><img alt="Nothing Phone (3a)" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://www.powerplanetonline.com/cdnassets/Nothing-Phone-3a-negro-001_l_sf.webp"><span>Nothing Phone (3a)</span><em>desde 246 €</em></a><a class="mp-card" data-p="263.0" href="oneplus-nord-5.html" data-q="oneplus nord 5 oneplus"><img alt="OnePlus Nord 5" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://img.pccomponentes.com/articles/1093/10937274/1226-oneplus-nord-5-5g-8gb-256gb-683-phantom-grey.jpg"><span>OnePlus Nord 5</span><em>desde 263 €</em></a><a class="mp-card" data-p="388.0" href="poco-f7.html" data-q="poco f7 poco"><img alt="POCO F7" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://img.pccomponentes.com/articles/1093/10937599/1613-poco-f7-5g-12gb-256gb-683-blanco-review.jpg"><span>POCO F7</span><em>desde 388 €</em></a><a class="mp-card" data-p="409.0" href="samsung-galaxy-a56.html" data-q="samsung galaxy a56 samsung"><img alt="Samsung Galaxy A56" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://www.powerplanetonline.com/cdnassets/samsung_galaxy_a56_5g_gris_01_l_sf.webp?w=1280&amp;q=75&amp;format=webp"><span>Samsung Galaxy A56</span><em>desde 409 €</em></a><a class="mp-card" data-p="579.0" href="samsung-galaxy-s25-fe.html" data-q="samsung galaxy s25 fe samsung"><img alt="Samsung Galaxy S25 FE" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://www.powerplanetonline.com/cdnassets/products/98453/samsung_galaxy_s25_fe_azul_1_l_sf.webp?w=1280&amp;q=75&amp;format=webp"><span>Samsung Galaxy S25 FE</span><em>desde 579 €</em></a><a class="mp-card" data-p="469.0" href="xiaomi-15t.html" data-q="xiaomi 15t xiaomi"><img alt="Xiaomi 15T" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://www.powerplanetonline.com/cdnassets/products/99214/xiaomi-15t-dorado_l.webp?w=1280&amp;q=75&amp;format=webp"><span>Xiaomi 15T</span><em>desde 469 €</em></a></div><h3>Económicos <small>5</small></h3><div class="mp-grid"><a class="mp-card" data-p="285.0" href="honor-400-lite.html" data-q="honor 400 lite honor"><img alt="Honor 400 Lite" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://img.pccomponentes.com/articles/1088/10883709/1851-honor-400-lite-5g-8gb-256gb-67-negro-foto.jpg"><span>Honor 400 Lite</span><em>desde 285 €</em></a><a class="mp-card" data-p="229.0" href="motorola-moto-g86.html" data-q="motorola moto g86 motorola"><img alt="Motorola Moto G86" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://img.pccomponentes.com/articles/1091/10918364/1769-motorola-moto-g86-5g-8gb-256gb-667-golden-cypress.jpg"><span>Motorola Moto G86</span><em>desde 229 €</em></a><a class="mp-card" data-p="190.14" href="samsung-galaxy-a17.html" data-q="samsung galaxy a17 samsung"><img alt="Samsung Galaxy A17" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://acf.geeknetic.es/cpi/imgp/products/49370/49370-samsung-galaxy-a17-4gb-128gb-5g-smartphone-6punto7-pulgadas-1787578305.png"><span>Samsung Galaxy A17</span><em>desde 190 €</em></a><a class="mp-card" data-p="279.0" href="samsung-galaxy-a36.html" data-q="samsung galaxy a36 samsung"><img alt="Samsung Galaxy A36" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://www.powerplanetonline.com/cdnassets/products/93018/samsung_galaxy_a36_blanco_1_l_sf.webp?w=1280&amp;q=75&amp;format=webp"><span>Samsung Galaxy A36</span><em>desde 279 €</em></a><a class="mp-card" data-p="337.99" href="xiaomi-redmi-note-15-pro.html" data-q="xiaomi redmi note 15 pro xiaomi"><img alt="Xiaomi Redmi Note 15 Pro" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://www.powerplanetonline.com/cdnassets/products/101379/xiaomi-redmi-note-15-pro-5g-8gb-256gb-negro-pantalla-amoled_l.webp?w=1280&amp;q=75&amp;format=webp"><span>Xiaomi Redmi Note 15 Pro</span><em>desde 338 €</em></a></div></section><section class="mp-sec" id="audio"><div class="mp-head"><h2><a href="audio.html">Audio</a></h2><p>20 productos en 3 líneas · <a href="comparativa-audio.html">Comparativa</a></p></div><h3>Auriculares over-ear <small>7</small></h3><div class="mp-grid"><a class="mp-card" data-p="399.0" href="apple-airpods-max-usbc.html" data-q="apple airpods max (usb-c) apple"><img alt="Apple AirPods Max (USB-C)" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://img.pccomponentes.com/articles/1085/10854905/1559-apple-airpods-max-medianoche.jpg"><span>Apple AirPods Max (USB-C)</span><em>desde 399 €</em></a><a class="mp-card" data-p="343.95" href="bose-quietcomfort-ultra-headphones-2.html" data-q="bose quietcomfort ultra headphones (2.ª generación) bose"><img alt="Bose QuietComfort Ultra Headphones (2.ª generación)" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://www.powerplanetonline.com/cdnassets/products/101047/bose-quietcomfort-ultra-2-gen-headphones-blanco-1_l_sf.webp?w=1280&amp;q=75&amp;format=webp"><span>Bose QuietComfort Ultra Headphones (2.ª generación)</span><em>desde 344 €</em></a><a class="mp-card" data-p="349.0" href="bowers-wilkins-px7-s3.html" data-q="bowers &amp; wilkins px7 s3 bowers &amp; wilkins"><img alt="Bowers &amp; Wilkins Px7 S3" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://pcbox.vtexassets.com/arquivos/ids/3630017/FP45330_IMG_DEF.jpg?v=639107542305300000"><span>Bowers &amp; Wilkins Px7 S3</span><em>desde 349 €</em></a><a class="mp-card" data-p="199.0" href="nothing-headphone-1.html" data-q="nothing headphone (1) nothing"><img alt="Nothing Headphone (1)" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://us.kef.com/cdn/shop/files/nothing-headphone-1_ppsbknt01a_product__front-side.png?v=1786949960"><span>Nothing Headphone (1)</span><em>desde 199 €</em></a><a class="mp-card" data-p="365.01" href="sonos-ace.html" data-q="sonos ace sonos"><img alt="Sonos Ace" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://acf.geeknetic.es/cpi/imgp/products/35816/35816-sonos-ace-auriculares-inalambricos-bluetooth-usb-c-negros-1767016763.png"><span>Sonos Ace</span><em>desde 365 €</em></a><a class="mp-card" data-p="379.0" href="sony-wh-1000xm6.html" data-q="sony wh-1000xm6 sony"><img alt="Sony WH-1000XM6" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://img.pccomponentes.com/articles/1088/10888795/15-sony-wh-1000xm6-auriculares-bluetooth-con-cancelacion-de-ruido-y-estuche-resistente-plata-mejor-precio.jpg"><span>Sony WH-1000XM6</span><em>desde 379 €</em></a><a class="mp-card" data-p="120.0" href="soundcore-space-one-pro.html" data-q="soundcore space one pro soundcore"><img alt="Soundcore Space One Pro" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://static01.galaxus.com/productimages/1/5/4/7/4/5/4/3/7/6/0/5/4/8/3/5/9/9/01a0d4e3-da55-782c-a4c6-8bd22311fd13_720.jpeg"><span>Soundcore Space One Pro</span><em>desde 120 €</em></a></div><h3>Altavoces <small>7</small></h3><div class="mp-grid"><a class="mp-card" data-p="329.0" href="bose-soundlink-max.html" data-q="bose soundlink max bose"><img alt="Bose SoundLink Max" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://dam.elcorteingles.es/producto/www-001038545239766-00.jpg"><span>Bose SoundLink Max</span><em>desde 329 €</em></a><a class="mp-card" data-p="134.0" href="jbl-charge-6.html" data-q="jbl charge 6 jbl"><img alt="JBL Charge 6" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://img.pccomponentes.com/articles/1091/10912918/1135-altavoces-jbl-de-2-vias-inalambricos-45w-bluetooth-cilindricos-azul-usb-c.jpg"><span>JBL Charge 6</span><em>desde 134 €</em></a><a class="mp-card" data-p="95.0" href="jbl-flip-7.html" data-q="jbl flip 7 jbl"><img alt="JBL Flip 7" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://img.pccomponentes.com/articles/1088/10886684/1665-altavoces-jbl-flip-7-portatiles-bluetooth-35w-ip68-16h-autonomia-auracast-rojo.jpg"><span>JBL Flip 7</span><em>desde 95 €</em></a><a class="mp-card" data-p="138.0" href="marshall-emberton-iii.html" data-q="marshall emberton iii marshall"><img alt="Marshall Emberton III" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://www.powerplanetonline.com/cdnassets/products/95256/1_l_sf.webp?w=1280&amp;q=75&amp;format=webp"><span>Marshall Emberton III</span><em>desde 138 €</em></a><a class="mp-card" data-p="189.0" href="sonos-era-100.html" data-q="sonos era 100 sonos"><img alt="Sonos Era 100" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://img.pccomponentes.com/articles/1067/10674202/1343-sonos-era-100-altavoz-bluetooth-negro.jpg"><span>Sonos Era 100</span><em>desde 189 €</em></a><a class="mp-card" data-p="439.0" href="sonos-era-300.html" data-q="sonos era 300 sonos"><img alt="Sonos Era 300" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://img.pccomponentes.com/articles/1067/10674210/1754-sonos-era-300-altavoz-bluetooth-negro-619bcb7e-245e-47fa-a926-8ca6cfc524dc.jpg"><span>Sonos Era 300</span><em>desde 439 €</em></a><a class="mp-card" data-p="299.0" href="sony-ult-field-7.html" data-q="sony ult field 7 sony"><img alt="Sony ULT Field 7" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://www.powerplanetonline.com/cdnassets/products/110332/sony-altavoz-bluetooth-ult-field-7-principal_l.webp?w=1280&amp;q=75&amp;format=webp"><span>Sony ULT Field 7</span><em>desde 299 €</em></a></div><h3>Barras de sonido <small>6</small></h3><div class="mp-grid"><a class="mp-card" data-p="549.0" href="bose-smart-ultra-soundbar.html" data-q="bose smart ultra soundbar bose"><img alt="Bose Smart Ultra Soundbar" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://assets.bosecreative.com/transform/1735f33c-b1a1-4cc7-af91-cb59ac2a83ba/SB900_Black_12_RGB?io=width:816,height:667,transform:fit"><span>Bose Smart Ultra Soundbar</span><em>desde 549 €</em></a><a class="mp-card" data-p="659.0" href="lg-s95tr.html" data-q="lg s95tr lg"><img alt="LG S95TR" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://img.pccomponentes.com/articles/1084/10847149/134-lg-s95tr-barra-de-sonido-915-810w-negro-b3c3ff44-cedf-46ff-9471-09faa1aa25c3.jpg"><span>LG S95TR</span><em>desde 659 €</em></a><a class="mp-card" data-p="928.0" href="samsung-hw-q990f.html" data-q="samsung hw-q990f samsung"><img alt="Samsung HW-Q990F" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://thumb.pccomponentes.com/w-530-530/articles/1088/10888805/1927-barra-de-sonido-samsung-hw-q990f-zf-inalambrica-756w-dolby-atmos-q-symphony-subwoofer-300w-opiniones.jpg"><span>Samsung HW-Q990F</span><em>desde 928 €</em></a><a class="mp-card" data-p="849.0" href="sonos-arc-ultra.html" data-q="sonos arc ultra sonos"><img alt="Sonos Arc Ultra" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://img.pccomponentes.com/articles/1095/10953647/1551-barra-de-sonido-sonos-arc-ultra-wi-fi-hdmi-914-alexa-airplay-2-negro.jpg"><span>Sonos Arc Ultra</span><em>desde 849 €</em></a><a class="mp-card" data-p="411.0" href="sonos-beam-gen-2.html" data-q="sonos beam (2.ª generación) sonos"><img alt="Sonos Beam (2.ª generación)" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://www.powerplanetonline.com/cdnassets/products/107270/sonos-barra-de-sonido-beam-gen-2-negro-principal_l.webp?w=1280&amp;q=75&amp;format=webp"><span>Sonos Beam (2.ª generación)</span><em>desde 411 €</em></a><a class="mp-card" data-p="698.0" href="sony-bravia-theatre-bar-8.html" data-q="sony bravia theatre bar 8 sony"><img alt="Sony BRAVIA Theatre Bar 8" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://www.center.lv/cms/core_files2/thmb/1000-1000/0002/8000.THEATREBAR8_1_2400x2400-jpg.jpeg"><span>Sony BRAVIA Theatre Bar 8</span><em>desde 698 €</em></a></div></section><section class="mp-sec" id="ordenadores"><div class="mp-head"><h2><a href="ordenadores.html">Ordenadores</a></h2><p>20 productos en 4 líneas · <a href="comparativa-ordenadores.html">Comparativa</a></p></div><h3>Portátiles gaming <small>5</small></h3><div class="mp-grid"><a class="mp-card" data-p="1208.95" href="asus-tuf-gaming-a15.html" data-q="asus tuf gaming a16 tuf608umi-tu296 (ryzen 7 260, rtx 5060, 16 gb, 512 gb) asus"><img alt="ASUS TUF Gaming A16 TUF608UMI-TU296 (Ryzen 7 260, RTX 5060, 16 GB, 512 GB)" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://www.powerplanetonline.com/cdnassets/products/111031/asus-portatil-gaming-tuf-gaming-a16-tuf608umi-tu296-ryzen-7-principal_l.webp?w=1280&amp;q=75&amp;format=webp"><span>ASUS TUF Gaming A16 TUF608UMI-TU296 (Ryzen 7 260, RTX 5060, 16 GB, 512 GB)</span><em>desde 1.209 €</em></a><a class="mp-card" data-p="1049.0" href="acer-nitro-v-15.html" data-q="acer nitro v 15 anv15-52 (core i7-13620h, rtx 5050, 16 gb, 1 tb) acer"><img alt="Acer Nitro V 15 ANV15-52 (Core i7-13620H, RTX 5050, 16 GB, 1 TB)" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://www.powerplanetonline.com/cdnassets/products/110406/acer-portatil-nitro-v-15-i7-principal_l.webp?w=1280&amp;q=75&amp;format=webp"><span>Acer Nitro V 15 ANV15-52 (Core i7-13620H, RTX 5050, 16 GB, 1 TB)</span><em>desde 1.049 €</em></a><a class="mp-card" data-p="1099.0" href="hp-victus-15.html" data-q="hp victus 15-fa2006ns (core 7 240h, rtx 5050, 16 gb, 1 tb) hp"><img alt="HP Victus 15-fa2006ns (Core 7 240H, RTX 5050, 16 GB, 1 TB)" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://img.pccomponentes.com/articles/1088/10881994/1834-portatil-victus-hp-15-fa2006ns-intel-core-7-240h-16gb-ddr5-1tb-ssd-rtx-5050-156-fhd-144hz-rosa-review.jpg"><span>HP Victus 15-fa2006ns (Core 7 240H, RTX 5050, 16 GB, 1 TB)</span><em>desde 1.099 €</em></a><a class="mp-card" data-p="1199.0" href="lenovo-loq-15.html" data-q="lenovo loq 15ahp10 (ryzen 7 250, rtx 5050, 16 gb, 512 gb) lenovo"><img alt="Lenovo LOQ 15AHP10 (Ryzen 7 250, RTX 5050, 16 GB, 512 GB)" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://img.pccomponentes.com/articles/1116/11164171/1794-portatil-lenovo-loq-15ahp10-156-amd-ryzen-7-250-16gb-rtx-5050-512gb-ssd-windows-11-pantalla-100-srgb.jpg"><span>Lenovo LOQ 15AHP10 (Ryzen 7 250, RTX 5050, 16 GB, 512 GB)</span><em>desde 1.199 €</em></a><a class="mp-card" data-p="898.95" href="msi-cyborg-15-b13wekg.html" data-q="msi cyborg 15 b13wekg-815xes (core i7-13620h, rtx 5050, 16 gb, 1 tb) msi"><img alt="MSI Cyborg 15 B13WEKG-815XES (Core i7-13620H, RTX 5050, 16 GB, 1 TB)" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://es-store.msi.com/cdn/shop/files/portatil-gaming-msi-cyborg-15-b13wekg-815xes.png?crop=center&amp;height=1500&amp;v=1763456952&amp;width=1500"><span>MSI Cyborg 15 B13WEKG-815XES (Core i7-13620H, RTX 5050, 16 GB, 1 TB)</span><em>desde 899 €</em></a></div><h3>Portátiles trabajo <small>7</small></h3><div class="mp-grid"><a class="mp-card" data-p="949.0" href="asus-vivobook-s14.html" data-q="asus vivobook s 14 oled s5406ma-qd162w (core ultra 5 125h, 16 gb / 512 gb) asus"><img alt="ASUS Vivobook S 14 OLED S5406MA-QD162W (Core Ultra 5 125H, 16 GB / 512 GB)" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://img.pccomponentes.com/articles/1083/10839444/1942-asus-vivobook-s-14-oled-s5406ma-qd162w-intel-core-ultra-5-125h-16gb-512gb-ssd-14-win-11.jpg"><span>ASUS Vivobook S 14 OLED S5406MA-QD162W (Core Ultra 5 125H, 16 GB / 512 GB)</span><em>desde 949 €</em></a><a class="mp-card" data-p="1027.91" href="acer-swift-go-14.html" data-q="acer swift go 14 sfg14-73-73ey (core ultra 7 155u, 16 gb / 512 gb) acer"><img alt="Acer Swift Go 14 SFG14-73-73EY (Core Ultra 7 155U, 16 GB / 512 GB)" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://img.pccomponentes.com/articles/1105/11053619/1737-portatil-acer-swift-go-14-sfg14-73-73ey-14-intel-core-ultra-7-155u-16gb-512gb-ssd-intel-graphics-windows-11-home-foto.jpg"><span>Acer Swift Go 14 SFG14-73-73EY (Core Ultra 7 155U, 16 GB / 512 GB)</span><em>desde 1.028 €</em></a><a class="mp-card" data-p="899.01" href="apple-macbook-air-m4.html" data-q="apple macbook air 13&quot; m4 (16 gb / 256 gb) apple"><img alt="Apple MacBook Air 13&quot; M4 (16 GB / 256 GB)" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://img.pccomponentes.com/articles/1087/10872312/1356-apple-macbook-air-m4-10-nucleos-16-gb-256gb-ssd-gpu-8-nucleos-136-medianoche.jpg"><span>Apple MacBook Air 13&quot; M4 (16 GB / 256 GB)</span><em>desde 899 €</em></a><a class="mp-card" data-p="908.9" href="hp-omnibook-5.html" data-q="hp omnibook 5 14-he0001nsx (snapdragon x x1-26-100, 16 gb / 512 gb) hp"><img alt="HP OmniBook 5 14-he0001nsx (Snapdragon X X1-26-100, 16 GB / 512 GB)" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://img.pccomponentes.com/articles/1116/11168871/1289-portatil-hp-omnibook-5-14-he0001nsx-14-snapdragon-x1-26-100-16gb-512gb-ssd-adreno-gpu-windows-11-home-adda4bd7-e4c3-4e3f-be90-c0db12b53b64.jpg"><span>HP OmniBook 5 14-he0001nsx (Snapdragon X X1-26-100, 16 GB / 512 GB)</span><em>desde 909 €</em></a><a class="mp-card" data-p="829.0" href="lenovo-ideapad-slim-5.html" data-q="lenovo ideapad slim 5 16imh9 (core ultra 5 125h, 32 gb / 1 tb) lenovo"><img alt="Lenovo IdeaPad Slim 5 16IMH9 (Core Ultra 5 125H, 32 GB / 1 TB)" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://acf.geeknetic.es/cpi/imgp/products/31474/31474-portatil-lenovo-ideapad-slim-5-16imh9-16-pulgadas-intel-core-ultra-5-125h-32gb-1tb-ssd-ips-gris-1759125322.png"><span>Lenovo IdeaPad Slim 5 16IMH9 (Core Ultra 5 125H, 32 GB / 1 TB)</span><em>desde 829 €</em></a><a class="mp-card" data-p="933.83" href="lenovo-thinkbook-14-g8.html" data-q="lenovo thinkbook 14 g8 ial (core ultra 5 135h, 16 gb / 512 gb) lenovo"><img alt="Lenovo ThinkBook 14 G8 IAL (Core Ultra 5 135H, 16 GB / 512 GB)" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://acf.geeknetic.es/cpi/imgp/products/42538/42538-portatil-lenovo-thinkbook-14-g8-ial-14-pulgadas-intel-core-ultra-5-135h-16gb-intel-arc-graphics-512gb-ssd-windows-11-pro-chasis-aluminio-1779650266.png"><span>Lenovo ThinkBook 14 G8 IAL (Core Ultra 5 135H, 16 GB / 512 GB)</span><em>desde 934 €</em></a><a class="mp-card" data-p="1429.0" href="lenovo-thinkpad-e14.html" data-q="lenovo thinkpad e14 gen 8 (core ultra 5 325, 16 gb / 512 gb) lenovo"><img alt="Lenovo ThinkPad E14 Gen 8 (Core Ultra 5 325, 16 GB / 512 GB)" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://acf.geeknetic.es/cpi/imgp/products/51608/51608-portatil-lenovo-thinkpad-e14-gen-8-14-pulgadas-intel-core-ultra-5-325-16gb-intel-graphics-512gb-ssd-windows-11-pro-chasis-de-aluminio-1789480467.png"><span>Lenovo ThinkPad E14 Gen 8 (Core Ultra 5 325, 16 GB / 512 GB)</span><em>desde 1.429 €</em></a></div><h3>Mini PC <small>4</small></h3><div class="mp-grid"><a class="mp-card" data-p="979.9" href="apple-mac-mini-m6.html" data-q="apple mac mini m6 (16 gb / 256 gb) apple"><img alt="Apple Mac mini M6 (16 GB / 256 GB)" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://www.powerplanetonline.com/cdnassets/products/111741/apple-mac-mini-m6-16-plus-plata-principal_l.webp?w=1280&amp;q=75&amp;format=webp"><span>Apple Mac mini M6 (16 GB / 256 GB)</span><em>desde 980 €</em></a><a class="mp-card" data-p="1378.99" href="beelink-ser8-8745hs.html" data-q="beelink ser8 (ryzen 7 8745hs, 32 gb, 1 tb) beelink"><img alt="Beelink SER8 (Ryzen 7 8745HS, 32 GB, 1 TB)" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://img.pccomponentes.com/articles/1112/11123990/1986-mini-pc-beelink-ser8-amd-ryzen-9-8745hs-32gb-1tb-ssd-radeon-780m-windows-11-pro-foto.jpg"><span>Beelink SER8 (Ryzen 7 8745HS, 32 GB, 1 TB)</span><em>desde 1.379 €</em></a><a class="mp-card" data-p="1089.0" href="gmktec-nucbox-k11.html" data-q="gmktec nucbox k11 (ryzen 9 8945hs, 32 gb / 1 tb) gmktec"><img alt="GMKtec NucBox K11 (Ryzen 9 8945HS, 32 GB / 1 TB)" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://www.powerplanetonline.com/cdnassets/GMKtec-NucBox-K11-negro-001_l_sf.webp?w=1280&amp;q=75&amp;format=webp"><span>GMKtec NucBox K11 (Ryzen 9 8945HS, 32 GB / 1 TB)</span><em>desde 1.089 €</em></a><a class="mp-card" data-p="848.98" href="minisforum-um890-pro.html" data-q="minisforum elitemini um890 pro (ryzen 9 8945hs, 32 gb / 1 tb) minisforum"><img alt="Minisforum EliteMini UM890 Pro (Ryzen 9 8945HS, 32 GB / 1 TB)" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://www.powerplanetonline.com/cdnassets/MINISFORUM-Elite-Mini-UM890-Pro-001_l_sf.webp"><span>Minisforum EliteMini UM890 Pro (Ryzen 9 8945HS, 32 GB / 1 TB)</span><em>desde 849 €</em></a></div><h3>Sobremesa <small>4</small></h3><div class="mp-grid"><a class="mp-card" data-p="2857.14" href="lenovo-legion-tower-5.html" data-q="lenovo legion tower 5 30iax10 (core ultra 7 255hx, rtx 5060 ti, 32 gb / 2 tb) lenovo"><img alt="Lenovo Legion Tower 5 30IAX10 (Core Ultra 7 255HX, RTX 5060 Ti, 32 GB / 2 TB)" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://img.pccomponentes.com/articles/1109/11095071/1605-pc-sobremesa-lenovo-legion-t5-30iax10-intel-core-ultra-7-255hx-32gb-2tb-ssd-rtx-5060-ti-windows-11-33ae755e-4fbb-4b7c-a685-ff3bcf1227e7.jpg"><span>Lenovo Legion Tower 5 30IAX10 (Core Ultra 7 255HX, RTX 5060 Ti, 32 GB / 2 TB)</span><em>desde 2.857 €</em></a><a class="mp-card" data-p="1599.0" href="msi-mag-infinite-s3.html" data-q="msi mag infinite s3 14nvm5-3212eu (core i5-14400f, rtx 5060 ti 8 gb, 16 gb / 1 tb) msi"><img alt="MSI MAG Infinite S3 14NVM5-3212EU (Core i5-14400F, RTX 5060 Ti 8 GB, 16 GB / 1 TB)" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://img.pccomponentes.com/articles/1095/10952515/1894-pc-msi-mag-infinite-s3-14nvm5-3212eu-intel-core-i5-14400f-16gb-1tb-ssd-rtx-5060ti.jpg"><span>MSI MAG Infinite S3 14NVM5-3212EU (Core i5-14400F, RTX 5060 Ti 8 GB, 16 GB / 1 TB)</span><em>desde 1.599 €</em></a><a class="mp-card" data-p="1199.0" href="pccom-lite-ryzen-5-8400f-rtx-5060.html" data-q="pccom lite (ryzen 5 8400f, rtx 5060 8 gb, 16 gb, 1 tb) pccom"><img alt="PcCom Lite (Ryzen 5 8400F, RTX 5060 8 GB, 16 GB, 1 TB)" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://img.pccomponentes.com/articles/1099/10996367/112-pccom-lite-amd-ryzen-5-8400f-16gb-1tb-ssd-rtx-5060-8gb-v2.jpg"><span>PcCom Lite (Ryzen 5 8400F, RTX 5060 8 GB, 16 GB, 1 TB)</span><em>desde 1.199 €</em></a><a class="mp-card" data-p="1099.0" href="pccom-ready-ryzen-5-rtx-5060.html" data-q="pccom lite ryzen 5 5500 / rtx 5060 v2 (16 gb / 1 tb) pccom"><img alt="PcCom Lite Ryzen 5 5500 / RTX 5060 V2 (16 GB / 1 TB)" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://img.pccomponentes.com/articles/1103/11038019/1340-pccom-lite-amd-ryzen-5-5500-16gb-1tb-ssd-rtx-5060-v2-opiniones.jpg"><span>PcCom Lite Ryzen 5 5500 / RTX 5060 V2 (16 GB / 1 TB)</span><em>desde 1.099 €</em></a></div></section><section class="mp-sec" id="televisores"><div class="mp-head"><h2><a href="televisores.html">Televisores</a></h2><p>19 productos en 3 líneas · <a href="comparativa-televisores.html">Comparativa</a></p></div><h3>OLED <small>5</small></h3><div class="mp-grid"><a class="mp-card" data-p="849.0" href="lg-oled-b6-55.html" data-q="lg oled b6 55″ (oled55b6elc) lg"><img alt="LG OLED B6 55″ (OLED55B6ELC)" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://img.pccomponentes.com/articles/1107/11072105/1228-tv-lg-oled-oled55b6elc-55-4k-ultrahd-120hz-smart-tv-webos-dolby-vision-dolby-atmos-38025d5f-13ba-466e-9456-1b5dd4cf0462.jpg"><span>LG OLED B6 55″ (OLED55B6ELC)</span><em>desde 849 €</em></a><a class="mp-card" data-p="999.0" href="lg-oled-c6-55.html" data-q="lg oled c6 55″ (oled55c64la) lg"><img alt="LG OLED C6 55″ (OLED55C64LA)" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://img.pccomponentes.com/articles/1118/11180553/1383-tv-lg-oled-evo-ai-oled55c64la-55-4k-ultrahd-120hz-smart-tv-webos-hdr10-dolby-vision-atmos-5fe6d8c2-a1df-4105-803f-bf2657fc8a57.jpg"><span>LG OLED C6 55″ (OLED55C64LA)</span><em>desde 999 €</em></a><a class="mp-card" data-p="889.0" href="philips-oled801-55.html" data-q="philips oled801 55″ (55oled801/12) philips"><img alt="Philips OLED801 55″ (55OLED801/12)" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://media.ldlc.com/r1600/ld/products/00/06/35/84/LD0006358401.jpg"><span>Philips OLED801 55″ (55OLED801/12)</span><em>desde 889 €</em></a><a class="mp-card" data-p="859.0" href="samsung-oled-s85h-55.html" data-q="samsung oled s85h 55″ (tq55s85haexxc) samsung"><img alt="Samsung OLED S85H 55″ (TQ55S85HAEXXC)" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://img.pccomponentes.com/articles/1116/11167551/1106-tv-samsung-oled-tq55s85haexxc-55-4k-ultrahd-100hz-smart-tv-tizen-hdr10-dolby-atmos.jpg"><span>Samsung OLED S85H 55″ (TQ55S85HAEXXC)</span><em>desde 859 €</em></a><a class="mp-card" data-p="999.0" href="samsung-oled-s90h-55.html" data-q="samsung oled s90h 55″ (tq55s90haexxc) samsung"><img alt="Samsung OLED S90H 55″ (TQ55S90HAEXXC)" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://img.pccomponentes.com/articles/1118/11187845/1594-tv-samsung-oled-tq55s90haexxc-55-4k-ultrahd-100hz-smart-tv-tizen-hdr10-dolby-atmos.jpg"><span>Samsung OLED S90H 55″ (TQ55S90HAEXXC)</span><em>desde 999 €</em></a></div><h3>QLED y Mini-LED <small>7</small></h3><div class="mp-grid"><a class="mp-card" data-p="619.0" href="hisense-e8s-65.html" data-q="hisense e8s 65″ miniled (65e8s) hisense"><img alt="Hisense E8S 65″ MiniLED (65E8S)" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://img.pccomponentes.com/articles/1105/11052803/1155-tv-hisense-qled-65e8s-65-4k-ultrahd-144hz-smart-tv-homeos-hdr10-dolby-vision-subwoofer.jpg"><span>Hisense E8S 65″ MiniLED (65E8S)</span><em>desde 619 €</em></a><a class="mp-card" data-p="758.98" href="hisense-u7s-pro-55.html" data-q="hisense u7s pro 55″ (55u7s pro) hisense"><img alt="Hisense U7S Pro 55″ (55U7S PRO)" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://www.powerplanetonline.com/cdnassets/products/105630/hisense-televisor-55u7s-pro-55-pulgadas-4k-ultra-hd-smart-tv-wi-fi-negro-gris-principal-4-1628b4fc_l.webp?w=1280&amp;q=75&amp;format=webp"><span>Hisense U7S Pro 55″ (55U7S PRO)</span><em>desde 759 €</em></a><a class="mp-card" data-p="666.0" href="lg-qned86-65.html" data-q="lg qned evo miniled ai 65″ (65qned86b6b) lg"><img alt="LG QNED evo MiniLED AI 65″ (65QNED86B6B)" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://img.pccomponentes.com/articles/1107/11076111/1557-tv-lg-qned-evo-miniled-ai-65qned86b6b.jpg"><span>LG QNED evo MiniLED AI 65″ (65QNED86B6B)</span><em>desde 666 €</em></a><a class="mp-card" data-p="649.0" href="philips-mled920-65.html" data-q="philips ambilight qd-miniled 65″ (65mled920/12) philips"><img alt="Philips Ambilight QD-MiniLED 65″ (65MLED920/12)" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://dam.elcorteingles.es/producto/www-001014842414394-00.jpg"><span>Philips Ambilight QD-MiniLED 65″ (65MLED920/12)</span><em>desde 649 €</em></a><a class="mp-card" data-p="699.0" href="tcl-c7l-55.html" data-q="tcl c7l 55″ (55c7l) tcl"><img alt="TCL C7L 55″ (55C7L)" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://www.powerplanetonline.com/cdnassets/products/104267/vista-frontal-del-panel-tcl-55c7l_l.webp?w=1280&amp;q=75&amp;format=webp"><span>TCL C7L 55″ (55C7L)</span><em>desde 699 €</em></a><a class="mp-card" data-p="549.0" href="tcl-p8l-65.html" data-q="tcl qd-mini led p8l 65″ (65p8l) tcl"><img alt="TCL QD-Mini LED P8L 65″ (65P8L)" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://media.ldlc.com/r1600/ld/products/00/06/36/05/LD0006360559.jpg"><span>TCL QD-Mini LED P8L 65″ (65P8L)</span><em>desde 549 €</em></a><a class="mp-card" data-p="429.9" href="xiaomi-tv-s-mini-led-55.html" data-q="xiaomi tv s mini led 55″ 2025 (ela5666eu) xiaomi"><img alt="Xiaomi TV S Mini LED 55″ 2025 (ELA5666EU)" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://www.powerplanetonline.com/cdnassets/xiaomi_tv_s_mini_led_2025_55_01_l_sf.webp?w=1280&amp;q=75&amp;format=webp"><span>Xiaomi TV S Mini LED 55″ 2025 (ELA5666EU)</span><em>desde 430 €</em></a></div><h3>LED <small>7</small></h3><div class="mp-grid"><a class="mp-card" data-p="299.0" href="lg-ua75-50.html" data-q="lg uhd ai ua75 50″ (50ua75006la) lg"><img alt="LG UHD AI UA75 50″ (50UA75006LA)" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://supermercado.eroski.es/imagesMarket/26927848_1_l.webp"><span>LG UHD AI UA75 50″ (50UA75006LA)</span><em>desde 299 €</em></a><a class="mp-card" data-p="306.99" href="metz-50muf7000z-50.html" data-q="metz 50muf7000z 50″ metz"><img alt="Metz 50MUF7000Z 50″" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://img.pccomponentes.com/articles/1106/11068201/1893-tv-metz-led-50muf7000z-50-4k-ultrahd-120hz-smart-tv-google-tv-hdr10-dolby-atmos.jpg"><span>Metz 50MUF7000Z 50″</span><em>desde 307 €</em></a><a class="mp-card" data-p="389.0" href="philips-pus7000-65.html" data-q="philips pus7000 65″ (65pus7000/12) philips"><img alt="Philips PUS7000 65″ (65PUS7000/12)" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://img.pccomponentes.com/articles/1091/10911803/271-tv-philips-led-65pus7000-65-4k-ultra-hd-smart-tv-hdr10-wifi-dolby-atmos-review.jpg"><span>Philips PUS7000 65″ (65PUS7000/12)</span><em>desde 389 €</em></a><a class="mp-card" data-p="399.0" href="philips-pus8001-50.html" data-q="philips pus8001 ambilight 50″ (50pus8001/12) philips"><img alt="Philips PUS8001 Ambilight 50″ (50PUS8001/12)" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://img.pccomponentes.com/articles/1117/11175951/1689-tv-philips-led-50pus8001-12-50-4k-ultrahd-60hz-smart-tv-titan-os-hdr10-ambilight-ambiscape.jpg"><span>Philips PUS8001 Ambilight 50″ (50PUS8001/12)</span><em>desde 399 €</em></a><a class="mp-card" data-p="319.0" href="samsung-crystal-u8000h-50.html" data-q="samsung crystal uhd u8000h 50″ (ue50u8092huxxh) samsung"><img alt="Samsung Crystal UHD U8000H 50″ (UE50U8092HUXXH)" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://www.powerplanetonline.com/cdnassets/products/109698/samsung-televisor-ue50u8092hu-50-pulgadas-4k-ultra-hd-smart-principal_l.webp"><span>Samsung Crystal UHD U8000H 50″ (UE50U8092HUXXH)</span><em>desde 319 €</em></a><a class="mp-card" data-p="547.98" href="sony-bravia-2-ii-55.html" data-q="sony bravia 2 ii 55″ (k55s25m2pb) sony"><img alt="Sony BRAVIA 2 II 55″ (K55S25M2PB)" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://media.ldlc.com/r1600/ld/products/00/06/35/98/LD0006359884_0006359889.jpg"><span>Sony BRAVIA 2 II 55″ (K55S25M2PB)</span><em>desde 548 €</em></a><a class="mp-card" data-p="372.12" href="xiaomi-tv-a-pro-55.html" data-q="xiaomi tv a pro 2026 55″ (ela5974eu) xiaomi"><img alt="Xiaomi TV A Pro 2026 55″ (ELA5974EU)" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="https://img.pccomponentes.com/articles/1087/10877100/1307-xiaomi-qled-55-a-pro-2026-ultrahd-4k-dolby-audio-google-tv-comprar.jpg"><span>Xiaomi TV A Pro 2026 55″ (ELA5974EU)</span><em>desde 372 €</em></a></div></section></div></div></section></main><div class="wrap"><aside class="apps-band" aria-label="Otros proyectos"><h2>Otros proyectos</h2><p class="fine">Más herramientas del mismo autor.</p><div id="banners-wrap"></div><div class="banner-dots" id="banner-dots"></div></aside></div><script>(function(){
+var C={"catalogo": "https://lhamat123.github.io/ads-stock/ads.json", "base": "https://lhamat123.github.io/ads-stock/", "segundos": 3},wrap=document.getElementById('banners-wrap'),dots=document.getElementById('banner-dots');
+if(!wrap)return;var band=wrap.closest('.apps-band');
+function hide(){if(band)band.style.display='none'}
+function safe(u){return /^https:\/\//i.test(u||'')}
+fetch(C.catalogo).then(function(r){return r.json()}).then(function(d){
+ var apps=(d.apps||[]).filter(function(a){return a.active&&a.ads&&a.ads.length});
+ if(!apps.length){hide();return}
+ var stage=document.createElement('div');stage.className='banners-stage';
+ function card(app){
+  var b=app.ads.find(function(a){return a.type==='banner'&&a.active})||app.ads[0];
+  var href=app.website_url||app.download_url||'';
+  var el=document.createElement(safe(href)?'a':'div');el.className='banner-card';
+  if(safe(href)){el.href=href;el.target='_blank';el.rel='noopener sponsored'}
+  var box=document.createElement('div');box.className='banner-img';
+  if(b&&b.image){var im=document.createElement('img');im.src=C.base+b.image;im.alt=app.name;im.loading='lazy';im.onerror=function(){box.textContent='📱'};box.appendChild(im)}else{box.textContent='📱'}
+  var info=document.createElement('div');info.className='banner-info';
+  var n=document.createElement('div');n.className='banner-name';n.textContent=app.name;
+  var t=document.createElement('div');t.className='banner-desc';t.textContent=app.description||'';
+  info.appendChild(n);info.appendChild(t);el.appendChild(box);el.appendChild(info);
+  if(safe(href)){var c=document.createElement('div');c.className='banner-cta';c.textContent=app.download_url&&!app.website_url?'⬇ Descargar':'🌐 Ver proyecto';el.appendChild(c)}
+  return el}
+ var pairs=[];
+ for(var i=0;i<apps.length;i+=2){
+  var p=document.createElement('div');p.className='banner-pair'+(i===0?' visible':'');
+  var a0=i,a1=i+1;if(a1>=apps.length&&apps.length>1){a0=apps.length-2;a1=apps.length-1}
+  p.appendChild(card(apps[a0]));if(a1<apps.length)p.appendChild(card(apps[a1]));
+  stage.appendChild(p);pairs.push(p);
+  var dt=document.createElement('button');dt.type='button';dt.setAttribute('aria-label','Ver grupo '+(pairs.length));
+  dt.className='banner-dot'+(i===0?' active':'');(function(k){dt.addEventListener('click',function(){go(k)})})(pairs.length-1);dots.appendChild(dt)}
+ wrap.innerHTML='';wrap.appendChild(stage);
+ var cur=0;
+ function go(n){if(n===cur)return;var prev=cur;cur=n;
+  pairs[prev].classList.add('flash-out');
+  setTimeout(function(){pairs[prev].classList.remove('visible','flash-out');pairs[cur].classList.add('visible','flash-in');
+   setTimeout(function(){pairs[cur].classList.remove('flash-in')},400)},300);
+  Array.prototype.forEach.call(dots.children,function(d,k){d.classList.toggle('active',k===cur)})}
+ if(pairs.length>1&&!(window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches))
+  setInterval(function(){go((cur+1)%pairs.length)},C.segundos*1000);
+}).catch(hide);
+})();</script><footer class="site"><div class="wrap"><div class="cols"><a href="auriculares.html">Auriculares</a><a href="moviles.html">Móviles</a><a href="audio.html">Audio</a><a href="ordenadores.html">Ordenadores</a><a href="televisores.html">Televisores</a><a href="comparativa-auriculares.html">Comparativa de auriculares</a><a href="comparativa-moviles.html">Comparativa de móviles</a><a href="comparativa-audio.html">Comparativa de audio</a><a href="comparativa-ordenadores.html">Comparativa de ordenadores</a><a href="comparativa-televisores.html">Comparativa de televisores</a><a href="metodologia.html">Cómo elaboramos estas guías</a><a href="mapa-del-sitio.html">Mapa del sitio</a><a href="guias.html">Guías por presupuesto</a><a href="bajadas-de-precio.html">Bajadas de precio</a><a href="mi-comparador.html">Mi comparador</a></div><p>Este sitio contiene enlaces de afiliado. Si compras a través de ellos, podemos recibir una comisión sin coste adicional para ti. El orden de las tiendas depende solo del precio. Los precios son orientativos y pueden cambiar; confirma siempre el precio final en la tienda.</p><p class="legal-links" style="margin-top:8px"><a href="aviso-legal.html">Aviso legal</a> · <a href="privacidad.html">Privacidad</a> · <a href="cookies.html">Cookies</a> · <a href="afiliacion.html">Afiliación</a></p><p style="margin-top:8px">Contacto: hola@tudominio.com</p></div></footer><script>(function(){var i=document.getElementById('mp-q');if(!i)return;i.addEventListener('input',function(){var q=i.value.toLowerCase().trim();document.querySelectorAll('.mp-card').forEach(function(c){c.hidden=q&&c.dataset.q.indexOf(q)<0})});var o=document.getElementById('mp-o'),orig=[];document.querySelectorAll('.mp-grid').forEach(function(g){orig.push([g,[].slice.call(g.children)])});o.addEventListener('change',function(){orig.forEach(function(x){var a=x[1].slice();if(o.value)a.sort(function(p,q){return (o.value=='asc'?1:-1)*(p.dataset.p-q.dataset.p)});a.forEach(function(c){x[0].appendChild(c)})})})})()</script><div hidden id="ui"><span data-k="from">desde</span><span data-k="none">No hay resultados</span><span data-k="save">♡ Guardar</span><span data-k="saved">♥ Guardado</span><span data-k="rm">Quitar</span><span data-k="empty">Todavía no has guardado ningún producto. Pulsa «Guardar» en la ficha de un producto.</span><span data-k="c_prod">Producto</span><span data-k="c_sec">Sección</span><span data-k="c_type">Tipo</span><span data-k="c_min">Precio mínimo</span><span data-k="c_k">Tiendas comparadas</span><span data-k="c_best">Más barato en</span><span data-k="c_see">Ver ficha</span><span data-k="mine">Mi comparador</span></div><script>(function(){
+var H='href',L={};document.querySelectorAll('#ui [data-k]').forEach(function(e){L[e.dataset.k]=e.textContent});
+var pre=/\/(en|pt|fr|it|de)\//.test(location.pathname)?'../':'';
+function fav(){try{return JSON.parse(localStorage.getItem('favs')||'[]')}catch(e){return[]}}
+function setFav(a){try{localStorage.setItem('favs',JSON.stringify(a))}catch(e){}count()}
+function count(){var n=fav().length,b=document.getElementById('gs-n');if(b)b.textContent=n||''}
+count();
+var idx=null,loading=null;
+function load(){if(idx)return Promise.resolve(idx);if(!loading)loading=fetch(pre+'buscar.json').then(function(r){return r.json()}).then(function(j){idx=j;return j}).catch(function(){idx=[];return idx});return loading}
+function eur(n){return n==null?'':n.toLocaleString(document.documentElement.lang||'es',{style:'currency',currency:'EUR',maximumFractionDigits:0})}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+var q=document.getElementById('gs-q'),res=document.getElementById('gs-res');
+if(q){q.addEventListener('focus',load);q.addEventListener('input',function(){var t=q.value.trim().toLowerCase();if(!t){res.hidden=true;return}
+ load().then(function(d){var w=t.split(/\s+/),r=d.filter(function(p){var s=(p.n+' '+p.m+' '+p.c+' '+p.t).toLowerCase();return w.every(function(x){return s.indexOf(x)>-1})}).slice(0,8);
+ res.innerHTML=r.length?r.map(function(p){return '<a '+H+'="'+esc(p.s)+'.html"><img alt="" loading="lazy" referrerpolicy="no-referrer" src="'+esc(p.i)+'"><span>'+esc(p.n)+'<small>'+esc(p.c)+' · '+esc(p.t)+'</small></span><span>'+(p.p?L.from+' '+eur(p.p):'')+'</span></a>'}).join(''):'<p>'+L.none+'</p>';res.hidden=false})});
+ document.addEventListener('click',function(e){if(!e.target.closest('.gsf'))res.hidden=true});q.addEventListener('keydown',function(e){if(e.key==='Escape')res.hidden=true})}
+document.querySelectorAll('.favb').forEach(function(b){function paint(){var on=fav().indexOf(b.dataset.slug)>-1;b.textContent=on?L.saved:L.save;b.setAttribute('aria-pressed',on)}
+ paint();b.addEventListener('click',function(){var a=fav(),i=a.indexOf(b.dataset.slug);if(i>-1)a.splice(i,1);else a.push(b.dataset.slug);setFav(a);paint()})});
+var T=document.getElementById('cmp');if(T){function draw(){var a=fav();load().then(function(d){var m={};d.forEach(function(p){m[p.s]=p});var r=a.map(function(s){return m[s]}).filter(Boolean);
+ if(!r.length){T.innerHTML='<p>'+L.empty+'</p>';return}
+ var rows=[[L.c_sec,function(p){return esc(p.c)}],[L.c_type,function(p){return esc(p.t)}],[L.c_min,function(p){return p.p?'<b>'+eur(p.p)+'</b>':''}],[L.c_k,function(p){return p.k}],[L.c_best,function(p){return esc(p.e)}]];
+ var best=Math.min.apply(null,r.map(function(p){return p.p||1e9}));
+ T.innerHTML='<div class="cmp-w"><table class="cmp-t"><tr><th>'+L.c_prod+'</th>'+r.map(function(p){return '<td><img alt="" referrerpolicy="no-referrer" src="'+esc(p.i)+'"><br><a '+H+'="'+esc(p.s)+'.html">'+esc(p.n)+'</a><br><button type="button" data-rm="'+esc(p.s)+'">'+L.rm+'</button></td>'}).join('')+'</tr>'+
+ rows.map(function(x){return '<tr><th>'+x[0]+'</th>'+r.map(function(p){var v=x[1](p);return '<td'+(x[0]===L.c_min&&p.p===best&&r.length>1?' style="outline:2px solid #12906b"':'')+'>'+v+'</td>'}).join('')+'</tr>'}).join('')+
+ '<tr><th></th>'+r.map(function(p){return '<td><a '+H+'="'+esc(p.s)+'.html">'+L.c_see+'</a></td>'}).join('')+'</tr></table></div>';
+ T.querySelectorAll('[data-rm]').forEach(function(b){b.addEventListener('click',function(){setFav(fav().filter(function(s){return s!==b.dataset.rm}));draw()})})})}draw()}
+})()</script><script>
+(function(){
+var d=document.documentElement;
+[].slice.call(document.images).forEach(function(im){
+ if(im.complete&&im.naturalWidth>0)return;
+ im.classList.add('ldg');
+ var done=function(){im.classList.remove('ldg')};
+ im.addEventListener('load',done);im.addEventListener('error',function(){setTimeout(done,600)});
+});
+setTimeout(function(){[].slice.call(document.querySelectorAll('img.ldg')).forEach(function(im){im.classList.remove('ldg')})},8000);
+if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+var sel='.sec .split>*,.tile,.panel .panel-in>*,.verdict .wrap>*,.final .box,.deal,.alt,.method .cols>div,.finder,.pager a';
+var els=[].slice.call(document.querySelectorAll(sel));
+d.classList.add('js');
+var pend=els.slice(),tick=0;
+function check(){tick=0;var h=innerHeight*1.3;pend=pend.filter(function(el){var r=el.getBoundingClientRect();if(r.top<h&&r.bottom>-40){el.classList.add('in');return false}return true})}
+function sched(){if(!tick)tick=requestAnimationFrame(check)}
+els.forEach(function(el){var p=el.parentElement,k=[].indexOf.call(p.children,el);el.classList.add('rv');el.style.setProperty('--d',Math.min(k%6,5)*70+'ms')});
+addEventListener('scroll',sched,{passive:true});addEventListener('resize',sched);check();
+setTimeout(function(){els.forEach(function(el){el.classList.add('in')})},6000);
+// titulares: entran palabra a palabra
+[].slice.call(document.querySelectorAll('.hero-home h1,.hub-hero h1,.chead h1,.buybox h1')).forEach(function(h){
+ var t=h.textContent.trim();if(!t||h.children.length)return;
+ h.setAttribute('aria-label',t);h.textContent='';
+ t.split(/\s+/).forEach(function(w,i,a){var o=document.createElement('span');o.className='w';o.setAttribute('aria-hidden','true');var n=document.createElement('span');n.style.setProperty('--i',i);n.textContent=w;o.appendChild(n);h.appendChild(o);if(i<a.length-1)h.appendChild(document.createTextNode(' '))});
+});
+// barra de progreso de lectura
+var bar=document.createElement('div');bar.className='prog';bar.setAttribute('aria-hidden','true');document.body.appendChild(bar);
+var pt=0;function prog(){pt=0;var m=document.documentElement.scrollHeight-innerHeight;bar.style.transform='scaleX('+(m>0?Math.min(1,scrollY/m):0)+')'}
+addEventListener('scroll',function(){if(!pt)pt=requestAnimationFrame(prog)},{passive:true});prog();
+})();
+</script></body></html>

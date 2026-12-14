@@ -1,0 +1,596 @@
+{
+"xiaomi-redmi-buds-8-pro": {
+"alta": null,
+"nombre": "Xiaomi Redmi Buds 8 Pro",
+"seccion": "Auriculares",
+"baja": null
+},
+"soundcore-liberty-5": {
+"alta": null,
+"nombre": "Soundcore Liberty 5",
+"seccion": "Auriculares",
+"baja": null
+},
+"apple-airpods-pro-3": {
+"alta": null,
+"nombre": "Apple AirPods Pro 3",
+"seccion": "Auriculares",
+"baja": null
+},
+"bose-quietcomfort-ultra-earbuds-2": {
+"alta": null,
+"nombre": "Bose QuietComfort Ultra Earbuds (2.ª generación)",
+"seccion": "Auriculares",
+"baja": null
+},
+"google-pixel-buds-pro-2": {
+"alta": null,
+"nombre": "Google Pixel Buds Pro 2",
+"seccion": "Auriculares",
+"baja": null
+},
+"huawei-freeclip-2": {
+"alta": null,
+"nombre": "Huawei FreeClip 2",
+"seccion": "Auriculares",
+"baja": null
+},
+"jbl-tour-pro-3": {
+"alta": null,
+"nombre": "JBL Tour Pro 3",
+"seccion": "Auriculares",
+"baja": null
+},
+"jbl-tune-beam-2": {
+"alta": null,
+"nombre": "JBL Tune Beam 2",
+"seccion": "Auriculares",
+"baja": null
+},
+"motorola-moto-buds-loop": {
+"alta": null,
+"nombre": "Motorola Moto Buds Loop",
+"seccion": "Auriculares",
+"baja": null
+},
+"nothing-ear-3": {
+"alta": null,
+"nombre": "Nothing Ear (3)",
+"seccion": "Auriculares",
+"baja": null
+},
+"nothing-ear-3a": {
+"alta": null,
+"nombre": "Nothing Ear (3a)",
+"seccion": "Auriculares",
+"baja": null
+},
+"realme-buds-air-8-pro": {
+"alta": null,
+"nombre": "Realme Buds Air 8 Pro",
+"seccion": "Auriculares",
+"baja": null
+},
+"samsung-galaxy-buds3-fe": {
+"alta": null,
+"nombre": "Samsung Galaxy Buds3 FE",
+"seccion": "Auriculares",
+"baja": null
+},
+"samsung-galaxy-buds3-pro": {
+"alta": null,
+"nombre": "Samsung Galaxy Buds3 Pro",
+"seccion": "Auriculares",
+"baja": null
+},
+"shokz-openfit-2-plus": {
+"alta": null,
+"nombre": "Shokz OpenFit 2+",
+"seccion": "Auriculares",
+"baja": null
+},
+"sony-wf-1000xm5": {
+"alta": null,
+"nombre": "Sony WF-1000XM5",
+"seccion": "Auriculares",
+"baja": null
+},
+"sony-wf-c510": {
+"alta": null,
+"nombre": "Sony WF-C510",
+"seccion": "Auriculares",
+"baja": null
+},
+"technics-eah-az100": {
+"alta": null,
+"nombre": "Technics EAH-AZ100",
+"seccion": "Auriculares",
+"baja": null
+},
+"xiaomi-redmi-buds-6-pro": {
+"alta": null,
+"nombre": "Xiaomi Redmi Buds 6 Pro",
+"seccion": "Auriculares",
+"baja": null
+},
+"apple-iphone-17-pro": {
+"alta": null,
+"nombre": "Apple iPhone 17 Pro",
+"seccion": "Móviles",
+"baja": null
+},
+"apple-iphone-17": {
+"alta": null,
+"nombre": "Apple iPhone 17",
+"seccion": "Móviles",
+"baja": null
+},
+"google-pixel-10-pro": {
+"alta": null,
+"nombre": "Google Pixel 10 Pro",
+"seccion": "Móviles",
+"baja": null
+},
+"google-pixel-10a": {
+"alta": null,
+"nombre": "Google Pixel 10a",
+"seccion": "Móviles",
+"baja": null
+},
+"honor-400-lite": {
+"alta": null,
+"nombre": "Honor 400 Lite",
+"seccion": "Móviles",
+"baja": null
+},
+"motorola-edge-60": {
+"alta": null,
+"nombre": "Motorola Edge 60",
+"seccion": "Móviles",
+"baja": null
+},
+"motorola-moto-g86": {
+"alta": null,
+"nombre": "Motorola Moto G86",
+"seccion": "Móviles",
+"baja": null
+},
+"nothing-phone-3": {
+"alta": null,
+"nombre": "Nothing Phone (3)",
+"seccion": "Móviles",
+"baja": null
+},
+"nothing-phone-3a": {
+"alta": null,
+"nombre": "Nothing Phone (3a)",
+"seccion": "Móviles",
+"baja": null
+},
+"oneplus-15": {
+"alta": null,
+"nombre": "OnePlus 15",
+"seccion": "Móviles",
+"baja": null
+},
+"oneplus-nord-5": {
+"alta": null,
+"nombre": "OnePlus Nord 5",
+"seccion": "Móviles",
+"baja": null
+},
+"poco-f7": {
+"alta": null,
+"nombre": "POCO F7",
+"seccion": "Móviles",
+"baja": null
+},
+"samsung-galaxy-a17": {
+"alta": null,
+"nombre": "Samsung Galaxy A17",
+"seccion": "Móviles",
+"baja": null
+},
+"samsung-galaxy-a36": {
+"alta": null,
+"nombre": "Samsung Galaxy A36",
+"seccion": "Móviles",
+"baja": null
+},
+"samsung-galaxy-a56": {
+"alta": null,
+"nombre": "Samsung Galaxy A56",
+"seccion": "Móviles",
+"baja": null
+},
+"samsung-galaxy-s25-fe": {
+"alta": null,
+"nombre": "Samsung Galaxy S25 FE",
+"seccion": "Móviles",
+"baja": null
+},
+"samsung-galaxy-s26-ultra": {
+"alta": null,
+"nombre": "Samsung Galaxy S26 Ultra",
+"seccion": "Móviles",
+"baja": null
+},
+"xiaomi-15t-pro": {
+"alta": null,
+"nombre": "Xiaomi 15T Pro",
+"seccion": "Móviles",
+"baja": null
+},
+"xiaomi-15t": {
+"alta": null,
+"nombre": "Xiaomi 15T",
+"seccion": "Móviles",
+"baja": null
+},
+"xiaomi-redmi-note-15-pro": {
+"alta": null,
+"nombre": "Xiaomi Redmi Note 15 Pro",
+"seccion": "Móviles",
+"baja": null
+},
+"apple-airpods-max-usbc": {
+"alta": null,
+"nombre": "Apple AirPods Max (USB-C)",
+"seccion": "Audio",
+"baja": null
+},
+"bose-quietcomfort-ultra-headphones-2": {
+"alta": null,
+"nombre": "Bose QuietComfort Ultra Headphones (2.ª generación)",
+"seccion": "Audio",
+"baja": null
+},
+"bose-smart-ultra-soundbar": {
+"alta": null,
+"nombre": "Bose Smart Ultra Soundbar",
+"seccion": "Audio",
+"baja": null
+},
+"bose-soundlink-max": {
+"alta": null,
+"nombre": "Bose SoundLink Max",
+"seccion": "Audio",
+"baja": null
+},
+"bowers-wilkins-px7-s3": {
+"alta": null,
+"nombre": "Bowers & Wilkins Px7 S3",
+"seccion": "Audio",
+"baja": null
+},
+"jbl-charge-6": {
+"alta": null,
+"nombre": "JBL Charge 6",
+"seccion": "Audio",
+"baja": null
+},
+"jbl-flip-7": {
+"alta": null,
+"nombre": "JBL Flip 7",
+"seccion": "Audio",
+"baja": null
+},
+"lg-s95tr": {
+"alta": null,
+"nombre": "LG S95TR",
+"seccion": "Audio",
+"baja": null
+},
+"marshall-emberton-iii": {
+"alta": null,
+"nombre": "Marshall Emberton III",
+"seccion": "Audio",
+"baja": null
+},
+"nothing-headphone-1": {
+"alta": null,
+"nombre": "Nothing Headphone (1)",
+"seccion": "Audio",
+"baja": null
+},
+"samsung-hw-q990f": {
+"alta": null,
+"nombre": "Samsung HW-Q990F",
+"seccion": "Audio",
+"baja": null
+},
+"sonos-ace": {
+"alta": null,
+"nombre": "Sonos Ace",
+"seccion": "Audio",
+"baja": null
+},
+"sonos-arc-ultra": {
+"alta": null,
+"nombre": "Sonos Arc Ultra",
+"seccion": "Audio",
+"baja": null
+},
+"sonos-beam-gen-2": {
+"alta": null,
+"nombre": "Sonos Beam (2.ª generación)",
+"seccion": "Audio",
+"baja": null
+},
+"sonos-era-100": {
+"alta": null,
+"nombre": "Sonos Era 100",
+"seccion": "Audio",
+"baja": null
+},
+"sonos-era-300": {
+"alta": null,
+"nombre": "Sonos Era 300",
+"seccion": "Audio",
+"baja": null
+},
+"sony-bravia-theatre-bar-8": {
+"alta": null,
+"nombre": "Sony BRAVIA Theatre Bar 8",
+"seccion": "Audio",
+"baja": null
+},
+"sony-ult-field-7": {
+"alta": null,
+"nombre": "Sony ULT Field 7",
+"seccion": "Audio",
+"baja": null
+},
+"sony-wh-1000xm6": {
+"alta": null,
+"nombre": "Sony WH-1000XM6",
+"seccion": "Audio",
+"baja": null
+},
+"soundcore-space-one-pro": {
+"alta": null,
+"nombre": "Soundcore Space One Pro",
+"seccion": "Audio",
+"baja": null
+},
+"acer-nitro-v-15": {
+"alta": null,
+"nombre": "Acer Nitro V 15 ANV15-52 (Core i7-13620H, RTX 5050, 16 GB, 1 TB)",
+"seccion": "Ordenadores",
+"baja": null
+},
+"acer-swift-go-14": {
+"alta": null,
+"nombre": "Acer Swift Go 14 SFG14-73-73EY (Core Ultra 7 155U, 16 GB / 512 GB)",
+"seccion": "Ordenadores",
+"baja": null
+},
+"apple-mac-mini-m6": {
+"alta": null,
+"nombre": "Apple Mac mini M6 (16 GB / 256 GB)",
+"seccion": "Ordenadores",
+"baja": null
+},
+"apple-macbook-air-m4": {
+"alta": null,
+"nombre": "Apple MacBook Air 13\" M4 (16 GB / 256 GB)",
+"seccion": "Ordenadores",
+"baja": null
+},
+"asus-tuf-gaming-a15": {
+"alta": null,
+"nombre": "ASUS TUF Gaming A16 TUF608UMI-TU296 (Ryzen 7 260, RTX 5060, 16 GB, 512 GB)",
+"seccion": "Ordenadores",
+"baja": null
+},
+"asus-vivobook-s14": {
+"alta": null,
+"nombre": "ASUS Vivobook S 14 OLED S5406MA-QD162W (Core Ultra 5 125H, 16 GB / 512 GB)",
+"seccion": "Ordenadores",
+"baja": null
+},
+"gmktec-nucbox-k11": {
+"alta": null,
+"nombre": "GMKtec NucBox K11 (Ryzen 9 8945HS, 32 GB / 1 TB)",
+"seccion": "Ordenadores",
+"baja": null
+},
+"hp-omnibook-5": {
+"alta": null,
+"nombre": "HP OmniBook 5 14-he0001nsx (Snapdragon X X1-26-100, 16 GB / 512 GB)",
+"seccion": "Ordenadores",
+"baja": null
+},
+"hp-victus-15": {
+"alta": null,
+"nombre": "HP Victus 15-fa2006ns (Core 7 240H, RTX 5050, 16 GB, 1 TB)",
+"seccion": "Ordenadores",
+"baja": null
+},
+"lenovo-ideapad-slim-5": {
+"alta": null,
+"nombre": "Lenovo IdeaPad Slim 5 16IMH9 (Core Ultra 5 125H, 32 GB / 1 TB)",
+"seccion": "Ordenadores",
+"baja": null
+},
+"lenovo-legion-tower-5": {
+"alta": null,
+"nombre": "Lenovo Legion Tower 5 30IAX10 (Core Ultra 7 255HX, RTX 5060 Ti, 32 GB / 2 TB)",
+"seccion": "Ordenadores",
+"baja": null
+},
+"lenovo-loq-15": {
+"alta": null,
+"nombre": "Lenovo LOQ 15AHP10 (Ryzen 7 250, RTX 5050, 16 GB, 512 GB)",
+"seccion": "Ordenadores",
+"baja": null
+},
+"lenovo-thinkbook-14-g8": {
+"alta": null,
+"nombre": "Lenovo ThinkBook 14 G8 IAL (Core Ultra 5 135H, 16 GB / 512 GB)",
+"seccion": "Ordenadores",
+"baja": null
+},
+"lenovo-thinkpad-e14": {
+"alta": null,
+"nombre": "Lenovo ThinkPad E14 Gen 8 (Core Ultra 5 325, 16 GB / 512 GB)",
+"seccion": "Ordenadores",
+"baja": null
+},
+"minisforum-um890-pro": {
+"alta": null,
+"nombre": "Minisforum EliteMini UM890 Pro (Ryzen 9 8945HS, 32 GB / 1 TB)",
+"seccion": "Ordenadores",
+"baja": null
+},
+"msi-mag-infinite-s3": {
+"alta": null,
+"nombre": "MSI MAG Infinite S3 14NVM5-3212EU (Core i5-14400F, RTX 5060 Ti 8 GB, 16 GB / 1 TB)",
+"seccion": "Ordenadores",
+"baja": null
+},
+"pccom-ready-ryzen-5-rtx-5060": {
+"alta": null,
+"nombre": "PcCom Lite Ryzen 5 5500 / RTX 5060 V2 (16 GB / 1 TB)",
+"seccion": "Ordenadores",
+"baja": null
+},
+"beelink-ser8-8745hs": {
+"alta": null,
+"nombre": "Beelink SER8 (Ryzen 7 8745HS, 32 GB, 1 TB)",
+"seccion": "Ordenadores",
+"baja": null
+},
+"msi-cyborg-15-b13wekg": {
+"alta": null,
+"nombre": "MSI Cyborg 15 B13WEKG-815XES (Core i7-13620H, RTX 5050, 16 GB, 1 TB)",
+"seccion": "Ordenadores",
+"baja": null
+},
+"pccom-lite-ryzen-5-8400f-rtx-5060": {
+"alta": null,
+"nombre": "PcCom Lite (Ryzen 5 8400F, RTX 5060 8 GB, 16 GB, 1 TB)",
+"seccion": "Ordenadores",
+"baja": null
+},
+"soundcore-p41i": {
+"alta": null,
+"nombre": "Soundcore P41i",
+"seccion": "Auriculares",
+"baja": null
+},
+"hisense-e8s-65": {
+"alta": null,
+"nombre": "Hisense E8S 65″ MiniLED (65E8S)",
+"seccion": "Televisores",
+"baja": null
+},
+"hisense-u7s-pro-55": {
+"alta": null,
+"nombre": "Hisense U7S Pro 55″ (55U7S PRO)",
+"seccion": "Televisores",
+"baja": null
+},
+"lg-oled-b6-55": {
+"alta": null,
+"nombre": "LG OLED B6 55″ (OLED55B6ELC)",
+"seccion": "Televisores",
+"baja": null
+},
+"lg-oled-c6-55": {
+"alta": null,
+"nombre": "LG OLED C6 55″ (OLED55C64LA)",
+"seccion": "Televisores",
+"baja": null
+},
+"lg-qned86-65": {
+"alta": null,
+"nombre": "LG QNED evo MiniLED AI 65″ (65QNED86B6B)",
+"seccion": "Televisores",
+"baja": null
+},
+"lg-ua75-50": {
+"alta": null,
+"nombre": "LG UHD AI UA75 50″ (50UA75006LA)",
+"seccion": "Televisores",
+"baja": null
+},
+"metz-50muf7000z-50": {
+"alta": null,
+"nombre": "Metz 50MUF7000Z 50″",
+"seccion": "Televisores",
+"baja": null
+},
+"philips-mled920-65": {
+"alta": null,
+"nombre": "Philips Ambilight QD-MiniLED 65″ (65MLED920/12)",
+"seccion": "Televisores",
+"baja": null
+},
+"philips-oled801-55": {
+"alta": null,
+"nombre": "Philips OLED801 55″ (55OLED801/12)",
+"seccion": "Televisores",
+"baja": null
+},
+"philips-pus7000-65": {
+"alta": null,
+"nombre": "Philips PUS7000 65″ (65PUS7000/12)",
+"seccion": "Televisores",
+"baja": null
+},
+"philips-pus8001-50": {
+"alta": null,
+"nombre": "Philips PUS8001 Ambilight 50″ (50PUS8001/12)",
+"seccion": "Televisores",
+"baja": null
+},
+"samsung-crystal-u8000h-50": {
+"alta": null,
+"nombre": "Samsung Crystal UHD U8000H 50″ (UE50U8092HUXXH)",
+"seccion": "Televisores",
+"baja": null
+},
+"samsung-oled-s85h-55": {
+"alta": null,
+"nombre": "Samsung OLED S85H 55″ (TQ55S85HAEXXC)",
+"seccion": "Televisores",
+"baja": null
+},
+"samsung-oled-s90h-55": {
+"alta": null,
+"nombre": "Samsung OLED S90H 55″ (TQ55S90HAEXXC)",
+"seccion": "Televisores",
+"baja": null
+},
+"sony-bravia-2-ii-55": {
+"alta": null,
+"nombre": "Sony BRAVIA 2 II 55″ (K55S25M2PB)",
+"seccion": "Televisores",
+"baja": null
+},
+"tcl-c7l-55": {
+"alta": null,
+"nombre": "TCL C7L 55″ (55C7L)",
+"seccion": "Televisores",
+"baja": null
+},
+"tcl-p8l-65": {
+"alta": null,
+"nombre": "TCL QD-Mini LED P8L 65″ (65P8L)",
+"seccion": "Televisores",
+"baja": null
+},
+"xiaomi-tv-a-pro-55": {
+"alta": null,
+"nombre": "Xiaomi TV A Pro 2026 55″ (ELA5974EU)",
+"seccion": "Televisores",
+"baja": null
+},
+"xiaomi-tv-s-mini-led-55": {
+"alta": null,
+"nombre": "Xiaomi TV S Mini LED 55″ 2025 (ELA5666EU)",
+"seccion": "Televisores",
+"baja": null
+}
+}
