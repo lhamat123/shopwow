@@ -1,70 +1,118 @@
 [
   {
-    "busqueda": "mejores auriculares over ear 2026",
-    "puntos": 16,
+    "busqueda": "auriculares cancelacion de ruido mejores",
+    "puntos": 19,
     "apariciones": 2,
-    "seccion": "Audio",
+    "seccion": "Auriculares",
     "tipo": "mejores",
     "en_catalogo": null
   },
   {
-    "busqueda": "mejor portatil barato calidad precio",
+    "busqueda": "altavoz bluetooth barato",
+    "puntos": 19,
+    "apariciones": 2,
+    "seccion": "Audio",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "mejores auriculares cancelacion de ruido 2026",
+    "puntos": 18,
+    "apariciones": 2,
+    "seccion": "Auriculares",
+    "tipo": "mejores",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "ordenador sobremesa gaming barato",
+    "puntos": 18,
+    "apariciones": 2,
+    "seccion": "Ordenadores",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "auriculares over ear inalambricos audifonos bluetooth wireless negro",
+    "puntos": 18,
+    "apariciones": 2,
+    "seccion": "Audio",
+    "tipo": "general",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "hp ordenador sobremesa gaming omen 16l",
+    "puntos": 17,
+    "apariciones": 2,
+    "seccion": "Ordenadores",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "tv 65 pulgadas samsung",
+    "puntos": 17,
+    "apariciones": 2,
+    "seccion": "Televisores",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "hp ordenador sobremesa gaming amd ryzen w11h",
     "puntos": 15,
     "apariciones": 2,
     "seccion": "Ordenadores",
-    "tipo": "mejores",
+    "tipo": "modelo",
     "en_catalogo": null
   },
   {
-    "busqueda": "portatil barato corte ingles",
-    "puntos": 14,
+    "busqueda": "hp ordenador sobremesa gaming omen",
+    "puntos": 13,
     "apariciones": 2,
     "seccion": "Ordenadores",
-    "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "portatil barato calidad precio",
-    "puntos": 14,
-    "apariciones": 2,
-    "seccion": "Ordenadores",
-    "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "mejor portatil gaming 2026",
-    "puntos": 12,
-    "apariciones": 2,
-    "seccion": "Ordenadores",
-    "tipo": "mejores",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "portatil barato teclado español",
-    "puntos": 12,
-    "apariciones": 2,
-    "seccion": "Ordenadores",
-    "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "auriculares con cancelación de ruido vincha",
-    "puntos": 10,
-    "apariciones": 1,
-    "seccion": "Auriculares",
     "tipo": "general",
     "en_catalogo": null
   },
   {
-    "busqueda": "tv haier 65 pulgadas opiniones",
-    "puntos": 10,
-    "apariciones": 1,
+    "busqueda": "mejor televisor 55 pulgadas calidad precio 2026",
+    "puntos": 12,
+    "apariciones": 2,
     "seccion": "Televisores",
-    "tipo": "opiniones",
+    "tipo": "mejores",
     "en_catalogo": null
   },
   {
-    "busqueda": "barra de sonido gaming",
+    "busqueda": "movil barato black friday",
+    "puntos": 12,
+    "apariciones": 2,
+    "seccion": "Móviles",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "ordenador sobremesa gaming reacondicionado",
+    "puntos": 12,
+    "apariciones": 2,
+    "seccion": "Ordenadores",
+    "tipo": "general",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "ordenador sobremesa gaming amd ryzen w11h",
+    "puntos": 12,
+    "apariciones": 2,
+    "seccion": "Ordenadores",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "hp ordenador sobremesa gaming omen 35l gt16 0067ns",
+    "puntos": 11,
+    "apariciones": 2,
+    "seccion": "Ordenadores",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "barra de sonido samsung",
     "puntos": 10,
     "apariciones": 1,
     "seccion": "Audio",
@@ -72,51 +120,27 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "móvil barato carrefour",
-    "puntos": 10,
-    "apariciones": 1,
-    "seccion": "Móviles",
-    "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "altavoz bluetooth wonderboom",
-    "puntos": 10,
-    "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "auriculares bluetooth samsung",
-    "puntos": 10,
-    "apariciones": 1,
-    "seccion": "Auriculares",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "mejor móvil calidad precio iphone",
-    "puntos": 10,
-    "apariciones": 1,
-    "seccion": "Móviles",
-    "tipo": "mejores",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "televisor oled que es",
-    "puntos": 10,
-    "apariciones": 1,
-    "seccion": "Televisores",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "tv 65 pulgadas usada",
+    "busqueda": "televisor 55 pulgadas google tv",
     "puntos": 10,
     "apariciones": 1,
     "seccion": "Televisores",
     "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "portatil barato nuevo",
+    "puntos": 10,
+    "apariciones": 1,
+    "seccion": "Ordenadores",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "televisor oled jvc",
+    "puntos": 10,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "general",
     "en_catalogo": null
   },
   {
@@ -128,15 +152,7 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "mejor móvil calidad precio menos de 250 euros",
-    "puntos": 10,
-    "apariciones": 1,
-    "seccion": "Móviles",
-    "tipo": "mejores",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "auriculares over ear deportivos",
+    "busqueda": "barra de sonido yamaha",
     "puntos": 10,
     "apariciones": 1,
     "seccion": "Audio",
@@ -144,23 +160,7 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "portatil barato xataka",
-    "puntos": 10,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "barra de sonido opiniones",
-    "puntos": 10,
-    "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "opiniones",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "auriculares cancelacion de ruido con cable",
+    "busqueda": "auriculares cancelacion de ruido jbl",
     "puntos": 10,
     "apariciones": 1,
     "seccion": "Auriculares",
@@ -168,95 +168,47 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "auriculares over ear mejores",
+    "busqueda": "televisor 55 pulgadas mejores calidad precio",
     "puntos": 10,
     "apariciones": 1,
-    "seccion": "Audio",
+    "seccion": "Televisores",
     "tipo": "mejores",
     "en_catalogo": null
   },
   {
-    "busqueda": "portatil gaming dell",
-    "puntos": 10,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "portatil gaming 2026",
-    "puntos": 10,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "modelo",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "qual a smart tv 4k mais barata",
-    "puntos": 10,
-    "apariciones": 1,
-    "seccion": "Televisores",
-    "tipo": "modelo",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "televisor 55 pulgadas jvc",
-    "puntos": 10,
-    "apariciones": 1,
-    "seccion": "Televisores",
-    "tipo": "modelo",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "barra de sonido zona digital",
-    "puntos": 10,
-    "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "altavoz bluetooth bose",
-    "puntos": 10,
-    "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "televisor 55 pulgadas 2026",
-    "puntos": 10,
-    "apariciones": 1,
-    "seccion": "Televisores",
-    "tipo": "modelo",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "televisor 55 pulgadas amazon",
-    "puntos": 10,
-    "apariciones": 1,
-    "seccion": "Televisores",
-    "tipo": "modelo",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "portatil barato hp",
+    "busqueda": "portatil barato reacondicionado",
     "puntos": 10,
     "apariciones": 1,
     "seccion": "Ordenadores",
     "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "barra de sonido xiaomi",
+    "puntos": 10,
+    "apariciones": 1,
+    "seccion": "Audio",
+    "tipo": "general",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "televisor 55 pulgadas noblex",
+    "puntos": 10,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "mejor movil calidad precio españa",
+    "puntos": 10,
+    "apariciones": 1,
+    "seccion": "Móviles",
+    "tipo": "mejores",
     "en_catalogo": null
   },
   {
     "busqueda": "portatil barato i5",
-    "puntos": 10,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "portatil barato el corte ingles",
     "puntos": 10,
     "apariciones": 1,
     "seccion": "Ordenadores",
@@ -272,15 +224,55 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "portatil gaming ktronix",
+    "busqueda": "auriculares over ear gaming",
     "puntos": 10,
     "apariciones": 1,
-    "seccion": "Ordenadores",
+    "seccion": "Audio",
     "tipo": "general",
     "en_catalogo": null
   },
   {
-    "busqueda": "móvil barato en carrefour",
+    "busqueda": "auriculares bluetooth mejor calidad precio",
+    "puntos": 10,
+    "apariciones": 1,
+    "seccion": "Auriculares",
+    "tipo": "mejores",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "altavoz bluetooth zealot",
+    "puntos": 10,
+    "apariciones": 1,
+    "seccion": "Audio",
+    "tipo": "general",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "televisor 55 pulgadas precio",
+    "puntos": 10,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "auriculares bluetooth baratos",
+    "puntos": 10,
+    "apariciones": 1,
+    "seccion": "Auriculares",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "tv 65 pulgadas neo qled",
+    "puntos": 10,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "movil barato oppo",
     "puntos": 10,
     "apariciones": 1,
     "seccion": "Móviles",
@@ -288,67 +280,19 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "altavoz bluetooth tronsmart",
-    "puntos": 10,
-    "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "tv 65 pulgadas",
-    "puntos": 10,
-    "apariciones": 1,
-    "seccion": "Televisores",
-    "tipo": "modelo",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "televisor oled hisense",
-    "puntos": 10,
-    "apariciones": 1,
-    "seccion": "Televisores",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "mini pc thinkpad",
+    "busqueda": "mini pc windows 11",
     "puntos": 10,
     "apariciones": 1,
     "seccion": "Ordenadores",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "smart tv 4k boa e barata",
-    "puntos": 10,
-    "apariciones": 1,
-    "seccion": "Televisores",
     "tipo": "modelo",
     "en_catalogo": null
   },
   {
-    "busqueda": "auriculares over ear que significa",
-    "puntos": 10,
-    "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "televisor oled precio",
+    "busqueda": "tv haier 65 pulgadas opiniones",
     "puntos": 10,
     "apariciones": 1,
     "seccion": "Televisores",
-    "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "barra de sonido wallapop",
-    "puntos": 10,
-    "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "general",
+    "tipo": "opiniones",
     "en_catalogo": null
   },
   {
@@ -360,15 +304,7 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "portatil gaming mejor calidad precio",
-    "puntos": 10,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "mejores",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "auriculares con cancelación de ruido y microfono",
+    "busqueda": "auriculares cancelación de ruido media markt",
     "puntos": 10,
     "apariciones": 1,
     "seccion": "Auriculares",
@@ -376,15 +312,7 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "mejor portatil barato",
-    "puntos": 10,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "mejores",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "televisor oled walmart",
+    "busqueda": "televisor oled usado",
     "puntos": 10,
     "apariciones": 1,
     "seccion": "Televisores",
@@ -392,11 +320,243 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "televisor 55 pulgadas dimensiones",
+    "busqueda": "móvil barato bueno",
+    "puntos": 10,
+    "apariciones": 1,
+    "seccion": "Móviles",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "movil barato buenas fotos",
+    "puntos": 10,
+    "apariciones": 2,
+    "seccion": "Móviles",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "dyson zone tm auriculares con cancelación de ruido",
+    "puntos": 10,
+    "apariciones": 1,
+    "seccion": "Auriculares",
+    "tipo": "general",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "tv 65 pulgadas jvc",
     "puntos": 10,
     "apariciones": 1,
     "seccion": "Televisores",
     "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "mejor movil calidad precio para grabar videos",
+    "puntos": 10,
+    "apariciones": 1,
+    "seccion": "Móviles",
+    "tipo": "mejores",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "altavoz bluetooth bose",
+    "puntos": 10,
+    "apariciones": 1,
+    "seccion": "Audio",
+    "tipo": "general",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "televisor oled nicaragua",
+    "puntos": 10,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "general",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "televisor 55 pulgadas barato",
+    "puntos": 10,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "portatil barato calidad precio",
+    "puntos": 10,
+    "apariciones": 1,
+    "seccion": "Ordenadores",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "movil barato vodafone",
+    "puntos": 10,
+    "apariciones": 1,
+    "seccion": "Móviles",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "tv 65 pulgadas qled",
+    "puntos": 10,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "auriculares bluetooth jbl",
+    "puntos": 10,
+    "apariciones": 1,
+    "seccion": "Auriculares",
+    "tipo": "general",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "barra de sonido de colacao",
+    "puntos": 10,
+    "apariciones": 1,
+    "seccion": "Audio",
+    "tipo": "general",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "tv 65 pulgadas usada",
+    "puntos": 10,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "mejor móvil calidad precio iphone",
+    "puntos": 10,
+    "apariciones": 1,
+    "seccion": "Móviles",
+    "tipo": "mejores",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "barra de sonido wallapop",
+    "puntos": 10,
+    "apariciones": 1,
+    "seccion": "Audio",
+    "tipo": "general",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "televisor 55 pulgadas calidad precio",
+    "puntos": 10,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "ordenador sobremesa hp gaming",
+    "puntos": 10,
+    "apariciones": 1,
+    "seccion": "Ordenadores",
+    "tipo": "general",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "televisor oled vs qled",
+    "puntos": 10,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "comparación",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "mejor móvil calidad precio de gama media",
+    "puntos": 10,
+    "apariciones": 1,
+    "seccion": "Móviles",
+    "tipo": "mejores",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "televisor oled de 55 pulgadas",
+    "puntos": 10,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "modelo",
+    "en_catalogo": "philips-oled801-55"
+  },
+  {
+    "busqueda": "ordenador sobremesa gaming",
+    "puntos": 10,
+    "apariciones": 1,
+    "seccion": "Ordenadores",
+    "tipo": "general",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "auriculares over ear inalambricos",
+    "puntos": 10,
+    "apariciones": 1,
+    "seccion": "Audio",
+    "tipo": "general",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "mini pc vs pc sobremesa",
+    "puntos": 10,
+    "apariciones": 1,
+    "seccion": "Ordenadores",
+    "tipo": "comparación",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "portátil gaming barato",
+    "puntos": 10,
+    "apariciones": 1,
+    "seccion": "Ordenadores",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "auriculares over ear wireless",
+    "puntos": 10,
+    "apariciones": 1,
+    "seccion": "Audio",
+    "tipo": "general",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "movil barato wallapop",
+    "puntos": 10,
+    "apariciones": 1,
+    "seccion": "Móviles",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "mini pc media markt",
+    "puntos": 10,
+    "apariciones": 1,
+    "seccion": "Ordenadores",
+    "tipo": "general",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "barra de sonido vertical",
+    "puntos": 10,
+    "apariciones": 1,
+    "seccion": "Audio",
+    "tipo": "general",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "barra de sonido calidad precio",
+    "puntos": 10,
+    "apariciones": 1,
+    "seccion": "Audio",
+    "tipo": "precio",
     "en_catalogo": null
   },
   {
@@ -408,7 +568,23 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "mini pc y monitor",
+    "busqueda": "tv 65 pulgadas xiaomi",
+    "puntos": 10,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "ordenador sobremesa gaming oferta",
+    "puntos": 10,
+    "apariciones": 1,
+    "seccion": "Ordenadores",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "mini pc juegos",
     "puntos": 10,
     "apariciones": 1,
     "seccion": "Ordenadores",
@@ -416,39 +592,15 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "auriculares bluetooth media markt",
+    "busqueda": "movil barato fnac",
     "puntos": 10,
     "apariciones": 1,
-    "seccion": "Auriculares",
-    "tipo": "general",
+    "seccion": "Móviles",
+    "tipo": "precio",
     "en_catalogo": null
   },
   {
-    "busqueda": "barra de sonido fresh n rebel",
-    "puntos": 10,
-    "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "auriculares bluetooth amazon",
-    "puntos": 10,
-    "apariciones": 1,
-    "seccion": "Auriculares",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "auriculares cancelacion de ruido para dormir",
-    "puntos": 10,
-    "apariciones": 1,
-    "seccion": "Auriculares",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "altavoz bluetooth ikea",
+    "busqueda": "barra de sonido bose",
     "puntos": 10,
     "apariciones": 1,
     "seccion": "Audio",
@@ -464,107 +616,11 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "mejor movil calidad precio topes de gama",
-    "puntos": 10,
-    "apariciones": 1,
-    "seccion": "Móviles",
-    "tipo": "mejores",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "portatil barato valencia",
-    "puntos": 10,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "altavoz bluetooth vieta pro",
-    "puntos": 10,
-    "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "tv 65 pulgadas 2026",
+    "busqueda": "televisor oled panasonic z95b",
     "puntos": 10,
     "apariciones": 1,
     "seccion": "Televisores",
     "tipo": "modelo",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "barra de sonido",
-    "puntos": 10,
-    "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "portatil gaming tuf",
-    "puntos": 10,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "portáteis que roda ps2 barato",
-    "puntos": 10,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "mini pc intel n100",
-    "puntos": 10,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "modelo",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "movil barato para niños",
-    "puntos": 10,
-    "apariciones": 1,
-    "seccion": "Móviles",
-    "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "movil barato que haga buenas fotos",
-    "puntos": 10,
-    "apariciones": 1,
-    "seccion": "Móviles",
-    "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "portátil barato con windows 11",
-    "puntos": 10,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "barra de sonido hisense",
-    "puntos": 10,
-    "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "movil barato mejor camara",
-    "puntos": 10,
-    "apariciones": 1,
-    "seccion": "Móviles",
-    "tipo": "mejores",
     "en_catalogo": null
   },
   {
@@ -576,7 +632,7 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "televisor 55 pulgadas reacondicionado",
+    "busqueda": "tv 65 pulgadas",
     "puntos": 10,
     "apariciones": 1,
     "seccion": "Televisores",
@@ -584,55 +640,39 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "televisor oled reacondicionado",
+    "busqueda": "barra de sonido que es",
     "puntos": 10,
-    "apariciones": 1,
-    "seccion": "Televisores",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "auriculares bluetooth con cancelación de ruido",
-    "puntos": 10,
-    "apariciones": 1,
-    "seccion": "Auriculares",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "auriculares cancelacion ruido vieta",
-    "puntos": 9,
-    "apariciones": 1,
-    "seccion": "Auriculares",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "tv xiaomi 65 pulgadas opiniones",
-    "puntos": 9,
-    "apariciones": 1,
-    "seccion": "Televisores",
-    "tipo": "opiniones",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "barra de sonido game",
-    "puntos": 9,
     "apariciones": 1,
     "seccion": "Audio",
     "tipo": "general",
     "en_catalogo": null
   },
   {
-    "busqueda": "móvil barato con buena cámara",
-    "puntos": 9,
+    "busqueda": "mini pc chuwi",
+    "puntos": 10,
+    "apariciones": 1,
+    "seccion": "Ordenadores",
+    "tipo": "general",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "portatil barato hp",
+    "puntos": 10,
+    "apariciones": 1,
+    "seccion": "Ordenadores",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "movil barato gama media",
+    "puntos": 10,
     "apariciones": 1,
     "seccion": "Móviles",
     "tipo": "precio",
     "en_catalogo": null
   },
   {
-    "busqueda": "altavoz bluetooth wallapop",
+    "busqueda": "barra de sonido sony",
     "puntos": 9,
     "apariciones": 1,
     "seccion": "Audio",
@@ -640,35 +680,27 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "auriculares bluetooth sony",
-    "puntos": 9,
-    "apariciones": 1,
-    "seccion": "Auriculares",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "mejor movil calidad precio ia",
-    "puntos": 9,
-    "apariciones": 1,
-    "seccion": "Móviles",
-    "tipo": "mejores",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "televisor oled qled",
-    "puntos": 9,
-    "apariciones": 1,
-    "seccion": "Televisores",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "tv 65 pulgadas uhd 4k",
+    "busqueda": "televisor 55 pulgadas guatemala",
     "puntos": 9,
     "apariciones": 1,
     "seccion": "Televisores",
     "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "portatil barato novo",
+    "puntos": 9,
+    "apariciones": 1,
+    "seccion": "Ordenadores",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "televisor oled jumbo",
+    "puntos": 9,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "general",
     "en_catalogo": null
   },
   {
@@ -680,7 +712,63 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "mejor móvil calidad precio menos de 400 euros",
+    "busqueda": "barra de sonido y subwoofer",
+    "puntos": 9,
+    "apariciones": 1,
+    "seccion": "Audio",
+    "tipo": "general",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "auriculares con cancelación de ruido jabra",
+    "puntos": 9,
+    "apariciones": 1,
+    "seccion": "Auriculares",
+    "tipo": "general",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "televisor 55 pulgadas mejor precio",
+    "puntos": 9,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "mejores",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "portatil barato rosa",
+    "puntos": 9,
+    "apariciones": 1,
+    "seccion": "Ordenadores",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "barra de sonido xiaomi con subwoofer",
+    "puntos": 9,
+    "apariciones": 1,
+    "seccion": "Audio",
+    "tipo": "general",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "auriculares cancelacion ruido mejor calidad precio",
+    "puntos": 9,
+    "apariciones": 1,
+    "seccion": "Auriculares",
+    "tipo": "mejores",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "televisor 55 pulgadas no smart tv",
+    "puntos": 9,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "modelo",
+    "en_catalogo": "oneplus-nord-5"
+  },
+  {
+    "busqueda": "mejor movil calidad precio economico",
     "puntos": 9,
     "apariciones": 1,
     "seccion": "Móviles",
@@ -688,129 +776,9 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "auriculares over ear de diadema",
-    "puntos": 9,
-    "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "portatil xiaomi barato",
-    "puntos": 9,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "barra de sonido misik opiniones",
-    "puntos": 9,
-    "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "opiniones",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "auriculares cancelacion de ruido calidad precio",
-    "puntos": 9,
-    "apariciones": 1,
-    "seccion": "Auriculares",
-    "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "mejores auriculares over ear calidad precio",
-    "puntos": 9,
-    "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "mejores",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "portatil gaming de segunda mano",
-    "puntos": 9,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "portatil gaming calidad precio 2026",
-    "puntos": 9,
-    "apariciones": 2,
-    "seccion": "Ordenadores",
-    "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "televisor 55 pulgadas jumbo",
-    "puntos": 9,
-    "apariciones": 1,
-    "seccion": "Televisores",
-    "tipo": "modelo",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "barra de sonido zvox",
-    "puntos": 9,
-    "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "altavoz bluetooth barato",
-    "puntos": 9,
-    "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "televisor lg 55 pulgadas 2026",
-    "puntos": 9,
-    "apariciones": 1,
-    "seccion": "Televisores",
-    "tipo": "modelo",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "televisor 55 pulgadas android tv",
-    "puntos": 9,
-    "apariciones": 1,
-    "seccion": "Televisores",
-    "tipo": "modelo",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "portatil huawei barato",
-    "puntos": 9,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
     "busqueda": "portatil barato i7",
     "puntos": 9,
     "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "portátil barato en mediamarkt",
-    "puntos": 9,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "portatil barato para editar videos",
-    "puntos": 9,
-    "apariciones": 2,
     "seccion": "Ordenadores",
     "tipo": "precio",
     "en_catalogo": null
@@ -824,23 +792,7 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "portatil gaming katana",
-    "puntos": 9,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "móvil barato en media markt",
-    "puntos": 9,
-    "apariciones": 1,
-    "seccion": "Móviles",
-    "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "altavoz bluetooth techo",
+    "busqueda": "auriculares over ear gym",
     "puntos": 9,
     "apariciones": 1,
     "seccion": "Audio",
@@ -848,7 +800,23 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "tv 65 pulgadas medidas",
+    "busqueda": "auriculares bluetooth mejores",
+    "puntos": 9,
+    "apariciones": 1,
+    "seccion": "Auriculares",
+    "tipo": "mejores",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "altavoz bluetooth ziu loop",
+    "puntos": 9,
+    "apariciones": 1,
+    "seccion": "Audio",
+    "tipo": "general",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "televisor 55 pulgadas philips",
     "puntos": 9,
     "apariciones": 1,
     "seccion": "Televisores",
@@ -856,15 +824,31 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "televisor oled honduras",
+    "busqueda": "auriculares bluetooth baratos y buenos",
     "puntos": 9,
     "apariciones": 1,
-    "seccion": "Televisores",
-    "tipo": "general",
+    "seccion": "Auriculares",
+    "tipo": "precio",
     "en_catalogo": null
   },
   {
-    "busqueda": "mini pc temu",
+    "busqueda": "tv 65 pulgadas no smart",
+    "puntos": 9,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "movil barato orange",
+    "puntos": 9,
+    "apariciones": 1,
+    "seccion": "Móviles",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "mini pc wallapop",
     "puntos": 9,
     "apariciones": 1,
     "seccion": "Ordenadores",
@@ -872,42 +856,66 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "auriculares over ear que es",
-    "puntos": 9,
-    "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "televisor oled panama",
+    "busqueda": "tv xiaomi 65 pulgadas opiniones",
     "puntos": 9,
     "apariciones": 1,
     "seccion": "Televisores",
-    "tipo": "general",
+    "tipo": "opiniones",
     "en_catalogo": null
   },
   {
-    "busqueda": "barra de sonido wifi",
-    "puntos": 9,
-    "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "portatil gaming mejor",
+    "busqueda": "ordenador sobremesa gaming barato y bueno",
     "puntos": 9,
     "apariciones": 1,
     "seccion": "Ordenadores",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "televisor qled uhd samsung - qn55s90dagxpe",
+    "puntos": 9,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "movil barato buena camara",
+    "puntos": 9,
+    "apariciones": 1,
+    "seccion": "Móviles",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "tv 65 pulgadas jvc precio",
+    "puntos": 9,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "mejor movil vivo calidad precio",
+    "puntos": 9,
+    "apariciones": 1,
+    "seccion": "Móviles",
     "tipo": "mejores",
     "en_catalogo": null
   },
   {
-    "busqueda": "portatil barato tenerife",
+    "busqueda": "televisor neo oled",
     "puntos": 9,
     "apariciones": 1,
-    "seccion": "Ordenadores",
+    "seccion": "Televisores",
+    "tipo": "general",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "televisor 55 pulgadas mas barato",
+    "puntos": 9,
+    "apariciones": 1,
+    "seccion": "Televisores",
     "tipo": "precio",
     "en_catalogo": null
   },
@@ -920,47 +928,103 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "auriculares con cancelación de ruido y cable",
+    "busqueda": "movil barato valencia",
     "puntos": 9,
     "apariciones": 1,
-    "seccion": "Auriculares",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "mejor portatil barato 2025",
-    "puntos": 9,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "mejores",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "televisor lg oled evo w6 wallpaper",
-    "puntos": 9,
-    "apariciones": 1,
-    "seccion": "Televisores",
-    "tipo": "modelo",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "televisor 55 pulgadas de segunda mano",
-    "puntos": 9,
-    "apariciones": 1,
-    "seccion": "Televisores",
-    "tipo": "modelo",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "portátil gaming calidad-precio",
-    "puntos": 9,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
+    "seccion": "Móviles",
     "tipo": "precio",
     "en_catalogo": null
   },
   {
-    "busqueda": "mini pc yealink",
+    "busqueda": "tv 65 pulgadas qled samsung",
+    "puntos": 9,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "auriculares bluetooth jvc",
+    "puntos": 9,
+    "apariciones": 1,
+    "seccion": "Auriculares",
+    "tipo": "general",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "ordenador sobremesa gaming rog g700tf 7265kf159w",
+    "puntos": 9,
+    "apariciones": 1,
+    "seccion": "Ordenadores",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "barra de sonido dolby atmos",
+    "puntos": 9,
+    "apariciones": 1,
+    "seccion": "Audio",
+    "tipo": "general",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "tv 65 pulgadas uhd 4k",
+    "puntos": 9,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "mejor movil calidad precio ia",
+    "puntos": 9,
+    "apariciones": 1,
+    "seccion": "Móviles",
+    "tipo": "mejores",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "barra de sonido worten",
+    "puntos": 9,
+    "apariciones": 1,
+    "seccion": "Audio",
+    "tipo": "general",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "mejor televisor 55 pulgadas calidad precio",
+    "puntos": 9,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "mejores",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "televisor oled vs mini led",
+    "puntos": 9,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "comparación",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "mejor móvil calidad precio del mercado",
+    "puntos": 9,
+    "apariciones": 1,
+    "seccion": "Móviles",
+    "tipo": "mejores",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "televisor oled de 65 pulgadas",
+    "puntos": 9,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "ordenador sobremesa gaming completo",
     "puntos": 9,
     "apariciones": 1,
     "seccion": "Ordenadores",
@@ -968,39 +1032,111 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "auriculares bluetooth marshall",
+    "busqueda": "mini pc vs portatil",
     "puntos": 9,
     "apariciones": 1,
-    "seccion": "Auriculares",
+    "seccion": "Ordenadores",
+    "tipo": "comparación",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "portátil gaming black friday",
+    "puntos": 9,
+    "apariciones": 1,
+    "seccion": "Ordenadores",
     "tipo": "general",
     "en_catalogo": null
   },
   {
-    "busqueda": "barra de sonido fresh n rebel opiniones",
+    "busqueda": "movil barato whatsapp",
+    "puntos": 9,
+    "apariciones": 1,
+    "seccion": "Móviles",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "altavoz bluetooth barato y bueno",
     "puntos": 9,
     "apariciones": 1,
     "seccion": "Audio",
-    "tipo": "opiniones",
+    "tipo": "precio",
     "en_catalogo": null
   },
   {
-    "busqueda": "auriculares bluetooth apple",
+    "busqueda": "mini pc msi",
     "puntos": 9,
     "apariciones": 1,
-    "seccion": "Auriculares",
+    "seccion": "Ordenadores",
     "tipo": "general",
     "en_catalogo": null
   },
   {
-    "busqueda": "auriculares cancelacion de ruido para estudiar",
+    "busqueda": "barra de sonido vieta",
     "puntos": 9,
     "apariciones": 1,
-    "seccion": "Auriculares",
+    "seccion": "Audio",
     "tipo": "general",
     "en_catalogo": null
   },
   {
-    "busqueda": "altavoz bluetooth inalámbrico",
+    "busqueda": "barra de sonido calidad precio 2024",
+    "puntos": 9,
+    "apariciones": 1,
+    "seccion": "Audio",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "portatil gaming corte ingles",
+    "puntos": 9,
+    "apariciones": 1,
+    "seccion": "Ordenadores",
+    "tipo": "general",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "tv 65 pulgadas xiaomi 2026",
+    "puntos": 9,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "ordenador sobremesa gaming orange",
+    "puntos": 9,
+    "apariciones": 1,
+    "seccion": "Ordenadores",
+    "tipo": "general",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "mini pc jalatec",
+    "puntos": 9,
+    "apariciones": 1,
+    "seccion": "Ordenadores",
+    "tipo": "general",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "movil barato forocoches",
+    "puntos": 9,
+    "apariciones": 1,
+    "seccion": "Móviles",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "auriculares con cancelación de ruido 2026",
+    "puntos": 9,
+    "apariciones": 1,
+    "seccion": "Auriculares",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "barra de sonido bluetooth",
     "puntos": 9,
     "apariciones": 1,
     "seccion": "Audio",
@@ -1016,107 +1152,11 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "mejor movil calidad precio tamaño pequeño",
-    "puntos": 9,
-    "apariciones": 1,
-    "seccion": "Móviles",
-    "tipo": "mejores",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "portatil victus barato",
-    "puntos": 9,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "altavoz bluetooth vieta",
-    "puntos": 9,
-    "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "tv lg 65 pulgadas 2026",
+    "busqueda": "tv 65 pulgadas smart tv",
     "puntos": 9,
     "apariciones": 1,
     "seccion": "Televisores",
     "tipo": "modelo",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "barra de sonido samsung",
-    "puntos": 9,
-    "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "portatil gaming tenerife",
-    "puntos": 9,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "que portatil barato comprar",
-    "puntos": 9,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "mini pc ia",
-    "puntos": 9,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "movil barato pequeño",
-    "puntos": 9,
-    "apariciones": 1,
-    "seccion": "Móviles",
-    "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "movil barato que admiten esim",
-    "puntos": 9,
-    "apariciones": 1,
-    "seccion": "Móviles",
-    "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "portatil barato carrefour",
-    "puntos": 9,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "barra de sonido hisense hs2100",
-    "puntos": 9,
-    "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "modelo",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "movil barato mejor valorado",
-    "puntos": 9,
-    "apariciones": 1,
-    "seccion": "Móviles",
-    "tipo": "mejores",
     "en_catalogo": null
   },
   {
@@ -1128,7 +1168,7 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "televisor 55 pulgadas roku",
+    "busqueda": "tv 65 pulgadas medidas",
     "puntos": 9,
     "apariciones": 1,
     "seccion": "Televisores",
@@ -1136,55 +1176,39 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "televisor oled ripley",
+    "busqueda": "barra de sonido q990f",
     "puntos": 9,
-    "apariciones": 1,
-    "seccion": "Televisores",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "auriculares bluetooth carrefour",
-    "puntos": 9,
-    "apariciones": 1,
-    "seccion": "Auriculares",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "auriculares vivo cancelacion de ruido",
-    "puntos": 8,
-    "apariciones": 1,
-    "seccion": "Auriculares",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "tv hisense 65 pulgadas opiniones",
-    "puntos": 8,
-    "apariciones": 1,
-    "seccion": "Televisores",
-    "tipo": "opiniones",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "barra de sonido gadnic",
-    "puntos": 8,
     "apariciones": 1,
     "seccion": "Audio",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "mini pc con grafica dedicada",
+    "puntos": 9,
+    "apariciones": 1,
+    "seccion": "Ordenadores",
     "tipo": "general",
     "en_catalogo": null
   },
   {
-    "busqueda": "móvil barato con carga inalámbrica",
-    "puntos": 8,
+    "busqueda": "portatil huawei barato",
+    "puntos": 9,
+    "apariciones": 1,
+    "seccion": "Ordenadores",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "movil barato gama alta",
+    "puntos": 9,
     "apariciones": 1,
     "seccion": "Móviles",
     "tipo": "precio",
     "en_catalogo": null
   },
   {
-    "busqueda": "altavoz bluetooth worten",
+    "busqueda": "barra de sonido sonos",
     "puntos": 8,
     "apariciones": 1,
     "seccion": "Audio",
@@ -1192,35 +1216,19 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "auriculares bluetooth sony wh 1000xm6",
-    "puntos": 8,
-    "apariciones": 1,
-    "seccion": "Auriculares",
-    "tipo": "modelo",
-    "en_catalogo": "sony-wh-1000xm6"
-  },
-  {
-    "busqueda": "mejor movil calidad precio carga inalambrica",
-    "puntos": 8,
-    "apariciones": 1,
-    "seccion": "Móviles",
-    "tipo": "mejores",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "televisor oled quemado",
-    "puntos": 8,
-    "apariciones": 1,
-    "seccion": "Televisores",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "tv 65 pulgadas ultima generacion",
+    "busqueda": "televisor 55 pulgadas gaming",
     "puntos": 8,
     "apariciones": 1,
     "seccion": "Televisores",
     "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "ordenador portátil barato nuevo",
+    "puntos": 8,
+    "apariciones": 1,
+    "seccion": "Ordenadores",
+    "tipo": "precio",
     "en_catalogo": null
   },
   {
@@ -1232,7 +1240,63 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "mejor móvil calidad precio menos de 200 euros 2026",
+    "busqueda": "barra de sonido yamaha yas-109",
+    "puntos": 8,
+    "apariciones": 1,
+    "seccion": "Audio",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "auriculares con cancelación de ruido jbl headphones",
+    "puntos": 8,
+    "apariciones": 1,
+    "seccion": "Auriculares",
+    "tipo": "general",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "auriculares jbl cancelacion de ruido media markt",
+    "puntos": 8,
+    "apariciones": 2,
+    "seccion": "Auriculares",
+    "tipo": "general",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "televisor 55 pulgadas mejores",
+    "puntos": 8,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "mejores",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "portatil barato ryzen 5",
+    "puntos": 8,
+    "apariciones": 1,
+    "seccion": "Ordenadores",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "barra de sonido xiaomi media markt",
+    "puntos": 8,
+    "apariciones": 1,
+    "seccion": "Audio",
+    "tipo": "general",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "televisor 55 pulgadas nanocell",
+    "puntos": 8,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "mejor movil calidad precio en 2026",
     "puntos": 8,
     "apariciones": 1,
     "seccion": "Móviles",
@@ -1240,119 +1304,7 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "auriculares mondo over ear de defunc",
-    "puntos": 8,
-    "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "xbox portatil barato",
-    "puntos": 8,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "barra de sonido ultimea opiniones",
-    "puntos": 8,
-    "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "opiniones",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "mejores auriculares cancelación de ruido calidad precio",
-    "puntos": 8,
-    "apariciones": 1,
-    "seccion": "Auriculares",
-    "tipo": "mejores",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "mejores auriculares over ear bluetooth",
-    "puntos": 8,
-    "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "mejores",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "portatil gaming descuento",
-    "puntos": 8,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "portatil gaming barato 2026",
-    "puntos": 8,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "televisor 55 pulgadas jazztel",
-    "puntos": 8,
-    "apariciones": 1,
-    "seccion": "Televisores",
-    "tipo": "modelo",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "barra de sonido zealot",
-    "puntos": 8,
-    "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "altavoz bluetooth bose soundlink",
-    "puntos": 8,
-    "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "televisor samsung 55 pulgadas 2026",
-    "puntos": 8,
-    "apariciones": 1,
-    "seccion": "Televisores",
-    "tipo": "modelo",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "televisor 55 pulgadas ambilight",
-    "puntos": 8,
-    "apariciones": 1,
-    "seccion": "Televisores",
-    "tipo": "modelo",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "portatil hp barato y bueno",
-    "puntos": 8,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
     "busqueda": "portatil barato i3",
-    "puntos": 8,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "portatil barato estudiante",
     "puntos": 8,
     "apariciones": 1,
     "seccion": "Ordenadores",
@@ -1368,15 +1320,55 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "portatil gaming kit digital",
+    "busqueda": "auriculares jbl quantum 400 wired over-ear gaming en negro",
     "puntos": 8,
     "apariciones": 1,
-    "seccion": "Ordenadores",
+    "seccion": "Audio",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "auriculares bluetooth mejor valorados",
+    "puntos": 8,
+    "apariciones": 1,
+    "seccion": "Auriculares",
+    "tipo": "mejores",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "altavoz bluetooth ziu",
+    "puntos": 8,
+    "apariciones": 1,
+    "seccion": "Audio",
     "tipo": "general",
     "en_catalogo": null
   },
   {
-    "busqueda": "móvil barato en amazon",
+    "busqueda": "televisor 55 pulgadas pccomponentes",
+    "puntos": 8,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "auriculares bluetooth baratos y buenos argentina",
+    "puntos": 8,
+    "apariciones": 1,
+    "seccion": "Auriculares",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "tv 65 pulgadas nicaragua",
+    "puntos": 8,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "movil barato oferta",
     "puntos": 8,
     "apariciones": 1,
     "seccion": "Móviles",
@@ -1384,31 +1376,31 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "altavoz bluetooth t&g",
+    "busqueda": "mini pc windows 11 pro",
     "puntos": 8,
     "apariciones": 1,
-    "seccion": "Audio",
+    "seccion": "Ordenadores",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "tv hisense 65 pulgadas opiniones",
+    "puntos": 8,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "opiniones",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "auriculares cancelacion de ruido microfono",
+    "puntos": 8,
+    "apariciones": 1,
+    "seccion": "Auriculares",
     "tipo": "general",
     "en_catalogo": null
   },
   {
-    "busqueda": "tv 65 pulgadas carrefour",
-    "puntos": 8,
-    "apariciones": 1,
-    "seccion": "Televisores",
-    "tipo": "modelo",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "televisor oled hdmi 2.1",
-    "puntos": 8,
-    "apariciones": 1,
-    "seccion": "Televisores",
-    "tipo": "modelo",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "mini pc tenerife",
+    "busqueda": "ordenador sobremesa gaming blanco",
     "puntos": 8,
     "apariciones": 1,
     "seccion": "Ordenadores",
@@ -1416,15 +1408,7 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "auriculares inalámbricos para juegos over ear jbl quantum 360p",
-    "puntos": 8,
-    "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "modelo",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "televisor oled pequeño",
+    "busqueda": "televisor qled u oled",
     "puntos": 8,
     "apariciones": 1,
     "seccion": "Televisores",
@@ -1432,7 +1416,23 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "barra de sonido worten",
+    "busqueda": "tv 65 pulgadas jumbo",
+    "puntos": 8,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "mejor movil valorado calidad precio",
+    "puntos": 8,
+    "apariciones": 1,
+    "seccion": "Móviles",
+    "tipo": "mejores",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "altavoz bluetooth black friday",
     "puntos": 8,
     "apariciones": 1,
     "seccion": "Audio",
@@ -1440,7 +1440,23 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "portatil gaming mejores marcas",
+    "busqueda": "televisor lg oled no enciende",
+    "puntos": 8,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "general",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "televisor samsung 55 pulgadas barato",
+    "puntos": 8,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "mejor portatil barato calidad precio",
     "puntos": 8,
     "apariciones": 1,
     "seccion": "Ordenadores",
@@ -1448,7 +1464,151 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "portatil barato tactil",
+    "busqueda": "movil barato vivo",
+    "puntos": 8,
+    "apariciones": 1,
+    "seccion": "Móviles",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "tv 65 pulgadas qled 4k",
+    "puntos": 8,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "auriculares bluetooth jvc solo se escucha uno",
+    "puntos": 8,
+    "apariciones": 1,
+    "seccion": "Auriculares",
+    "tipo": "general",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "barra de sonido denon",
+    "puntos": 8,
+    "apariciones": 1,
+    "seccion": "Audio",
+    "tipo": "general",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "tv 65 pulgadas ultima generacion",
+    "puntos": 8,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "mejor movil calidad precio carga inalambrica",
+    "puntos": 8,
+    "apariciones": 1,
+    "seccion": "Móviles",
+    "tipo": "mejores",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "barra de sonido wifi",
+    "puntos": 8,
+    "apariciones": 1,
+    "seccion": "Audio",
+    "tipo": "general",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "televisor oled vs led",
+    "puntos": 8,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "comparación",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "mejor móvil calidad precio de xiaomi",
+    "puntos": 8,
+    "apariciones": 1,
+    "seccion": "Móviles",
+    "tipo": "mejores",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "televisor oled de 43 pulgadas",
+    "puntos": 8,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "mejores auriculares over ear inalambricos",
+    "puntos": 8,
+    "apariciones": 1,
+    "seccion": "Audio",
+    "tipo": "mejores",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "mini pc vs mac mini",
+    "puntos": 8,
+    "apariciones": 1,
+    "seccion": "Ordenadores",
+    "tipo": "comparación",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "portatil gaming back market",
+    "puntos": 8,
+    "apariciones": 1,
+    "seccion": "Ordenadores",
+    "tipo": "general",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "movil barato worten",
+    "puntos": 8,
+    "apariciones": 1,
+    "seccion": "Móviles",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "altavoz bluetooth barato potente",
+    "puntos": 8,
+    "apariciones": 1,
+    "seccion": "Audio",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "mini pc mac",
+    "puntos": 8,
+    "apariciones": 1,
+    "seccion": "Ordenadores",
+    "tipo": "general",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "barra de sonido vs home cinema",
+    "puntos": 8,
+    "apariciones": 1,
+    "seccion": "Audio",
+    "tipo": "comparación",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "barra de sonido samsung calidad precio",
+    "puntos": 8,
+    "apariciones": 1,
+    "seccion": "Audio",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "portatil gaming chollometro",
     "puntos": 8,
     "apariciones": 1,
     "seccion": "Ordenadores",
@@ -1456,23 +1616,7 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "auriculares con cancelacion de ruido y buen microfono",
-    "puntos": 8,
-    "apariciones": 1,
-    "seccion": "Auriculares",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "mejor portatil barato 2026",
-    "puntos": 8,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "mejores",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "televisor 55 pulgadas distancia sofa",
+    "busqueda": "tv 65 pulgadas xiaomi a pro",
     "puntos": 8,
     "apariciones": 1,
     "seccion": "Televisores",
@@ -1480,7 +1624,7 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "portatil gaming corte ingles",
+    "busqueda": "mini pc joog",
     "puntos": 8,
     "apariciones": 1,
     "seccion": "Ordenadores",
@@ -1488,47 +1632,23 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "lenovo mini pc yoga",
+    "busqueda": "movil barato financiado",
     "puntos": 8,
     "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "general",
+    "seccion": "Móviles",
+    "tipo": "precio",
     "en_catalogo": null
   },
   {
-    "busqueda": "auriculares bluetooth mejor calidad precio",
-    "puntos": 8,
-    "apariciones": 1,
-    "seccion": "Auriculares",
-    "tipo": "mejores",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "barra de sonido forocoches",
-    "puntos": 8,
-    "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "auriculares bluetooth action",
+    "busqueda": "auriculares inalambricos cancelacion ruido 2026",
     "puntos": 8,
     "apariciones": 1,
     "seccion": "Auriculares",
-    "tipo": "general",
+    "tipo": "modelo",
     "en_catalogo": null
   },
   {
-    "busqueda": "auriculares cancelacion de ruido para trabajar",
-    "puntos": 8,
-    "apariciones": 1,
-    "seccion": "Auriculares",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "altavoz bluetooth infantil",
+    "busqueda": "barra de sonido barata",
     "puntos": 8,
     "apariciones": 1,
     "seccion": "Audio",
@@ -1544,91 +1664,11 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "mejor movil calidad precio 2026 topes de gama",
-    "puntos": 8,
-    "apariciones": 1,
-    "seccion": "Móviles",
-    "tipo": "mejores",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "altavoz bluetooth vieta pro carrefour",
-    "puntos": 8,
-    "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "tv samsung 65 pulgadas 2026",
+    "busqueda": "tv 65 pulgadas segunda mano",
     "puntos": 8,
     "apariciones": 1,
     "seccion": "Televisores",
     "tipo": "modelo",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "barra de sonido lg",
-    "puntos": 8,
-    "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "portatil gaming tactil",
-    "puntos": 8,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "console portátil barato que roda ps2",
-    "puntos": 8,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "mini pc intel n150",
-    "puntos": 8,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "modelo",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "movil barato para mayores",
-    "puntos": 8,
-    "apariciones": 1,
-    "seccion": "Móviles",
-    "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "movil barato que funcione bien",
-    "puntos": 8,
-    "apariciones": 1,
-    "seccion": "Móviles",
-    "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "barra de sonido harman kardon",
-    "puntos": 8,
-    "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "movil barato mejor camara 2025",
-    "puntos": 8,
-    "apariciones": 1,
-    "seccion": "Móviles",
-    "tipo": "mejores",
     "en_catalogo": null
   },
   {
@@ -1640,7 +1680,7 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "televisor 55 pulgadas ripley",
+    "busqueda": "tv 65 pulgadas carrefour",
     "puntos": 8,
     "apariciones": 1,
     "seccion": "Televisores",
@@ -1648,87 +1688,47 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "televisor oled costa rica",
+    "busqueda": "barra de sonido q600h",
     "puntos": 8,
-    "apariciones": 1,
-    "seccion": "Televisores",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "auriculares bluetooth con cable",
-    "puntos": 8,
-    "apariciones": 1,
-    "seccion": "Auriculares",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "auriculares vieta pro cancelacion de ruido",
-    "puntos": 7,
-    "apariciones": 1,
-    "seccion": "Auriculares",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "tv daewoo 65 pulgadas opiniones",
-    "puntos": 7,
-    "apariciones": 1,
-    "seccion": "Televisores",
-    "tipo": "opiniones",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "barra de sonido ghia",
-    "puntos": 7,
     "apariciones": 1,
     "seccion": "Audio",
-    "tipo": "general",
+    "tipo": "modelo",
     "en_catalogo": null
   },
   {
-    "busqueda": "móvil barato calidad precio",
-    "puntos": 7,
+    "busqueda": "mini pc con intel n100",
+    "puntos": 8,
+    "apariciones": 1,
+    "seccion": "Ordenadores",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "portatil hp barato y bueno",
+    "puntos": 8,
+    "apariciones": 1,
+    "seccion": "Ordenadores",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "movil barato grande",
+    "puntos": 8,
     "apariciones": 1,
     "seccion": "Móviles",
     "tipo": "precio",
     "en_catalogo": null
   },
   {
-    "busqueda": "altavoz bluetooth waterproof",
+    "busqueda": "barra de sonido samsung hw-b650f",
     "puntos": 7,
     "apariciones": 1,
     "seccion": "Audio",
-    "tipo": "general",
+    "tipo": "modelo",
     "en_catalogo": null
   },
   {
-    "busqueda": "auriculares bluetooth sennheiser",
-    "puntos": 7,
-    "apariciones": 1,
-    "seccion": "Auriculares",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "mejor movil calidad precio 2026 iphone",
-    "puntos": 7,
-    "apariciones": 1,
-    "seccion": "Móviles",
-    "tipo": "mejores",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "televisor oled quito",
-    "puntos": 7,
-    "apariciones": 1,
-    "seccion": "Televisores",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "tv 65 pulgadas usa",
+    "busqueda": "televisor 55 pulgadas guayaquil",
     "puntos": 7,
     "apariciones": 1,
     "seccion": "Televisores",
@@ -1736,127 +1736,87 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "tv 65 pulgadas philips ambilight",
-    "puntos": 7,
-    "apariciones": 1,
-    "seccion": "Televisores",
-    "tipo": "modelo",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "mejor móvil calidad precio menos de 300 euros 2026",
-    "puntos": 7,
-    "apariciones": 1,
-    "seccion": "Móviles",
-    "tipo": "mejores",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "auriculares over ear sin diadema",
-    "puntos": 7,
-    "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "barra de sonido aiwa opiniones",
-    "puntos": 7,
-    "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "opiniones",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "auriculares cancelacion de ruido el corte ingles",
-    "puntos": 7,
-    "apariciones": 1,
-    "seccion": "Auriculares",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "mejores auriculares over ear 2025",
-    "puntos": 7,
-    "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "mejores",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "portatil gaming dragon",
-    "puntos": 7,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "mejor portatil gaming 2026 calidad precio",
-    "puntos": 7,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "mejores",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "televisor samsung 55 pulgadas jumbo",
-    "puntos": 7,
-    "apariciones": 1,
-    "seccion": "Televisores",
-    "tipo": "modelo",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "barra de sonido zidli",
-    "puntos": 7,
-    "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "altavoz bluetooth black friday",
-    "puntos": 7,
-    "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "mejor televisor 55 pulgadas 2026",
-    "puntos": 7,
-    "apariciones": 1,
-    "seccion": "Televisores",
-    "tipo": "mejores",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "televisor 55 pulgadas antirreflejo",
-    "puntos": 7,
-    "apariciones": 1,
-    "seccion": "Televisores",
-    "tipo": "modelo",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "ordenador portatil barato hp",
+    "busqueda": "portatil apple barato nuevo",
     "puntos": 7,
     "apariciones": 1,
     "seccion": "Ordenadores",
     "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "tv 65 pulgadas peso",
+    "puntos": 7,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "barra de sonido yamaha yas 207",
+    "puntos": 7,
+    "apariciones": 1,
+    "seccion": "Audio",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "auriculares cancelacion ruido jvc",
+    "puntos": 7,
+    "apariciones": 1,
+    "seccion": "Auriculares",
+    "tipo": "general",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "televisor lg 55 pulgadas mejor precio",
+    "puntos": 7,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "mejores",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "portatil barato recomendado",
+    "puntos": 7,
+    "apariciones": 1,
+    "seccion": "Ordenadores",
+    "tipo": "mejores",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "barra de sonido xiaomi soundbar 2.0",
+    "puntos": 7,
+    "apariciones": 1,
+    "seccion": "Audio",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "mejores auriculares cancelacion de ruido activa",
+    "puntos": 7,
+    "apariciones": 1,
+    "seccion": "Auriculares",
+    "tipo": "mejores",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "televisor 55 pulgadas neo qled",
+    "puntos": 7,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "mejor movil calidad precio esim",
+    "puntos": 7,
+    "apariciones": 1,
+    "seccion": "Móviles",
+    "tipo": "mejores",
     "en_catalogo": null
   },
   {
     "busqueda": "portatil i9 barato",
-    "puntos": 7,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "portatil barato españa",
     "puntos": 7,
     "apariciones": 1,
     "seccion": "Ordenadores",
@@ -1872,15 +1832,55 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "portatil gaming klarna",
+    "busqueda": "auriculares gaming inalámbricos over-ear ligeros attack shark l60",
     "puntos": 7,
     "apariciones": 1,
-    "seccion": "Ordenadores",
+    "seccion": "Audio",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "auriculares bluetooth mejores marcas",
+    "puntos": 7,
+    "apariciones": 1,
+    "seccion": "Auriculares",
+    "tipo": "mejores",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "altavoz bluetooth zoeetree",
+    "puntos": 7,
+    "apariciones": 1,
+    "seccion": "Audio",
     "tipo": "general",
     "en_catalogo": null
   },
   {
-    "busqueda": "móvil barato en el corte inglés",
+    "busqueda": "televisor 55 pulgadas panasonic",
+    "puntos": 7,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "auriculares bluetooth baratos media markt",
+    "puntos": 7,
+    "apariciones": 1,
+    "seccion": "Auriculares",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "tv 65 pulgadas noblex",
+    "puntos": 7,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "movil oppo barato y bueno",
     "puntos": 7,
     "apariciones": 1,
     "seccion": "Móviles",
@@ -1888,31 +1888,7 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "altavoz bluetooth torre",
-    "puntos": 7,
-    "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "tv 65 pulgadas ofertas",
-    "puntos": 7,
-    "apariciones": 1,
-    "seccion": "Televisores",
-    "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "televisor oled hiraoka",
-    "puntos": 7,
-    "apariciones": 1,
-    "seccion": "Televisores",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "mini pc thinkcentre",
+    "busqueda": "mini pc windows",
     "puntos": 7,
     "apariciones": 1,
     "seccion": "Ordenadores",
@@ -1920,19 +1896,115 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "auriculares gamer inalámbricos qcy over ear h3 bh23h3a blanco",
+    "busqueda": "tv daewoo 65 pulgadas opiniones",
     "puntos": 7,
     "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "modelo",
+    "seccion": "Televisores",
+    "tipo": "opiniones",
     "en_catalogo": null
   },
   {
-    "busqueda": "televisor oled philips 4k",
+    "busqueda": "auriculares con cancelación de ruido mercado libre",
+    "puntos": 7,
+    "apariciones": 1,
+    "seccion": "Auriculares",
+    "tipo": "general",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "televisor lg 55 oled uhd oled55b4psa awp",
     "puntos": 7,
     "apariciones": 1,
     "seccion": "Televisores",
     "tipo": "modelo",
+    "en_catalogo": "philips-oled801-55"
+  },
+  {
+    "busqueda": "tv 65 pulgadas jam",
+    "puntos": 7,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "movil mejor valorado calidad precio 2025",
+    "puntos": 7,
+    "apariciones": 1,
+    "seccion": "Móviles",
+    "tipo": "mejores",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "altavoz bluetooth bose soundlink",
+    "puntos": 7,
+    "apariciones": 1,
+    "seccion": "Audio",
+    "tipo": "general",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "televisor oled o neo qled",
+    "puntos": 7,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "general",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "mejor televisor 55 pulgadas barato",
+    "puntos": 7,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "mejores",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "movil barato mas vendido",
+    "puntos": 7,
+    "apariciones": 1,
+    "seccion": "Móviles",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "tv 65 pulgadas qled tcl",
+    "puntos": 7,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "auriculares bluetooth jbl tune 245 nc - negro",
+    "puntos": 7,
+    "apariciones": 1,
+    "seccion": "Auriculares",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "barra de sonido de colacao como funciona",
+    "puntos": 7,
+    "apariciones": 1,
+    "seccion": "Audio",
+    "tipo": "general",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "tv 65 pulgadas uruguay",
+    "puntos": 7,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "mejor movil calidad precio 2026 iphone",
+    "puntos": 7,
+    "apariciones": 1,
+    "seccion": "Móviles",
+    "tipo": "mejores",
     "en_catalogo": null
   },
   {
@@ -1944,31 +2016,39 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "portatil gaming mejor precio",
+    "busqueda": "mejor televisor 55 pulgadas calidad precio 2025",
     "puntos": 7,
     "apariciones": 1,
-    "seccion": "Ordenadores",
+    "seccion": "Televisores",
     "tipo": "mejores",
     "en_catalogo": null
   },
   {
-    "busqueda": "portatil barato temu",
+    "busqueda": "hp ordenador sobremesa gaming icu 5 w11h",
     "puntos": 7,
     "apariciones": 1,
     "seccion": "Ordenadores",
-    "tipo": "precio",
+    "tipo": "modelo",
     "en_catalogo": null
   },
   {
-    "busqueda": "auriculares inalambricos con cancelacion de ruido y microfono",
+    "busqueda": "televisor qned vs oled",
     "puntos": 7,
     "apariciones": 1,
-    "seccion": "Auriculares",
-    "tipo": "general",
+    "seccion": "Televisores",
+    "tipo": "comparación",
     "en_catalogo": null
   },
   {
-    "busqueda": "televisor 55 pulgadas daewoo",
+    "busqueda": "mejor movil calidad precio de samsung",
+    "puntos": 7,
+    "apariciones": 1,
+    "seccion": "Móviles",
+    "tipo": "mejores",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "televisor oled de 75 pulgadas",
     "puntos": 7,
     "apariciones": 1,
     "seccion": "Televisores",
@@ -1976,15 +2056,55 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "portatil gaming chollometro",
+    "busqueda": "ordenador sobremesa gaming segunda mano",
     "puntos": 7,
     "apariciones": 1,
     "seccion": "Ordenadores",
+    "tipo": "general",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "auriculares inalámbrico over ear jbl tune 720bt bluetooth",
+    "puntos": 7,
+    "apariciones": 1,
+    "seccion": "Audio",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "mini pc vs raspberry pi",
+    "puntos": 7,
+    "apariciones": 1,
+    "seccion": "Ordenadores",
+    "tipo": "comparación",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "portatil gaming blanco",
+    "puntos": 7,
+    "apariciones": 1,
+    "seccion": "Ordenadores",
+    "tipo": "general",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "movil barato solo whatsapp",
+    "puntos": 7,
+    "apariciones": 1,
+    "seccion": "Móviles",
     "tipo": "precio",
     "en_catalogo": null
   },
   {
-    "busqueda": "mini pc build your own",
+    "busqueda": "altavoz bluetooth barato amazon",
+    "puntos": 7,
+    "apariciones": 1,
+    "seccion": "Audio",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "mini pc minisforum",
     "puntos": 7,
     "apariciones": 1,
     "seccion": "Ordenadores",
@@ -1992,15 +2112,7 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "auriculares bluetooth motorola",
-    "puntos": 7,
-    "apariciones": 1,
-    "seccion": "Auriculares",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "barra de sonido fol",
+    "busqueda": "barra de sonido vertical samsung",
     "puntos": 7,
     "apariciones": 1,
     "seccion": "Audio",
@@ -2008,23 +2120,63 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "auriculares bluetooth alcampo",
+    "busqueda": "barra de sonido lg calidad precio",
     "puntos": 7,
     "apariciones": 1,
-    "seccion": "Auriculares",
+    "seccion": "Audio",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "portatil gaming con sistema operativo",
+    "puntos": 7,
+    "apariciones": 1,
+    "seccion": "Ordenadores",
     "tipo": "general",
     "en_catalogo": null
   },
   {
-    "busqueda": "auriculares cancelacion de ruido para bebes",
+    "busqueda": "tv 65 pulgadas xataka",
     "puntos": 7,
     "apariciones": 1,
-    "seccion": "Auriculares",
+    "seccion": "Televisores",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "ordenador gaming portatil o sobremesa",
+    "puntos": 7,
+    "apariciones": 2,
+    "seccion": "Ordenadores",
     "tipo": "general",
     "en_catalogo": null
   },
   {
-    "busqueda": "altavoz bluetooth impermeable",
+    "busqueda": "mini pc j6412",
+    "puntos": 7,
+    "apariciones": 1,
+    "seccion": "Ordenadores",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "movil flip barato",
+    "puntos": 7,
+    "apariciones": 1,
+    "seccion": "Móviles",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "mejores auriculares inalambricos con cancelacion de ruido 2026",
+    "puntos": 7,
+    "apariciones": 1,
+    "seccion": "Auriculares",
+    "tipo": "mejores",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "barra de sonido black friday",
     "puntos": 7,
     "apariciones": 1,
     "seccion": "Audio",
@@ -2040,107 +2192,11 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "mejor movil calidad precio 2025 topes de gama",
-    "puntos": 7,
-    "apariciones": 1,
-    "seccion": "Móviles",
-    "tipo": "mejores",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "ventilador portatil barato",
-    "puntos": 7,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "altavoz bluetooth vtin",
-    "puntos": 7,
-    "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "mejor tv 65 pulgadas 2026",
+    "busqueda": "tv 65 pulgadas sony",
     "puntos": 7,
     "apariciones": 1,
     "seccion": "Televisores",
-    "tipo": "mejores",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "barra de sonido para tv",
-    "puntos": 7,
-    "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "portatil gaming top",
-    "puntos": 7,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "mejores",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "console portatil barato que roda tudo",
-    "puntos": 7,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "mini pc i9",
-    "puntos": 7,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
     "tipo": "modelo",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "movil barato pantalla grande",
-    "puntos": 7,
-    "apariciones": 1,
-    "seccion": "Móviles",
-    "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "movil barato que soporte esim",
-    "puntos": 7,
-    "apariciones": 1,
-    "seccion": "Móviles",
-    "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "portatil barato con windows",
-    "puntos": 7,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "barra de sonido hw-b400f",
-    "puntos": 7,
-    "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "modelo",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "movil barato mejor",
-    "puntos": 7,
-    "apariciones": 1,
-    "seccion": "Móviles",
-    "tipo": "mejores",
     "en_catalogo": null
   },
   {
@@ -2152,95 +2208,47 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "televisor 55 pulgadas riviera",
+    "busqueda": "barra de sonido qs750f",
     "puntos": 7,
     "apariciones": 1,
-    "seccion": "Televisores",
+    "seccion": "Audio",
     "tipo": "modelo",
     "en_catalogo": null
   },
   {
-    "busqueda": "televisor oled sin reflejos",
+    "busqueda": "mini pc carrefour",
     "puntos": 7,
     "apariciones": 1,
-    "seccion": "Televisores",
+    "seccion": "Ordenadores",
     "tipo": "general",
     "en_catalogo": null
   },
   {
-    "busqueda": "auriculares bluetooth calidad precio",
+    "busqueda": "ordenador portatil barato hp",
     "puntos": 7,
     "apariciones": 1,
-    "seccion": "Auriculares",
+    "seccion": "Ordenadores",
     "tipo": "precio",
     "en_catalogo": null
   },
   {
-    "busqueda": "auriculares bluetooth vincha cancelacion de ruido",
-    "puntos": 6,
-    "apariciones": 1,
-    "seccion": "Auriculares",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "tv tcl 65 pulgadas opiniones",
-    "puntos": 6,
-    "apariciones": 1,
-    "seccion": "Televisores",
-    "tipo": "opiniones",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "barra de sonido guatemala",
-    "puntos": 6,
-    "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "móvil barato con esim",
-    "puntos": 6,
+    "busqueda": "movil barato gaming",
+    "puntos": 7,
     "apariciones": 1,
     "seccion": "Móviles",
     "tipo": "precio",
     "en_catalogo": null
   },
   {
-    "busqueda": "altavoz bluetooth wurth",
+    "busqueda": "barra de sonido samsung hw-b650f/zf",
     "puntos": 6,
     "apariciones": 1,
     "seccion": "Audio",
-    "tipo": "general",
+    "tipo": "modelo",
     "en_catalogo": null
   },
   {
-    "busqueda": "auriculares bluetooth soundcore",
-    "puntos": 6,
-    "apariciones": 1,
-    "seccion": "Auriculares",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "mejor movil irrompible calidad precio",
-    "puntos": 6,
-    "apariciones": 1,
-    "seccion": "Móviles",
-    "tipo": "mejores",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "televisor qd oled",
-    "puntos": 6,
-    "apariciones": 1,
-    "seccion": "Televisores",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "tv 65 pulgadas uruguay",
+    "busqueda": "televisor 55 pulgadas lg",
     "puntos": 6,
     "apariciones": 1,
     "seccion": "Televisores",
@@ -2248,111 +2256,7 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "tv 65 pulgadas peso",
-    "puntos": 6,
-    "apariciones": 1,
-    "seccion": "Televisores",
-    "tipo": "modelo",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "mejor móvil calidad precio menos de 200 euros",
-    "puntos": 6,
-    "apariciones": 1,
-    "seccion": "Móviles",
-    "tipo": "mejores",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "auriculares over ear cancelacion de ruido",
-    "puntos": 6,
-    "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "mejores auriculares over ear con cancelacion de ruido",
-    "puntos": 6,
-    "apariciones": 2,
-    "seccion": "Audio",
-    "tipo": "mejores",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "barra de sonido poss opiniones",
-    "puntos": 6,
-    "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "opiniones",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "auriculares cancelacion ruido carrefour",
-    "puntos": 6,
-    "apariciones": 1,
-    "seccion": "Auriculares",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "portatil gaming ddr5",
-    "puntos": 6,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "modelo",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "portatil gaming recomendado 2026",
-    "puntos": 6,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "mejores",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "televisor lg 55 pulgadas jumbo",
-    "puntos": 6,
-    "apariciones": 1,
-    "seccion": "Televisores",
-    "tipo": "modelo",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "barra de sonido zenon",
-    "puntos": 6,
-    "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "altavoz bluetooth baño",
-    "puntos": 6,
-    "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "televisor xiaomi 55 pulgadas 2026",
-    "puntos": 6,
-    "apariciones": 1,
-    "seccion": "Televisores",
-    "tipo": "modelo",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "televisor 55 pulgadas alkosto",
-    "puntos": 6,
-    "apariciones": 1,
-    "seccion": "Televisores",
-    "tipo": "modelo",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "pc portatil barato hp",
+    "busqueda": "portatil barato para niños",
     "puntos": 6,
     "apariciones": 1,
     "seccion": "Ordenadores",
@@ -2360,7 +2264,79 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "portátil barato en carrefour",
+    "busqueda": "tv 65 pulgadas peana central",
+    "puntos": 6,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "barra de sonido yamaha yas-209",
+    "puntos": 6,
+    "apariciones": 1,
+    "seccion": "Audio",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "auriculares bluetooth con cancelación de ruido jbl",
+    "puntos": 6,
+    "apariciones": 1,
+    "seccion": "Auriculares",
+    "tipo": "general",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "televisor samsung 55 pulgadas mejor precio",
+    "puntos": 6,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "mejores",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "portatil rtx barato",
+    "puntos": 6,
+    "apariciones": 1,
+    "seccion": "Ordenadores",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "barra de sonido xiaomi 5.1 comprar",
+    "puntos": 6,
+    "apariciones": 1,
+    "seccion": "Audio",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "mejores auriculares cancelacion de ruido in ear",
+    "puntos": 6,
+    "apariciones": 1,
+    "seccion": "Auriculares",
+    "tipo": "mejores",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "televisor 55 pulgadas naldo",
+    "puntos": 6,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "mejor móvil calidad precio en amazon",
+    "puntos": 6,
+    "apariciones": 1,
+    "seccion": "Móviles",
+    "tipo": "mejores",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "portatil barato corte ingles",
     "puntos": 6,
     "apariciones": 1,
     "seccion": "Ordenadores",
@@ -2376,23 +2352,23 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "portatil gaming kuantokusta",
+    "busqueda": "auriculares gamer inalámbricos qcy over ear h3 bh23h3a blanco",
     "puntos": 6,
     "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "general",
+    "seccion": "Audio",
+    "tipo": "modelo",
     "en_catalogo": null
   },
   {
-    "busqueda": "móvil barato en alcampo",
+    "busqueda": "auriculares bluetooth mejores 2025",
     "puntos": 6,
     "apariciones": 1,
-    "seccion": "Móviles",
-    "tipo": "precio",
+    "seccion": "Auriculares",
+    "tipo": "mejores",
     "en_catalogo": null
   },
   {
-    "busqueda": "altavoz bluetooth tv",
+    "busqueda": "altavoz bluetooth zeppelin",
     "puntos": 6,
     "apariciones": 1,
     "seccion": "Audio",
@@ -2400,7 +2376,23 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "tv 65 pulgadas samsung",
+    "busqueda": "televisor 55 pulgadas precio peru",
+    "puntos": 6,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "auriculares bluetooth baratos aliexpress",
+    "puntos": 6,
+    "apariciones": 1,
+    "seccion": "Auriculares",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "tv 65 pulgadas nanocell",
     "puntos": 6,
     "apariciones": 1,
     "seccion": "Televisores",
@@ -2408,27 +2400,131 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "televisor oled homecenter",
+    "busqueda": "movil barato y bueno opiniones",
     "puntos": 6,
     "apariciones": 1,
-    "seccion": "Televisores",
-    "tipo": "general",
+    "seccion": "Móviles",
+    "tipo": "precio",
     "en_catalogo": null
   },
   {
-    "busqueda": "mini pc teclast",
+    "busqueda": "mini pc windows 11 barato",
     "puntos": 6,
     "apariciones": 1,
     "seccion": "Ordenadores",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "tv tcl 65 pulgadas opiniones",
+    "puntos": 6,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "opiniones",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "auriculares con cancelación de ruido motorola",
+    "puntos": 6,
+    "apariciones": 1,
+    "seccion": "Auriculares",
     "tipo": "general",
     "en_catalogo": null
   },
   {
-    "busqueda": "televisor oled philips",
+    "busqueda": "televisor oled 77 lg ultra hd 4k oled77g45lw oled77g45lw aek",
     "puntos": 6,
     "apariciones": 1,
     "seccion": "Televisores",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "movil barato buena bateria",
+    "puntos": 6,
+    "apariciones": 1,
+    "seccion": "Móviles",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "tv 65 pulgadas jazztel",
+    "puntos": 6,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "altavoz bluetooth baño",
+    "puntos": 6,
+    "apariciones": 1,
+    "seccion": "Audio",
     "tipo": "general",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "mejor televisor no oled",
+    "puntos": 6,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "mejores",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "televisor oled 55 pulgadas barato",
+    "puntos": 6,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "precio",
+    "en_catalogo": "philips-oled801-55"
+  },
+  {
+    "busqueda": "movil barato mejor valorado",
+    "puntos": 6,
+    "apariciones": 1,
+    "seccion": "Móviles",
+    "tipo": "mejores",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "tv 65 pulgadas qned",
+    "puntos": 6,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "auriculares bluetooth jabra",
+    "puntos": 6,
+    "apariciones": 1,
+    "seccion": "Auriculares",
+    "tipo": "general",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "barra de sonido dolby atmos 5.1",
+    "puntos": 6,
+    "apariciones": 1,
+    "seccion": "Audio",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "tv 65 pulgadas uhd",
+    "puntos": 6,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "mejor movil irrompible calidad precio",
+    "puntos": 6,
+    "apariciones": 1,
+    "seccion": "Móviles",
+    "tipo": "mejores",
     "en_catalogo": null
   },
   {
@@ -2440,15 +2536,63 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "portatil gaming con mejor refrigeracion",
+    "busqueda": "mejor televisor oled 55 pulgadas calidad precio",
     "puntos": 6,
     "apariciones": 1,
-    "seccion": "Ordenadores",
+    "seccion": "Televisores",
+    "tipo": "mejores",
+    "en_catalogo": "philips-oled801-55"
+  },
+  {
+    "busqueda": "televisor.uhd vs oled",
+    "puntos": 6,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "comparación",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "mejor movil calidad precio diciembre 2025",
+    "puntos": 6,
+    "apariciones": 1,
+    "seccion": "Móviles",
     "tipo": "mejores",
     "en_catalogo": null
   },
   {
-    "busqueda": "portatil trabajo barato",
+    "busqueda": "televisor oled de 50 pulgadas",
+    "puntos": 6,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "modelo",
+    "en_catalogo": "metz-50muf7000z-50"
+  },
+  {
+    "busqueda": "ordenador sobremesa gaming msi",
+    "puntos": 6,
+    "apariciones": 1,
+    "seccion": "Ordenadores",
+    "tipo": "general",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "auriculares inalámbricos over ear logitech zone vibe 100",
+    "puntos": 6,
+    "apariciones": 1,
+    "seccion": "Audio",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "mini pc vs raspberry pi 5",
+    "puntos": 6,
+    "apariciones": 1,
+    "seccion": "Ordenadores",
+    "tipo": "comparación",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "portatil gaming barato 2026",
     "puntos": 6,
     "apariciones": 1,
     "seccion": "Ordenadores",
@@ -2456,23 +2600,55 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "auriculares con cancelación de ruido activa y pasiva",
+    "busqueda": "movil barato con wifi",
     "puntos": 6,
     "apariciones": 1,
-    "seccion": "Auriculares",
+    "seccion": "Móviles",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "mini altavoz bluetooth barato",
+    "puntos": 6,
+    "apariciones": 1,
+    "seccion": "Audio",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "mini pc mas potente",
+    "puntos": 6,
+    "apariciones": 1,
+    "seccion": "Ordenadores",
     "tipo": "general",
     "en_catalogo": null
   },
   {
-    "busqueda": "mejor portatil barato aliexpress",
+    "busqueda": "barra de sonido vizio",
     "puntos": 6,
     "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "mejores",
+    "seccion": "Audio",
+    "tipo": "general",
     "en_catalogo": null
   },
   {
-    "busqueda": "televisor 55 pulgadas distancia",
+    "busqueda": "barra de sonido tv calidad precio",
+    "puntos": 6,
+    "apariciones": 1,
+    "seccion": "Audio",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "portatil gaming con windows 11",
+    "puntos": 6,
+    "apariciones": 1,
+    "seccion": "Ordenadores",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "tv 65 pulgadas xiaomi qled",
     "puntos": 6,
     "apariciones": 1,
     "seccion": "Televisores",
@@ -2480,51 +2656,27 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "portatil gaming con sistema operativo",
+    "busqueda": "mini pc j3710",
     "puntos": 6,
     "apariciones": 1,
     "seccion": "Ordenadores",
-    "tipo": "general",
+    "tipo": "modelo",
     "en_catalogo": null
   },
   {
-    "busqueda": "auriculares bluetooth multipunto",
+    "busqueda": "movil fold barato",
     "puntos": 6,
     "apariciones": 1,
-    "seccion": "Auriculares",
-    "tipo": "general",
+    "seccion": "Móviles",
+    "tipo": "precio",
     "en_catalogo": null
   },
   {
-    "busqueda": "barra de sonido falabella",
-    "puntos": 6,
-    "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "auriculares bluetooth aliexpress",
-    "puntos": 6,
-    "apariciones": 1,
-    "seccion": "Auriculares",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "auriculares cancelacion de ruido para niños",
-    "puntos": 6,
-    "apariciones": 1,
-    "seccion": "Auriculares",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "altavoz bluetooth ikea opiniones",
+    "busqueda": "barra de sonido blanca",
     "puntos": 6,
     "apariciones": 1,
     "seccion": "Audio",
-    "tipo": "opiniones",
+    "tipo": "general",
     "en_catalogo": null
   },
   {
@@ -2536,31 +2688,7 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "mejor movil calidad precio para trabajar",
-    "puntos": 6,
-    "apariciones": 1,
-    "seccion": "Móviles",
-    "tipo": "mejores",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "videojuego portatil barato",
-    "puntos": 6,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "altavoz bluetooth vieta pro vmhp1000 hurri negro",
-    "puntos": 6,
-    "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "modelo",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "tv 65 pulgadas xiaomi 2026",
+    "busqueda": "tv 65 pulgadas samsung qled",
     "puntos": 6,
     "apariciones": 1,
     "seccion": "Televisores",
@@ -2568,79 +2696,7 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "barra de sonido colacao",
-    "puntos": 6,
-    "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "portatil gaming temu",
-    "puntos": 6,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "portatil mais barato que roda ps2",
-    "puntos": 6,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "mini pc i5",
-    "puntos": 6,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "modelo",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "movil barato para adolescentes",
-    "puntos": 6,
-    "apariciones": 1,
-    "seccion": "Móviles",
-    "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "móvil barato que tenga buena cámara",
-    "puntos": 6,
-    "apariciones": 1,
-    "seccion": "Móviles",
-    "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "portatil barato con sistema operativo",
-    "puntos": 6,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "barra de sonido hisense hs3100",
-    "puntos": 6,
-    "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "modelo",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "movil barato con mejor pantalla",
-    "puntos": 6,
-    "apariciones": 1,
-    "seccion": "Móviles",
-    "tipo": "mejores",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "tv 65 pulgadas a centimetros",
+    "busqueda": "tv 65 pulgadas antirreflejos",
     "puntos": 6,
     "apariciones": 1,
     "seccion": "Televisores",
@@ -2648,63 +2704,79 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "televisor 55 pulgadas rca",
+    "busqueda": "tv 65 pulgadas ofertas",
     "puntos": 6,
     "apariciones": 1,
     "seccion": "Televisores",
-    "tipo": "modelo",
+    "tipo": "precio",
     "en_catalogo": null
   },
   {
-    "busqueda": "televisor oled de resolución y tamaño mínimo 4k y 77",
+    "busqueda": "barra de sonido qs700f serie q 3.1.2 con subwoofer y dolby atmos 2025",
     "puntos": 6,
-    "apariciones": 1,
-    "seccion": "Televisores",
-    "tipo": "modelo",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "auriculares bluetooth con microfono",
-    "puntos": 6,
-    "apariciones": 1,
-    "seccion": "Auriculares",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "auriculares inalambricos vincha cancelacion de ruido",
-    "puntos": 5,
-    "apariciones": 1,
-    "seccion": "Auriculares",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "tv philips 65 pulgadas ambilight opiniones",
-    "puntos": 5,
-    "apariciones": 1,
-    "seccion": "Televisores",
-    "tipo": "opiniones",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "barra de sonido genius",
-    "puntos": 5,
     "apariciones": 1,
     "seccion": "Audio",
-    "tipo": "general",
+    "tipo": "modelo",
     "en_catalogo": null
   },
   {
-    "busqueda": "movil barato con nfc",
-    "puntos": 5,
+    "busqueda": "mini pc con windows 11",
+    "puntos": 6,
+    "apariciones": 1,
+    "seccion": "Ordenadores",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "pc portatil barato hp",
+    "puntos": 6,
+    "apariciones": 1,
+    "seccion": "Ordenadores",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "movil barato granada",
+    "puntos": 6,
     "apariciones": 1,
     "seccion": "Móviles",
     "tipo": "precio",
     "en_catalogo": null
   },
   {
-    "busqueda": "altavoz bluetooth w king",
+    "busqueda": "barra de sonido samsung q990h",
+    "puntos": 5,
+    "apariciones": 1,
+    "seccion": "Audio",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "televisor 55 pulgadas google tv uhd 55tg2771 bt challenger",
+    "puntos": 5,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "comprar portatil barato nuevo",
+    "puntos": 5,
+    "apariciones": 1,
+    "seccion": "Ordenadores",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "tv 65 pulgadas philips ambilight",
+    "puntos": 5,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "barra de sonido yoigo",
     "puntos": 5,
     "apariciones": 1,
     "seccion": "Audio",
@@ -2712,7 +2784,7 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "auriculares bluetooth switch 2",
+    "busqueda": "auriculares de diadema con cancelación de ruido jbl live 670nc bluetooth",
     "puntos": 5,
     "apariciones": 1,
     "seccion": "Auriculares",
@@ -2720,87 +2792,39 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "mejor movil ip68 calidad precio",
+    "busqueda": "mejor televisor 55 pulgadas ocu",
     "puntos": 5,
     "apariciones": 1,
-    "seccion": "Móviles",
+    "seccion": "Televisores",
     "tipo": "mejores",
     "en_catalogo": null
   },
   {
-    "busqueda": "televisor qd oled samsung",
+    "busqueda": "portatil ryzen barato",
     "puntos": 5,
     "apariciones": 1,
-    "seccion": "Televisores",
+    "seccion": "Ordenadores",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "barra de sonido xataka",
+    "puntos": 5,
+    "apariciones": 1,
+    "seccion": "Audio",
     "tipo": "general",
     "en_catalogo": null
   },
   {
-    "busqueda": "tv 65 pulgadas uhd",
-    "puntos": 5,
-    "apariciones": 1,
-    "seccion": "Televisores",
-    "tipo": "modelo",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "tv 65 pulgadas peana central",
-    "puntos": 5,
-    "apariciones": 1,
-    "seccion": "Televisores",
-    "tipo": "modelo",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "mejor móvil calidad precio menos de 150 euros",
-    "puntos": 5,
-    "apariciones": 1,
-    "seccion": "Móviles",
-    "tipo": "mejores",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "auriculares over ear onikuma x31 de 3.5 mm",
-    "puntos": 5,
-    "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "modelo",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "barra de sonido action opiniones",
-    "puntos": 5,
-    "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "opiniones",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "auriculares cancelacion ruido como funcionan",
+    "busqueda": "mejores auriculares cancelacion de ruido baratos",
     "puntos": 5,
     "apariciones": 1,
     "seccion": "Auriculares",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "mejores auriculares over ear con cable",
-    "puntos": 5,
-    "apariciones": 1,
-    "seccion": "Audio",
     "tipo": "mejores",
     "en_catalogo": null
   },
   {
-    "busqueda": "portatil gaming doble pantalla",
-    "puntos": 5,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "televisor tcl 55 pulgadas jumbo",
+    "busqueda": "televisor 55 pulgadas nuevo",
     "puntos": 5,
     "apariciones": 1,
     "seccion": "Televisores",
@@ -2808,55 +2832,15 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "barra de sonido zeppelin",
+    "busqueda": "mejor móvil calidad precio en el mercado",
     "puntos": 5,
     "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "altavoz bluetooth bueno y barato",
-    "puntos": 5,
-    "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "televisor tcl 55 pulgadas 2026",
-    "puntos": 5,
-    "apariciones": 1,
-    "seccion": "Televisores",
-    "tipo": "modelo",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "televisor 55 pulgadas aoc",
-    "puntos": 5,
-    "apariciones": 1,
-    "seccion": "Televisores",
-    "tipo": "modelo",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "horno portatil barato",
-    "puntos": 5,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "precio",
+    "seccion": "Móviles",
+    "tipo": "mejores",
     "en_catalogo": null
   },
   {
     "busqueda": "ordenador portatil barato i7",
-    "puntos": 5,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "portátil barato en amazon",
     "puntos": 5,
     "apariciones": 1,
     "seccion": "Ordenadores",
@@ -2872,23 +2856,23 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "portátil gaming msi katana 15 b13vfk 1408es",
+    "busqueda": "apple airpods max auriculares over ear inalámbricos gris espacial b",
     "puntos": 5,
     "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "modelo",
+    "seccion": "Audio",
+    "tipo": "general",
+    "en_catalogo": "apple-airpods-max-usbc"
+  },
+  {
+    "busqueda": "auriculares bluetooth mejor calidad de sonido",
+    "puntos": 5,
+    "apariciones": 1,
+    "seccion": "Auriculares",
+    "tipo": "mejores",
     "en_catalogo": null
   },
   {
-    "busqueda": "movil barato esim",
-    "puntos": 5,
-    "apariciones": 1,
-    "seccion": "Móviles",
-    "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "altavoz bluetooth techo baño",
+    "busqueda": "altavoz bluetooth ziu rocket",
     "puntos": 5,
     "apariciones": 1,
     "seccion": "Audio",
@@ -2896,7 +2880,23 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "tv 65 pulgadas baratas",
+    "busqueda": "televisor 55 pulgadas precio colombia",
+    "puntos": 5,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "mejores auriculares bluetooth baratos",
+    "puntos": 5,
+    "apariciones": 1,
+    "seccion": "Auriculares",
+    "tipo": "mejores",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "tv 65 pulgadas neo qled samsung",
     "puntos": 5,
     "apariciones": 1,
     "seccion": "Televisores",
@@ -2904,27 +2904,131 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "televisor oled hdr",
+    "busqueda": "mejor movil oppo barato",
     "puntos": 5,
     "apariciones": 1,
-    "seccion": "Televisores",
-    "tipo": "general",
+    "seccion": "Móviles",
+    "tipo": "mejores",
     "en_catalogo": null
   },
   {
-    "busqueda": "mini pc tv",
+    "busqueda": "mini pc windows 11 media markt",
     "puntos": 5,
     "apariciones": 1,
     "seccion": "Ordenadores",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "tv philips 65 pulgadas ambilight opiniones",
+    "puntos": 5,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "opiniones",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "auriculares con cancelación de ruido marshall",
+    "puntos": 5,
+    "apariciones": 1,
+    "seccion": "Auriculares",
     "tipo": "general",
     "en_catalogo": null
   },
   {
-    "busqueda": "televisor oled peru",
+    "busqueda": "televisor lg oled evo ultra hd 4k smart tv wifi",
     "puntos": 5,
     "apariciones": 1,
     "seccion": "Televisores",
-    "tipo": "general",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "movil barato basico",
+    "puntos": 5,
+    "apariciones": 1,
+    "seccion": "Móviles",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "tv 65 pulgadas jvc roku",
+    "puntos": 5,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "altavoz bluetooth bueno y barato",
+    "puntos": 5,
+    "apariciones": 1,
+    "seccion": "Audio",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "televisor lg oled oled65g4psa negro 65",
+    "puntos": 5,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "televisor smart tv 55 pulgadas barato",
+    "puntos": 5,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "movil barato que vaya bien",
+    "puntos": 5,
+    "apariciones": 1,
+    "seccion": "Móviles",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "tv 65 pulgadas qled hisense",
+    "puntos": 5,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "auriculares bluetooth jbl tune 245 nc",
+    "puntos": 5,
+    "apariciones": 1,
+    "seccion": "Auriculares",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "barra de sonido de colacao opiniones",
+    "puntos": 5,
+    "apariciones": 1,
+    "seccion": "Audio",
+    "tipo": "opiniones",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "tv 65 pulgadas usa",
+    "puntos": 5,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "mejor movil ip68 calidad precio",
+    "puntos": 5,
+    "apariciones": 1,
+    "seccion": "Móviles",
+    "tipo": "mejores",
     "en_catalogo": null
   },
   {
@@ -2936,39 +3040,23 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "portatil gaming con mejor bateria",
+    "busqueda": "mejor televisor samsung 55 pulgadas calidad precio",
     "puntos": 5,
     "apariciones": 1,
-    "seccion": "Ordenadores",
+    "seccion": "Televisores",
     "tipo": "mejores",
     "en_catalogo": null
   },
   {
-    "busqueda": "portatil tablet barato",
+    "busqueda": "mejor movil calidad precio del momento",
     "puntos": 5,
     "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "auriculares con cancelación de ruido buenos y baratos",
-    "puntos": 5,
-    "apariciones": 1,
-    "seccion": "Auriculares",
-    "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "mejor portatil barato para estudiantes",
-    "puntos": 5,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
+    "seccion": "Móviles",
     "tipo": "mejores",
     "en_catalogo": null
   },
   {
-    "busqueda": "televisor 55 pulgadas de segunda",
+    "busqueda": "televisor oled de 32 pulgadas",
     "puntos": 5,
     "apariciones": 1,
     "seccion": "Televisores",
@@ -2976,23 +3064,15 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "portatil gaming con windows 11",
+    "busqueda": "ordenador sobremesa gaming el corte ingles",
     "puntos": 5,
     "apariciones": 1,
     "seccion": "Ordenadores",
-    "tipo": "modelo",
+    "tipo": "general",
     "en_catalogo": null
   },
   {
-    "busqueda": "auriculares bluetooth mejores",
-    "puntos": 5,
-    "apariciones": 1,
-    "seccion": "Auriculares",
-    "tipo": "mejores",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "barra de sonido focal",
+    "busqueda": "auriculares inalámbricos over ear asus",
     "puntos": 5,
     "apariciones": 1,
     "seccion": "Audio",
@@ -3000,23 +3080,103 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "auriculares bluetooth amazon más vendidos",
+    "busqueda": "mini pc vs laptop",
     "puntos": 5,
     "apariciones": 1,
-    "seccion": "Auriculares",
+    "seccion": "Ordenadores",
+    "tipo": "comparación",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "portatil gaming barato 2025",
+    "puntos": 5,
+    "apariciones": 1,
+    "seccion": "Ordenadores",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "movil mas barato con whatsapp",
+    "puntos": 5,
+    "apariciones": 1,
+    "seccion": "Móviles",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "altavoz bluetooth grande barato",
+    "puntos": 5,
+    "apariciones": 1,
+    "seccion": "Audio",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "mini pc mejor calidad precio",
+    "puntos": 5,
+    "apariciones": 1,
+    "seccion": "Ordenadores",
+    "tipo": "mejores",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "barra de sonido vs teatro en casa",
+    "puntos": 5,
+    "apariciones": 1,
+    "seccion": "Audio",
+    "tipo": "comparación",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "mejor barra de sonido calidad precio lg",
+    "puntos": 5,
+    "apariciones": 1,
+    "seccion": "Audio",
+    "tipo": "mejores",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "portatil gaming calidad precio 2026",
+    "puntos": 5,
+    "apariciones": 1,
+    "seccion": "Ordenadores",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "tv 65 pulgadas xiaomi amazon",
+    "puntos": 5,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "ordenadores de sobremesa ordenador gaming",
+    "puntos": 5,
+    "apariciones": 1,
+    "seccion": "Ordenadores",
     "tipo": "general",
     "en_catalogo": null
   },
   {
-    "busqueda": "auriculares cancelación de ruido para autistas",
+    "busqueda": "mini pc j4105",
     "puntos": 5,
     "apariciones": 1,
-    "seccion": "Auriculares",
-    "tipo": "general",
+    "seccion": "Ordenadores",
+    "tipo": "modelo",
     "en_catalogo": null
   },
   {
-    "busqueda": "altavoz bluetooth innova",
+    "busqueda": "movil fibra barato",
+    "puntos": 5,
+    "apariciones": 1,
+    "seccion": "Móviles",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "barra de sonido bose tv speaker",
     "puntos": 5,
     "apariciones": 1,
     "seccion": "Audio",
@@ -3032,31 +3192,7 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "mejor teléfono móvil calidad precio",
-    "puntos": 5,
-    "apariciones": 1,
-    "seccion": "Móviles",
-    "tipo": "mejores",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "vater portatil barato",
-    "puntos": 5,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "altavoz bluetooth vonyx",
-    "puntos": 5,
-    "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "smart tv 65 pulgadas 2026",
+    "busqueda": "tv 65 pulgadas sin reflejos",
     "puntos": 5,
     "apariciones": 1,
     "seccion": "Televisores",
@@ -3064,63 +3200,23 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "barra de sonido jbl",
+    "busqueda": "tv 65 pulgadas ancho",
     "puntos": 5,
     "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "portatil gaming tuf a15",
-    "puntos": 5,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
+    "seccion": "Televisores",
     "tipo": "modelo",
     "en_catalogo": null
   },
   {
-    "busqueda": "console portatil barato que roda fortnite",
+    "busqueda": "tv 65 pulgadas baratas",
     "puntos": 5,
     "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "mini pc i7",
-    "puntos": 5,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
+    "seccion": "Televisores",
     "tipo": "modelo",
     "en_catalogo": null
   },
   {
-    "busqueda": "movil barato para jugar",
-    "puntos": 5,
-    "apariciones": 1,
-    "seccion": "Móviles",
-    "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "movil mas barato que admiten esim",
-    "puntos": 5,
-    "apariciones": 1,
-    "seccion": "Móviles",
-    "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "portatil barato colombia",
-    "puntos": 5,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "barra de sonido hisense hs1000",
+    "busqueda": "barra de sonido q990f serie q 11.1.4 con subwoofer y dolby atmos 2025",
     "puntos": 5,
     "apariciones": 1,
     "seccion": "Audio",
@@ -3128,95 +3224,39 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "movil barato con mejor bateria",
+    "busqueda": "mini pc chuwi ubox",
     "puntos": 5,
     "apariciones": 1,
-    "seccion": "Móviles",
-    "tipo": "mejores",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "tv 65 pulgadas antirreflejos",
-    "puntos": 5,
-    "apariciones": 1,
-    "seccion": "Televisores",
-    "tipo": "modelo",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "televisor 55 pulgadas rebajas",
-    "puntos": 5,
-    "apariciones": 1,
-    "seccion": "Televisores",
-    "tipo": "modelo",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "auriculares bluetooth corte ingles",
-    "puntos": 5,
-    "apariciones": 1,
-    "seccion": "Auriculares",
+    "seccion": "Ordenadores",
     "tipo": "general",
     "en_catalogo": null
   },
   {
-    "busqueda": "auriculares vincha inalámbrico cancelación de ruido noblex",
-    "puntos": 4,
+    "busqueda": "horno portatil barato",
+    "puntos": 5,
     "apariciones": 1,
-    "seccion": "Auriculares",
-    "tipo": "general",
+    "seccion": "Ordenadores",
+    "tipo": "precio",
     "en_catalogo": null
   },
   {
-    "busqueda": "smart tv kanji 65 pulgadas opiniones",
-    "puntos": 4,
-    "apariciones": 1,
-    "seccion": "Televisores",
-    "tipo": "opiniones",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "barra de sonido gadnic bs1000",
-    "puntos": 4,
-    "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "modelo",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "movil barato con whatsapp",
-    "puntos": 4,
+    "busqueda": "movil barato gran bateria",
+    "puntos": 5,
     "apariciones": 1,
     "seccion": "Móviles",
     "tipo": "precio",
     "en_catalogo": null
   },
   {
-    "busqueda": "altavoz bluetooth wifi",
+    "busqueda": "barra de sonido sonos beam ultra",
     "puntos": 4,
     "apariciones": 1,
     "seccion": "Audio",
     "tipo": "general",
-    "en_catalogo": null
+    "en_catalogo": "sonos-beam-gen-2"
   },
   {
-    "busqueda": "auriculares bluetooth sony wh-ch520 negro",
-    "puntos": 4,
-    "apariciones": 1,
-    "seccion": "Auriculares",
-    "tipo": "modelo",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "mejor impresora fotos movil calidad precio",
-    "puntos": 4,
-    "apariciones": 1,
-    "seccion": "Móviles",
-    "tipo": "mejores",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "televisor qd oled 65 pulgadas",
+    "busqueda": "televisor tcl 55 pulgadas google tv",
     "puntos": 4,
     "apariciones": 1,
     "seccion": "Televisores",
@@ -3224,11 +3264,11 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "tv 65 pulgadas ultrafina",
+    "busqueda": "portatil barato y bueno nuevo",
     "puntos": 4,
     "apariciones": 1,
-    "seccion": "Televisores",
-    "tipo": "modelo",
+    "seccion": "Ordenadores",
+    "tipo": "precio",
     "en_catalogo": null
   },
   {
@@ -3240,7 +3280,47 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "mejor móvil calidad precio menos de 300 euros",
+    "busqueda": "barra de sonido yamaha dolby atmos",
+    "puntos": 4,
+    "apariciones": 1,
+    "seccion": "Audio",
+    "tipo": "general",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "portatil barato 16gb ram",
+    "puntos": 4,
+    "apariciones": 1,
+    "seccion": "Ordenadores",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "barra de sonido xiaomi 2.0 pro",
+    "puntos": 4,
+    "apariciones": 1,
+    "seccion": "Audio",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "mejores auriculares cancelacion de ruido diadema",
+    "puntos": 4,
+    "apariciones": 1,
+    "seccion": "Auriculares",
+    "tipo": "mejores",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "televisor 55 pulgadas no smart",
+    "puntos": 4,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "modelo",
+    "en_catalogo": "oneplus-nord-5"
+  },
+  {
+    "busqueda": "mejor movil calidad precio en 2025",
     "puntos": 4,
     "apariciones": 1,
     "seccion": "Móviles",
@@ -3248,111 +3328,7 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "tipos de auriculares over ear",
-    "puntos": 4,
-    "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "mejores auriculares over ear por menos de 100 euros",
-    "puntos": 4,
-    "apariciones": 2,
-    "seccion": "Audio",
-    "tipo": "mejores",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "barra de sonido gadnic opiniones",
-    "puntos": 4,
-    "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "opiniones",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "auriculares cancelacion ruido con microfono",
-    "puntos": 4,
-    "apariciones": 1,
-    "seccion": "Auriculares",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "portatil gaming de 14 pulgadas",
-    "puntos": 4,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "modelo",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "melhor portatil gaming 2026",
-    "puntos": 4,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "modelo",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "televisor caixun 55 pulgadas jumbo",
-    "puntos": 4,
-    "apariciones": 1,
-    "seccion": "Televisores",
-    "tipo": "modelo",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "barra de sonido zte",
-    "puntos": 4,
-    "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "altavoz bluetooth bicicleta",
-    "puntos": 4,
-    "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "televisor hisense 55 pulgadas 2026",
-    "puntos": 4,
-    "apariciones": 1,
-    "seccion": "Televisores",
-    "tipo": "modelo",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "televisor 55 pulgadas aiwa qled 4k ultra hd aw55b4q",
-    "puntos": 4,
-    "apariciones": 1,
-    "seccion": "Televisores",
-    "tipo": "modelo",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "monitor portátil hdmi barato",
-    "puntos": 4,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
     "busqueda": "ordenador portatil barato i5",
-    "puntos": 4,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "portatil barato exito",
     "puntos": 4,
     "apariciones": 1,
     "seccion": "Ordenadores",
@@ -3368,23 +3344,15 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "portátil gaming msi katana 15 hx b14wgk 464es",
+    "busqueda": "auriculares bluetooth mejores 2026",
     "puntos": 4,
     "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "modelo",
+    "seccion": "Auriculares",
+    "tipo": "mejores",
     "en_catalogo": null
   },
   {
-    "busqueda": "movil barato españa",
-    "puntos": 4,
-    "apariciones": 1,
-    "seccion": "Móviles",
-    "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "altavoz bluetooth temu",
+    "busqueda": "altavoz bluetooth ziu smart items",
     "puntos": 4,
     "apariciones": 1,
     "seccion": "Audio",
@@ -3392,7 +3360,7 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "tv 65 pulgadas media markt",
+    "busqueda": "televisor 55 pulgadas paris",
     "puntos": 4,
     "apariciones": 1,
     "seccion": "Televisores",
@@ -3400,15 +3368,31 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "televisor hyundai oled",
+    "busqueda": "auriculares bluetooth samsung baratos",
     "puntos": 4,
     "apariciones": 1,
-    "seccion": "Televisores",
-    "tipo": "general",
+    "seccion": "Auriculares",
+    "tipo": "precio",
     "en_catalogo": null
   },
   {
-    "busqueda": "mini pc thunderbolt 5",
+    "busqueda": "tv 65 pulgadas naldo",
+    "puntos": 4,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "movil barato con zoom optico",
+    "puntos": 4,
+    "apariciones": 1,
+    "seccion": "Móviles",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "mini pc windows 11 carrefour",
     "puntos": 4,
     "apariciones": 1,
     "seccion": "Ordenadores",
@@ -3416,11 +3400,91 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "televisor oled panasonic",
+    "busqueda": "smart tv kanji 65 pulgadas opiniones",
     "puntos": 4,
     "apariciones": 1,
     "seccion": "Televisores",
+    "tipo": "opiniones",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "televisor samsung 48 pulgadas oled uhd4k smart tv qn48s90daexzx",
+    "puntos": 4,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "movil barato back market",
+    "puntos": 4,
+    "apariciones": 1,
+    "seccion": "Móviles",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "smart tv 65 pulgadas jvc",
+    "puntos": 4,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "altavoz bluetooth bang olufsen",
+    "puntos": 4,
+    "apariciones": 1,
+    "seccion": "Audio",
     "tipo": "general",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "venta movil barato",
+    "puntos": 4,
+    "apariciones": 1,
+    "seccion": "Móviles",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "tv 65 pulgadas qled mini led",
+    "puntos": 4,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "auriculares bluetooth jbl live beam 4",
+    "puntos": 4,
+    "apariciones": 1,
+    "seccion": "Auriculares",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "barra de sonido dhg",
+    "puntos": 4,
+    "apariciones": 1,
+    "seccion": "Audio",
+    "tipo": "general",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "tv 65 pulgadas ultrafina",
+    "puntos": 4,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "mejor impresora fotos movil calidad precio",
+    "puntos": 4,
+    "apariciones": 1,
+    "seccion": "Móviles",
+    "tipo": "mejores",
     "en_catalogo": null
   },
   {
@@ -3432,191 +3496,7 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "mejor portatil gaming calidad precio 2026",
-    "puntos": 4,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "mejores",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "portatil toshiba barato",
-    "puntos": 4,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "mejores auriculares con cancelación de ruido y microfono",
-    "puntos": 4,
-    "apariciones": 1,
-    "seccion": "Auriculares",
-    "tipo": "mejores",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "televisor 55 pulgadas descuento",
-    "puntos": 4,
-    "apariciones": 1,
-    "seccion": "Televisores",
-    "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "auriculares bluetooth moto",
-    "puntos": 4,
-    "apariciones": 1,
-    "seccion": "Auriculares",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "barra de sonido fire tv",
-    "puntos": 4,
-    "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "auriculares bluetooth airpods",
-    "puntos": 4,
-    "apariciones": 1,
-    "seccion": "Auriculares",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "auriculares cancelacion de ruido perros",
-    "puntos": 4,
-    "apariciones": 1,
-    "seccion": "Auriculares",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "altavoz bluetooth inteligente",
-    "puntos": 4,
-    "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "ordenador gaming portatil o sobremesa",
-    "puntos": 4,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "mejor teléfono móvil calidad precio 2026",
-    "puntos": 4,
-    "apariciones": 1,
-    "seccion": "Móviles",
-    "tipo": "mejores",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "portátil videogame barato",
-    "puntos": 4,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "altavoz bluetooth verde",
-    "puntos": 4,
-    "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "tv hisense 65 pulgadas 2026",
-    "puntos": 4,
-    "apariciones": 1,
-    "seccion": "Televisores",
-    "tipo": "modelo",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "barra de sonido tcl",
-    "puntos": 4,
-    "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "portatil gaming tarjeta grafica",
-    "puntos": 4,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "console portátil barato que roda ps3",
-    "puntos": 4,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "mini pc ia local",
-    "puntos": 4,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "movil barato pc componentes",
-    "puntos": 4,
-    "apariciones": 1,
-    "seccion": "Móviles",
-    "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "que movil barato comprar",
-    "puntos": 4,
-    "apariciones": 1,
-    "seccion": "Móviles",
-    "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "barra de sonido hisense hs2000",
-    "puntos": 4,
-    "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "modelo",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "movil barato con mejor procesador",
-    "puntos": 4,
-    "apariciones": 1,
-    "seccion": "Móviles",
-    "tipo": "mejores",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "tv 65 pulgadas ancho",
-    "puntos": 4,
-    "apariciones": 1,
-    "seccion": "Televisores",
-    "tipo": "modelo",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "televisor 55 pulgadas recomendaciones",
+    "busqueda": "mejor televisor qled 55 pulgadas calidad precio",
     "puntos": 4,
     "apariciones": 1,
     "seccion": "Televisores",
@@ -3624,75 +3504,195 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "auriculares bluetooth compatibles con iphone",
+    "busqueda": "mejor móvil calidad precio de 200 euros",
     "puntos": 4,
-    "apariciones": 1,
-    "seccion": "Auriculares",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "auriculares jbl vincha con cancelacion de ruido",
-    "puntos": 3,
-    "apariciones": 1,
-    "seccion": "Auriculares",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "barra de sonido ghia gsb-002",
-    "puntos": 3,
-    "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "modelo",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "movil barato corte ingles",
-    "puntos": 3,
-    "apariciones": 1,
-    "seccion": "Móviles",
-    "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "altavoz bluetooth wireless",
-    "puntos": 3,
-    "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "auriculares bluetooth sony wf-c510",
-    "puntos": 3,
-    "apariciones": 1,
-    "seccion": "Auriculares",
-    "tipo": "modelo",
-    "en_catalogo": "sony-wf-c510"
-  },
-  {
-    "busqueda": "mejor impresora para movil calidad precio",
-    "puntos": 3,
     "apariciones": 1,
     "seccion": "Móviles",
     "tipo": "mejores",
     "en_catalogo": null
   },
   {
-    "busqueda": "televisor qd oled 55 pulgadas",
-    "puntos": 3,
+    "busqueda": "televisor oled de 42 pulgadas",
+    "puntos": 4,
     "apariciones": 1,
     "seccion": "Televisores",
     "tipo": "modelo",
-    "en_catalogo": "philips-oled801-55"
+    "en_catalogo": null
   },
   {
-    "busqueda": "tv 65 pulgadas uled",
+    "busqueda": "auriculares inalámbricos over ear logitech zone vibe 100 color rosa",
+    "puntos": 4,
+    "apariciones": 1,
+    "seccion": "Audio",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "mini pc vs pc",
+    "puntos": 4,
+    "apariciones": 1,
+    "seccion": "Ordenadores",
+    "tipo": "comparación",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "portatil gaming bueno y barato",
+    "puntos": 4,
+    "apariciones": 1,
+    "seccion": "Ordenadores",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "mejor altavoz bluetooth barato",
+    "puntos": 4,
+    "apariciones": 1,
+    "seccion": "Audio",
+    "tipo": "mejores",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "mini pc memoria unificada",
+    "puntos": 4,
+    "apariciones": 1,
+    "seccion": "Ordenadores",
+    "tipo": "general",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "barra de sonido vizio 5.1",
+    "puntos": 4,
+    "apariciones": 1,
+    "seccion": "Audio",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "mejor barra de sonido calidad precio mexico",
+    "puntos": 4,
+    "apariciones": 1,
+    "seccion": "Audio",
+    "tipo": "mejores",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "portatil gaming con windows",
+    "puntos": 4,
+    "apariciones": 1,
+    "seccion": "Ordenadores",
+    "tipo": "general",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "tv 65 pulgadas xiaomi 2025",
+    "puntos": 4,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "ordenadores de sobremesa ordenador gaming barato",
+    "puntos": 4,
+    "apariciones": 1,
+    "seccion": "Ordenadores",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "mini pc jalatec ryzen 9 7940hs",
+    "puntos": 4,
+    "apariciones": 1,
+    "seccion": "Ordenadores",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "barra de sonido barata y buena",
+    "puntos": 4,
+    "apariciones": 1,
+    "seccion": "Audio",
+    "tipo": "general",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "tv 65 pulgadas samsung medidas",
+    "puntos": 4,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "tv 65 pulgadas a centimetros",
+    "puntos": 4,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "tv 65 pulgadas media markt",
+    "puntos": 4,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "barra de sonido q990h",
+    "puntos": 4,
+    "apariciones": 1,
+    "seccion": "Audio",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "mini pc corte ingles",
+    "puntos": 4,
+    "apariciones": 1,
+    "seccion": "Ordenadores",
+    "tipo": "general",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "monitor portátil hdmi barato",
+    "puntos": 4,
+    "apariciones": 1,
+    "seccion": "Ordenadores",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "movil barato google",
+    "puntos": 4,
+    "apariciones": 1,
+    "seccion": "Móviles",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "barra de sonido samsung hw-q990f",
+    "puntos": 3,
+    "apariciones": 1,
+    "seccion": "Audio",
+    "tipo": "modelo",
+    "en_catalogo": "samsung-hw-q990f"
+  },
+  {
+    "busqueda": "televisor 55 pulgadas master g",
     "puntos": 3,
     "apariciones": 1,
     "seccion": "Televisores",
     "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "nebulizador portatil barato",
+    "puntos": 3,
+    "apariciones": 1,
+    "seccion": "Ordenadores",
+    "tipo": "precio",
     "en_catalogo": null
   },
   {
@@ -3704,15 +3704,7 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "mejor móvil calidad precio menos de 250 euros 2026",
-    "puntos": 3,
-    "apariciones": 1,
-    "seccion": "Móviles",
-    "tipo": "mejores",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "auriculares de diadema over ear circumaurales",
+    "busqueda": "barra de sonido y subwoofer samsung",
     "puntos": 3,
     "apariciones": 1,
     "seccion": "Audio",
@@ -3720,15 +3712,7 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "barra de sonido tcl opiniones",
-    "puntos": 3,
-    "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "opiniones",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "auriculares cancelacion ruido comparativa",
+    "busqueda": "auriculares con cancelación de ruido activa jbl",
     "puntos": 3,
     "apariciones": 1,
     "seccion": "Auriculares",
@@ -3736,23 +3720,23 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "portatil gaming delgado",
-    "puntos": 3,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "televisor smart tv 55 pulgadas jvc",
+    "busqueda": "mejor televisor 55 pulgadas 2026",
     "puntos": 3,
     "apariciones": 1,
     "seccion": "Televisores",
-    "tipo": "modelo",
+    "tipo": "mejores",
     "en_catalogo": null
   },
   {
-    "busqueda": "barra de sonido b400f zl",
+    "busqueda": "portatil gaming barato reacondicionado",
+    "puntos": 3,
+    "apariciones": 1,
+    "seccion": "Ordenadores",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "barra de sonido xiaomi 3.1",
     "puntos": 3,
     "apariciones": 1,
     "seccion": "Audio",
@@ -3760,23 +3744,15 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "altavoz bluetooth bang olufsen",
+    "busqueda": "auriculares inalambricos cancelacion ruido mejores",
     "puntos": 3,
     "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "general",
+    "seccion": "Auriculares",
+    "tipo": "mejores",
     "en_catalogo": null
   },
   {
-    "busqueda": "televisor lg 55 pulgadas precio 2026",
-    "puntos": 3,
-    "apariciones": 1,
-    "seccion": "Televisores",
-    "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "televisor 55 pulgadas abcdin",
+    "busqueda": "televisor lg 55 pulgadas nanocell",
     "puntos": 3,
     "apariciones": 1,
     "seccion": "Televisores",
@@ -3784,23 +3760,15 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "portatil hibrido barato",
+    "busqueda": "mejor movil calidad precio 200 euros",
     "puntos": 3,
     "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "precio",
+    "seccion": "Móviles",
+    "tipo": "mejores",
     "en_catalogo": null
   },
   {
     "busqueda": "cargador portatil iphone barato",
-    "puntos": 3,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "ordenador portátil barato eroski",
     "puntos": 3,
     "apariciones": 1,
     "seccion": "Ordenadores",
@@ -3816,31 +3784,23 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "portatil gaming msi katana",
+    "busqueda": "auriculares bluetooth mejor bateria",
     "puntos": 3,
     "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "general",
+    "seccion": "Auriculares",
+    "tipo": "mejores",
     "en_catalogo": null
   },
   {
-    "busqueda": "movil barato eroski",
-    "puntos": 3,
-    "apariciones": 1,
-    "seccion": "Móviles",
-    "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "altavoz bluetooth thomann",
+    "busqueda": "altavoz bluetooth zealot s87 80w",
     "puntos": 3,
     "apariciones": 1,
     "seccion": "Audio",
-    "tipo": "general",
+    "tipo": "modelo",
     "en_catalogo": null
   },
   {
-    "busqueda": "tv 65 pulgadas lg",
+    "busqueda": "televisor 55 pulgadas promocion",
     "puntos": 3,
     "apariciones": 1,
     "seccion": "Televisores",
@@ -3848,15 +3808,31 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "televisor haier oled",
+    "busqueda": "auriculares inalámbricos bluetooth baratos",
     "puntos": 3,
     "apariciones": 1,
-    "seccion": "Televisores",
-    "tipo": "general",
+    "seccion": "Auriculares",
+    "tipo": "precio",
     "en_catalogo": null
   },
   {
-    "busqueda": "mini pc torre",
+    "busqueda": "tv 65 pulgadas nissei",
+    "puntos": 3,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "operador movil barato",
+    "puntos": 3,
+    "apariciones": 1,
+    "seccion": "Móviles",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "mini pc worten",
     "puntos": 3,
     "apariciones": 1,
     "seccion": "Ordenadores",
@@ -3864,11 +3840,83 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "televisor oled paraguay",
+    "busqueda": "auriculares con cancelacion de ruido mas baratos",
+    "puntos": 3,
+    "apariciones": 1,
+    "seccion": "Auriculares",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "televisor lg 55 pulgadas oled uhd4k smart tv oled55b4psa",
     "puntos": 3,
     "apariciones": 1,
     "seccion": "Televisores",
+    "tipo": "modelo",
+    "en_catalogo": "philips-oled801-55"
+  },
+  {
+    "busqueda": "movil barato bateria larga duracion",
+    "puntos": 3,
+    "apariciones": 1,
+    "seccion": "Móviles",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "tv lg 65 pulgadas jumbo",
+    "puntos": 3,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "altavoz bluetooth bicicleta",
+    "puntos": 3,
+    "apariciones": 1,
+    "seccion": "Audio",
     "tipo": "general",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "tv 65 pulgadas qled lg",
+    "puntos": 3,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "auriculares bluetooth jbl live 780nc",
+    "puntos": 3,
+    "apariciones": 1,
+    "seccion": "Auriculares",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "barra de sonido dhg precio",
+    "puntos": 3,
+    "apariciones": 1,
+    "seccion": "Audio",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "tv 65 pulgadas uled",
+    "puntos": 3,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "mejor impresora para movil calidad precio",
+    "puntos": 3,
+    "apariciones": 1,
+    "seccion": "Móviles",
+    "tipo": "mejores",
     "en_catalogo": null
   },
   {
@@ -3880,23 +3928,15 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "portatil thinkpad barato",
+    "busqueda": "mejor móvil calidad precio del 2026",
     "puntos": 3,
     "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "mejores auriculares inalambricos con cancelacion de ruido y microfono",
-    "puntos": 3,
-    "apariciones": 1,
-    "seccion": "Auriculares",
+    "seccion": "Móviles",
     "tipo": "mejores",
     "en_catalogo": null
   },
   {
-    "busqueda": "televisor de 55 pulgadas",
+    "busqueda": "televisor oled de 85 pulgadas",
     "puntos": 3,
     "apariciones": 1,
     "seccion": "Televisores",
@@ -3904,7 +3944,7 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "portatil gaming con windows",
+    "busqueda": "ordenador sobremesa gaming media markt",
     "puntos": 3,
     "apariciones": 1,
     "seccion": "Ordenadores",
@@ -3912,55 +3952,23 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "auriculares bluetooth miniso",
-    "puntos": 3,
-    "apariciones": 1,
-    "seccion": "Auriculares",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "barra de sonido fussion acustic sbar",
+    "busqueda": "auriculares inalámbricos over ear jbl tune 720 bluetooth",
     "puntos": 3,
     "apariciones": 1,
     "seccion": "Audio",
-    "tipo": "general",
+    "tipo": "modelo",
     "en_catalogo": null
   },
   {
-    "busqueda": "auriculares bluetooth anc energy sistem silent anc icon series",
+    "busqueda": "mini pc vs pc normal",
     "puntos": 3,
     "apariciones": 1,
-    "seccion": "Auriculares",
-    "tipo": "general",
+    "seccion": "Ordenadores",
+    "tipo": "comparación",
     "en_catalogo": null
   },
   {
-    "busqueda": "auriculares cancelacion de ruido para iphone",
-    "puntos": 3,
-    "apariciones": 1,
-    "seccion": "Auriculares",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "altavoz bluetooth iphone",
-    "puntos": 3,
-    "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "mejor tarifa movil calidad precio",
-    "puntos": 3,
-    "apariciones": 1,
-    "seccion": "Móviles",
-    "tipo": "mejores",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "vaporizador portatil barato",
+    "busqueda": "portátil gaming barato media markt",
     "puntos": 3,
     "apariciones": 1,
     "seccion": "Ordenadores",
@@ -3968,7 +3976,23 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "altavoz bluetooth vieta carrefour",
+    "busqueda": "altavoz bluetooth pequeño barato",
+    "puntos": 3,
+    "apariciones": 1,
+    "seccion": "Audio",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "mini pc marcas",
+    "puntos": 3,
+    "apariciones": 1,
+    "seccion": "Ordenadores",
+    "tipo": "general",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "barra de sonido vta",
     "puntos": 3,
     "apariciones": 1,
     "seccion": "Audio",
@@ -3976,83 +4000,51 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "tv tcl 65 pulgadas 2026",
+    "busqueda": "mejor barra de sonido calidad precio para pc",
+    "puntos": 3,
+    "apariciones": 1,
+    "seccion": "Audio",
+    "tipo": "mejores",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "portatil gaming comprar",
+    "puntos": 3,
+    "apariciones": 1,
+    "seccion": "Ordenadores",
+    "tipo": "general",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "tv 65 pulgadas xiaomi precio",
+    "puntos": 3,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "mini pc jb hi fi",
+    "puntos": 3,
+    "apariciones": 1,
+    "seccion": "Ordenadores",
+    "tipo": "general",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "barra de sonido bang & olufsen",
+    "puntos": 3,
+    "apariciones": 1,
+    "seccion": "Audio",
+    "tipo": "general",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "tv 65 pulgadas samsung oled",
     "puntos": 3,
     "apariciones": 1,
     "seccion": "Televisores",
     "tipo": "modelo",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "barra de sonido bose",
-    "puntos": 3,
-    "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "portatil gaming thunderbolt",
-    "puntos": 3,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "portatil barato que roda 3ds",
-    "puntos": 3,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "mini pc intel",
-    "puntos": 3,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "movil barato pero bueno",
-    "puntos": 3,
-    "apariciones": 1,
-    "seccion": "Móviles",
-    "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "que movil barato comprar 2026",
-    "puntos": 3,
-    "apariciones": 1,
-    "seccion": "Móviles",
-    "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "portatil barato con grafica dedicada",
-    "puntos": 3,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "barra de sonido hisense ax5100q",
-    "puntos": 3,
-    "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "modelo",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "movil barato con mejor cobertura",
-    "puntos": 3,
-    "apariciones": 1,
-    "seccion": "Móviles",
-    "tipo": "mejores",
     "en_catalogo": null
   },
   {
@@ -4064,7 +4056,7 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "televisor 55 pulgadas republica dominicana",
+    "busqueda": "tv 65 pulgadas lg",
     "puntos": 3,
     "apariciones": 1,
     "seccion": "Televisores",
@@ -4072,55 +4064,47 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "auriculares bluetooth compatibles con ps5",
+    "busqueda": "barra de sonido qilive",
     "puntos": 3,
-    "apariciones": 1,
-    "seccion": "Auriculares",
-    "tipo": "modelo",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "auriculares inalámbricos gadnic a164 vincha cancelación de ruido",
-    "puntos": 2,
-    "apariciones": 1,
-    "seccion": "Auriculares",
-    "tipo": "modelo",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "barra de sonido grande",
-    "puntos": 2,
     "apariciones": 1,
     "seccion": "Audio",
     "tipo": "general",
     "en_catalogo": null
   },
   {
-    "busqueda": "movil barato con mejor camara",
-    "puntos": 2,
+    "busqueda": "mini pc con pantalla",
+    "puntos": 3,
+    "apariciones": 1,
+    "seccion": "Ordenadores",
+    "tipo": "general",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "portatil hibrido barato",
+    "puntos": 3,
+    "apariciones": 1,
+    "seccion": "Ordenadores",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "movil barato gente mayor",
+    "puntos": 3,
     "apariciones": 1,
     "seccion": "Móviles",
-    "tipo": "mejores",
+    "tipo": "precio",
     "en_catalogo": null
   },
   {
-    "busqueda": "altavoz bluetooth woxter",
+    "busqueda": "barra de sonido sonos arc ultra",
     "puntos": 2,
     "apariciones": 1,
     "seccion": "Audio",
     "tipo": "general",
-    "en_catalogo": null
+    "en_catalogo": "sonos-arc-ultra"
   },
   {
-    "busqueda": "auriculares bluetooth solo se oye uno",
-    "puntos": 2,
-    "apariciones": 1,
-    "seccion": "Auriculares",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "televisor qd oled 65",
+    "busqueda": "televisor hisense 55 pulgadas google tv",
     "puntos": 2,
     "apariciones": 1,
     "seccion": "Televisores",
@@ -4128,11 +4112,11 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "tv 65 pulgadas ultra hd",
+    "busqueda": "new portatil barato",
     "puntos": 2,
     "apariciones": 1,
-    "seccion": "Televisores",
-    "tipo": "modelo",
+    "seccion": "Ordenadores",
+    "tipo": "precio",
     "en_catalogo": null
   },
   {
@@ -4144,23 +4128,15 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "mejor móvil calidad precio menos de 400 euros 2026",
-    "puntos": 2,
-    "apariciones": 1,
-    "seccion": "Móviles",
-    "tipo": "mejores",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "barra de sonido hisense opiniones",
+    "busqueda": "barra de sonido y buffer",
     "puntos": 2,
     "apariciones": 1,
     "seccion": "Audio",
-    "tipo": "opiniones",
+    "tipo": "general",
     "en_catalogo": null
   },
   {
-    "busqueda": "auriculares cancelacion ruido construccion",
+    "busqueda": "auriculares diadema cancelacion ruido jbl",
     "puntos": 2,
     "apariciones": 1,
     "seccion": "Auriculares",
@@ -4168,39 +4144,23 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "mejores auriculares over ear inalambricos",
+    "busqueda": "mejor televisor 55 pulgadas 2025",
     "puntos": 2,
     "apariciones": 1,
-    "seccion": "Audio",
+    "seccion": "Televisores",
     "tipo": "mejores",
     "en_catalogo": null
   },
   {
-    "busqueda": "portatil gaming discreto",
+    "busqueda": "portatil barato 8gb ram",
     "puntos": 2,
     "apariciones": 1,
     "seccion": "Ordenadores",
-    "tipo": "general",
+    "tipo": "precio",
     "en_catalogo": null
   },
   {
-    "busqueda": "televisor jam 55 pulgadas",
-    "puntos": 2,
-    "apariciones": 1,
-    "seccion": "Televisores",
-    "tipo": "modelo",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "barra de sonido logitech z906",
-    "puntos": 2,
-    "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "modelo",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "altavoz bluetooth blanco",
+    "busqueda": "barra de sonido xiaomi dolby atmos",
     "puntos": 2,
     "apariciones": 1,
     "seccion": "Audio",
@@ -4208,7 +4168,15 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "televisor samsung 55 pulgadas qled 2026",
+    "busqueda": "auriculares con mejor cancelacion de ruido del mercado",
+    "puntos": 2,
+    "apariciones": 1,
+    "seccion": "Auriculares",
+    "tipo": "mejores",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "televisor samsung 55 pulgadas neo qled",
     "puntos": 2,
     "apariciones": 1,
     "seccion": "Televisores",
@@ -4216,11 +4184,11 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "televisor 55 pulgadas ancho",
+    "busqueda": "mejor movil calidad precio 300 euros",
     "puntos": 2,
     "apariciones": 1,
-    "seccion": "Televisores",
-    "tipo": "modelo",
+    "seccion": "Móviles",
+    "tipo": "mejores",
     "en_catalogo": null
   },
   {
@@ -4240,15 +4208,47 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "portátil gaming msi katana gf66",
+    "busqueda": "auriculares bluetooth deportivos mejores",
     "puntos": 2,
     "apariciones": 1,
-    "seccion": "Ordenadores",
+    "seccion": "Auriculares",
+    "tipo": "mejores",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "altavoz bluetooth zealot s32",
+    "puntos": 2,
+    "apariciones": 1,
+    "seccion": "Audio",
     "tipo": "modelo",
     "en_catalogo": null
   },
   {
-    "busqueda": "movil barato empresa",
+    "busqueda": "televisor 55 pulgadas plazavea",
+    "puntos": 2,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "auriculares diadema bluetooth baratos",
+    "puntos": 2,
+    "apariciones": 1,
+    "seccion": "Auriculares",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "tv 65 pulgadas nuevo",
+    "puntos": 2,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "comprar teléfono móvil online barato",
     "puntos": 2,
     "apariciones": 1,
     "seccion": "Móviles",
@@ -4256,115 +4256,11 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "altavoz bluetooth tedi",
-    "puntos": 2,
-    "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "tv 65 pulgadas cuanto mide en cm",
-    "puntos": 2,
-    "apariciones": 1,
-    "seccion": "Televisores",
-    "tipo": "modelo",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "televisor hisense oled 65 pulgadas",
-    "puntos": 2,
-    "apariciones": 1,
-    "seccion": "Televisores",
-    "tipo": "modelo",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "mini pc t8 plus",
+    "busqueda": "mini pc wifi 7",
     "puntos": 2,
     "apariciones": 1,
     "seccion": "Ordenadores",
     "tipo": "modelo",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "televisor oled para ps5",
-    "puntos": 2,
-    "apariciones": 1,
-    "seccion": "Televisores",
-    "tipo": "modelo",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "barra de sonido woofer",
-    "puntos": 2,
-    "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "mejor portatil gaming 2025",
-    "puntos": 2,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "mejores",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "ordenador portatil barato tactil",
-    "puntos": 2,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "liberty 5 auriculares con cancelación de ruido y dolby audio",
-    "puntos": 2,
-    "apariciones": 1,
-    "seccion": "Auriculares",
-    "tipo": "modelo",
-    "en_catalogo": "soundcore-liberty-5"
-  },
-  {
-    "busqueda": "televisor 55 pulgadas daka",
-    "puntos": 2,
-    "apariciones": 1,
-    "seccion": "Televisores",
-    "tipo": "modelo",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "portatil gaming comprar",
-    "puntos": 2,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "auriculares bluetooth mini",
-    "puntos": 2,
-    "apariciones": 1,
-    "seccion": "Auriculares",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "barra de sonido fravega",
-    "puntos": 2,
-    "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "auriculares bluetooth abiertos",
-    "puntos": 2,
-    "apariciones": 1,
-    "seccion": "Auriculares",
-    "tipo": "general",
     "en_catalogo": null
   },
   {
@@ -4376,15 +4272,79 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "altavoz bluetooth inalambrico nium 10w negro",
+    "busqueda": "televisor lg 55 pulgadas oled uhd4k smart tv oled55b5psa awc",
     "puntos": 2,
     "apariciones": 1,
-    "seccion": "Audio",
+    "seccion": "Televisores",
+    "tipo": "modelo",
+    "en_catalogo": "philips-oled801-55"
+  },
+  {
+    "busqueda": "movil barato buena calidad",
+    "puntos": 2,
+    "apariciones": 1,
+    "seccion": "Móviles",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "tv samsung 65 pulgadas jumbo",
+    "puntos": 2,
+    "apariciones": 1,
+    "seccion": "Televisores",
     "tipo": "modelo",
     "en_catalogo": null
   },
   {
-    "busqueda": "mejor teléfono móvil calidad precio del mercado",
+    "busqueda": "altavoz bluetooth blanco",
+    "puntos": 2,
+    "apariciones": 1,
+    "seccion": "Audio",
+    "tipo": "general",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "tv 65 pulgadas quito",
+    "puntos": 2,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "auriculares bluetooth jvc como conectar",
+    "puntos": 2,
+    "apariciones": 1,
+    "seccion": "Auriculares",
+    "tipo": "general",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "barra de sonido de segunda mano",
+    "puntos": 2,
+    "apariciones": 1,
+    "seccion": "Audio",
+    "tipo": "general",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "tv 65 pulgadas ultra hd",
+    "puntos": 2,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "barra de sonido wet sounds",
+    "puntos": 2,
+    "apariciones": 1,
+    "seccion": "Audio",
+    "tipo": "general",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "mejor móvil calidad precio de gama alta",
     "puntos": 2,
     "apariciones": 1,
     "seccion": "Móviles",
@@ -4392,87 +4352,15 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "videogame portátil barato e bom",
-    "puntos": 2,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "altavoz bluetooth vieta pro party",
-    "puntos": 2,
-    "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "tv lg 65 pulgadas 2026 precio",
+    "busqueda": "televisor oled de 40 pulgadas",
     "puntos": 2,
     "apariciones": 1,
     "seccion": "Televisores",
-    "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "barra de sonido sony",
-    "puntos": 2,
-    "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "portátil gaming tuf a16 fx608jmr rv005w",
-    "puntos": 2,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
     "tipo": "modelo",
     "en_catalogo": null
   },
   {
-    "busqueda": "portatil barato que roda switch",
-    "puntos": 2,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "mini pc industrial",
-    "puntos": 2,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "movil barato pantalla pequeña",
-    "puntos": 2,
-    "apariciones": 1,
-    "seccion": "Móviles",
-    "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "que movil barato comprar 2025",
-    "puntos": 2,
-    "apariciones": 1,
-    "seccion": "Móviles",
-    "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "portatil barato con office",
-    "puntos": 2,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "barra de sonido hisense ax5140q",
+    "busqueda": "auriculares inalámbricos over ear audio technica ath m20xbt",
     "puntos": 2,
     "apariciones": 1,
     "seccion": "Audio",
@@ -4480,7 +4368,79 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "movil bueno y barato mejor valorados",
+    "busqueda": "mini pc vs notebook",
+    "puntos": 2,
+    "apariciones": 1,
+    "seccion": "Ordenadores",
+    "tipo": "comparación",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "portatil gaming bueno",
+    "puntos": 2,
+    "apariciones": 1,
+    "seccion": "Ordenadores",
+    "tipo": "general",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "altavoz bluetooth jbl barato",
+    "puntos": 2,
+    "apariciones": 1,
+    "seccion": "Audio",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "mini pc mele",
+    "puntos": 2,
+    "apariciones": 1,
+    "seccion": "Ordenadores",
+    "tipo": "general",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "barra de sonido veatool",
+    "puntos": 2,
+    "apariciones": 1,
+    "seccion": "Audio",
+    "tipo": "general",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "barra de sonido sony calidad precio",
+    "puntos": 2,
+    "apariciones": 1,
+    "seccion": "Audio",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "portatil gaming colombia",
+    "puntos": 2,
+    "apariciones": 1,
+    "seccion": "Ordenadores",
+    "tipo": "general",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "mejor tv 65 pulgadas xataka",
+    "puntos": 2,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "mejores",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "mini pc j4125",
+    "puntos": 2,
+    "apariciones": 1,
+    "seccion": "Ordenadores",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "mejor movil barato forocoches",
     "puntos": 2,
     "apariciones": 1,
     "seccion": "Móviles",
@@ -4488,15 +4448,15 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "tv 65 pulgadas argentina",
+    "busqueda": "barra de sonido b650f serie b 3.1 con subwoofer y dolby 5.1 2025",
     "puntos": 2,
     "apariciones": 1,
-    "seccion": "Televisores",
+    "seccion": "Audio",
     "tipo": "modelo",
     "en_catalogo": null
   },
   {
-    "busqueda": "televisor 55 pulgadas rca precio",
+    "busqueda": "tv 65 pulgadas samsung precio",
     "puntos": 2,
     "apariciones": 1,
     "seccion": "Televisores",
@@ -4504,55 +4464,55 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "auriculares bluetooth conduccion osea",
+    "busqueda": "tv 65 pulgadas altura",
     "puntos": 2,
     "apariciones": 1,
-    "seccion": "Auriculares",
-    "tipo": "general",
+    "seccion": "Televisores",
+    "tipo": "modelo",
     "en_catalogo": null
   },
   {
-    "busqueda": "vieta pro auriculares inalambricos cancelacion de ruido",
-    "puntos": 1,
+    "busqueda": "tv 65 pulgadas cuanto mide en cm",
+    "puntos": 2,
     "apariciones": 1,
-    "seccion": "Auriculares",
-    "tipo": "general",
+    "seccion": "Televisores",
+    "tipo": "modelo",
     "en_catalogo": null
   },
   {
-    "busqueda": "barra de sonido gollo",
-    "puntos": 1,
+    "busqueda": "barra de sonido qilive alcampo",
+    "puntos": 2,
     "apariciones": 1,
     "seccion": "Audio",
     "tipo": "general",
     "en_catalogo": null
   },
   {
-    "busqueda": "movil barato con mucha memoria",
-    "puntos": 1,
+    "busqueda": "mini pc calidad precio",
+    "puntos": 2,
+    "apariciones": 1,
+    "seccion": "Ordenadores",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "movil galaxy barato",
+    "puntos": 2,
     "apariciones": 1,
     "seccion": "Móviles",
     "tipo": "precio",
     "en_catalogo": null
   },
   {
-    "busqueda": "altavoz bluetooth w king 80w",
+    "busqueda": "barra de sonido samsung carrefour",
     "puntos": 1,
     "apariciones": 1,
     "seccion": "Audio",
-    "tipo": "modelo",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "auriculares bluetooth solix",
-    "puntos": 1,
-    "apariciones": 1,
-    "seccion": "Auriculares",
     "tipo": "general",
     "en_catalogo": null
   },
   {
-    "busqueda": "televisor qd oled 4k-hdr bravia 8 ii google tv la 8",
+    "busqueda": "televisor 55 pulgadas carlos gutierrez",
     "puntos": 1,
     "apariciones": 1,
     "seccion": "Televisores",
@@ -4560,11 +4520,11 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "tv tcl 65 pulgadas ultra hd 4k 65s453",
+    "busqueda": "new portatil barato y bueno",
     "puntos": 1,
     "apariciones": 1,
-    "seccion": "Televisores",
-    "tipo": "modelo",
+    "seccion": "Ordenadores",
+    "tipo": "precio",
     "en_catalogo": null
   },
   {
@@ -4576,83 +4536,67 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "mejor móvil calidad precio menos de 500 euros 2026",
+    "busqueda": "barra de sonido y bajo",
+    "puntos": 1,
+    "apariciones": 1,
+    "seccion": "Audio",
+    "tipo": "general",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "auriculares jbl 770 cancelacion de ruido",
+    "puntos": 1,
+    "apariciones": 1,
+    "seccion": "Auriculares",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "mejor televisor 55 pulgadas xataka",
+    "puntos": 1,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "mejores",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "portatil barato y rapido",
+    "puntos": 1,
+    "apariciones": 1,
+    "seccion": "Ordenadores",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "barra de sonido xiaomi soundbar pro 2.0 ch",
+    "puntos": 1,
+    "apariciones": 1,
+    "seccion": "Audio",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "mejores auriculares con cancelación de ruido 2025",
+    "puntos": 1,
+    "apariciones": 1,
+    "seccion": "Auriculares",
+    "tipo": "mejores",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "televisor samsung 55 pulgadas neo qled uhd4k smart tv qn55qn85dbkxzl",
+    "puntos": 1,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "mejor movil calidad precio 500 euros",
     "puntos": 1,
     "apariciones": 1,
     "seccion": "Móviles",
     "tipo": "mejores",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "barra de sonido roseland opiniones",
-    "puntos": 1,
-    "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "opiniones",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "auriculares cancelacion ruido conciertos",
-    "puntos": 1,
-    "apariciones": 1,
-    "seccion": "Auriculares",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "mejores auriculares inalambricos over ear calidad precio",
-    "puntos": 1,
-    "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "mejores",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "portátil gaming dell g15",
-    "puntos": 1,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "modelo",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "televisor jvc 55 pulgadas roku",
-    "puntos": 1,
-    "apariciones": 1,
-    "seccion": "Televisores",
-    "tipo": "modelo",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "barra de sonido q990d zx",
-    "puntos": 1,
-    "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "modelo",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "altavoz bluetooth bueno",
-    "puntos": 1,
-    "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "mejor televisor 55 pulgadas calidad precio 2026",
-    "puntos": 1,
-    "apariciones": 1,
-    "seccion": "Televisores",
-    "tipo": "mejores",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "televisor 55 pulgadas argentina",
-    "puntos": 1,
-    "apariciones": 1,
-    "seccion": "Televisores",
-    "tipo": "modelo",
     "en_catalogo": null
   },
   {
@@ -4672,7 +4616,47 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "portátil gaming msi katana 15 hx b14wfk 694es",
+    "busqueda": "auriculares bluetooth con mejor microfono",
+    "puntos": 1,
+    "apariciones": 1,
+    "seccion": "Auriculares",
+    "tipo": "mejores",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "altavoz bluetooth ziu z20",
+    "puntos": 1,
+    "apariciones": 1,
+    "seccion": "Audio",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "televisor 55 pulgadas philips ambilight",
+    "puntos": 1,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "auriculares infantiles bluetooth baratos",
+    "puntos": 1,
+    "apariciones": 1,
+    "seccion": "Auriculares",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "tv 65 pulgadas novogar",
+    "puntos": 1,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "mini pc windows 11 segunda mano",
     "puntos": 1,
     "apariciones": 1,
     "seccion": "Ordenadores",
@@ -4680,7 +4664,23 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "móvil barato en wallapop",
+    "busqueda": "auriculares cancelacion de ruido haxly muv wave inalámbricos color azul",
+    "puntos": 1,
+    "apariciones": 1,
+    "seccion": "Auriculares",
+    "tipo": "general",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "televisor samsung 55 pulgadas oled uhd4k smart tv qn55s90cakxzl",
+    "puntos": 1,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "modelo",
+    "en_catalogo": "philips-oled801-55"
+  },
+  {
+    "busqueda": "movil barato barcelona",
     "puntos": 1,
     "apariciones": 1,
     "seccion": "Móviles",
@@ -4688,11 +4688,195 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "altavoz bluetooth tomate",
+    "busqueda": "smart tv 65 pulgadas jumbo",
+    "puntos": 1,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "altavoz bluetooth bose el corte inglés",
     "puntos": 1,
     "apariciones": 1,
     "seccion": "Audio",
     "tipo": "general",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "tv 65 pulgadas qled ofertas",
+    "puntos": 1,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "auriculares bluetooth jbl tune 520bt",
+    "puntos": 1,
+    "apariciones": 1,
+    "seccion": "Auriculares",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "barra de sonido devialet",
+    "puntos": 1,
+    "apariciones": 1,
+    "seccion": "Audio",
+    "tipo": "general",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "tv tcl 65 pulgadas ultra hd 4k 65s453",
+    "puntos": 1,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "barra de sonido weyon",
+    "puntos": 1,
+    "apariciones": 1,
+    "seccion": "Audio",
+    "tipo": "general",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "mejor movil calidad precio del 2025",
+    "puntos": 1,
+    "apariciones": 1,
+    "seccion": "Móviles",
+    "tipo": "mejores",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "televisor oled de 77 pulgadas",
+    "puntos": 1,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "ordenador sobremesa gaming carrefour",
+    "puntos": 1,
+    "apariciones": 1,
+    "seccion": "Ordenadores",
+    "tipo": "general",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "auriculares inalambricos over ear sony",
+    "puntos": 1,
+    "apariciones": 1,
+    "seccion": "Audio",
+    "tipo": "general",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "mini pc vs desktop",
+    "puntos": 1,
+    "apariciones": 1,
+    "seccion": "Ordenadores",
+    "tipo": "comparación",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "portatil gaming barato amazon",
+    "puntos": 1,
+    "apariciones": 1,
+    "seccion": "Ordenadores",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "comprar altavoz bluetooth barato",
+    "puntos": 1,
+    "apariciones": 1,
+    "seccion": "Audio",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "mini pc mas barato",
+    "puntos": 1,
+    "apariciones": 1,
+    "seccion": "Ordenadores",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "barra de sonido vizio bluetooth",
+    "puntos": 1,
+    "apariciones": 1,
+    "seccion": "Audio",
+    "tipo": "general",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "mejor barra de sonido calidad precio amazon",
+    "puntos": 1,
+    "apariciones": 1,
+    "seccion": "Audio",
+    "tipo": "mejores",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "portatil gaming cash converters",
+    "puntos": 1,
+    "apariciones": 1,
+    "seccion": "Ordenadores",
+    "tipo": "general",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "smart tv 65 pulgadas xiaomi",
+    "puntos": 1,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "mini pc jarir",
+    "puntos": 1,
+    "apariciones": 1,
+    "seccion": "Ordenadores",
+    "tipo": "general",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "movil barato que funcione bien",
+    "puntos": 1,
+    "apariciones": 1,
+    "seccion": "Móviles",
+    "tipo": "precio",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "barra de sonido bs55he 2.1",
+    "puntos": 1,
+    "apariciones": 1,
+    "seccion": "Audio",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "tv 65 pulgadas samsung mini led",
+    "puntos": 1,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "modelo",
+    "en_catalogo": null
+  },
+  {
+    "busqueda": "tv 65 pulgadas argentina",
+    "puntos": 1,
+    "apariciones": 1,
+    "seccion": "Televisores",
+    "tipo": "modelo",
     "en_catalogo": null
   },
   {
@@ -4704,71 +4888,15 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "televisor haier oled 55 pulgadas",
-    "puntos": 1,
-    "apariciones": 1,
-    "seccion": "Televisores",
-    "tipo": "modelo",
-    "en_catalogo": "philips-oled801-55"
-  },
-  {
-    "busqueda": "mini pc topton",
-    "puntos": 1,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "mejores",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "televisor oled promocion",
-    "puntos": 1,
-    "apariciones": 1,
-    "seccion": "Televisores",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "barra de sonido wet sounds",
+    "busqueda": "barra de sonido q930h",
     "puntos": 1,
     "apariciones": 1,
     "seccion": "Audio",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "mejor portatil gaming calidad precio 2025",
-    "puntos": 1,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "mejores",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "portatil barato con tarjeta grafica",
-    "puntos": 1,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "auriculares con cable y cancelacion de ruido activa",
-    "puntos": 1,
-    "apariciones": 1,
-    "seccion": "Auriculares",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "televisor 55 pulgadas diagonal",
-    "puntos": 1,
-    "apariciones": 1,
-    "seccion": "Televisores",
     "tipo": "modelo",
     "en_catalogo": null
   },
   {
-    "busqueda": "portatil gaming colombia",
+    "busqueda": "mini pc con windows",
     "puntos": 1,
     "apariciones": 1,
     "seccion": "Ordenadores",
@@ -4776,171 +4904,11 @@
     "en_catalogo": null
   },
   {
-    "busqueda": "auriculares bluetooth movil",
-    "puntos": 1,
-    "apariciones": 1,
-    "seccion": "Auriculares",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "barra de sonido fussion studio pro",
-    "puntos": 1,
-    "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "auriculares bluetooth acer",
-    "puntos": 1,
-    "apariciones": 1,
-    "seccion": "Auriculares",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "auriculares cancelacion de ruido pasiva",
-    "puntos": 1,
-    "apariciones": 1,
-    "seccion": "Auriculares",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "altavoz bluetooth ibiza sound",
-    "puntos": 1,
-    "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "mejor telefono movil calidad precio 2025",
-    "puntos": 1,
-    "apariciones": 1,
-    "seccion": "Móviles",
-    "tipo": "mejores",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "videogame portátil barato no mercadolivre",
-    "puntos": 1,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "altavoz bluetooth vieta pro thunder",
-    "puntos": 1,
-    "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "tv sony 65 pulgadas 2026",
-    "puntos": 1,
-    "apariciones": 1,
-    "seccion": "Televisores",
-    "tipo": "modelo",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "barra de sonido carrefour",
-    "puntos": 1,
-    "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "portátil gaming tuf608jmr rv038",
-    "puntos": 1,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "modelo",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "portatil barato que roda steam",
-    "puntos": 1,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "mini pc i5 16gb ram",
-    "puntos": 1,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "modelo",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "movil barato para whatsapp",
+    "busqueda": "movil barato 256 gb",
     "puntos": 1,
     "apariciones": 1,
     "seccion": "Móviles",
     "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "que movil barato tiene la mejor camara",
-    "puntos": 1,
-    "apariciones": 1,
-    "seccion": "Móviles",
-    "tipo": "mejores",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "portatil barato chino",
-    "puntos": 1,
-    "apariciones": 1,
-    "seccion": "Ordenadores",
-    "tipo": "precio",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "barra de sonido hdmi",
-    "puntos": 1,
-    "apariciones": 1,
-    "seccion": "Audio",
-    "tipo": "general",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "mejor movil barato 2026",
-    "puntos": 1,
-    "apariciones": 1,
-    "seccion": "Móviles",
-    "tipo": "mejores",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "tv 65 pulgadas alkosto",
-    "puntos": 1,
-    "apariciones": 1,
-    "seccion": "Televisores",
-    "tipo": "modelo",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "televisor 55 pulgadas rodo",
-    "puntos": 1,
-    "apariciones": 1,
-    "seccion": "Televisores",
-    "tipo": "modelo",
-    "en_catalogo": null
-  },
-  {
-    "busqueda": "auriculares bluetooth casco moto",
-    "puntos": 1,
-    "apariciones": 1,
-    "seccion": "Auriculares",
-    "tipo": "general",
     "en_catalogo": null
   }
 ]
