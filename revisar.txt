@@ -211,6 +211,7 @@ philips-mled920-65 | El Corte Inglés | robots.txt no lo permite: comprobar a ma
 philips-mled920-65 | PcComponentes | robots.txt no lo permite: comprobar a mano | https://www.pccomponentes.com/philips-ambilight-qd-miniled-65-65mled920-4k-smart-tv-dolby-vision-y-dolby-atmos-titan-os
 philips-oled801-55 | PowerPlanet | robots.txt no lo permite: comprobar a mano | https://www.powerplanetonline.com/es/philips-ambilight-55-pulgadas-negro
 philips-oled801-55 | PcComponentes | robots.txt no lo permite: comprobar a mano | https://www.pccomponentes.com/opiniones/tv-philips-oled-55oled801-12-55-4k-ultrahd-120hz-smart-tv-titan-os-hdr10-ambilight
+philips-oled801-55 | LDLC | error de descarga (<urlopen error timed out>) | https://www.ldlc.com/es-es/ficha/PB00747503.html
 philips-pus7000-65 | PcComponentes | robots.txt no lo permite: comprobar a mano | https://www.pccomponentes.com/tv-philips-led-65pus7000-65-4k-ultra-hd-smart-tv-hdr10-plus-wifi-dolby-atmos
 philips-pus8001-50 | PcComponentes | robots.txt no lo permite: comprobar a mano | https://www.pccomponentes.com/tv-philips-led-50pus8001-12-50-4k-ultrahd-60hz-smart-tv-titan-os-hdr10-ambilight-ambiscape
 samsung-crystal-u8000h-50 | PcComponentes | robots.txt no lo permite: comprobar a mano | https://www.pccomponentes.com/tv-samsung-crystal-uhd-led-ue50u8092huxxh-50-4k-ultrahd-60hz-smart-tv-tizen-hdr10
@@ -218,10 +219,12 @@ samsung-crystal-u8000h-50 | PowerPlanet | robots.txt no lo permite: comprobar a 
 samsung-oled-s85h-55 | PcComponentes | robots.txt no lo permite: comprobar a mano | https://www.pccomponentes.com/tv-samsung-oled-tq55s85haexxc-55-4k-ultrahd-100hz-smart-tv-tizen-hdr10-dolby-atmos
 samsung-oled-s85h-55 | PowerPlanet | robots.txt no lo permite: comprobar a mano | https://www.powerplanetonline.com/es/televisor-samsung-tq55s85hae-negro
 samsung-oled-s90h-55 | PcComponentes | robots.txt no lo permite: comprobar a mano | https://www.pccomponentes.com/tv-samsung-oled-tq55s90haexxc-55-4k-ultrahd-100hz-smart-tv-tizen-hdr10-dolby-atmos
+sony-bravia-2-ii-55 | LDLC España | error de descarga (<urlopen error timed out>) | https://www.ldlc.com/es-es/ficha/PB00747878.html
 sony-bravia-2-ii-55 | AunMasBarato (comparador) | la página no publica precio legible | https://www.aunmasbarato.com/electrodomesticos/television/televisores/led-sony-k55s25m2pb
 tcl-c7l-55 | PowerPlanet | robots.txt no lo permite: comprobar a mano | https://www.powerplanetonline.com/es/tcl-55c7l-smart-tv-qd-mini-led-55-4k-google-tv-negro
 tcl-c7l-55 | El Corte Inglés | robots.txt no lo permite: comprobar a mano | https://www.elcorteingles.es/electronica/A200946909-tv-sqd-miniled-139cm-55
 tcl-p8l-65 | PcComponentes | robots.txt no lo permite: comprobar a mano | https://www.pccomponentes.com/tv-tcl-qd-mini-led-p8l-65p8l-65-4k-ultra-hd-144hz-smart-tv-google-tv-hdr10-dolby-vision
+tcl-p8l-65 | LDLC España | error de descarga (<urlopen error timed out>) | https://www.ldlc.com/es-es/ficha/PB00747940.html
 xiaomi-tv-a-pro-55 | PcComponentes | robots.txt no lo permite: comprobar a mano | https://www.pccomponentes.com/xiaomi-qled-55-a-pro-2026-ultrahd-4k-dolby-audio-google-tv
 xiaomi-tv-a-pro-55 | Eroski (vendedor ElectroMGD) | robots.txt no lo permite: comprobar a mano | https://supermercado.eroski.es/en/productdetail/mp116836-televisor-qled-55-4k-ultra-hd-gris-smart-ela5974eu-xiaomi
 xiaomi-tv-s-mini-led-55 | PowerPlanet | robots.txt no lo permite: comprobar a mano | https://www.powerplanetonline.com/es/xiaomi-tv-s-mini-led-55-2025
