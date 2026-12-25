@@ -218,6 +218,7 @@ samsung-crystal-u8000h-50 | PowerPlanet | robots.txt no lo permite: comprobar a 
 samsung-oled-s85h-55 | PcComponentes | robots.txt no lo permite: comprobar a mano | https://www.pccomponentes.com/tv-samsung-oled-tq55s85haexxc-55-4k-ultrahd-100hz-smart-tv-tizen-hdr10-dolby-atmos
 samsung-oled-s85h-55 | PowerPlanet | robots.txt no lo permite: comprobar a mano | https://www.powerplanetonline.com/es/televisor-samsung-tq55s85hae-negro
 samsung-oled-s90h-55 | PcComponentes | robots.txt no lo permite: comprobar a mano | https://www.pccomponentes.com/tv-samsung-oled-tq55s90haexxc-55-4k-ultrahd-100hz-smart-tv-tizen-hdr10-dolby-atmos
+sony-bravia-2-ii-55 | LDLC España | error de descarga (<urlopen error timed out>) | https://www.ldlc.com/es-es/ficha/PB00747878.html
 sony-bravia-2-ii-55 | AunMasBarato (comparador) | la página no publica precio legible | https://www.aunmasbarato.com/electrodomesticos/television/televisores/led-sony-k55s25m2pb
 tcl-c7l-55 | PowerPlanet | robots.txt no lo permite: comprobar a mano | https://www.powerplanetonline.com/es/tcl-55c7l-smart-tv-qd-mini-led-55-4k-google-tv-negro
 tcl-c7l-55 | El Corte Inglés | robots.txt no lo permite: comprobar a mano | https://www.elcorteingles.es/electronica/A200946909-tv-sqd-miniled-139cm-55
